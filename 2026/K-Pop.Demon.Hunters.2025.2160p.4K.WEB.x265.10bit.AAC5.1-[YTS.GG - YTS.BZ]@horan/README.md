@@ -1,6 +1,6 @@
 # 双语字幕 K-POP：猎魔女团 K-Pop.Demon.Hunters.2025.2160p.4K.WEB.x265.10bit.AAC5.1-[YTS.GG - YTS.BZ]
 
-《K-POP：猎魔女团》中英双语字幕，适配 YTS 4K 网络版。
+《K-POP：猎魔女团》中英双语字幕，适配 YTS 4K 网络版。  
 （合并自提取的官方中文和英文字幕）
 
 *<horans@gmail.com>*
