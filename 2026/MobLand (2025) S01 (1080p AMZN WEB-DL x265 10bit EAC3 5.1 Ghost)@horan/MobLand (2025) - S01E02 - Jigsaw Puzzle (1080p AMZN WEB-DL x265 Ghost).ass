@@ -1,0 +1,923 @@
+﻿[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+ScaledBorderAndShadow: No
+PlayResX: 384
+PlayResY: 288
+Timer: 100.0000
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: 译文字幕,方正黑体_GBK,20,&H00ffffff,&Hf0000000,&H00000000,&H32000000,0,0,0,0,100.00,100.00,0.00,0.00,1,2.00,1.00,2,5,5,15,1
+Style: Default,方正黑体_GBK,20,&H00ffffff,&Hf0000000,&H00000000,&H32000000,0,0,0,0,100.00,100.00,0.00,0.00,1,2.00,1.00,2,5,5,15,1
+Style: 原文字幕,微软雅黑,14,&H00ffffff,&Hf0000000,&H00000000,&H32000000,0,0,0,0,100.00,100.00,0.00,0.00,1,2.00,1.00,2,5,5,15,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:02.17,0:00:04.21,译文字幕,,0000,0000,0000,,见证历史  哈里根家的埃迪\N{\r原文字幕}Historic moment. Eddie Harrigan
+Dialogue: 0,0:00:04.21,0:00:06.26,译文字幕,,0000,0000,0000,,史蒂文森家族的汤米 同舟共济\N{\r原文字幕}and Tommy Stevenson in the same cab.
+Dialogue: 0,0:00:06.34,0:00:07.52,译文字幕,,0000,0000,0000,,他们的老爹们会怎么说呢\N{\r原文字幕}What would their dads say?
+Dialogue: 0,0:00:09.47,0:00:10.26,译文字幕,,0000,0000,0000,,他在夜店给一个孩子\N{\r原文字幕}He stabbed up another kid
+Dialogue: 0,0:00:10.34,0:00:11.65,译文字幕,,0000,0000,0000,,来了一刀\N{\r原文字幕}in a club.
+Dialogue: 0,0:00:11.73,0:00:13.95,译文字幕,,0000,0000,0000,,你真是个傻吊 埃迪\N{\r原文字幕}You're a mad cunt, Eddie.
+Dialogue: 0,0:00:13.95,0:00:15.08,译文字幕,,0000,0000,0000,,我带你去找点乐子\N{\r原文字幕}I'll make it up to you.
+Dialogue: 0,0:00:15.17,0:00:16.91,译文字幕,,0000,0000,0000,,这事被他爷爷发现了\N{\r原文字幕}If his granddad finds out,
+Dialogue: 0,0:00:17.04,0:00:18.17,译文字幕,,0000,0000,0000,,他死定了 我他妈的也死定了\N{\r原文字幕}he's a dead man. I'm fucking dead.
+Dialogue: 0,0:00:18.30,0:00:19.52,译文字幕,,0000,0000,0000,,我猜你们都听过哈里根家的人\N{\r原文字幕}I'm assuming you've heard of the Harrigans.
+Dialogue: 0,0:00:19.65,0:00:22.30,译文字幕,,0000,0000,0000,,这笔买卖能让咱们的生意更上一层楼\N{\r原文字幕}This deal takes us to the next level.
+Dialogue: 0,0:00:22.30,0:00:24.83,译文字幕,,0000,0000,0000,,我们要从哪来搞来资金\N{\r原文字幕}How do we fund this expansion?
+Dialogue: 0,0:00:24.95,0:00:25.91,译文字幕,,0000,0000,0000,,芬太尼\N{\r原文字幕}Fentanyl.
+Dialogue: 0,0:00:26.00,0:00:27.00,译文字幕,,0000,0000,0000,,我来 就是代表\N{\r原文字幕}Well, I'm a representative
+Dialogue: 0,0:00:27.08,0:00:27.87,译文字幕,,0000,0000,0000,,哈里根家\N{\r原文字幕}of said family.
+Dialogue: 0,0:00:28.00,0:00:29.13,译文字幕,,0000,0000,0000,,如果你照我说的去做\N{\r原文字幕}If you do as I say,
+Dialogue: 0,0:00:29.22,0:00:30.70,译文字幕,,0000,0000,0000,,我保证你再也不用见到我了 再也不会\N{\r原文字幕}I promise you will never see me again.
+Dialogue: 0,0:00:30.78,0:00:33.09,译文字幕,,0000,0000,0000,,如果你不照我说的做 我们会找上你的\N{\r原文字幕}If you don't, I will find you.
+Dialogue: 0,0:00:33.09,0:00:34.61,译文字幕,,0000,0000,0000,,没问题了\N{\r原文字幕}Problem solved.
+Dialogue: 0,0:00:34.70,0:00:36.48,译文字幕,,0000,0000,0000,,老瑞  你的儿子到现在还没回家\N{\r原文字幕}Your son, Richie. He hasn't come home.
+Dialogue: 0,0:00:36.48,0:00:38.00,译文字幕,,0000,0000,0000,,也不知道他昨晚跟谁一起玩\N{\r原文字幕}And he lied about who he was with.
+Dialogue: 0,0:00:38.13,0:00:39.87,译文字幕,,0000,0000,0000,,找到他\N{\r原文字幕}Find him.
+Dialogue: 0,0:00:39.87,0:00:41.17,译文字幕,,0000,0000,0000,,他和哈里根家的埃迪一起走的\N{\r原文字幕}He was with Eddie Harrigan.
+Dialogue: 0,0:00:41.26,0:00:42.48,译文字幕,,0000,0000,0000,,如果瑞奇想要破坏规矩\N{\r原文字幕}If Richie wants to get unruly,
+Dialogue: 0,0:00:42.57,0:00:44.35,译文字幕,,0000,0000,0000,,找个机会 把他拿下\N{\r原文字幕}and you get a chance, you take him.
+Dialogue: 0,0:00:44.48,0:00:45.57,译文字幕,,0000,0000,0000,,我的儿子还没有回家\N{\r原文字幕}My boy didn't come home.
+Dialogue: 0,0:00:45.65,0:00:47.83,译文字幕,,0000,0000,0000,,如果你们不给我个说法\N{\r原文字幕}If you make things difficult for me,
+Dialogue: 0,0:00:47.96,0:00:49.44,译文字幕,,0000,0000,0000,,你知道这件事没完的 哈利\N{\r原文字幕}it won't end well for you, Harry.
+Dialogue: 0,0:00:49.57,0:00:51.22,译文字幕,,0000,0000,0000,,不是我不想现在干掉他\N{\r原文字幕}For the avoidance of doubt,
+Dialogue: 0,0:00:51.35,0:00:52.65,译文字幕,,0000,0000,0000,,而是让这傻吊多活两天\N{\r原文字幕}let Richie live.
+Dialogue: 0,0:00:52.74,0:00:54.35,译文字幕,,0000,0000,0000,,你知道老阿奇一直在背着你\N{\r原文字幕}Did you know that Archie's been going
+Dialogue: 0,0:00:54.48,0:00:56.13,译文字幕,,0000,0000,0000,,和火帮那群人合作吗\N{\r原文字幕}behind your back with The Fire?
+Dialogue: 0,0:00:56.26,0:00:59.31,译文字幕,,0000,0000,0000,,为什么要在背后捅兄弟刀子啊\N{\r原文字幕}Here's what happens when you go behind my back.
+Dialogue: 0,0:01:00.35,0:01:02.13,译文字幕,,0000,0000,0000,,爸爸\N{\r原文字幕}Dad!
+Dialogue: 0,0:01:05.31,0:01:06.39,译文字幕,,0000,0000,0000,,沙发拿去烧了\N{\r原文字幕}Sofa, we're burning.
+Dialogue: 0,0:01:06.52,0:01:08.40,译文字幕,,0000,0000,0000,,地毯也是\N{\r原文字幕}Rug, we're burning.
+Dialogue: 0,0:01:09.96,0:01:12.13,译文字幕,,0000,0000,0000,,窗帘也不可靠 也要处理了\N{\r原文字幕}I don't trust the curtains. Get rid of them as well.
+Dialogue: 0,0:01:12.14,0:01:15.92,译文字幕,,0000,0000,0000,,窗户拆下来 送去重新喷漆\N{\r原文字幕}Strip this back, the paint off, and repaint that.
+Dialogue: 0,0:01:16.05,0:01:17.61,译文字幕,,0000,0000,0000,,木地板赶快换掉\N{\r原文字幕}The floorboards have to be replaced 'cause there's, um...
+Dialogue: 0,0:01:18.70,0:01:20.74,译文字幕,,0000,0000,0000,,他妈这么大个洞\N{\r原文字幕}...they've got a fucking hole in them.
+Dialogue: 0,0:01:22.09,0:01:24.01,译文字幕,,0000,0000,0000,,佐西亚 基科\N{\r原文字幕}Zosia, Kiko,
+Dialogue: 0,0:01:24.18,0:01:25.79,译文字幕,,0000,0000,0000,,你们去把阿奇的车处理干净\N{\r原文字幕}can you get rid of Archie's car, please?
+Dialogue: 0,0:01:25.79,0:01:27.70,译文字幕,,0000,0000,0000,,辛苦了\N{\r原文字幕}Thank you.
+Dialogue: 0,0:01:29.35,0:01:30.79,译文字幕,,0000,0000,0000,,-保罗？  -在这\N{\r原文字幕}- Paul? - Yeah?
+Dialogue: 0,0:01:30.87,0:01:32.96,译文字幕,,0000,0000,0000,,你能帮我找一个塑料袋 一个普通袋子吗\N{\r原文字幕}Can you get me some plastic, please, and a bag?
+Dialogue: 0,0:01:32.96,0:01:34.18,译文字幕,,0000,0000,0000,,塑料袋 没问题\N{\r原文字幕}Plastic bags, got it.
+Dialogue: 0,0:01:34.31,0:01:35.75,译文字幕,,0000,0000,0000,,但是哈哥 我没搞懂\N{\r原文字幕}Uh, I have a question. Yeah, go on.
+Dialogue: 0,0:01:37.05,0:01:39.18,译文字幕,,0000,0000,0000,,他们从穿裤档起就是朋友了\N{\r原文字幕}They've been mates since the fucking '70s.
+Dialogue: 0,0:01:39.18,0:01:41.88,译文字幕,,0000,0000,0000,,直接说你想问什么\N{\r原文字幕}Yeah, that's not a question, is it?
+Dialogue: 0,0:01:41.88,0:01:44.27,译文字幕,,0000,0000,0000,,我不懂 这么做的目的是\N{\r原文字幕}No, well, the question is, why?
+Dialogue: 0,0:01:44.27,0:01:47.96,译文字幕,,0000,0000,0000,,你知道他为什么要这么做吗\N{\r原文字幕}You know, why'd he do it?
+Dialogue: 0,0:01:47.97,0:01:50.09,译文字幕,,0000,0000,0000,,街上每天车祸都要死几千几百个\N{\r原文字幕}You know what, there are so many variables and occurrences
+Dialogue: 0,0:01:50.22,0:01:52.92,译文字幕,,0000,0000,0000,,你还能管那些司机怎么开车的吗\N{\r原文字幕}which happen on a daily basis throughout the universe.
+Dialogue: 0,0:01:52.92,0:01:54.96,译文字幕,,0000,0000,0000,,那些都不是该我们操心的\N{\r原文字幕}It is not for us to wonder why they happen.
+Dialogue: 0,0:01:55.09,0:01:57.75,译文字幕,,0000,0000,0000,,我们他妈的只需要操心塑料袋够不够大\N{\r原文字幕}It is only for us to bring me the fucking plastic
+Dialogue: 0,0:01:57.75,0:01:59.44,译文字幕,,0000,0000,0000,,别忘了包  保罗\N{\r原文字幕}and a bag right now, Paul.
+Dialogue: 0,0:01:59.57,0:02:02.01,译文字幕,,0000,0000,0000,,你可真会安慰人\N{\r原文字幕}Thank you. Fair enough.
+Dialogue: 0,0:02:06.22,0:02:08.49,译文字幕,,0000,0000,0000,,唔\N{\r原文字幕}Um...
+Dialogue: 0,0:02:08.61,0:02:10.05,译文字幕,,0000,0000,0000,,怎么搞的\N{\r原文字幕}What happened?
+Dialogue: 0,0:02:12.31,0:02:13.96,译文字幕,,0000,0000,0000,,哈里\N{\r原文字幕}Harry.
+Dialogue: 0,0:02:13.96,0:02:17.23,译文字幕,,0000,0000,0000,,老爹本来在高高兴兴的讲接下来的计划\N{\r原文字幕}Well, Dad's standing there unfurling his grand plan...
+Dialogue: 0,0:02:17.23,0:02:19.57,译文字幕,,0000,0000,0000,,怎么弄地盘 怎么搞钱\N{\r原文字幕}How do we fund this expansion?
+Dialogue: 0,0:02:19.57,0:02:23.40,译文字幕,,0000,0000,0000,,讲什么墨西哥佬 史蒂文森家的 芬太尼什么的\N{\r原文字幕}...involving Mexicans, the Stevensons, fentanyl.
+Dialogue: 0,0:02:23.53,0:02:25.18,译文字幕,,0000,0000,0000,,阿奇说了句他  我们应该\N{\r原文字幕}Archie interrupts. We could perhaps
+Dialogue: 0,0:02:25.18,0:02:26.62,译文字幕,,0000,0000,0000,,好好谈谈\N{\r原文字幕}discuss it?
+Dialogue: 0,0:02:26.62,0:02:28.14,译文字幕,,0000,0000,0000,,-我们？  -老爹就不对了\N{\r原文字幕}- We? - Dad shifts gears.
+Dialogue: 0,0:02:28.27,0:02:30.18,译文字幕,,0000,0000,0000,,-好好商议？  -他想到什么不好的东西了\N{\r原文字幕}- Could discuss it? - Something upsets him.
+Dialogue: 0,0:02:30.31,0:02:34.84,译文字幕,,0000,0000,0000,,反正 他有点发飙了 找人干架的那种\N{\r原文字幕}Anyway, he fucks off, apparently, for a piss.
+Dialogue: 0,0:02:34.84,0:02:36.53,译文字幕,,0000,0000,0000,,情况开始失控了\N{\r原文字幕}And that's when the wheels came off.
+Dialogue: 0,0:02:36.53,0:02:39.44,译文字幕,,0000,0000,0000,,阿奇 当马屁精能保住小命 二五仔就不好说了\N{\r原文字幕}Archie, you are a much better toady yes-man than a traitor.
+Dialogue: 0,0:02:39.44,0:02:41.92,译文字幕,,0000,0000,0000,,老妈说阿奇是二五仔\N{\r原文字幕}Mum called Archie a traitor.
+Dialogue: 0,0:02:43.53,0:02:45.18,译文字幕,,0000,0000,0000,,说阿奇是二五仔\N{\r原文字幕}Archie a traitor?
+Dialogue: 0,0:02:45.27,0:02:47.18,译文字幕,,0000,0000,0000,,她是这么说的\N{\r原文字幕}Yeah.
+Dialogue: 0,0:02:47.31,0:02:49.14,译文字幕,,0000,0000,0000,,然后老爸去了趟厕所回来\N{\r原文字幕}And Dad comes back in,
+Dialogue: 0,0:02:49.27,0:02:51.70,译文字幕,,0000,0000,0000,,完全变了个人\N{\r原文字幕}and he's a different fucking man.
+Dialogue: 0,0:02:51.70,0:02:53.27,译文字幕,,0000,0000,0000,,坐到那儿的桌子上\N{\r原文字幕}Sits opposite him. What, here?
+Dialogue: 0,0:02:53.40,0:02:55.35,译文字幕,,0000,0000,0000,,-哦 阿奇  -怎么\N{\r原文字幕}- Oh, Archie. - Yeah.
+Dialogue: 0,0:02:55.35,0:02:57.35,译文字幕,,0000,0000,0000,,和阿奇面对面\N{\r原文字幕}Opposite Archie. Okay.
+Dialogue: 0,0:02:57.35,0:03:01.53,译文字幕,,0000,0000,0000,,然后他握着阿奇的手 有点哽咽\N{\r原文字幕}Then he holds Archie's hands, with seemingly great compassion.
+Dialogue: 0,0:03:01.53,0:03:03.18,译文字幕,,0000,0000,0000,,就像他们经常的那样\N{\r原文字幕}You know, one of them...
+Dialogue: 0,0:03:05.00,0:03:07.35,译文字幕,,0000,0000,0000,,我当时都有点迷糊\N{\r原文字幕}And I'm sitting there thinking,
+Dialogue: 0,0:03:07.35,0:03:08.74,译文字幕,,0000,0000,0000,,当时的气氛真的很怪\N{\r原文字幕}"I don't know where this is going."
+Dialogue: 0,0:03:08.75,0:03:10.88,译文字幕,,0000,0000,0000,,然后我就看到了老爹\N{\r原文字幕}That's when I see the Desert Eagle
+Dialogue: 0,0:03:10.88,0:03:12.35,译文字幕,,0000,0000,0000,,把他的沙鹰藏在了背后\N{\r原文字幕}sticking out of Dad's ass crack.
+Dialogue: 0,0:03:12.48,0:03:14.14,译文字幕,,0000,0000,0000,,当时你老妈在干嘛\N{\r原文字幕}And what was your mum doing?
+Dialogue: 0,0:03:14.26,0:03:16.09,译文字幕,,0000,0000,0000,,她肯定知道点什么\N{\r原文字幕}She must've known what was coming,
+Dialogue: 0,0:03:16.09,0:03:17.57,译文字幕,,0000,0000,0000,,因为她做椅子上站起来了\N{\r原文字幕}'cause she left her post,
+Dialogue: 0,0:03:17.66,0:03:20.22,译文字幕,,0000,0000,0000,,之前就坐在那儿的\N{\r原文字幕}which was that seat there.
+Dialogue: 0,0:03:20.35,0:03:21.35,译文字幕,,0000,0000,0000,,然后她\N{\r原文字幕}Right, and?
+Dialogue: 0,0:03:21.48,0:03:22.79,译文字幕,,0000,0000,0000,,问了老爸一句\N{\r原文字幕}Then she called it.
+Dialogue: 0,0:03:22.92,0:03:24.48,译文字幕,,0000,0000,0000,,信不信由你 收手还是加注\N{\r原文字幕}Stick or twist, baby. Stick or twist.
+Dialogue: 0,0:03:24.61,0:03:26.35,译文字幕,,0000,0000,0000,,老爸拿出了他的手枪\N{\r原文字幕}Dad pulls out
+Dialogue: 0,0:03:26.48,0:03:28.44,译文字幕,,0000,0000,0000,,他那把大宝贝\N{\r原文字幕}the fucking Eagle.
+Dialogue: 0,0:03:28.57,0:03:30.35,译文字幕,,0000,0000,0000,,你们是把我当猴耍吗\N{\r原文字幕}Is this some kind of piss-take?
+Dialogue: 0,0:03:30.48,0:03:31.57,译文字幕,,0000,0000,0000,,是啊  阿奇\N{\r原文字幕}Yes, Archie.
+Dialogue: 0,0:03:33.35,0:03:35.22,译文字幕,,0000,0000,0000,,猴子的戏份到此为止\N{\r原文字幕}The piss has been taken.
+Dialogue: 0,0:03:35.22,0:03:37.53,译文字幕,,0000,0000,0000,,砰\N{\r原文字幕}Wallop.
+Dialogue: 0,0:03:37.66,0:03:39.92,译文字幕,,0000,0000,0000,,正中阿奇的心脏\N{\r原文字幕}Straight through Archie's heart.
+Dialogue: 0,0:03:41.31,0:03:43.40,译文字幕,,0000,0000,0000,,好吧\N{\r原文字幕}Well, okay.
+Dialogue: 0,0:03:43.40,0:03:44.92,译文字幕,,0000,0000,0000,,-这里交给你了  -好的  去吧\N{\r原文字幕}- I'll leave you to it. - Yeah, yeah.
+Dialogue: 0,0:03:45.00,0:03:47.22,译文字幕,,0000,0000,0000,,帮我一把\N{\r原文字幕}All right, let's get it done.
+Dialogue: 0,0:03:47.22,0:03:50.05,译文字幕,,0000,0000,0000,,来吧 走之前让我再看一眼\N{\r原文字幕}All right, let's have a look at you.
+Dialogue: 0,0:03:54.22,0:03:57.18,译文字幕,,0000,0000,0000,,一路走好 老奇\N{\r原文字幕}I'm sorry about this, Arch.
+Dialogue: 0,0:03:57.18,0:03:59.18,译文字幕,,0000,0000,0000,,我打小都觉得你人不错\N{\r原文字幕}I always liked you.
+Dialogue: 0,0:04:02.74,0:04:04.92,译文字幕,,0000,0000,0000,,我睡不着\N{\r原文字幕}I can't sleep.
+Dialogue: 0,0:04:05.04,0:04:08.57,译文字幕,,0000,0000,0000,,我亲手送走了我最好的朋友  梅芙\N{\r原文字幕}I just killed my oldest friend, Maeve.
+Dialogue: 0,0:04:08.57,0:04:12.44,译文字幕,,0000,0000,0000,,你把他当成最好的朋友\N{\r原文字幕}You look at Archie and you see an old mate.
+Dialogue: 0,0:04:12.57,0:04:14.48,译文字幕,,0000,0000,0000,,他却在你背后\N{\r原文字幕}I saw a liar,
+Dialogue: 0,0:04:14.48,0:04:17.44,译文字幕,,0000,0000,0000,,小偷小摸 拖你后腿\N{\r原文字幕}a leech and a liability.
+Dialogue: 0,0:04:17.56,0:04:20.17,译文字幕,,0000,0000,0000,,我帮你把他的面具撕了下来\N{\r原文字幕}I identified the problem, and you,
+Dialogue: 0,0:04:20.18,0:04:22.26,译文字幕,,0000,0000,0000,,给了你看清他的机会\N{\r原文字幕}you dealt with it.
+Dialogue: 0,0:04:22.39,0:04:24.26,译文字幕,,0000,0000,0000,,好吧\N{\r原文字幕}Huh.
+Dialogue: 0,0:04:28.04,0:04:32.35,译文字幕,,0000,0000,0000,,再来说芬太尼\N{\r原文字幕}So... fentanyl.
+Dialogue: 0,0:04:32.48,0:04:35.39,译文字幕,,0000,0000,0000,,你觉得能搞不\N{\r原文字幕}Hmm? Yes or no?
+Dialogue: 0,0:04:35.56,0:04:40.17,译文字幕,,0000,0000,0000,,你不管要做什么  我都支持你\N{\r原文字幕}Oh, 100%, all the way.
+Dialogue: 0,0:04:40.18,0:04:42.48,译文字幕,,0000,0000,0000,,只要能帮我们搞到钱\N{\r原文字幕}You have to follow the money.
+Dialogue: 1,0:04:48.45,0:04:55.45,Default,,0000,0000,0000,,{\pos(200,250)}{\shad2}{\4c&H000000&}{\fn方正大黑_GBK}{\fs18}{\b0}{\c&HEA9E00&}{\bord0}本字幕由人人影视爱好者原创翻译\N{\c&H0C95C2&}{\fs12}在保留译者名单的前提下任何人不需要经得我们的同意\N可用本字幕做任何用途因此所产生的后果由您自行承担\N{\c&HFDFDFD&}欢迎加入我们 {\fn方正大黑_GBK}{\fs18}{\b0}{\c&H00B9FF&}www.YYeTs.net
+Dialogue: 0,0:04:48.45,0:04:55.45,Default,,0000,0000,0000,,{\pos(200,270)}{\alpha&H80&\c&H000000&}{\bord0}{\fs28}{\fscx1300\fscy350}■
+Dialogue: 1,0:04:56.29,0:05:01.28,Default,,0000,0000,0000,,{\i0}{\fn微软雅黑}{\bord0}{\c&H02B4FF&}{\fs16}{\pos(200,250)}翻译：{\fs14}{\c&HF4A40D&} zzZZz     Duvet      Alfred
+Dialogue: 0,0:04:56.29,0:05:01.28,Default,,0000,0000,0000,,{\pos(204,256)}{\alpha&H80&\c&H000000&}{\bord0}{\fs28}{\fscx1680\fscy90}■
+Dialogue: 1,0:05:02.26,0:05:07.25,Default,,0000,0000,0000,,{\i0}{\fn微软雅黑}{\bord0}{\c&H02B4FF&}{\fs16}{\pos(200,250)}校对：{\fs14}{\c&HF4A40D&} 南国的雪
+Dialogue: 0,0:05:02.26,0:05:07.25,Default,,0000,0000,0000,,{\pos(204,256)}{\alpha&H80&\c&H000000&}{\bord0}{\fs28}{\fscx1680\fscy90}■
+Dialogue: 1,0:05:08.18,0:05:18.17,Default,,0000,0000,0000,,{\i0}{\fn微软雅黑}{\bord0}{\c&H02B4FF&}{\fs16}{\pos(200,250)}人人影视官方微博：{\fs14}{\c&HF4A40D&} @人人影视字幕分享   {\i0}{\fn微软雅黑}{\bord0}{\c&H02B4FF&}{\fs16}{\pos(200,250)}抖音：{\fs14}{\c&HF4A40D&} @人人聊影视   {\i0}{\fn微软雅黑}{\bord0}{\c&H02B4FF&}{\fs16}{\pos(200,250)}小红书：{\fs14}{\c&HF4A40D&} @人人影视  {\i0}{\fn微软雅黑}{\bord0}{\c&H02B4FF&}{\fs16}{\pos(200,250)}公众号：{\fs14}{\c&HF4A40D&} @美剧炸了
+Dialogue: 0,0:05:08.18,0:05:18.17,Default,,0000,0000,0000,,{\pos(204,256)}{\alpha&H80&\c&H000000&}{\bord0}{\fs28}{\fscx1680\fscy90}■
+Dialogue: 0,0:06:11.46,0:06:13.29,译文字幕,,0000,0000,0000,,谁揍的你\N{\r原文字幕}Who was it?
+Dialogue: 0,0:06:13.29,0:06:15.68,译文字幕,,0000,0000,0000,,我没看清  光线很暗\N{\r原文字幕}I didn't see. It was dark.
+Dialogue: 0,0:06:15.81,0:06:18.03,译文字幕,,0000,0000,0000,,这里狱警就喜欢你这样的新人\N{\r原文字幕}Rusby's got it in for everyone.
+Dialogue: 0,0:06:18.81,0:06:21.29,译文字幕,,0000,0000,0000,,我说我没看清\N{\r原文字幕}I said it was dark.
+Dialogue: 0,0:06:22.29,0:06:23.20,译文字幕,,0000,0000,0000,,我是哈里\N{\r原文字幕}I'm Harry.
+Dialogue: 0,0:06:23.29,0:06:24.63,译文字幕,,0000,0000,0000,,凯文\N{\r原文字幕}Kevin.
+Dialogue: 0,0:06:25.76,0:06:27.55,译文字幕,,0000,0000,0000,,你第一次进局子？\N{\r原文字幕}Is this your first stretch?
+Dialogue: 0,0:06:27.68,0:06:29.20,译文字幕,,0000,0000,0000,,第三次\N{\r原文字幕}Third.
+Dialogue: 0,0:06:30.55,0:06:32.20,译文字幕,,0000,0000,0000,,我和另一个小伙\N{\r原文字幕}Me and this other lad, we robbed
+Dialogue: 0,0:06:32.20,0:06:34.68,译文字幕,,0000,0000,0000,,-抢了几个小学生  -啊\N{\r原文字幕}- a sub-post office. - Oy.
+Dialogue: 0,0:06:34.68,0:06:37.55,译文字幕,,0000,0000,0000,,小学生也抢 你们也太坏了吧\N{\r原文字幕}Kevin, you're a bad man, ain't you?
+Dialogue: 0,0:06:38.54,0:06:40.24,译文字幕,,0000,0000,0000,,因为我老爸的名气太大\N{\r原文字幕}Well, my dad is.
+Dialogue: 0,0:06:40.24,0:06:42.07,译文字幕,,0000,0000,0000,,所以几个小学生判了我三年\N{\r原文字幕}That's why I only got three years.
+Dialogue: 0,0:06:42.85,0:06:44.20,译文字幕,,0000,0000,0000,,你老爸很吊？\N{\r原文字幕}Who's your dad?
+Dialogue: 0,0:06:44.37,0:06:46.41,译文字幕,,0000,0000,0000,,哈里根家 康老大\N{\r原文字幕}Conrad Harrigan.
+Dialogue: 0,0:06:52.67,0:06:53.67,译文字幕,,0000,0000,0000,,你爸也就那样\N{\r原文字幕}Never heard of him.
+Dialogue: 0,0:06:55.76,0:06:56.98,译文字幕,,0000,0000,0000,,你就装吧你\N{\r原文字幕}Yeah, you have.
+Dialogue: 0,0:07:17.19,0:07:18.45,译文字幕,,0000,0000,0000,,警察！\N{\r原文字幕}Armed Police! Armed Police!
+Dialogue: 0,0:07:18.62,0:07:20.06,译文字幕,,0000,0000,0000,,哈里！\N{\r原文字幕}Armed Police! Harry?
+Dialogue: 0,0:07:20.19,0:07:21.36,译文字幕,,0000,0000,0000,,怎么回事\N{\r原文字幕}What's going on?
+Dialogue: 0,0:07:23.06,0:07:24.49,译文字幕,,0000,0000,0000,,警察办案 全都出来\N{\r原文字幕}Armed Police! Everyone out!
+Dialogue: 0,0:07:24.62,0:07:25.75,译文字幕,,0000,0000,0000,,吉娜  没事的\N{\r原文字幕}Gina, it's all right, baby. Everything is okay.
+Dialogue: 0,0:07:25.75,0:07:26.97,译文字幕,,0000,0000,0000,,门口有门铃的 瞎吗\N{\r原文字幕}There is a doorbell, you know.
+Dialogue: 0,0:07:27.06,0:07:28.58,译文字幕,,0000,0000,0000,,别担心 没事的\N{\r原文字幕}Don't worry. It's all good.
+Dialogue: 0,0:07:28.71,0:07:31.14,译文字幕,,0000,0000,0000,,菲队 这么早 气色不错\N{\r原文字幕}Ah, Fisk. Morning. How are you?
+Dialogue: 0,0:07:31.15,0:07:32.45,译文字幕,,0000,0000,0000,,是啊 大家都知道\N{\r原文字幕}Yeah, I'm good, peace and goodwill
+Dialogue: 0,0:07:32.58,0:07:33.58,译文字幕,,0000,0000,0000,,早睡早起 身体好\N{\r原文字幕}to all men and all that.
+Dialogue: 0,0:07:33.66,0:07:34.49,译文字幕,,0000,0000,0000,,我女儿今天早上要去\N{\r原文字幕}She's got her Maths GCSE
+Dialogue: 0,0:07:34.62,0:07:35.53,译文字幕,,0000,0000,0000,,参加数学中考\N{\r原文字幕}this morning.
+Dialogue: 0,0:07:35.62,0:07:36.84,译文字幕,,0000,0000,0000,,是吗？加油宝贝\N{\r原文字幕}Oh, is she? Good luck, love.
+Dialogue: 0,0:07:36.84,0:07:38.66,译文字幕,,0000,0000,0000,,宝你妈呢  臭狗\N{\r原文字幕}I'm not your love, you bad-breath prick.
+Dialogue: 0,0:07:38.67,0:07:40.23,译文字幕,,0000,0000,0000,,小孩子有点起床气  别介意\N{\r原文字幕}No, she didn't mean that.
+Dialogue: 0,0:07:40.36,0:07:41.49,译文字幕,,0000,0000,0000,,带走\N{\r原文字幕}Right, go on, John.
+Dialogue: 0,0:07:41.58,0:07:43.23,译文字幕,,0000,0000,0000,,你好约翰  好久不见\N{\r原文字幕}Come on, John. Let's do this.
+Dialogue: 0,0:07:43.36,0:07:44.75,译文字幕,,0000,0000,0000,,合适\N{\r原文字幕}All right.
+Dialogue: 0,0:07:44.75,0:07:46.23,译文字幕,,0000,0000,0000,,谢谢\N{\r原文字幕}Thank you.
+Dialogue: 0,0:07:46.23,0:07:48.58,译文字幕,,0000,0000,0000,,边走边聊 晚点给你电话\N{\r原文字幕}Shall we do this? I'll give you a call.
+Dialogue: 0,0:07:48.58,0:07:49.88,译文字幕,,0000,0000,0000,,好好\N{\r原文字幕}Okay. Right, right.
+Dialogue: 0,0:07:49.97,0:07:51.49,译文字幕,,0000,0000,0000,,中考加油亲\N{\r原文字幕}Good luck with your GCSE, love.
+Dialogue: 0,0:07:51.49,0:07:52.57,译文字幕,,0000,0000,0000,,考你妈的蛋\N{\r原文字幕}Fuck off, nonce.
+Dialogue: 0,0:07:52.58,0:07:54.36,译文字幕,,0000,0000,0000,,礼貌点\N{\r原文字幕}No. No.
+Dialogue: 0,0:07:58.96,0:08:01.05,译文字幕,,0000,0000,0000,,为市民提供更多廉价的住房\N{\r原文字幕}...more affordable homes across London.
+Dialogue: 0,0:08:28.22,0:08:29.48,译文字幕,,0000,0000,0000,,凯文\N{\r原文字幕}Kevin.
+Dialogue: 0,0:08:29.48,0:08:32.22,译文字幕,,0000,0000,0000,,老瑞  开车还是慢点\N{\r原文字幕}Driving's a bit reckless, Richie.
+Dialogue: 0,0:08:32.22,0:08:33.57,译文字幕,,0000,0000,0000,,我儿子在哪\N{\r原文字幕}Where's my Tommy?
+Dialogue: 0,0:08:33.70,0:08:37.22,译文字幕,,0000,0000,0000,,我怎么知道 我他妈又没有开天眼\N{\r原文字幕}I don't know, I'm not fucking clairvoyant, am I?
+Dialogue: 0,0:08:37.22,0:08:38.35,译文字幕,,0000,0000,0000,,现在的情况是哈里被请去喝茶了\N{\r原文字幕}Anyway, Harry's been nicked.
+Dialogue: 0,0:08:38.48,0:08:41.39,译文字幕,,0000,0000,0000,,喝他妈的哈里 我要的是我的儿子\N{\r原文字幕}Oh, fuck Harry. Where's my boy?
+Dialogue: 0,0:08:41.39,0:08:44.09,译文字幕,,0000,0000,0000,,张口就是喝他妈\N{\r原文字幕}Don't say "fuck Harry."
+Dialogue: 0,0:08:44.22,0:08:45.52,译文字幕,,0000,0000,0000,,你早上没刷牙吗 这么嘴臭\N{\r原文字幕}That's rude, Richie.
+Dialogue: 0,0:08:47.17,0:08:48.56,译文字幕,,0000,0000,0000,,埃迪跟我说的\N{\r原文字幕}I've asked Eddie.
+Dialogue: 0,0:08:48.65,0:08:50.65,译文字幕,,0000,0000,0000,,你儿子的事跟他有屁关系\N{\r原文字幕}Doesn't know anything about your Tommy.
+Dialogue: 0,0:08:50.65,0:08:53.30,译文字幕,,0000,0000,0000,,这样 你把你家小屁孩叫过来\N{\r原文字幕}Well, why don't you get your son
+Dialogue: 0,0:08:53.30,0:08:55.96,译文字幕,,0000,0000,0000,,当着老子的面说一次\N{\r原文字幕}to come and say that to my face?
+Dialogue: 0,0:08:57.34,0:08:58.74,译文字幕,,0000,0000,0000,,老瑞 你如果想找事\N{\r原文字幕}If you want to start a war, Richie,
+Dialogue: 0,0:08:58.87,0:09:00.61,译文字幕,,0000,0000,0000,,直接来就是\N{\r原文字幕}then just fucking say.
+Dialogue: 0,0:09:03.65,0:09:06.87,译文字幕,,0000,0000,0000,,很快奥哈拉会把哈里从局子里弄出来\N{\r原文字幕}Now, O'Hara's gonna have Harry out in a couple of hours.
+Dialogue: 0,0:09:06.99,0:09:11.35,译文字幕,,0000,0000,0000,,别他妈一把年纪还像个多动症儿童一样到处跑\N{\r原文字幕}So hold your horses, you jumpy cunt.
+Dialogue: 0,0:09:13.73,0:09:18.08,译文字幕,,0000,0000,0000,,一个小时后 我的人就会上门\N{\r原文字幕}You got one hour, and then I'm coming for Eddie.
+Dialogue: 0,0:09:26.69,0:09:27.99,译文字幕,,0000,0000,0000,,呼叫贝拉\N{\r原文字幕}Call Bella.
+Dialogue: 0,0:09:28.08,0:09:28.73,译文字幕,,0000,0000,0000,,正在呼叫贝拉\N{\r原文字幕}Calling Bella.
+Dialogue: 0,0:09:34.03,0:09:36.69,译文字幕,,0000,0000,0000,,老婆 让儿子赶紧回科茨沃尔德的老家\N{\r原文字幕}Bell, move Eddie to the Cotswolds.
+Dialogue: 0,0:09:36.81,0:09:38.47,译文字幕,,0000,0000,0000,,我再派哈利的两个手下过去\N{\r原文字幕}I'm gonna send two of Harry's people
+Dialogue: 0,0:09:38.60,0:09:39.60,译文字幕,,0000,0000,0000,,你交接好\N{\r原文字幕}over to you now.
+Dialogue: 0,0:09:39.73,0:09:41.29,译文字幕,,0000,0000,0000,,他肯定会不高兴的\N{\r原文字幕}He's gonna love that.
+Dialogue: 0,0:09:41.29,0:09:43.69,译文字幕,,0000,0000,0000,,我他妈才不管他高不高兴\N{\r原文字幕}I don't give a fuck if he likes it.
+Dialogue: 0,0:09:48.20,0:09:49.55,译文字幕,,0000,0000,0000,,你最后一次看到阿奇\N{\r原文字幕}When was the last time you saw
+Dialogue: 0,0:09:49.68,0:09:51.00,译文字幕,,0000,0000,0000,,是什么时候\N{\r原文字幕}Archie Hammond?
+Dialogue: 0,0:09:51.10,0:09:55.82,译文字幕,,0000,0000,0000,,我想想 应该是上次我让你滚蛋那会儿吧\N{\r原文字幕}Listen, Fisk, this is the moment when I say, "fuck off," right?
+Dialogue: 0,0:09:55.94,0:09:57.64,译文字幕,,0000,0000,0000,,我的律师已经到警局门口了\N{\r原文字幕}My brief's on the way.
+Dialogue: 0,0:09:57.64,0:09:59.16,译文字幕,,0000,0000,0000,,我可没说你干了什么坏事\N{\r原文字幕}You're not being charged with anything, Harry.
+Dialogue: 0,0:09:59.29,0:10:00.99,译文字幕,,0000,0000,0000,,-别紧张  -那叫我过来干嘛?\N{\r原文字幕}- Just relax. - So why am I here?
+Dialogue: 0,0:10:02.68,0:10:04.77,译文字幕,,0000,0000,0000,,-我其实是来帮你的  -你说得跟真的一样\N{\r原文字幕}- I can help you, Harry. - I seriously doubt that.
+Dialogue: 0,0:10:04.77,0:10:06.59,译文字幕,,0000,0000,0000,,你可以跟我说真话\N{\r原文字幕}And you can help us.
+Dialogue: 0,0:10:06.59,0:10:08.20,译文字幕,,0000,0000,0000,,你是没睡醒吗 菲队\N{\r原文字幕}You all right, Fisk?
+Dialogue: 0,0:10:10.68,0:10:13.64,译文字幕,,0000,0000,0000,,哈里根号特快就要没油了\N{\r原文字幕}The Harrigan Express is running out of steam.
+Dialogue: 0,0:10:13.76,0:10:17.03,译文字幕,,0000,0000,0000,,一旦列车停下来 一群人会跟着遭殃\N{\r原文字幕}When it does, a lot of people are gonna go down with it.
+Dialogue: 0,0:10:17.03,0:10:19.51,译文字幕,,0000,0000,0000,,我能帮你找条活路\N{\r原文字幕}I can provide you with a parachute.
+Dialogue: 0,0:10:20.55,0:10:22.90,译文字幕,,0000,0000,0000,,老弟 你的语文是体育老师教的吗\N{\r原文字幕}Mate, your metaphor is really hard to follow, so...
+Dialogue: 0,0:10:24.59,0:10:26.55,译文字幕,,0000,0000,0000,,什么火车马上就要没油了\N{\r原文字幕}"The Harrigan Express is running out of steam," yeah?
+Dialogue: 0,0:10:26.68,0:10:29.50,译文字幕,,0000,0000,0000,,我能帮你找条活路\N{\r原文字幕}"I can provide you with a parachute."
+Dialogue: 0,0:10:29.50,0:10:30.81,译文字幕,,0000,0000,0000,,到底是火车还是跑路\N{\r原文字幕}What is it, a train or is it a plane? I'm a bit confused.
+Dialogue: 0,0:10:30.94,0:10:32.41,译文字幕,,0000,0000,0000,,-哈里  -你应该听我的\N{\r原文字幕}- Harry - No, I suggest
+Dialogue: 0,0:10:32.42,0:10:34.41,译文字幕,,0000,0000,0000,,你才应该给自己找条活路\N{\r原文字幕}you should probably go for the plane,
+Dialogue: 0,0:10:34.42,0:10:35.98,译文字幕,,0000,0000,0000,,因为你知道你们警察这个职业\N{\r原文字幕}because plane crashes are worse than train crashes.
+Dialogue: 0,0:10:36.11,0:10:38.50,译文字幕,,0000,0000,0000,,每年都要死伤不少\N{\r原文字幕}You know, casualty-wise.
+Dialogue: 0,0:10:38.63,0:10:40.54,译文字幕,,0000,0000,0000,,要不你出去转转 问问外面同事是不是\N{\r原文字幕}Do you want to go outside, have a think about it?
+Dialogue: 0,0:10:40.55,0:10:42.28,译文字幕,,0000,0000,0000,,我等你回来 再聊跑路的事\N{\r原文字幕}You know, maybe come back in and give this all another go?
+Dialogue: 0,0:10:44.67,0:10:46.89,译文字幕,,0000,0000,0000,,律师到了\N{\r原文字幕}His brief's here.
+Dialogue: 0,0:10:49.32,0:10:50.63,译文字幕,,0000,0000,0000,,菲斯克\N{\r原文字幕}Fisk.
+Dialogue: 0,0:10:50.63,0:10:51.98,译文字幕,,0000,0000,0000,,你们的人凭什么闯进我客户家里\N{\r原文字幕}Please start by telling me why you broke into
+Dialogue: 0,0:10:51.98,0:10:53.89,译文字幕,,0000,0000,0000,,当着他家人的面\N{\r原文字幕}my client's home in front of his family
+Dialogue: 0,0:10:54.02,0:10:55.85,译文字幕,,0000,0000,0000,,把他绑到警局来的\N{\r原文字幕}and dragged him down here.
+Dialogue: 0,0:10:55.98,0:10:58.72,译文字幕,,0000,0000,0000,,我们想让你的客户协助我们\N{\r原文字幕}We believe your client can help us with an investigation
+Dialogue: 0,0:10:58.84,0:11:00.93,译文字幕,,0000,0000,0000,,调查阿奇·哈蒙德的失踪案\N{\r原文字幕}concerning Archie Hammond.
+Dialogue: 0,0:11:00.93,0:11:02.45,译文字幕,,0000,0000,0000,,谁？\N{\r原文字幕}Who?
+Dialogue: 0,0:11:02.58,0:11:04.63,译文字幕,,0000,0000,0000,,你的的另一个客户康拉德·哈里根的\N{\r原文字幕}Your other client Conrad Harrigan's
+Dialogue: 0,0:11:04.76,0:11:07.67,译文字幕,,0000,0000,0000,,结拜兄弟 哈蒙德家的阿奇·哈蒙德\N{\r原文字幕}lifelong associate Hammond, Archie Hammond.
+Dialogue: 0,0:11:07.67,0:11:09.71,译文字幕,,0000,0000,0000,,你们调查的是绑架还是杀人\N{\r原文字幕}What's the nature of your investigation?
+Dialogue: 0,0:11:10.67,0:11:12.63,译文字幕,,0000,0000,0000,,目前我们只是想知道\N{\r原文字幕}Well, right now, simply to find out
+Dialogue: 0,0:11:12.63,0:11:14.80,译文字幕,,0000,0000,0000,,你的客户最近一次和哈蒙德先生的见面时间\N{\r原文字幕}when your client last saw Mr. Hammond.
+Dialogue: 0,0:11:14.93,0:11:16.32,译文字幕,,0000,0000,0000,,知道这个做什么\N{\r原文字幕}And why is this important?
+Dialogue: 0,0:11:16.32,0:11:17.54,译文字幕,,0000,0000,0000,,我们要找他谈点事情\N{\r原文字幕}We want to talk to him.
+Dialogue: 0,0:11:17.62,0:11:19.19,译文字幕,,0000,0000,0000,,给他打电话约啊\N{\r原文字幕}So phone him up.
+Dialogue: 0,0:11:20.10,0:11:22.36,译文字幕,,0000,0000,0000,,打了电话 但他不接\N{\r原文字幕}Yeah, we did, but he didn't answer.
+Dialogue: 0,0:11:22.45,0:11:23.45,译文字幕,,0000,0000,0000,,这也太扯了\N{\r原文字幕}This is bullshit.
+Dialogue: 0,0:11:23.45,0:11:26.02,译文字幕,,0000,0000,0000,,我没时间在这耗了 你知道吧\N{\r原文字幕}I need to get out of here. Now, yeah?
+Dialogue: 0,0:11:26.02,0:11:27.89,译文字幕,,0000,0000,0000,,我要带我客户走了\N{\r原文字幕}I'm taking my client home right now.
+Dialogue: 0,0:11:28.01,0:11:29.67,译文字幕,,0000,0000,0000,,他的家人还在等他\N{\r原文字幕}Back to his family.
+Dialogue: 0,0:11:29.67,0:11:31.49,译文字幕,,0000,0000,0000,,行吧\N{\r原文字幕}All right.
+Dialogue: 0,0:11:33.32,0:11:35.27,译文字幕,,0000,0000,0000,,考虑下我的建议  哈里\N{\r原文字幕}Have a think about what I said, Harry.
+Dialogue: 0,0:11:35.28,0:11:37.45,译文字幕,,0000,0000,0000,,渔夫收网的时候\N{\r原文字幕}The net is closing, you know it is.
+Dialogue: 0,0:11:37.58,0:11:40.93,译文字幕,,0000,0000,0000,,大鱼肯定没得跑 鱼小的话\N{\r原文字幕}Conrad, he may not, but you do.
+Dialogue: 0,0:11:40.93,0:11:43.14,译文字幕,,0000,0000,0000,,你还有机会\N{\r原文字幕}Don't you, mate?
+Dialogue: 0,0:11:48.58,0:11:51.67,译文字幕,,0000,0000,0000,,阿奇啊\N{\r原文字幕}Oh, Archie.
+Dialogue: 0,0:11:53.23,0:11:55.36,译文字幕,,0000,0000,0000,,在你爷爷面前 尽量收敛点\N{\r原文字幕}And try not to upset your grandfather too much.
+Dialogue: 0,0:12:02.88,0:12:04.66,译文字幕,,0000,0000,0000,,埃迪  你还在踢球吗\N{\r原文字幕}Eddie? You still play football?
+Dialogue: 0,0:12:04.84,0:12:07.71,译文字幕,,0000,0000,0000,,每次都问我踢不踢球\N{\r原文字幕}Every time I see you, you ask me if I still play football.
+Dialogue: 0,0:12:07.83,0:12:10.01,译文字幕,,0000,0000,0000,,十岁以后我就没碰过球了\N{\r原文字幕}I haven't played football since I was ten.
+Dialogue: 0,0:12:10.01,0:12:11.75,译文字幕,,0000,0000,0000,,踢你妈的足球\N{\r原文字幕}I hate fucking football.
+Dialogue: 0,0:12:11.75,0:12:15.00,译文字幕,,0000,0000,0000,,我们应该帮老爷子把这个小子一枪毙了\N{\r原文字幕}We should just kill the little fucker ourselves!
+Dialogue: 0,0:12:15.00,0:12:16.15,译文字幕,,0000,0000,0000,,太应该了\N{\r原文字幕}Too right
+Dialogue: 0,0:12:16.14,0:12:17.36,译文字幕,,0000,0000,0000,,别说鸟语\N{\r原文字幕}Anglais, s'il vous plaît.
+Dialogue: 0,0:12:17.49,0:12:18.62,译文字幕,,0000,0000,0000,,我说今天\N{\r原文字幕}I said the weather is beautiful
+Dialogue: 0,0:12:18.75,0:12:19.83,译文字幕,,0000,0000,0000,,天气不错\N{\r原文字幕}this time of year.
+Dialogue: 0,0:12:19.92,0:12:22.36,译文字幕,,0000,0000,0000,,草拟马里奥\N{\r原文字幕}Fucking splendido.
+Dialogue: 0,0:12:27.01,0:12:28.23,译文字幕,,0000,0000,0000,,可能是凑巧\N{\r原文字幕}Could be a coincidence.
+Dialogue: 0,0:12:28.31,0:12:29.88,译文字幕,,0000,0000,0000,,我不信这么巧\N{\r原文字幕}I don't believe in coincidences.
+Dialogue: 0,0:12:31.49,0:12:33.44,译文字幕,,0000,0000,0000,,好吧  哈里\N{\r原文字幕}All right. H.
+Dialogue: 0,0:12:33.44,0:12:34.70,译文字幕,,0000,0000,0000,,老瑞早上把我拦下来\N{\r原文字幕}Richie came to see me.
+Dialogue: 0,0:12:34.79,0:12:36.53,译文字幕,,0000,0000,0000,,他是冲着埃迪来的\N{\r原文字幕}He's coming for Eddie,
+Dialogue: 0,0:12:36.66,0:12:38.88,译文字幕,,0000,0000,0000,,所以我让基科和佐西亚带他回老家那边了\N{\r原文字幕}so I sent Kiko and Zosia to take him to the Cotswolds.
+Dialogue: 0,0:12:39.01,0:12:40.53,译文字幕,,0000,0000,0000,,我们回那儿见面聊\N{\r原文字幕}Let's meet there.
+Dialogue: 0,0:12:40.66,0:12:41.62,译文字幕,,0000,0000,0000,,好的  兄弟\N{\r原文字幕}Will do, mate.
+Dialogue: 0,0:12:41.70,0:12:44.18,译文字幕,,0000,0000,0000,,直接回老爹那儿\N{\r原文字幕}All right, head for Conrad's, yeah?
+Dialogue: 0,0:12:47.18,0:12:49.44,译文字幕,,0000,0000,0000,,条子不可能这么快得到消息\N{\r原文字幕}Yeah, well, there's no way that Fisk didn't know something.
+Dialogue: 0,0:12:49.57,0:12:52.88,译文字幕,,0000,0000,0000,,-但他又知道点什么  -有一种可能\N{\r原文字幕}- He knows something. - Well, theory number one...
+Dialogue: 0,0:12:53.00,0:12:54.79,译文字幕,,0000,0000,0000,,家里被安了窃听器\N{\r原文字幕}the house is bugged.
+Dialogue: 0,0:12:54.92,0:12:56.88,译文字幕,,0000,0000,0000,,有窃听器就会有摄像头 他们都不用等\N{\r原文字幕}Well, if it was this serious and organized, it'd be over
+Dialogue: 0,0:12:57.00,0:12:59.75,译文字幕,,0000,0000,0000,,阿奇尸体凉透就会冲进去把老康逮个正着\N{\r原文字幕}in five minutes, have Conrad out for murder, wouldn't they?
+Dialogue: 0,0:12:59.87,0:13:02.92,译文字幕,,0000,0000,0000,,那还有一种可能 阿奇在和条子合作\N{\r原文字幕}Two, Archie was a grass,
+Dialogue: 0,0:13:02.92,0:13:05.53,译文字幕,,0000,0000,0000,,在等会议结束后阿奇给他们传递消息\N{\r原文字幕}and they expected to hear from him after the meeting.
+Dialogue: 0,0:13:05.53,0:13:08.88,译文字幕,,0000,0000,0000,,但后来全无消息 就拿你投石问路\N{\r原文字幕}He never rung, so they haul you in.
+Dialogue: 0,0:13:10.18,0:13:12.66,译文字幕,,0000,0000,0000,,-阿奇的胃口越来越大  -这话谁说的\N{\r原文字幕}- He was getting greedy. - Says who?
+Dialogue: 0,0:13:13.87,0:13:15.31,译文字幕,,0000,0000,0000,,梅芙\N{\r原文字幕}Maeve.
+Dialogue: 0,0:13:15.31,0:13:17.79,译文字幕,,0000,0000,0000,,她说的你也信\N{\r原文字幕}What, that's your proof? Maeve?
+Dialogue: 0,0:13:17.79,0:13:19.35,译文字幕,,0000,0000,0000,,要不就是他身上带着窃听器\N{\r原文字幕}Or maybe he was wearing a wire.
+Dialogue: 0,0:13:19.48,0:13:20.70,译文字幕,,0000,0000,0000,,没有\N{\r原文字幕}Nah, he wasn't wearing a wire.
+Dialogue: 0,0:13:20.87,0:13:22.83,译文字幕,,0000,0000,0000,,我搜过他的尸体\N{\r原文字幕}I searched his body.
+Dialogue: 0,0:13:24.96,0:13:27.74,译文字幕,,0000,0000,0000,,一大早 我把他装进袋子里\N{\r原文字幕}This morning, I popped him in a bag,
+Dialogue: 0,0:13:27.87,0:13:29.53,译文字幕,,0000,0000,0000,,把他拖去了他兄弟家的客厅\N{\r原文字幕}I drove him over to Pete's Parlor
+Dialogue: 0,0:13:29.70,0:13:31.74,译文字幕,,0000,0000,0000,,和他的一些老朋友在那儿团聚\N{\r原文字幕}and I placed him in a coffin with some old dear.
+Dialogue: 0,0:13:31.74,0:13:33.13,译文字幕,,0000,0000,0000,,他前妻也在那儿躺着\N{\r原文字幕}Looked just like his ex-wife.
+Dialogue: 0,0:13:33.13,0:13:34.83,译文字幕,,0000,0000,0000,,-我的天  -他肯定乐坏了\N{\r原文字幕}- Jesus. - He'll be happy with that.
+Dialogue: 0,0:13:36.18,0:13:37.57,译文字幕,,0000,0000,0000,,我他妈搞不懂\N{\r原文字幕}Just what the fuck
+Dialogue: 0,0:13:37.70,0:13:38.92,译文字幕,,0000,0000,0000,,康拉德到底在干嘛\N{\r原文字幕}was Conrad thinking?
+Dialogue: 0,0:13:39.05,0:13:41.05,译文字幕,,0000,0000,0000,,我也没搞懂\N{\r原文字幕}Haven't got a clue.
+Dialogue: 0,0:13:42.00,0:13:43.35,译文字幕,,0000,0000,0000,,但肯定有人懂的\N{\r原文字幕}But I know someone who does.
+Dialogue: 0,0:13:45.44,0:13:48.00,译文字幕,,0000,0000,0000,,好吧\N{\r原文字幕}All right, then.
+Dialogue: 0,0:13:49.83,0:13:51.83,译文字幕,,0000,0000,0000,,-老婆  -你出来了？\N{\r原文字幕}Hey, Jan. You okay? You out?
+Dialogue: 0,0:13:51.96,0:13:53.79,译文字幕,,0000,0000,0000,,吉娜怎么样 考试顺利不\N{\r原文字幕}How is Gina? How was her exam?
+Dialogue: 0,0:13:53.91,0:13:55.31,译文字幕,,0000,0000,0000,,你现在在哪里\N{\r原文字幕}Where are you?
+Dialogue: 0,0:13:55.39,0:13:56.92,译文字幕,,0000,0000,0000,,我会尽快办完事回家的\N{\r原文字幕}I'll be home as soon as I can, okay?
+Dialogue: 0,0:13:57.09,0:13:59.05,译文字幕,,0000,0000,0000,,还有点事没处理完\N{\r原文字幕}Just, uh, just got a couple of things I need to fix first.
+Dialogue: 0,0:13:59.05,0:14:01.83,译文字幕,,0000,0000,0000,,我们约好下午两点的咨询怎么办\N{\r原文字幕}What about our therapy session at 2?
+Dialogue: 0,0:14:03.91,0:14:08.92,译文字幕,,0000,0000,0000,,你这样我很生气的哈里 这对我们的关系于事无补\N{\r原文字幕}You know, I'd scream, Harry, but it doesn't do any good.
+Dialogue: 0,0:14:10.52,0:14:12.44,译文字幕,,0000,0000,0000,,我晚点打给你\N{\r原文字幕}I'll call you later.
+Dialogue: 0,0:14:15.57,0:14:18.57,译文字幕,,0000,0000,0000,,肯定有人跟条子通风报信了\N{\r原文字幕}Nah. Fisk must've been tipped off.
+Dialogue: 0,0:14:18.70,0:14:20.92,译文字幕,,0000,0000,0000,,警察多少知道点 但是不多\N{\r原文字幕}He definitely knows something. I can feel it.
+Dialogue: 0,0:14:21.05,0:14:22.79,译文字幕,,0000,0000,0000,,你觉得今早上给我们打匿名电话的是谁\N{\r原文字幕}So, who do you think called us this morning?
+Dialogue: 0,0:14:24.48,0:14:27.05,译文字幕,,0000,0000,0000,,他们内部的人\N{\r原文字幕}It'd be someone on the inside.
+Dialogue: 0,0:14:27.18,0:14:30.00,译文字幕,,0000,0000,0000,,-我们拿谁开刀？ -我觉得哈里\N{\r原文字幕}- Who's the weak link? - I don't know, but we'll use
+Dialogue: 0,0:14:30.00,0:14:31.74,译文字幕,,0000,0000,0000,,应该能帮上忙\N{\r原文字幕}Harry to help us.
+Dialogue: 0,0:14:31.87,0:14:33.65,译文字幕,,0000,0000,0000,,哈里凭什么帮我们\N{\r原文字幕}Seriously? Why would he do that?
+Dialogue: 0,0:14:33.66,0:14:36.09,译文字幕,,0000,0000,0000,,-不是帮我们  -那是啥意思\N{\r原文字幕}- His job. - What do you mean?
+Dialogue: 0,0:14:36.22,0:14:38.05,译文字幕,,0000,0000,0000,,他要帮哈里根家\N{\r原文字幕}Protecting the Harrigans.
+Dialogue: 0,0:14:38.05,0:14:39.48,译文字幕,,0000,0000,0000,,找出那个告密的人\N{\r原文字幕}If he thinks there's an informer,
+Dialogue: 0,0:14:39.61,0:14:41.05,Default,,0000,0000,0000,,他必须得找到他们\N{\r原文字幕}he'll have to find them.
+Dialogue: 0,0:14:43.26,0:14:46.05,Default,,0000,0000,0000,,如果他找到了\N{\r原文字幕}And if he does...
+Dialogue: 0,0:14:46.05,0:14:47.57,Default,,0000,0000,0000,,去他妈的  我们也会找到的\N{\r原文字幕}fuck it, so will we.
+Dialogue: 0,0:14:53.73,0:14:55.40,Default,,0000,0000,0000,,{\an8}塞拉菲娜·哈里根\N金斯盖特街12号
+Dialogue: 0,0:14:59.79,0:15:02.31,Default,,0000,0000,0000,,塞拉菲娜？\N{\r原文字幕}Seraphina?
+Dialogue: 0,0:15:02.48,0:15:04.88,Default,,0000,0000,0000,,有人想见你\N{\r原文字幕}There's, uh, someone here to see you.
+Dialogue: 0,0:15:07.74,0:15:09.83,Default,,0000,0000,0000,,我们来这 是来讨论那件事的对吧\N{\r原文字幕}So, I take it this is to discuss the event?
+Dialogue: 0,0:15:09.96,0:15:11.09,Default,,0000,0000,0000,,科茨沃尔德？\N{\r原文字幕}The Cotswolds?
+Dialogue: 0,0:15:11.22,0:15:13.18,Default,,0000,0000,0000,,什么？  不  不是\N{\r原文字幕}What? No, actually, no.
+Dialogue: 0,0:15:13.18,0:15:14.92,Default,,0000,0000,0000,,昨晚我说我有一个提议\N{\r原文字幕}No, I said last night I had a proposition.
+Dialogue: 0,0:15:15.09,0:15:16.61,Default,,0000,0000,0000,,所以是关于那个提议的？\N{\r原文字幕}So this is about that?
+Dialogue: 0,0:15:16.70,0:15:19.31,Default,,0000,0000,0000,,是的  还能是什么\N{\r原文字幕}Yeah. W-What else do you think it was about?
+Dialogue: 0,0:15:19.44,0:15:22.83,Default,,0000,0000,0000,,父亲做的那些  阿奇可悲又凄惨的被杀死了\N{\r原文字幕}Dad. The sad and tragic demise of Archie.
+Dialogue: 0,0:15:22.96,0:15:24.05,Default,,0000,0000,0000,,噢  天呐\N{\r原文字幕}Oh, god
+Dialogue: 0,0:15:24.18,0:15:25.79,Default,,0000,0000,0000,,你看  他总是这样\N{\r原文字幕}Look, what Dad does, Dad does.
+Dialogue: 0,0:15:25.92,0:15:27.31,Default,,0000,0000,0000,,你知道的  向来如此\N{\r原文字幕}You know, 'twas ever thus.
+Dialogue: 0,0:15:27.40,0:15:28.66,Default,,0000,0000,0000,,总不能他做一件\N{\r原文字幕}If I lost sleep after every time
+Dialogue: 0,0:15:28.79,0:15:30.09,Default,,0000,0000,0000,,令常人难以接受的事情\N{\r原文字幕}he's done something that would haunt
+Dialogue: 0,0:15:30.09,0:15:31.96,Default,,0000,0000,0000,,我就失眠吧\N{\r原文字幕}the average person forever...
+Dialogue: 0,0:15:32.09,0:15:33.79,Default,,0000,0000,0000,,我上学的时候  他  他在\N{\r原文字幕}When I was at school, he-he walked onto
+Dialogue: 0,0:15:33.92,0:15:35.75,Default,,0000,0000,0000,,橄榄球场用一把雨伞\N{\r原文字幕}the rugby field and beat my sports master
+Dialogue: 0,0:15:35.75,0:15:38.23,Default,,0000,0000,0000,,把我的教练打得半死\N{\r原文字幕}half to death with a fucking umbrella.
+Dialogue: 0,0:15:39.31,0:15:41.05,Default,,0000,0000,0000,,你说的那个提议是什么\N{\r原文字幕}What's your proposition?
+Dialogue: 0,0:15:41.18,0:15:43.31,Default,,0000,0000,0000,,是这样\N{\r原文字幕}Yeah, right. Look...
+Dialogue: 0,0:15:43.31,0:15:46.27,Default,,0000,0000,0000,,你知道的  我们都知道我\N{\r原文字幕}You know, we both know I've been, you know...
+Dialogue: 0,0:15:46.44,0:15:49.05,Default,,0000,0000,0000,,自从那件事发生后  我就被排除在外了\N{\r原文字幕}I've been out in the cold since, since what happened.
+Dialogue: 0,0:15:49.18,0:15:51.83,Default,,0000,0000,0000,,你说的是瑞士的事还是白俄罗斯的事\N{\r原文字幕}Are we talking about the Swiss thing or the Belarus thing?
+Dialogue: 0,0:15:51.84,0:15:54.92,Default,,0000,0000,0000,,都是  我想两者都是\N{\r原文字幕}Yeah, uh, both. Both, I suppose.
+Dialogue: 0,0:15:55.05,0:15:56.75,Default,,0000,0000,0000,,嗯  继续\N{\r原文字幕}Mm. Go on. Yeah.
+Dialogue: 0,0:15:56.88,0:15:59.66,Default,,0000,0000,0000,,是这样  我一直在想办法\N{\r原文字幕}Well, you know, I've been looking for a way back in,
+Dialogue: 0,0:15:59.66,0:16:03.10,Default,,0000,0000,0000,,重新赢得父亲的信任  像之前那样\N{\r原文字幕}you know, to re-earn Dad's trust, as it were,
+Dialogue: 0,0:16:03.10,0:16:05.71,Default,,0000,0000,0000,,我想我找到办法了\N{\r原文字幕}and I think I found it.
+Dialogue: 0,0:16:05.88,0:16:07.53,Default,,0000,0000,0000,,还有谁比我亲爱的妹妹更能帮助我呢\N{\r原文字幕}And who better to help me than my beloved sister?
+Dialogue: 0,0:16:07.53,0:16:09.66,Default,,0000,0000,0000,,不  听着  不是让你做慈善\N{\r原文字幕}No, listen, and it's not charity,
+Dialogue: 0,0:16:09.84,0:16:11.10,Default,,0000,0000,0000,,真的  绝不是\N{\r原文字幕}tru-- by no means.
+Dialogue: 0,0:16:11.10,0:16:14.01,Default,,0000,0000,0000,,你明白的  如果你听到我的提议\N{\r原文字幕}You know, when-when you hear my proposition,
+Dialogue: 0,0:16:14.01,0:16:15.01,Default,,0000,0000,0000,,你一定会被震撼的\N{\r原文字幕}you are gonna flip.
+Dialogue: 0,0:16:15.10,0:16:17.06,Default,,0000,0000,0000,,塞拉菲娜\N{\r原文字幕}Seraphina,
+Dialogue: 0,0:16:17.18,0:16:21.01,Default,,0000,0000,0000,,你会欲火焚身的\N{\r原文字幕}you are gonna get very, very wet.
+Dialogue: 0,0:16:21.14,0:16:22.80,Default,,0000,0000,0000,,-给你个小提示  -好\N{\r原文字幕}- Small tip. - Yeah.
+Dialogue: 0,0:16:22.88,0:16:25.01,Default,,0000,0000,0000,,在搞砸瑞士  白俄罗斯以及希思罗机场的事情后\N{\r原文字幕}To get back in Dad's favor after Switzerland, Belarus
+Dialogue: 0,0:16:25.14,0:16:26.71,Default,,0000,0000,0000,,还想要重新获得父亲的信任\N{\r原文字幕}and the Heathrow job,
+Dialogue: 0,0:16:26.71,0:16:28.80,Default,,0000,0000,0000,,你得想出一个\N{\r原文字幕}you're gonna have to come up with something
+Dialogue: 0,0:16:28.88,0:16:30.54,Default,,0000,0000,0000,,惊天动地的点子\N{\r原文字幕}so unbelievably spectacular...
+Dialogue: 0,0:16:30.67,0:16:32.15,Default,,0000,0000,0000,,我说的是盘古开天级别的\N{\r原文字幕}I mean biblically.
+Dialogue: 0,0:16:32.23,0:16:35.80,Default,,0000,0000,0000,,另外  最好别跟我说什么欲火焚身\N{\r原文字幕}Also, best not to talk about me getting very, very wet.
+Dialogue: 0,0:16:35.93,0:16:37.45,Default,,0000,0000,0000,,我他妈可是你妹妹\N{\r原文字幕}I'm your fucking sister.
+Dialogue: 0,0:16:37.58,0:16:38.76,Default,,0000,0000,0000,,你只是我同父异母的妹妹\N{\r原文字幕}Well, you're only my half sister,
+Dialogue: 0,0:16:38.84,0:16:39.89,Default,,0000,0000,0000,,而且你长得挺不错的\N{\r原文字幕}and you are quite fit.
+Dialogue: 0,0:16:39.97,0:16:41.80,Default,,0000,0000,0000,,我要么好看  要么不好看\N{\r原文字幕}I'm either fit or not fit.
+Dialogue: 0,0:16:41.80,0:16:44.19,Default,,0000,0000,0000,,挺好看的  根本就不管用\N{\r原文字幕}"Quite fit," it-it just doesn't work.
+Dialogue: 0,0:16:44.19,0:16:46.19,Default,,0000,0000,0000,,不管怎样  我还是你的妹妹\N{\r原文字幕}Anyway, I'm still your fucking sister.
+Dialogue: 0,0:16:46.32,0:16:47.80,Default,,0000,0000,0000,,-同父异母的妹妹  -第三\N{\r原文字幕}Half sister. Thirdly,
+Dialogue: 0,0:16:47.97,0:16:49.71,Default,,0000,0000,0000,,当你有一个惊天动地的计划时\N{\r原文字幕}when you have a life-changing proposition and you take
+Dialogue: 0,0:16:49.80,0:16:53.02,Default,,0000,0000,0000,,你应该请人吃饭  而不是带人来喝咖啡\N{\r原文字幕}someone to lunch, you don't take them to a caff.
+Dialogue: 0,0:16:53.02,0:16:55.02,Default,,0000,0000,0000,,这次就当我帮你个忙  布兰登\N{\r原文字幕}I'm gonna do you a favor here, Brendan.
+Dialogue: 0,0:16:55.15,0:16:57.02,Default,,0000,0000,0000,,我不会跟父亲说你来找过我\N{\r原文字幕}I'm not gonna tell Dad that you came to me with anything.
+Dialogue: 0,0:16:57.02,0:16:58.19,Default,,0000,0000,0000,,走吧\N{\r原文字幕}Go away.
+Dialogue: 0,0:16:58.28,0:17:00.06,Default,,0000,0000,0000,,到国外待个两三年\N{\r原文字幕}Go abroad two to three years
+Dialogue: 0,0:17:00.15,0:17:03.50,Default,,0000,0000,0000,,好好反省为什么你总能搞砸一切\N{\r原文字幕}and think hard about why you keep messing up so badly.
+Dialogue: 0,0:17:03.50,0:17:06.15,Default,,0000,0000,0000,,有没有可能你就不适合这种生活\N{\r原文字幕}How maybe this life isn't for you.
+Dialogue: 0,0:17:06.15,0:17:08.15,Default,,0000,0000,0000,,而且你真的  不适合这样的生活\N{\r原文字幕}And this life isn't for you.
+Dialogue: 0,0:17:08.24,0:17:10.02,Default,,0000,0000,0000,,也许尝试新事物\N{\r原文字幕}Maybe try and find something
+Dialogue: 0,0:17:10.02,0:17:12.41,Default,,0000,0000,0000,,能活的轻松一点\N{\r原文字幕}that's less of a challenge.
+Dialogue: 0,0:17:12.42,0:17:15.24,Default,,0000,0000,0000,,我现在很忙  手头还有很多事情  所以\N{\r原文字幕}I'm very busy. Got a lot to do, so...
+Dialogue: 0,0:17:15.37,0:17:16.94,Default,,0000,0000,0000,,-我来买单  -好\N{\r原文字幕}I'll get lunch. Yeah.
+Dialogue: 0,0:17:17.02,0:17:18.72,Default,,0000,0000,0000,,保重\N{\r原文字幕}Take care. All right.
+Dialogue: 0,0:17:19.85,0:17:21.16,Default,,0000,0000,0000,,挺不错的？\N{\r原文字幕}Quite fit?
+Dialogue: 0,0:17:21.24,0:17:22.46,Default,,0000,0000,0000,,我本来想说真好看的\N{\r原文字幕}Look, I was gonna say "very fit,"
+Dialogue: 0,0:17:22.59,0:17:23.98,Default,,0000,0000,0000,,但我觉得可能听起来有点奇怪\N{\r原文字幕}but I thought that might sound weird.
+Dialogue: 0,0:17:28.85,0:17:32.07,Default,,0000,0000,0000,,对  托马斯必须到场\N{\r原文字幕}Oh, yes, and Thomas will need to be there.
+Dialogue: 0,0:17:32.07,0:17:34.47,Default,,0000,0000,0000,,他说他周末有事要忙\N{\r原文字幕}He said he's got a weekend plan, or something like that,
+Dialogue: 0,0:17:34.59,0:17:37.77,Default,,0000,0000,0000,,去他妈的  他不来也得来\N{\r原文字幕}but bugger that, he'll have to make do.
+Dialogue: 0,0:17:38.94,0:17:40.77,Default,,0000,0000,0000,,你在这儿\N{\r原文字幕}Ah. There you are.
+Dialogue: 0,0:17:40.86,0:17:42.21,Default,,0000,0000,0000,,你迟到了\N{\r原文字幕}You're late.
+Dialogue: 0,0:17:42.34,0:17:44.34,Default,,0000,0000,0000,,-一分钟而已  -我可不这么认为\N{\r原文字幕}- It's one minute to. - Not by my watch.
+Dialogue: 0,0:17:44.51,0:17:46.08,Default,,0000,0000,0000,,感谢您的时间\N{\r原文字幕}Thanks for seeing me.
+Dialogue: 0,0:17:46.16,0:17:47.99,Default,,0000,0000,0000,,不客气\N{\r原文字幕}Pleasure.
+Dialogue: 0,0:17:48.12,0:17:50.34,Default,,0000,0000,0000,,离上次见面有一段时间了\N{\r原文字幕}It's been a while.
+Dialogue: 0,0:17:50.47,0:17:51.82,Default,,0000,0000,0000,,两年了\N{\r原文字幕}Two years.
+Dialogue: 0,0:17:52.77,0:17:56.04,Default,,0000,0000,0000,,很高兴再次见到你\N{\r原文字幕}Well, it's nice to see you again.
+Dialogue: 0,0:17:56.17,0:17:58.91,Default,,0000,0000,0000,,我也是  爸爸\N{\r原文字幕}You, too, Dad.
+Dialogue: 0,0:17:59.99,0:18:01.47,Default,,0000,0000,0000,,那么  我有什么可以帮你的吗\N{\r原文字幕}So, how can I help?
+Dialogue: 0,0:18:02.43,0:18:04.69,Default,,0000,0000,0000,,能借一步说话吗\N{\r原文字幕}Is there somewhere we can go?
+Dialogue: 0,0:18:04.82,0:18:07.08,Default,,0000,0000,0000,,已经告诉你了  我很忙\N{\r原文字幕}Already told you, I'm extremely busy.
+Dialogue: 0,0:18:07.21,0:18:08.87,Default,,0000,0000,0000,,隔墙有耳\N{\r原文字幕}It's a sensitive matter.
+Dialogue: 0,0:18:09.74,0:18:11.65,Default,,0000,0000,0000,,如果这件事见不得人\N{\r原文字幕}If it's something I need to hide,
+Dialogue: 0,0:18:11.74,0:18:13.39,Default,,0000,0000,0000,,那就别告诉我了\N{\r原文字幕}then I don't want to know about it.
+Dialogue: 0,0:18:13.48,0:18:16.22,Default,,0000,0000,0000,,我想让你见见我的一个同事\N{\r原文字幕}I want you to meet an associate of mine.
+Dialogue: 0,0:18:16.35,0:18:17.30,Default,,0000,0000,0000,,一个同事\N{\r原文字幕}An associate?
+Dialogue: 0,0:18:17.39,0:18:18.91,Default,,0000,0000,0000,,一个法国人\N{\r原文字幕}A Frenchman.
+Dialogue: 0,0:18:18.91,0:18:20.22,Default,,0000,0000,0000,,他会给你一大笔钱\N{\r原文字幕}He'll pay good money
+Dialogue: 0,0:18:20.35,0:18:22.78,Default,,0000,0000,0000,,前提是你把他介绍给你在政府里的朋友\N{\r原文字幕}for you to introduce him to your friends in government.
+Dialogue: 0,0:18:22.87,0:18:24.35,Default,,0000,0000,0000,,我明白了\N{\r原文字幕}I see.
+Dialogue: 0,0:18:24.48,0:18:28.35,Default,,0000,0000,0000,,那他给你什么好处呢\N{\r原文字幕}And how much is he paying you for this?
+Dialogue: 0,0:18:28.48,0:18:30.05,Default,,0000,0000,0000,,给你的钱的一半\N{\r原文字幕}Half of what he's paying you.
+Dialogue: 0,0:18:32.27,0:18:35.88,Default,,0000,0000,0000,,你知道吗  伊莎贝拉  你一直喜欢耍小手段\N{\r原文字幕}You know, Isabella, you always were a conniver,
+Dialogue: 0,0:18:36.01,0:18:38.75,Default,,0000,0000,0000,,甚至从你穿开裆裤的时候就是个小骗子\N{\r原文字幕}a little chiseler, even as a tot.
+Dialogue: 0,0:18:38.88,0:18:42.27,Default,,0000,0000,0000,,从来都不择手段\N{\r原文字幕}Always on the make.
+Dialogue: 0,0:18:42.27,0:18:44.18,Default,,0000,0000,0000,,你到底想不想要这笔钱\N{\r原文字幕}Do you want the money or not?
+Dialogue: 0,0:18:46.14,0:18:48.32,Default,,0000,0000,0000,,好吧  把细节发给我\N{\r原文字幕}Well, send me the details.
+Dialogue: 0,0:18:48.45,0:18:49.75,Default,,0000,0000,0000,,你看起来气色不错\N{\r原文字幕}Looking good.
+Dialogue: 0,0:18:49.84,0:18:51.62,Default,,0000,0000,0000,,我那个年代  40多岁的女人\N{\r原文字幕}In my day, women in their 40s
+Dialogue: 0,0:18:51.71,0:18:54.97,Default,,0000,0000,0000,,看起来和彩绘过的尸体一样\N{\r原文字幕}used to look like painted corpses.
+Dialogue: 0,0:18:54.97,0:18:56.84,Default,,0000,0000,0000,,真是今非昔比\N{\r原文字幕}How things change.
+Dialogue: 0,0:19:07.28,0:19:09.28,Default,,0000,0000,0000,,那辆摩托车已经跟了我们一段时间了\N{\r原文字幕}That motorbike's been following us for a while.
+Dialogue: 0,0:19:10.63,0:19:12.59,Default,,0000,0000,0000,,一辆灰色宝马刚刚加进来了\N{\r原文字幕}It's just been joined by a gray Beamer.
+Dialogue: 0,0:19:22.46,0:19:24.94,Default,,0000,0000,0000,,-他们仍在向西行驶  -01.\N{\r原文字幕}- They're still heading west. - 01.
+Dialogue: 0,0:19:24.94,0:19:28.16,Default,,0000,0000,0000,,去他妈的哈里·达·索萨  还有哈里根家族\N{\r原文字幕}Fuck Harry Da Souza and fuck the Harrigans.
+Dialogue: 0,0:19:28.25,0:19:30.12,Default,,0000,0000,0000,,把埃迪·哈里根给我带来\N{\r原文字幕}Bring me Eddie Harrigan.
+Dialogue: 0,0:19:30.25,0:19:34.51,Default,,0000,0000,0000,,把他完好无损的带回来  留活口\N{\r原文字幕}Bring him to me in one piece, with his heart still beating.
+Dialogue: 0,0:19:34.51,0:19:36.03,Default,,0000,0000,0000,,了解\N{\r原文字幕}Got it.
+Dialogue: 0,0:19:38.42,0:19:39.60,Default,,0000,0000,0000,,皮特  退后\N{\r原文字幕}Pete, fall back.
+Dialogue: 0,0:19:39.69,0:19:41.51,Default,,0000,0000,0000,,-我来拦截他们  -收到\N{\r原文字幕}- We'll cut them off.  - Copy that.
+Dialogue: 0,0:19:42.43,0:19:43.47,Default,,0000,0000,0000,,我打算就停在这\N{\r原文字幕}I'm just gonna stop here,
+Dialogue: 0,0:19:43.60,0:19:45.52,Default,,0000,0000,0000,,看看他们会不会停下\N{\r原文字幕}and see if they stop with us.
+Dialogue: 0,0:19:49.43,0:19:51.69,Default,,0000,0000,0000,,好了  让我们来聊聊天吧\N{\r原文字幕}All right, let's have a chat.
+Dialogue: 0,0:19:51.78,0:19:54.04,Default,,0000,0000,0000,,你知道你在做什么吗\N{\r原文字幕}Do you know what you're doing?
+Dialogue: 0,0:19:57.48,0:19:58.61,Default,,0000,0000,0000,,兄弟们  你们好吗\N{\r原文字幕}You all right, mate?
+Dialogue: 0,0:19:58.70,0:20:01.05,Default,,0000,0000,0000,,-我们挺好  -那就好\N{\r原文字幕}- Yeah, we're all right. - Good.
+Dialogue: 0,0:20:01.17,0:20:03.53,Default,,0000,0000,0000,,我们要往那边走\N{\r原文字幕}We're going that way.
+Dialogue: 0,0:20:04.44,0:20:06.13,Default,,0000,0000,0000,,你们为什么不往那边走呢\N{\r原文字幕}Why don't you go that way?
+Dialogue: 0,0:20:06.22,0:20:07.48,Default,,0000,0000,0000,,不行\N{\r原文字幕}Nah.
+Dialogue: 0,0:20:07.61,0:20:08.96,Default,,0000,0000,0000,,这孩子得跟我们走\N{\r原文字幕}Kid's got to come with us.
+Dialogue: 0,0:20:49.37,0:20:50.46,Default,,0000,0000,0000,,当心\N{\r原文字幕}Watch out!
+Dialogue: 0,0:20:57.29,0:20:58.60,Default,,0000,0000,0000,,妈的  皮特  跟紧他们\N{\r原文字幕}Shit. Pete, stick to them.
+Dialogue: 0,0:20:58.73,0:21:00.21,Default,,0000,0000,0000,,我们把他们堵住\N{\r原文字幕}We'll block them.
+Dialogue: 0,0:21:12.43,0:21:14.74,Default,,0000,0000,0000,,他们在往你那边开\N{\r原文字幕}They're coming your way now.
+Dialogue: 0,0:21:16.78,0:21:18.70,Default,,0000,0000,0000,,再见了  朋友们\N{\r原文字幕}Hasta la vista, cabrones.
+Dialogue: 0,0:21:18.78,0:21:21.74,Default,,0000,0000,0000,,他们在那  在你后面  围着你转\N{\r原文字幕}They're there. They're behind you, loop around.
+Dialogue: 0,0:21:24.05,0:21:26.96,Default,,0000,0000,0000,,不得不说  佐伊  你车技不错\N{\r原文字幕}Got to give it to you, Zosh. You can drive.
+Dialogue: 0,0:21:26.96,0:21:28.44,Default,,0000,0000,0000,,还没完事呢\N{\r原文字幕}Ain't fucking over yet.
+Dialogue: 0,0:21:28.53,0:21:30.31,Default,,0000,0000,0000,,如果他们想让我们死  我们早就死了\N{\r原文字幕}If they wanted us dead, we'd be dead already.
+Dialogue: 0,0:21:32.62,0:21:34.27,Default,,0000,0000,0000,,妈的  他们跟上来了\N{\r原文字幕}Shit, they're back.
+Dialogue: 0,0:21:38.40,0:21:40.19,Default,,0000,0000,0000,,基科  如果你有机会杀了他\N{\r原文字幕}Kiko! If you get the chance to kill him,
+Dialogue: 0,0:21:40.32,0:21:41.71,Default,,0000,0000,0000,,杀了他\N{\r原文字幕}kill him!
+Dialogue: 0,0:21:49.41,0:21:50.71,Default,,0000,0000,0000,,基科！\N{\r原文字幕}Kiko!
+Dialogue: 0,0:21:57.89,0:21:59.29,Default,,0000,0000,0000,,靠  你他妈\N{\r原文字幕}Whoa. What the fuck
+Dialogue: 0,0:21:59.37,0:22:01.29,Default,,0000,0000,0000,,究竟做了些什么\N{\r原文字幕}have you done to cause all of this?
+Dialogue: 0,0:22:01.42,0:22:03.98,Default,,0000,0000,0000,,都到这个地步了他们居然还不想杀你\N{\r原文字幕}So much for them not trying to fucking kill you.
+Dialogue: 0,0:22:11.51,0:22:14.69,Default,,0000,0000,0000,,看到你没事真好\N{\r原文字幕}It's good to see you in one piece there now.
+Dialogue: 0,0:22:14.77,0:22:16.25,Default,,0000,0000,0000,,好样的  进去吧\N{\r原文字幕}There you go. Get inside.
+Dialogue: 0,0:22:16.34,0:22:17.82,Default,,0000,0000,0000,,去吧\N{\r原文字幕}Go on now.
+Dialogue: 0,0:22:20.38,0:22:21.69,Default,,0000,0000,0000,,你还好吗  亲爱的\N{\r原文字幕}How are you, my darling?
+Dialogue: 0,0:22:21.82,0:22:24.30,Default,,0000,0000,0000,,你敢信吗  那家伙骑着摩托车\N{\r原文字幕}Would you believe it? The guy was on a bike,
+Dialogue: 0,0:22:24.39,0:22:26.56,Default,,0000,0000,0000,,基科直接一枪打在他脸上\N{\r原文字幕}and Kiko just shot him in the face.
+Dialogue: 0,0:22:26.65,0:22:28.39,Default,,0000,0000,0000,,快进去  快\N{\r原文字幕}Inside now. Go on.
+Dialogue: 0,0:22:28.52,0:22:31.04,Default,,0000,0000,0000,,进来吧  来\N{\r原文字幕}Come inside. Come on.
+Dialogue: 0,0:22:34.22,0:22:36.44,Default,,0000,0000,0000,,好了  把车开到老马厩去\N{\r原文字幕}All right, take the car to the old stables.
+Dialogue: 0,0:22:36.52,0:22:38.61,Default,,0000,0000,0000,,之后拆完再扔了\N{\r原文字幕}We'll cut her up and dump her later, all right?
+Dialogue: 0,0:22:38.70,0:22:41.31,Default,,0000,0000,0000,,基科  佐西亚  干得好\N{\r原文字幕}And Kiko, Zosia, nice work.
+Dialogue: 0,0:22:41.40,0:22:43.66,Default,,0000,0000,0000,,好了  走吧\N{\r原文字幕}All right, off you go.
+Dialogue: 0,0:22:50.40,0:22:52.27,Default,,0000,0000,0000,,-你好  哈里   -你好 兄弟\N{\r原文字幕}All right, H. Hello, mate.
+Dialogue: 0,0:22:52.40,0:22:55.23,Default,,0000,0000,0000,,-你好 奥哈拉女士  -保罗\N{\r原文字幕}- All right, Ms. O'Hara. - Paul.
+Dialogue: 0,0:22:55.23,0:22:56.93,Default,,0000,0000,0000,,走吧\N{\r原文字幕}Carry on.
+Dialogue: 0,0:23:02.67,0:23:05.76,Default,,0000,0000,0000,,哈里 一切都还好吗\N{\r原文字幕}Harry, everything okay?
+Dialogue: 0,0:23:05.76,0:23:07.85,Default,,0000,0000,0000,,呃  康拉德在吗\N{\r原文字幕}I-Is Conrad about?
+Dialogue: 0,0:23:07.98,0:23:10.68,Default,,0000,0000,0000,,他在厨房等你\N{\r原文字幕}Expecting you in the kitchen.
+Dialogue: 0,0:23:19.07,0:23:20.81,Default,,0000,0000,0000,,他们朝汽车开枪\N{\r原文字幕}They shot up the car,
+Dialogue: 0,0:23:20.90,0:23:24.08,Default,,0000,0000,0000,,射了好多个弹孔\N{\r原文字幕}multiple bullet holes,
+Dialogue: 0,0:23:24.21,0:23:26.21,Default,,0000,0000,0000,,-而我的孙子就在车里  -天呐\N{\r原文字幕}- with my grandson in it. - Jesus.
+Dialogue: 0,0:23:26.29,0:23:28.86,Default,,0000,0000,0000,,-他还好吗  -埃迪什么时候没事过\N{\r原文字幕}- Is he okay? - Since when has Eddie been okay?
+Dialogue: 0,0:23:28.95,0:23:31.99,Default,,0000,0000,0000,,我是说  毫发无损\N{\r原文字幕}Unscathed, I mean.
+Dialogue: 0,0:23:34.91,0:23:36.78,Default,,0000,0000,0000,,老瑞把问题抛给我们\N{\r原文字幕}Richie's put it up us...
+Dialogue: 0,0:23:37.87,0:23:39.30,Default,,0000,0000,0000,,我们必须要做出回应\N{\r原文字幕}...and we have to reply.
+Dialogue: 0,0:23:39.39,0:23:41.83,Default,,0000,0000,0000,,而这样只会引发斗争\N{\r原文字幕}And that road only leads to war.
+Dialogue: 0,0:23:43.57,0:23:47.31,Default,,0000,0000,0000,,康拉德  我需要和你聊聊阿奇\N{\r原文字幕}Conrad, I need to have a-a chat with you about Archie.
+Dialogue: 0,0:23:51.48,0:23:54.31,Default,,0000,0000,0000,,阿奇和斯蒂芬森一家一起卖芬太尼\N{\r原文字幕}Archie was in with the Stevensons on the fentanyl.
+Dialogue: 0,0:23:54.40,0:23:56.01,Default,,0000,0000,0000,,他占了很大一部分市场\N{\r原文字幕}He was on a percentage,
+Dialogue: 0,0:23:56.10,0:23:58.79,Default,,0000,0000,0000,,一直在说服我  把这事让他管\N{\r原文字幕}to keep convincing me to leave them to it.
+Dialogue: 0,0:23:58.88,0:24:01.06,Default,,0000,0000,0000,,原谅我  老康  但是\N{\r原文字幕}Forgive me, Conrad, but, um...
+Dialogue: 0,0:24:01.14,0:24:05.49,Default,,0000,0000,0000,,我不确定那是  是正确的\N{\r原文字幕}I'm not sure that that's, uh, that's right, actually.
+Dialogue: 0,0:24:05.62,0:24:06.80,Default,,0000,0000,0000,,什么\N{\r原文字幕}What?
+Dialogue: 0,0:24:06.88,0:24:08.84,Default,,0000,0000,0000,,-你在说梅芙是个骗子吗  -不是\N{\r原文字幕}- Are you calling Maeve a liar? - No.
+Dialogue: 0,0:24:08.97,0:24:10.89,Default,,0000,0000,0000,,我想说的是  事情比这更糟\N{\r原文字幕}What I'm saying is, it actually could be a lot worse.
+Dialogue: 0,0:24:10.97,0:24:12.63,Default,,0000,0000,0000,,怎么会\N{\r原文字幕}How's that?
+Dialogue: 0,0:24:12.71,0:24:15.72,Default,,0000,0000,0000,,今早我被一个叫菲斯克的小伙子\N{\r原文字幕}Well, I, uh, I got pulled in this morning,
+Dialogue: 0,0:24:15.80,0:24:18.98,Default,,0000,0000,0000,,给叫走了\N{\r原文字幕}by a lad called Fisk.
+Dialogue: 0,0:24:19.07,0:24:22.37,Default,,0000,0000,0000,,他问的所有问题都是关于阿奇的\N{\r原文字幕}All he was asking was questions about Archie.
+Dialogue: 0,0:24:27.64,0:24:30.07,Default,,0000,0000,0000,,所以\N{\r原文字幕}So...
+Dialogue: 0,0:24:30.20,0:24:34.12,Default,,0000,0000,0000,,你觉得菲斯克知道关于昨晚的事\N{\r原文字幕}you think Fisk knows something about last night?
+Dialogue: 0,0:24:35.29,0:24:37.29,Default,,0000,0000,0000,,如果是  我想我们这可能\N{\r原文字幕}If he does, I'd have thought that we'd have
+Dialogue: 0,0:24:37.38,0:24:39.30,Default,,0000,0000,0000,,会有个法医过来打探消息\N{\r原文字幕}forensics around here, crawling about.
+Dialogue: 0,0:24:39.38,0:24:41.78,Default,,0000,0000,0000,,但法医没来  对吧  所以这有点奇怪\N{\r原文字幕}But we don't, do we? So it's a bit odd.
+Dialogue: 0,0:24:42.78,0:24:43.91,Default,,0000,0000,0000,,你认为阿奇是内鬼吗\N{\r原文字幕}Do you think Archie was a grass?
+Dialogue: 0,0:24:44.04,0:24:45.47,Default,,0000,0000,0000,,我不  我不知道\N{\r原文字幕}I don't, I don't know.
+Dialogue: 0,0:24:47.78,0:24:50.00,Default,,0000,0000,0000,,阿奇\N{\r原文字幕}Archie.
+Dialogue: 0,0:24:50.08,0:24:51.52,Default,,0000,0000,0000,,内鬼\N{\r原文字幕}A grass.
+Dialogue: 0,0:24:55.09,0:24:56.96,Default,,0000,0000,0000,,我应该把这该死的贱人挖出来\N{\r原文字幕}I could dig the cunt up
+Dialogue: 0,0:24:57.04,0:24:59.96,Default,,0000,0000,0000,,然后他妈的再把他杀了\N{\r原文字幕}and do it all again! I should've fucking done that.
+Dialogue: 0,0:25:00.05,0:25:02.05,Default,,0000,0000,0000,,我应该割断他的喉咙\N{\r原文字幕}I could cut his throat.
+Dialogue: 0,0:25:02.13,0:25:04.66,Default,,0000,0000,0000,,他妈的割掉他的舌头\N{\r原文字幕}Sh... Fucking cut out his tongue.
+Dialogue: 0,0:25:04.79,0:25:07.53,Default,,0000,0000,0000,,早就应该这么干  我之前是怎么想的？\N{\r原文字幕}That's what I should've done. What was I thinking?
+Dialogue: 0,0:25:12.14,0:25:15.67,Default,,0000,0000,0000,,一个人发现他能害死你  这没办法\N{\r原文字幕}A man sees a way to fuck you over, fair play.
+Dialogue: 0,0:25:15.79,0:25:18.06,Default,,0000,0000,0000,,这是人的本性  本就不存在仁慈\N{\r原文字幕}It's human nature, and there's no mercy in nature.
+Dialogue: 0,0:25:18.14,0:25:19.54,Default,,0000,0000,0000,,我就是喜欢人的这一点\N{\r原文字幕}That's what I love about it.
+Dialogue: 0,0:25:19.62,0:25:21.62,Default,,0000,0000,0000,,如果我比你更大 更强\N{\r原文字幕}If I am bigger than you, stronger than you,
+Dialogue: 0,0:25:21.71,0:25:25.10,Default,,0000,0000,0000,,我会把你吞了  或者我会干死你然后再把你吞了\N{\r原文字幕}I'll eat you or I'll fuck you and then eat you.
+Dialogue: 0,0:25:25.11,0:25:27.67,Default,,0000,0000,0000,,但背地里害我？  我明白了\N{\r原文字幕}But go behind my back? I get it.
+Dialogue: 0,0:25:27.76,0:25:29.85,Default,,0000,0000,0000,,知道吗？  我明白了\N{\r原文字幕}Huh? I get it.
+Dialogue: 0,0:25:31.54,0:25:34.85,Default,,0000,0000,0000,,我会把子弹射进你的心脏里  但我不赖你\N{\r原文字幕}I'll put a bullet in your heart, but I won't blame you.
+Dialogue: 0,0:25:36.94,0:25:38.76,Default,,0000,0000,0000,,但是内鬼？\N{\r原文字幕}But a grass?
+Dialogue: 0,0:25:38.85,0:25:41.51,Default,,0000,0000,0000,,如果你昨天就告诉我这些\N{\r原文字幕}I-If you'd have told me this yesterday,
+Dialogue: 0,0:25:41.63,0:25:43.51,Default,,0000,0000,0000,,我也  我也不会信的  但是\N{\r原文字幕}I would, I would have laughed as well, but...
+Dialogue: 0,0:25:43.64,0:25:45.90,Default,,0000,0000,0000,,他们问起他的事就很奇怪  不是吗\N{\r原文字幕}it's unusual that they're asking about him, innit?
+Dialogue: 0,0:25:45.99,0:25:47.03,Default,,0000,0000,0000,,是啊\N{\r原文字幕}Yeah.
+Dialogue: 0,0:25:47.12,0:25:49.42,Default,,0000,0000,0000,,我不想就这么相信了\N{\r原文字幕}I refuse to believe it.
+Dialogue: 0,0:25:50.60,0:25:51.82,Default,,0000,0000,0000,,我需要证据\N{\r原文字幕}I want proof.
+Dialogue: 0,0:25:51.90,0:25:54.47,Default,,0000,0000,0000,,我需要确凿的证据\N{\r原文字幕}I want solid proof.
+Dialogue: 0,0:25:54.60,0:25:56.56,Default,,0000,0000,0000,,你会帮我吗 哈里\N{\r原文字幕}Will you do that, Harry?
+Dialogue: 0,0:25:56.69,0:25:58.12,Default,,0000,0000,0000,,如果有证据\N{\r原文字幕}Well, if there is proof, you know,
+Dialogue: 0,0:25:58.25,0:25:59.91,Default,,0000,0000,0000,,我会帮你找到的\N{\r原文字幕}I'll-I'll get it for you.
+Dialogue: 0,0:25:59.99,0:26:01.65,Default,,0000,0000,0000,,好的\N{\r原文字幕}Yeah.
+Dialogue: 0,0:26:01.78,0:26:03.08,Default,,0000,0000,0000,,和埃迪谈谈\N{\r原文字幕}Talk to Eddie.
+Dialogue: 0,0:26:03.17,0:26:05.47,Default,,0000,0000,0000,,把这个汤米的事情弄清楚\N{\r原文字幕}Sort this Tommy thing out.
+Dialogue: 0,0:26:05.60,0:26:08.22,Default,,0000,0000,0000,,如果他欠揍就给他一脚\N{\r原文字幕}Give him a fucking kicking if he needs it.
+Dialogue: 0,0:26:08.30,0:26:10.52,Default,,0000,0000,0000,,好吗\N{\r原文字幕}Uh-huh.
+Dialogue: 0,0:26:10.65,0:26:12.65,Default,,0000,0000,0000,,我应该把他的舌头割掉的\N{\r原文字幕}I should've cut his tongue out.
+Dialogue: 0,0:26:12.74,0:26:14.44,Default,,0000,0000,0000,,我该这么做的\N{\r原文字幕}That's what I should've done.
+Dialogue: 0,0:26:27.75,0:26:30.71,Default,,0000,0000,0000,,应该我说进来然后你再进来\N{\r原文字幕}I'm supposed to say "come in" before you come in.
+Dialogue: 0,0:26:30.83,0:26:32.57,Default,,0000,0000,0000,,坐下  埃迪\N{\r原文字幕}Sit down, Eddie.
+Dialogue: 0,0:26:32.66,0:26:34.75,Default,,0000,0000,0000,,-为什么  -坐下吧\N{\r原文字幕}- Why? - Just sit down.
+Dialogue: 0,0:26:41.36,0:26:43.15,Default,,0000,0000,0000,,我遇到了一点小问题\N{\r原文字幕}I got a little bit of a problem.
+Dialogue: 0,0:26:46.23,0:26:48.71,Default,,0000,0000,0000,,我需要你的帮助\N{\r原文字幕}I'm gonna need your help,
+Dialogue: 0,0:26:48.80,0:26:51.76,Default,,0000,0000,0000,,因为这实际上是你的问题\N{\r原文字幕}because it's actually your problem.
+Dialogue: 0,0:26:53.93,0:26:56.80,Default,,0000,0000,0000,,我看了酒吧的监控\N{\r原文字幕}I saw the CCTV at the club.
+Dialogue: 0,0:26:56.89,0:26:58.81,Default,,0000,0000,0000,,你和另外三个男孩在一起\N{\r原文字幕}You were with three boys.
+Dialogue: 0,0:27:00.59,0:27:02.85,Default,,0000,0000,0000,,其中一个是汤米  对吧\N{\r原文字幕}One of them was Tommy, wasn't it?
+Dialogue: 0,0:27:08.03,0:27:10.25,Default,,0000,0000,0000,,关于这个  你想谈谈吗\N{\r原文字幕}Do you want to talk me through that?
+Dialogue: 0,0:27:11.38,0:27:13.03,Default,,0000,0000,0000,,好吧\N{\r原文字幕}Yeah. Hmm.
+Dialogue: 0,0:27:13.12,0:27:15.99,Default,,0000,0000,0000,,好吧\N{\r原文字幕}All right.
+Dialogue: 0,0:27:15.99,0:27:17.81,Default,,0000,0000,0000,,我和汤米见面了\N{\r原文字幕}I saw Tommy.
+Dialogue: 0,0:27:17.90,0:27:19.73,Default,,0000,0000,0000,,我们一起喝了几杯\N{\r原文字幕}We went for a few drinks.
+Dialogue: 0,0:27:19.81,0:27:23.12,Default,,0000,0000,0000,,一个人想杀他  我把他打趴下了\N{\r原文字幕}Some geezer went for his blade, I beat him to it.
+Dialogue: 0,0:27:23.25,0:27:25.51,Default,,0000,0000,0000,,汤米吓得要拉裤子然后跑了\N{\r原文字幕}Tommy shat himself and ran off.
+Dialogue: 0,0:27:25.64,0:27:26.95,Default,,0000,0000,0000,,其他人都是谁\N{\r原文字幕}Who were the boys?
+Dialogue: 0,0:27:27.08,0:27:28.25,Default,,0000,0000,0000,,两个来自威斯敏斯特的傻子\N{\r原文字幕}Two wankers from Westminster.
+Dialogue: 0,0:27:28.34,0:27:30.43,Default,,0000,0000,0000,,你认识他们吗\N{\r原文字幕}But you know them?
+Dialogue: 0,0:27:30.51,0:27:32.78,Default,,0000,0000,0000,,-呃  是的  我认识他们  -名字？\N{\r原文字幕}- Uh... yeah, I know them. - Names?
+Dialogue: 0,0:27:34.08,0:27:36.30,Default,,0000,0000,0000,,你要么认识他们  要么不认识他们\N{\r原文字幕}You either know them or you don't know them.
+Dialogue: 0,0:27:36.30,0:27:38.78,Default,,0000,0000,0000,,阿尔菲·金和杰克·威利\N{\r原文字幕}Alfie King and Jack Whiley.
+Dialogue: 0,0:27:40.08,0:27:42.82,Default,,0000,0000,0000,,好吧\N{\r原文字幕}All right.
+Dialogue: 0,0:27:42.82,0:27:44.91,Default,,0000,0000,0000,,你鼻子上沾了点脏东西\N{\r原文字幕}You've got a bit of shit on your nose.
+Dialogue: 0,0:27:45.91,0:27:48.13,Default,,0000,0000,0000,,不是脏东西  是果子露蘸酱\N{\r原文字幕}It's not shit, it's Sherbet dip dab.
+Dialogue: 0,0:27:49.69,0:27:53.22,Default,,0000,0000,0000,,老康让我把你好好的藏起来\N{\r原文字幕}Conrad wants me to give you a good hiding.
+Dialogue: 0,0:27:55.05,0:27:57.31,Default,,0000,0000,0000,,但我打算先不这样做\N{\r原文字幕}I'm gonna give that a rain check.
+Dialogue: 0,0:27:57.31,0:28:01.88,Default,,0000,0000,0000,,我要去和你的那两个朋友谈谈\N{\r原文字幕}I'm gonna go and speak to your two friends,
+Dialogue: 0,0:28:01.88,0:28:04.05,Default,,0000,0000,0000,,看看他们记得什么\N{\r原文字幕}see what they remember.
+Dialogue: 0,0:28:10.75,0:28:13.31,Default,,0000,0000,0000,,我需要他们的号码  发过来\N{\r原文字幕}I'll need their numbers. Send them.
+Dialogue: 0,0:28:21.27,0:28:22.71,Default,,0000,0000,0000,,-哈里  -好了  凯文\N{\r原文字幕}- Harry.  - All right, Kevin,
+Dialogue: 0,0:28:22.79,0:28:24.84,Default,,0000,0000,0000,,-我有事要忙  -你要去哪\N{\r原文字幕}listen, I can't stop. Where are you going?
+Dialogue: 0,0:28:24.84,0:28:27.36,Default,,0000,0000,0000,,我得去见老瑞  把事情办妥\N{\r原文字幕}I got to go see Richie. Calm things down.
+Dialogue: 0,0:28:27.49,0:28:29.19,Default,,0000,0000,0000,,祝你好运  我的朋友\N{\r原文字幕}Well, good luck, mo chara.
+Dialogue: 0,0:28:38.32,0:28:39.63,Default,,0000,0000,0000,,嗨\N{\r原文字幕}Hi.
+Dialogue: 0,0:28:39.71,0:28:40.97,Default,,0000,0000,0000,,嗨  我和埃迪在一起\N{\r原文字幕}Hi. I'm with Eddie now.
+Dialogue: 0,0:28:41.06,0:28:43.67,Default,,0000,0000,0000,,-他很安全  -好\N{\r原文字幕}- He's safe. - Good.
+Dialogue: 0,0:28:43.80,0:28:45.19,Default,,0000,0000,0000,,你要过来吗\N{\r原文字幕}Are you coming down?
+Dialogue: 0,0:28:45.28,0:28:46.85,Default,,0000,0000,0000,,你休想\N{\r原文字幕}Not on your life.
+Dialogue: 0,0:28:47.84,0:28:49.11,Default,,0000,0000,0000,,你以前很喜欢这里\N{\r原文字幕}You used to like it here.
+Dialogue: 0,0:28:49.24,0:28:50.67,Default,,0000,0000,0000,,那是以前\N{\r原文字幕}That was then.
+Dialogue: 0,0:28:51.76,0:28:53.80,Default,,0000,0000,0000,,-好吧  我要走了宝贝  -好的\N{\r原文字幕}-All right, I got to go, babe.  - Okay.
+Dialogue: 0,0:28:56.19,0:28:57.85,Default,,0000,0000,0000,,再见\N{\r原文字幕}Bye, then.
+Dialogue: 0,0:29:24.55,0:29:26.90,Default,,0000,0000,0000,,哈里根女士  请坐\N{\r原文字幕}Ms. Harrigan. Please, take a seat.
+Dialogue: 0,0:29:27.07,0:29:28.55,Default,,0000,0000,0000,,谢谢\N{\r原文字幕}Thank you.
+Dialogue: 0,0:29:33.29,0:29:35.51,Default,,0000,0000,0000,,那么  安托万\N{\r原文字幕}So, Antoine.
+Dialogue: 0,0:29:36.42,0:29:38.60,Default,,0000,0000,0000,,你需要什么\N{\r原文字幕}What is it you need?
+Dialogue: 0,0:29:38.60,0:29:40.99,Default,,0000,0000,0000,,我的客户想和你父亲谈谈\N{\r原文字幕}My clients would like to speak to your father.
+Dialogue: 0,0:29:40.99,0:29:43.55,Default,,0000,0000,0000,,这应该很好安排\N{\r原文字幕}That shouldn't be too difficult to arrange.
+Dialogue: 0,0:29:44.60,0:29:46.29,Default,,0000,0000,0000,,我不是故意打探消息\N{\r原文字幕}I don't mean to be intrusive,
+Dialogue: 0,0:29:46.42,0:29:50.34,Default,,0000,0000,0000,,但我听说你好像和你父亲\N{\r原文字幕}but my understanding is that you are estranged from him?
+Dialogue: 0,0:29:50.34,0:29:54.03,Default,,0000,0000,0000,,以及你的整个家族有些疏远？\N{\r原文字幕}From him and from your entire family.
+Dialogue: 0,0:29:54.03,0:29:56.51,Default,,0000,0000,0000,,是的  我和我的家人有分歧\N{\r原文字幕}Well, my family and I have had our differences,
+Dialogue: 0,0:29:56.51,0:29:58.73,Default,,0000,0000,0000,,但那都是过去了\N{\r原文字幕}but that's all in the past.
+Dialogue: 0,0:29:58.86,0:30:02.56,Default,,0000,0000,0000,,至于我父亲  我们一直保持沟通\N{\r原文字幕}As for my father, we speak all the time.
+Dialogue: 0,0:30:03.60,0:30:05.38,Default,,0000,0000,0000,,我的客户可都是重要人物\N{\r原文字幕}My clients are serious people.
+Dialogue: 0,0:30:05.51,0:30:07.64,Default,,0000,0000,0000,,-这事关重大  -安托万  如果\N{\r原文字幕}- There is a great deal at stake. - Antoine, if I say
+Dialogue: 0,0:30:07.64,0:30:09.56,Default,,0000,0000,0000,,我说事情是这样的  那么便是我说的那样\N{\r原文字幕}something is the case, then it's the case.
+Dialogue: 0,0:30:09.64,0:30:12.64,Default,,0000,0000,0000,,现在  我们来谈谈钱的事\N{\r原文字幕}Now, please, let's talk money.
+Dialogue: 0,0:30:12.64,0:30:14.47,Default,,0000,0000,0000,,我们认为我们的报价非常慷慨\N{\r原文字幕}We feel our offer was more than generous.
+Dialogue: 0,0:30:14.47,0:30:16.51,Default,,0000,0000,0000,,安托万 你们的报价是个该死的笑话\N{\r原文字幕}Your offer, Antoine, was a fucking joke,
+Dialogue: 0,0:30:16.64,0:30:19.08,Default,,0000,0000,0000,,不好意思我的法语不好\N{\r原文字幕}excuse my French.
+Dialogue: 0,0:30:21.43,0:30:23.30,Default,,0000,0000,0000,,那么\N{\r原文字幕}Well, then,
+Dialogue: 0,0:30:23.30,0:30:24.82,Default,,0000,0000,0000,,那我们没法做交易了\N{\r原文字幕}the deal's off.
+Dialogue: 0,0:30:24.82,0:30:27.25,Default,,0000,0000,0000,,-他们不会再给更高的价了  -能让我说完吗\N{\r原文字幕}- They won't go any higher. - Can I finish?
+Dialogue: 0,0:30:30.34,0:30:31.82,Default,,0000,0000,0000,,我会接受这个报价\N{\r原文字幕}I'll accept the offer.
+Dialogue: 0,0:30:32.95,0:30:34.95,Default,,0000,0000,0000,,说实话  我不在乎钱\N{\r原文字幕}Frankly, I don't care about the money.
+Dialogue: 0,0:30:35.08,0:30:37.73,Default,,0000,0000,0000,,我对其他东西更感兴趣\N{\r原文字幕}I'm more interested in a different currency.
+Dialogue: 0,0:30:37.86,0:30:39.34,Default,,0000,0000,0000,,我刚和贝拉打电话\N{\r原文字幕}I was just on with Bella.
+Dialogue: 0,0:30:39.47,0:30:42.08,Default,,0000,0000,0000,,她不过来了\N{\r原文字幕}She's not coming down.
+Dialogue: 0,0:30:42.25,0:30:44.38,Default,,0000,0000,0000,,哦\N{\r原文字幕}Oh.
+Dialogue: 0,0:30:44.51,0:30:47.21,Default,,0000,0000,0000,,嗯  真可惜\N{\r原文字幕}Mm. That's a shame.
+Dialogue: 0,0:30:47.21,0:30:48.86,Default,,0000,0000,0000,,她知道吗\N{\r原文字幕}Does she know?
+Dialogue: 0,0:30:48.86,0:30:50.43,Default,,0000,0000,0000,,你跟她说了昨晚的事吗\N{\r原文字幕}Did you tell her, about last night?
+Dialogue: 0,0:30:50.51,0:30:52.17,Default,,0000,0000,0000,,不\N{\r原文字幕}No.
+Dialogue: 0,0:30:53.43,0:30:54.38,Default,,0000,0000,0000,,所以你没告诉任何人\N{\r原文字幕}So you told no one?
+Dialogue: 0,0:30:54.47,0:30:56.99,Default,,0000,0000,0000,,当然没有\N{\r原文字幕}Course not.
+Dialogue: 0,0:30:59.03,0:31:01.08,Default,,0000,0000,0000,,他们把哈里给拎出来了\N{\r原文字幕}They hauled Harry in.
+Dialogue: 0,0:31:01.08,0:31:02.56,Default,,0000,0000,0000,,问他关于阿奇的事情\N{\r原文字幕}They asked him about Archie.
+Dialogue: 0,0:31:02.69,0:31:04.64,Default,,0000,0000,0000,,可能只是巧合\N{\r原文字幕}Might just be a coincidence.
+Dialogue: 0,0:31:04.77,0:31:07.95,Default,,0000,0000,0000,,哈里觉得阿奇是\N{\r原文字幕}Mm-mm. Harry thinks that Archie was...
+Dialogue: 0,0:31:09.55,0:31:11.43,Default,,0000,0000,0000,,一个内鬼\N{\r原文字幕}...a grass.
+Dialogue: 0,0:31:11.60,0:31:13.64,Default,,0000,0000,0000,,我以为他只是背叛你了\N{\r原文字幕}Well, I thought you thought he went behind your back.
+Dialogue: 0,0:31:13.77,0:31:16.12,Default,,0000,0000,0000,,-我  我也是  -凯文  亲爱的\N{\r原文字幕}- I-I did. Kevin, darling.
+Dialogue: 0,0:31:16.12,0:31:19.08,Default,,0000,0000,0000,,来  给你亲爱的老母亲一个吻\N{\r原文字幕}Come and give your-- give your dear old mother a kiss, hmm?
+Dialogue: 0,0:31:20.86,0:31:23.90,Default,,0000,0000,0000,,-贝拉在哪  -噢  她先不过来了\N{\r原文字幕}Where's Bella? Oh, she's not coming down.
+Dialogue: 0,0:31:24.03,0:31:26.43,Default,,0000,0000,0000,,噢  这多美好\N{\r原文字幕}Oh, isn't this lovely?
+Dialogue: 0,0:31:26.55,0:31:30.25,Default,,0000,0000,0000,,三世同堂\N{\r原文字幕}Three generations under the same roof.
+Dialogue: 0,0:31:30.38,0:31:32.16,Default,,0000,0000,0000,,是啊\N{\r原文字幕}Yeah.
+Dialogue: 0,0:31:43.25,0:31:44.73,译文字幕,,0000,0000,0000,,好了\N{\r原文字幕}All right.
+Dialogue: 0,0:31:46.94,0:31:48.51,Default,,0000,0000,0000,,-在这等着  -你确定？\N{\r原文字幕}- Wait here. - You sure?
+Dialogue: 0,0:31:48.51,0:31:50.12,Default,,0000,0000,0000,,-是的  我确定  就在这里等着\N{\r原文字幕}- Yeah, I'm sure. - Just wait here.
+Dialogue: 0,0:31:55.81,0:31:57.59,Default,,0000,0000,0000,,-好了  弗雷迪 -怎么样  哈里\N{\r原文字幕}All right, Freddie. How's it going, H?
+Dialogue: 0,0:31:57.72,0:31:59.59,Default,,0000,0000,0000,,很好  他在等我\N{\r原文字幕}Yeah, good, mate. He's expecting me.
+Dialogue: 0,0:31:59.59,0:32:01.51,Default,,0000,0000,0000,,我送你过去\N{\r原文字幕}Let me see you through, mate.
+Dialogue: 0,0:32:05.85,0:32:08.46,Default,,0000,0000,0000,,哈里  我得提醒你\N{\r原文字幕}Oh, H, I'm gonna warn you.
+Dialogue: 0,0:32:08.59,0:32:10.98,Default,,0000,0000,0000,,-他马上就要发飙了  -好吧\N{\r原文字幕}- He's ready to kick off. - All right.
+Dialogue: 0,0:32:11.11,0:32:13.33,Default,,0000,0000,0000,,-我得搜下你身  -好  来吧\N{\r原文字幕}- I'm gonna give you a pat-down. - Yeah, go on.
+Dialogue: 0,0:32:17.54,0:32:19.54,Default,,0000,0000,0000,,-没问题  -确定吗\N{\r原文字幕}- He's good. - You sure?
+Dialogue: 0,0:32:19.54,0:32:21.02,Default,,0000,0000,0000,,他刚刚才搜查过我  不是吗\N{\r原文字幕}He just checked me, didn't he?
+Dialogue: 0,0:32:21.02,0:32:22.15,Default,,0000,0000,0000,,这边  哈里\N{\r原文字幕}This way, Harry.
+Dialogue: 0,0:32:22.28,0:32:23.50,Default,,0000,0000,0000,,他妈的\N{\r原文字幕}Fuck's sake.
+Dialogue: 0,0:32:23.63,0:32:26.28,Default,,0000,0000,0000,,让你妈妈不要担心了\N{\r原文字幕}Tell your mum to stop worrying.
+Dialogue: 0,0:32:26.28,0:32:28.54,Default,,0000,0000,0000,,让她去祈祷几句\N{\r原文字幕}Tell her to say some prayers.
+Dialogue: 0,0:32:28.54,0:32:31.93,Default,,0000,0000,0000,,让她去逛逛街  别他妈问我\N{\r原文字幕}Take her down to the shops. I don't fucking know.
+Dialogue: 0,0:32:32.06,0:32:34.58,Default,,0000,0000,0000,,进来吧\N{\r原文字幕}Yeah, enter.
+Dialogue: 0,0:32:34.71,0:32:36.62,Default,,0000,0000,0000,,听着  我得走了\N{\r原文字幕}Listen, I've got to go.
+Dialogue: 0,0:32:38.19,0:32:42.15,Default,,0000,0000,0000,,{\an8}[赞安诺  一种常见药物  用于治疗焦虑相关的抑郁症]
+Dialogue: 0,0:32:38.19,0:32:42.15,Default,,0000,0000,0000,,弗龙  不要吃赞安诺了  你说话都含糊不清了  宝贝\N{\r原文字幕}Vron, stop taking the Xanax, you're starting to slur, babe.
+Dialogue: 0,0:32:42.27,0:32:45.36,Default,,0000,0000,0000,,好的  我爱你\N{\r原文字幕}All right. I love you.
+Dialogue: 0,0:32:46.58,0:32:47.84,Default,,0000,0000,0000,,我爱你\N{\r原文字幕}I love you.
+Dialogue: 0,0:32:55.31,0:32:56.53,Default,,0000,0000,0000,,时间到了\N{\r原文字幕}Time's up.
+Dialogue: 0,0:32:57.53,0:32:59.35,Default,,0000,0000,0000,,我被警察抓了\N{\r原文字幕}Yeah, I, um, I got nicked.
+Dialogue: 0,0:32:59.35,0:33:01.88,Default,,0000,0000,0000,,那是你的事\N{\r原文字幕}Not my problem.
+Dialogue: 0,0:33:01.88,0:33:04.53,Default,,0000,0000,0000,,你说过你能在十二点前搞定\N{\r原文字幕}You said you'd sort it at twelve o'clock.
+Dialogue: 0,0:33:04.65,0:33:06.31,Default,,0000,0000,0000,,我们说好了的\N{\r原文字幕}That was the deal.
+Dialogue: 0,0:33:06.44,0:33:08.13,Default,,0000,0000,0000,,是啊  但是事态恶化了\N{\r原文字幕}Yeah, whereupon shots got fired.
+Dialogue: 0,0:33:08.26,0:33:12.70,Default,,0000,0000,0000,,我他妈真是受够了\N{\r原文字幕}Well, that's because enough is e-fucking-nough.
+Dialogue: 0,0:33:12.82,0:33:14.22,Default,,0000,0000,0000,,听着  我觉得现在\N{\r原文字幕}Okay, listen, I think that everybody
+Dialogue: 0,0:33:14.22,0:33:17.44,Default,,0000,0000,0000,,所有人都该各退一步\N{\r原文字幕}should just take a step back for right now, you know?
+Dialogue: 0,0:33:17.56,0:33:19.91,Default,,0000,0000,0000,,-是吗  -是的\N{\r原文字幕}- Is that right? - Yeah.
+Dialogue: 0,0:33:20.04,0:33:22.78,Default,,0000,0000,0000,,除非你可以让那个最后看到我儿子的人\N{\r原文字幕}Unless you can put the last person
+Dialogue: 0,0:33:22.78,0:33:27.17,Default,,0000,0000,0000,,现在就出现在我眼前\N{\r原文字幕}that saw my boy in front of me right now,
+Dialogue: 0,0:33:27.34,0:33:28.78,Default,,0000,0000,0000,,不然想都别想\N{\r原文字幕}that ain't gonna happen.
+Dialogue: 0,0:33:30.73,0:33:33.56,Default,,0000,0000,0000,,你听我说\N{\r原文字幕}Right. Well, listen.
+Dialogue: 0,0:33:33.56,0:33:36.16,Default,,0000,0000,0000,,康拉德不想开战\N{\r原文字幕}Conrad doesn't want a war.
+Dialogue: 0,0:33:36.16,0:33:40.16,Default,,0000,0000,0000,,你也不想开战\N{\r原文字幕}Yeah? You, you don't want a war.
+Dialogue: 0,0:33:40.29,0:33:41.51,Default,,0000,0000,0000,,你只想要你儿子\N{\r原文字幕}You want your son.
+Dialogue: 0,0:33:41.51,0:33:44.33,Default,,0000,0000,0000,,我会找到你儿子\N{\r原文字幕}I will find your son.
+Dialogue: 0,0:33:46.33,0:33:47.81,Default,,0000,0000,0000,,你为什么不喜欢我\N{\r原文字幕}Why don't you like me?
+Dialogue: 0,0:33:48.63,0:33:50.02,Default,,0000,0000,0000,,什么？\N{\r原文字幕}Sorry?
+Dialogue: 0,0:33:51.37,0:33:55.15,Default,,0000,0000,0000,,你前几天说你不喜欢我\N{\r原文字幕}You said the other day that you didn't like me.
+Dialogue: 0,0:33:55.15,0:33:57.06,Default,,0000,0000,0000,,我只想知道原因\N{\r原文字幕}Hmm. I just wonder why.
+Dialogue: 0,0:33:57.06,0:33:58.84,Default,,0000,0000,0000,,原因太多了  数都数不过来\N{\r原文字幕}The words are many, the list is endless,
+Dialogue: 0,0:33:58.84,0:34:00.49,Default,,0000,0000,0000,,我不想浪费你的时间\N{\r原文字幕}so I don't want to waste your time.
+Dialogue: 0,0:34:00.62,0:34:04.45,Default,,0000,0000,0000,,我会找到你儿子  把他带回来\N{\r原文字幕}I'll get your boy, and I will bring him back.
+Dialogue: 0,0:34:04.45,0:34:06.67,Default,,0000,0000,0000,,把书给他  阿里\N{\r原文字幕}Give him the book, Ali.
+Dialogue: 0,0:34:08.66,0:34:10.62,Default,,0000,0000,0000,,你喜欢听故事  是不是  哈里\N{\r原文字幕}You like a story, don't you, H?
+Dialogue: 0,0:34:10.62,0:34:13.14,Default,,0000,0000,0000,,我们都喜欢听故事\N{\r原文字幕}I mean, we all like a story.
+Dialogue: 0,0:34:13.27,0:34:15.27,Default,,0000,0000,0000,,我给你准备了一个\N{\r原文字幕}I got one for you.
+Dialogue: 0,0:34:16.39,0:34:18.53,Default,,0000,0000,0000,,很久很久以前\N{\r原文字幕}Once upon a time...
+Dialogue: 0,0:34:18.53,0:34:21.26,Default,,0000,0000,0000,,有一个小女孩\N{\r原文字幕}there was this girl.
+Dialogue: 0,0:34:21.27,0:34:24.26,Default,,0000,0000,0000,,人又好  又漂亮\N{\r原文字幕}Nice girl. Pretty girl.
+Dialogue: 0,0:34:24.39,0:34:26.35,Default,,0000,0000,0000,,头发很有光泽\N{\r原文字幕}Glossy hair.
+Dialogue: 0,0:34:26.35,0:34:28.87,Default,,0000,0000,0000,,有一天  她去上学\N{\r原文字幕}Anyway, she went to this school.
+Dialogue: 0,0:34:28.87,0:34:32.82,Default,,0000,0000,0000,,那是一所很好的正规私立学校\N{\r原文字幕}Nice school. Private school. Proper school.
+Dialogue: 0,0:34:33.73,0:34:36.51,Default,,0000,0000,0000,,放学后  她肚子饿了\N{\r原文字幕}After school, she gets hungry.
+Dialogue: 0,0:34:36.64,0:34:38.29,Default,,0000,0000,0000,,所以她和她的朋友们\N{\r原文字幕}So her and her mates,
+Dialogue: 0,0:34:38.29,0:34:41.55,Default,,0000,0000,0000,,一路小跑着去了汉堡王\N{\r原文字幕}off they trot down to Burger King.
+Dialogue: 0,0:34:41.55,0:34:43.72,Default,,0000,0000,0000,,你觉得她点了些什么\N{\r原文字幕}Now, what do you suppose she orders?
+Dialogue: 0,0:34:46.76,0:34:49.37,Default,,0000,0000,0000,,有人点了辣味芝士球\N{\r原文字幕}One orders the Chilli Cheese Bites,
+Dialogue: 0,0:34:49.37,0:34:52.02,Default,,0000,0000,0000,,哈洛米奶酪条\N{\r原文字幕}Halloumi fries.
+Dialogue: 0,0:34:52.19,0:34:55.54,Default,,0000,0000,0000,,然后这个故事的主人公\N{\r原文字幕}And then, the protagonist of this story,
+Dialogue: 0,0:34:55.54,0:34:57.36,Default,,0000,0000,0000,,{\an8}Whopper可以指皇堡  也可以指大威力枪械
+Dialogue: 0,0:34:55.54,0:34:57.36,Default,,0000,0000,0000,,点了一份皇堡\N{\r原文字幕}she orders a Whopper.
+Dialogue: 0,0:34:57.36,0:35:00.36,Default,,0000,0000,0000,,{\an8}Fully loaded可以指汉堡堆满配料  也可以指装满子弹
+Dialogue: 0,0:34:57.36,0:35:00.36,Default,,0000,0000,0000,,堆满了配料\N{\r原文字幕}Fully loaded.
+Dialogue: 0,0:35:00.36,0:35:03.19,Default,,0000,0000,0000,,巧合的是\N{\r原文字幕}And just by coincidence,
+Dialogue: 0,0:35:03.31,0:35:06.14,Default,,0000,0000,0000,,主人公的名字叫吉娜\N{\r原文字幕}the protagonist is called Gina.
+Dialogue: 0,0:35:06.27,0:35:09.05,Default,,0000,0000,0000,,吉娜·达·索萨\N{\r原文字幕}Gina Da Souza.
+Dialogue: 0,0:35:09.18,0:35:13.27,Default,,0000,0000,0000,,而这个故事的导演叫哈里\N{\r原文字幕}And the director of this narrative is called Harry.
+Dialogue: 0,0:35:13.39,0:35:16.17,Default,,0000,0000,0000,,哈里·达·索萨\N{\r原文字幕}Harry Da Souza.
+Dialogue: 0,0:35:16.99,0:35:20.52,Default,,0000,0000,0000,,故事的结局由导演决定\N{\r原文字幕}Now, how this story ends is up to the director.
+Dialogue: 0,0:35:20.64,0:35:22.56,Default,,0000,0000,0000,,可以是个好结局\N{\r原文字幕}Could be a happy ending,
+Dialogue: 0,0:35:22.69,0:35:26.43,Default,,0000,0000,0000,,也可以是个非常差的结局\N{\r原文字幕}or it could be a very unhappy ending.
+Dialogue: 0,0:35:26.55,0:35:28.29,Default,,0000,0000,0000,,这取决于你\N{\r原文字幕}It's down to you.
+Dialogue: 0,0:35:29.46,0:35:31.29,Default,,0000,0000,0000,,你来选\N{\r原文字幕}You choose.
+Dialogue: 0,0:35:33.37,0:35:37.50,Default,,0000,0000,0000,,但是我警告你  如果你再玩消失\N{\r原文字幕}But I'm telling you, you disappear again
+Dialogue: 0,0:35:37.50,0:35:39.67,Default,,0000,0000,0000,,或者跟我耍花招\N{\r原文字幕}or muck me about...
+Dialogue: 0,0:35:41.62,0:35:43.75,Default,,0000,0000,0000,,你女儿就死定了\N{\r原文字幕}...then it's your child.
+Dialogue: 0,0:35:44.79,0:35:48.49,Default,,0000,0000,0000,,如果今晚之前你没把我儿子带到这里\N{\r原文字幕}Unless you bring back my boy here tonight,
+Dialogue: 0,0:35:48.61,0:35:50.22,Default,,0000,0000,0000,,那么今晚\N{\r原文字幕}then tonight,
+Dialogue: 0,0:35:50.35,0:35:53.92,Default,,0000,0000,0000,,我会让你的心碎成两半  哈里\N{\r原文字幕}I'm gonna break your fucking heart in two, Harry.
+Dialogue: 0,0:35:53.92,0:35:56.61,Default,,0000,0000,0000,,然后我会袭卷科茨沃尔德\N{\r原文字幕}And then I'm gonna descend on the Cotswolds
+Dialogue: 0,0:35:56.61,0:35:59.87,Default,,0000,0000,0000,,就像他妈的蝗虫过境一样\N{\r原文字幕}like a plague of fucking locusts.
+Dialogue: 0,0:36:13.41,0:36:14.93,Default,,0000,0000,0000,,你还好吗  哈里\N{\r原文字幕}You all right there, Harry?
+Dialogue: 0,0:36:17.10,0:36:18.28,Default,,0000,0000,0000,,你在听吗\N{\r原文字幕}You back with us?
+Dialogue: 0,0:36:20.66,0:36:21.79,Default,,0000,0000,0000,,是的\N{\r原文字幕}Yeah.
+Dialogue: 0,0:36:24.40,0:36:26.62,Default,,0000,0000,0000,,我刚刚想象了一下\N{\r原文字幕}I just had a vision.
+Dialogue: 0,0:36:29.17,0:36:30.65,Default,,0000,0000,0000,,确实\N{\r原文字幕}And it did
+Dialogue: 0,0:36:30.65,0:36:33.39,Default,,0000,0000,0000,,是个非常差的结局\N{\r原文字幕}have a very unhappy ending.
+Dialogue: 0,0:36:36.42,0:36:38.38,Default,,0000,0000,0000,,该送客了  伙计们\N{\r原文字幕}Show him the door, chaps.
+Dialogue: 0,0:36:49.32,0:36:51.11,Default,,0000,0000,0000,,送我回家\N{\r原文字幕}All right, take me home.
+Dialogue: 0,0:36:55.84,0:36:58.19,Default,,0000,0000,0000,,贝拉：我有急事要和你谈
+Dialogue: 0,0:37:07.34,0:37:10.04,Default,,0000,0000,0000,,-哈里  -宝贝\N- Hello, Harry. - Hi, babe.
+Dialogue: 0,0:37:11.64,0:37:13.03,Default,,0000,0000,0000,,那是什么  白葡萄酒吗\N{\r原文字幕}What's that, Chardonnay?
+Dialogue: 0,0:37:13.16,0:37:14.20,Default,,0000,0000,0000,,有什么值得庆祝的吗\N{\r原文字幕}Special occasion?
+Dialogue: 0,0:37:14.33,0:37:16.07,Default,,0000,0000,0000,,没有  哈里\N{\r原文字幕}Not really, Harry.
+Dialogue: 0,0:37:21.37,0:37:23.28,Default,,0000,0000,0000,,吉娜呢\N{\r原文字幕}Where's Gina?
+Dialogue: 0,0:37:23.28,0:37:25.54,Default,,0000,0000,0000,,她在房间里复习功课\N{\r原文字幕}She's in her room, revising.
+Dialogue: 0,0:37:28.44,0:37:29.57,Default,,0000,0000,0000,,玛丽亚打了电话过来\N{\r原文字幕}Maria called.
+Dialogue: 0,0:37:29.70,0:37:31.18,Default,,0000,0000,0000,,问你有没有和护理院谈过\N{\r原文字幕}Asked if you'd spoken to the care home.
+Dialogue: 0,0:37:31.31,0:37:33.79,Default,,0000,0000,0000,,-还没有  -我知道你很忙\N{\r原文字幕}- Uh, no, not yet. - I know how busy you are,
+Dialogue: 0,0:37:33.79,0:37:36.22,Default,,0000,0000,0000,,所以帮你预约了主任\N{\r原文字幕}so I made an appointment for you with the director.
+Dialogue: 0,0:37:36.22,0:37:39.30,Default,,0000,0000,0000,,明天早上十点\N{\r原文字幕}Tomorrow morning at 10.
+Dialogue: 0,0:37:39.30,0:37:40.91,Default,,0000,0000,0000,,好的\N{\r原文字幕}Okay.
+Dialogue: 0,0:38:00.18,0:38:01.27,Default,,0000,0000,0000,,哈里\N{\r原文字幕}Harry.
+Dialogue: 0,0:38:01.40,0:38:03.22,Default,,0000,0000,0000,,怎么了\N{\r原文字幕}Yeah?
+Dialogue: 0,0:38:05.22,0:38:07.52,Default,,0000,0000,0000,,如果我没有怀孕  你还会和我在一起吗\N{\r原文字幕}Would you have stayed with me if I hadn't got pregnant?
+Dialogue: 0,0:38:09.56,0:38:11.56,Default,,0000,0000,0000,,当然会\N{\r原文字幕}Yeah. Of course I would.
+Dialogue: 0,0:38:14.12,0:38:16.47,Default,,0000,0000,0000,,我今天去看了心理医生\N{\r原文字幕}I went to see a therapist today.
+Dialogue: 0,0:38:16.47,0:38:18.07,Default,,0000,0000,0000,,我一个人去的  但是...\N{\r原文字幕}On my own, but...
+Dialogue: 0,0:38:18.20,0:38:19.51,Default,,0000,0000,0000,,效果怎么样\N{\r原文字幕}Well, was it any good?
+Dialogue: 0,0:38:19.63,0:38:23.24,Default,,0000,0000,0000,,没什么用  哈里  那是婚姻类心理医生\N{\r原文字幕}Not really, Harry. It was a couples therapist.
+Dialogue: 0,0:38:23.37,0:38:25.06,Default,,0000,0000,0000,,好吧\N{\r原文字幕}Okay.
+Dialogue: 0,0:38:26.01,0:38:27.06,Default,,0000,0000,0000,,对不起\N{\r原文字幕}I'm sorry.
+Dialogue: 0,0:38:28.27,0:38:30.27,Default,,0000,0000,0000,,明天\N{\r原文字幕}Tomorrow,
+Dialogue: 0,0:38:30.27,0:38:32.53,Default,,0000,0000,0000,,我要去见一个律师\N{\r原文字幕}I've got an appointment to see a solicitor.
+Dialogue: 0,0:38:34.44,0:38:36.40,Default,,0000,0000,0000,,为什么\N{\r原文字幕}Why?
+Dialogue: 0,0:38:36.57,0:38:38.39,Default,,0000,0000,0000,,你见律师干嘛\N{\r原文字幕}What do you need a solicitor for?
+Dialogue: 0,0:38:38.39,0:38:39.87,Default,,0000,0000,0000,,得了吧  哈里\N{\r原文字幕}Come on, Harry.
+Dialogue: 0,0:38:40.00,0:38:41.52,Default,,0000,0000,0000,,不  宝贝\N{\r原文字幕}No, babe.
+Dialogue: 0,0:38:42.69,0:38:44.95,Default,,0000,0000,0000,,你不需要律师\N{\r原文字幕}You don't need a solicitor.
+Dialogue: 0,0:38:51.55,0:38:53.07,Default,,0000,0000,0000,,你吃饭了吗\N{\r原文字幕}Have you eaten?
+Dialogue: 0,0:38:55.06,0:38:56.24,Default,,0000,0000,0000,,没有\N{\r原文字幕}No.
+Dialogue: 0,0:38:58.45,0:39:00.45,Default,,0000,0000,0000,,汤米·史蒂文森失踪了\N{\r原文字幕}Tommy Stevenson's gone missing.
+Dialogue: 0,0:39:01.62,0:39:04.32,Default,,0000,0000,0000,,什么？\N{\r原文字幕}What?
+Dialogue: 0,0:39:04.32,0:39:05.49,Default,,0000,0000,0000,,闹得很严重吗\N{\r原文字幕}Is it serious?
+Dialogue: 0,0:39:05.49,0:39:07.05,Default,,0000,0000,0000,,随时可能\N{\r原文字幕}Well, it could be, yeah.
+Dialogue: 0,0:39:07.05,0:39:09.18,Default,,0000,0000,0000,,所以你才问吉娜在哪里  是不是\N{\r原文字幕}Is that why you asked where Gina was?
+Dialogue: 0,0:39:09.18,0:39:11.31,Default,,0000,0000,0000,,不是\N{\r原文字幕}No.
+Dialogue: 0,0:39:11.31,0:39:13.57,Default,,0000,0000,0000,,-跟我说实话  哈里  -我说的就是实话\N{\r原文字幕}- Tell me the truth, Harry. - I'm telling you the truth.
+Dialogue: 0,0:39:13.57,0:39:16.00,Default,,0000,0000,0000,,-我们有危险吗  -没有\N{\r原文字幕}- Are we in danger? - No, no.
+Dialogue: 0,0:39:16.00,0:39:17.91,Default,,0000,0000,0000,,-吉娜有危险吗  -没有危险\N{\r原文字幕}- Is Gina in danger? - No, no danger.
+Dialogue: 0,0:39:18.04,0:39:19.82,Default,,0000,0000,0000,,绝对没有危险\N{\r原文字幕}Absolutely not. No danger.
+Dialogue: 0,0:39:19.82,0:39:22.86,Default,,0000,0000,0000,,希望你他妈说的是对的  哈里\N{\r原文字幕}I hope you're fucking right, Harry.
+Dialogue: 0,0:39:34.10,0:39:35.41,Default,,0000,0000,0000,,嘿\N{\r原文字幕}Hey.
+Dialogue: 0,0:39:36.54,0:39:38.54,Default,,0000,0000,0000,,-埃迪怎么样了  -他很好\N{\r原文字幕}- How's Eddie? - He's fine.
+Dialogue: 0,0:39:38.54,0:39:40.14,Default,,0000,0000,0000,,-他们朝车开枪了  -是的\N{\r原文字幕}- They shot up the car? - Yeah.
+Dialogue: 0,0:39:40.14,0:39:41.45,Default,,0000,0000,0000,,为什么\N{\r原文字幕}Why?
+Dialogue: 0,0:39:41.57,0:39:43.58,Default,,0000,0000,0000,,因为他在里面\N{\r原文字幕}Because he was in it.
+Dialogue: 0,0:39:43.70,0:39:46.01,Default,,0000,0000,0000,,什么事那么着急\N{\r原文字幕}Uh, what's so urgent?
+Dialogue: 0,0:39:46.01,0:39:48.22,Default,,0000,0000,0000,,是不是我的错\N{\r原文字幕}Is it my fault,
+Dialogue: 0,0:39:48.35,0:39:50.09,Default,,0000,0000,0000,,让他变成这么一个\N{\r原文字幕}that he's such a...
+Dialogue: 0,0:39:50.09,0:39:51.30,Default,,0000,0000,0000,,废物\N{\r原文字幕}a fuckup?
+Dialogue: 0,0:39:51.30,0:39:53.39,Default,,0000,0000,0000,,不  我觉得他只不过是\N{\r原文字幕}No, I would say he's, uh,
+Dialogue: 0,0:39:53.39,0:39:55.74,Default,,0000,0000,0000,,年纪小  难免搞砸点事\N{\r原文字幕}just a bit of a fuckup 'cause he's a kid, you know?
+Dialogue: 0,0:39:56.60,0:39:58.08,Default,,0000,0000,0000,,这就是急事吗\N{\r原文字幕}Is this what's so urgent?
+Dialogue: 0,0:39:58.08,0:39:59.20,Default,,0000,0000,0000,,你想跟我讨论先天还是后天\N{\r原文字幕}You want to discuss nature versus nurture?
+Dialogue: 0,0:39:59.25,0:40:00.60,Default,,0000,0000,0000,,不是\N{\r原文字幕}No.
+Dialogue: 0,0:40:00.60,0:40:03.21,Default,,0000,0000,0000,,我们得安排一个跟法国人的会议\N{\r原文字幕}We need to set up a meeting with the Frenchman.
+Dialogue: 0,0:40:03.33,0:40:06.21,Default,,0000,0000,0000,,我以为我们说好了那是个坏主意\N{\r原文字幕}All right. Okay, I thought we decided that was a bad idea.
+Dialogue: 0,0:40:06.33,0:40:07.37,Default,,0000,0000,0000,,是你们说好了\N{\r原文字幕}You did.
+Dialogue: 0,0:40:07.37,0:40:09.68,Default,,0000,0000,0000,,-但我今天见到了我父亲  -好吧\N{\r原文字幕}- But I saw my father today. - Right.
+Dialogue: 0,0:40:09.68,0:40:11.37,Default,,0000,0000,0000,,我以为我们说好了那是个超坏的主意\N{\r原文字幕}I thought we decided that really was a bad idea.
+Dialogue: 0,0:40:11.50,0:40:14.89,Default,,0000,0000,0000,,我看见他  我心想\N{\r原文字幕}I saw him and I thought...
+Dialogue: 0,0:40:15.06,0:40:18.11,Default,,0000,0000,0000,,‘去他妈的  我就要做’\N{\r原文字幕}"Fuck it, I'm doing this."
+Dialogue: 0,0:40:18.11,0:40:20.06,Default,,0000,0000,0000,,所以你是说\N{\r原文字幕}So...
+Dialogue: 0,0:40:20.06,0:40:22.62,Default,,0000,0000,0000,,我们正面临瑞奇·史蒂文森带来的狗屎暴风雨\N{\r原文字幕}we're dealing with an absolute shitstorm
+Dialogue: 0,0:40:22.62,0:40:25.06,Default,,0000,0000,0000,,然后你决定\N{\r原文字幕}with Richie Stevenson, and you decide
+Dialogue: 0,0:40:25.06,0:40:28.58,Default,,0000,0000,0000,,现在就是最好时机去利用你父亲的...\N{\r原文字幕}now is the time, urgently, to leverage your father...
+Dialogue: 0,0:40:28.74,0:40:30.40,Default,,0000,0000,0000,,你不知道我的亲生父亲是谁\N{\r原文字幕}You don't know who my father really is.
+Dialogue: 0,0:40:30.40,0:40:32.05,Default,,0000,0000,0000,,我不知道  但是搞清楚他是谁\N{\r原文字幕}No, I don't. Finding out who he is
+Dialogue: 0,0:40:32.05,0:40:35.18,Default,,0000,0000,0000,,不在我的待办列表里\N{\r原文字幕}is not really at the top of my to-do list.
+Dialogue: 0,0:40:38.61,0:40:40.22,Default,,0000,0000,0000,,你开了房间吗\N{\r原文字幕}Do you have a room here?
+Dialogue: 0,0:40:40.39,0:40:42.30,Default,,0000,0000,0000,,我还以为你不会问呢\N{\r原文字幕}I thought you'd never ask.
+Dialogue: 0,0:40:44.25,0:40:45.69,Default,,0000,0000,0000,,开一间\N{\r原文字幕}Get one.
+Dialogue: 0,0:40:45.82,0:40:48.65,Default,,0000,0000,0000,,你应该待在这  直到我们和里奇的事都过去\N{\r原文字幕}You should stay here until this all blows over with Richie.
+Dialogue: 0,0:40:48.65,0:40:52.12,Default,,0000,0000,0000,,你保证你会跟我住一起  我就开一间\N{\r原文字幕}Okay, I'll get one if you promise to share it with me.
+Dialogue: 0,0:40:52.25,0:40:53.73,Default,,0000,0000,0000,,保证我的安全\N{\r原文字幕}Keep me safe.
+Dialogue: 0,0:40:56.29,0:41:00.29,Default,,0000,0000,0000,,婚后生活怎么样  哈里\N{\r原文字幕}How's married life, Harry?
+Dialogue: 0,0:41:01.29,0:41:04.98,Default,,0000,0000,0000,,我的相当复杂\N{\r原文字幕}Mine's rather complicated.
+Dialogue: 0,0:41:07.98,0:41:10.24,Default,,0000,0000,0000,,听着  不论你在策划什么关于\N{\r原文字幕}Listen, whatever you are cooking up
+Dialogue: 0,0:41:10.24,0:41:14.89,Default,,0000,0000,0000,,法国人或者你爸的事  停手吧\N{\r原文字幕}with the Frenchman and your dad... don't.
+Dialogue: 0,0:41:16.63,0:41:18.06,Default,,0000,0000,0000,,你说得对\N{\r原文字幕}You're right.
+Dialogue: 0,0:41:18.06,0:41:20.06,Default,,0000,0000,0000,,我知道\N{\r原文字幕}I know.
+Dialogue: 0,0:41:20.06,0:41:21.54,Default,,0000,0000,0000,,谢谢你\N{\r原文字幕}Thank you.
+Dialogue: 0,0:41:25.36,0:41:28.10,Default,,0000,0000,0000,,你不能教我怎么做\N{\r原文字幕}You can't tell me what to do.
+Dialogue: 0,0:41:50.09,0:41:51.62,Default,,0000,0000,0000,,阿尔菲  杰克  你们是哪个？\N{\r原文字幕}Alfie, Jack. Who's who?
+Dialogue: 0,0:41:51.74,0:41:53.61,Default,,0000,0000,0000,,-杰克  -阿尔菲\N{\r原文字幕}- Jack. - Alfie.
+Dialogue: 0,0:41:53.62,0:41:56.35,Default,,0000,0000,0000,,先生们  我是哈里\N{\r原文字幕}All right, gents, I'm Harry.
+Dialogue: 0,0:41:56.36,0:41:57.92,Default,,0000,0000,0000,,朋友  我们不想招惹麻烦\N{\r原文字幕}Look, mate, we don't want any trouble.
+Dialogue: 0,0:41:58.00,0:41:59.92,Default,,0000,0000,0000,,首先  我不是你朋友\N{\r原文字幕}First of all, I'm not your fucking mate.
+Dialogue: 0,0:42:01.05,0:42:03.09,Default,,0000,0000,0000,,其次  你们麻烦大了\N{\r原文字幕}Second of all, you are in a lot of trouble.
+Dialogue: 0,0:42:03.09,0:42:04.92,Default,,0000,0000,0000,,我就是为此而来的\N{\r原文字幕}That's why you're talking to me.
+Dialogue: 0,0:42:05.61,0:42:07.09,Default,,0000,0000,0000,,如果你们处理得当\N{\r原文字幕}You play your cards right,
+Dialogue: 0,0:42:07.18,0:42:08.13,Default,,0000,0000,0000,,我还能帮你们一把\N{\r原文字幕}I might be able to get you out of it.
+Dialogue: 0,0:42:10.39,0:42:12.05,Default,,0000,0000,0000,,好吧\N{\r原文字幕}All right.
+Dialogue: 0,0:42:12.22,0:42:13.44,Default,,0000,0000,0000,,你们知道汤米在哪里吗\N{\r原文字幕}Do you know where Tommy is?
+Dialogue: 0,0:42:13.57,0:42:15.31,Default,,0000,0000,0000,,我们还没收到他消息\N{\r原文字幕}We haven't heard from him.
+Dialogue: 0,0:42:15.39,0:42:17.53,Default,,0000,0000,0000,,发生了什么\N{\r原文字幕}Right. What happened there?
+Dialogue: 0,0:42:17.66,0:42:19.48,Default,,0000,0000,0000,,埃迪刺伤了一个人\N{\r原文字幕}Eddie stabbed some dude.
+Dialogue: 0,0:42:19.48,0:42:21.18,Default,,0000,0000,0000,,他当时已经吸嗨了\N{\r原文字幕}He was coked out of his mind.
+Dialogue: 0,0:42:21.26,0:42:23.40,Default,,0000,0000,0000,,说真的  我没想过我们能活着出来\N{\r原文字幕}Seriously, I didn't think we were gonna get out alive.
+Dialogue: 0,0:42:23.40,0:42:25.48,Default,,0000,0000,0000,,汤米呢  你们和他一起走的吗\N{\r原文字幕}What about Tommy? Did you leave with him?
+Dialogue: 0,0:42:25.57,0:42:28.09,Default,,0000,0000,0000,,我和阿尔菲一起走的  汤米没和我们一起\N{\r原文字幕}Me and Alfie went one way, Tommy went another.
+Dialogue: 0,0:42:29.09,0:42:30.31,Default,,0000,0000,0000,,但是他出来了\N{\r原文字幕}But he got outside?
+Dialogue: 0,0:42:30.40,0:42:31.70,Default,,0000,0000,0000,,是的  我看见他跑到外面了\N{\r原文字幕}I saw him outside, yeah, running.
+Dialogue: 0,0:42:31.83,0:42:33.27,Default,,0000,0000,0000,,埃迪和他一起吗\N{\r原文字幕}Was Eddie with him?
+Dialogue: 0,0:42:33.27,0:42:36.01,Default,,0000,0000,0000,,-我没看见  -我也没有\N{\r原文字幕}- I didn't see. - Nah, me, neither.
+Dialogue: 0,0:42:36.01,0:42:37.66,Default,,0000,0000,0000,,你们是怎么到那儿的\N{\r原文字幕}Well, how'd you end up there?
+Dialogue: 0,0:42:37.75,0:42:39.49,Default,,0000,0000,0000,,-埃迪认识一个人  -什么人\N{\r原文字幕}- Eddie knew the guy. - What guy?
+Dialogue: 0,0:42:39.57,0:42:41.49,Default,,0000,0000,0000,,老板  经理\N{\r原文字幕}The owner, the manager.
+Dialogue: 0,0:42:41.62,0:42:44.01,Default,,0000,0000,0000,,哦对  那个瘦老头\N{\r原文字幕}Oh, right, yeah. The scrawny geezer,
+Dialogue: 0,0:42:44.10,0:42:46.36,Default,,0000,0000,0000,,寸头  颧骨很突出\N{\r原文字幕}he got a buzz cut, impressive cheekbones
+Dialogue: 0,0:42:46.49,0:42:49.06,Default,,0000,0000,0000,,还有双很漂亮的蓝眼睛  是吗\N{\r原文字幕}and quite lovely blue eyes, ain't he?
+Dialogue: 0,0:42:49.14,0:42:50.62,Default,,0000,0000,0000,,是的\N{\r原文字幕}Yeah.
+Dialogue: 0,0:42:50.71,0:42:52.45,Default,,0000,0000,0000,,埃迪认识他\N{\r原文字幕}Eddie knew him?
+Dialogue: 0,0:42:52.53,0:42:54.23,Default,,0000,0000,0000,,绝对认识\N{\r原文字幕}Hundred percent.
+Dialogue: 0,0:42:54.32,0:42:58.80,Default,,0000,0000,0000,,如果有任何关于汤米的消息\N{\r原文字幕}All right. Listen, if you hear anything about Tommy,
+Dialogue: 0,0:42:58.80,0:43:01.37,Default,,0000,0000,0000,,你们直接联系我  明白吗\N{\r原文字幕}you call me straightaway, do you understand?
+Dialogue: 0,0:43:01.50,0:43:03.63,Default,,0000,0000,0000,,-有我的号码吗  -有\N{\r原文字幕}- You've got my number? - Yeah.
+Dialogue: 0,0:43:06.06,0:43:08.37,Default,,0000,0000,0000,,给自己买个芝士蛋糕\N{\r原文字幕}Get yourself a nice bit of cheesecake.
+Dialogue: 0,0:43:08.50,0:43:10.98,Default,,0000,0000,0000,,然后滚远点\N{\r原文字幕}Get the fuck away from my car.
+Dialogue: 0,0:43:22.77,0:43:24.64,Default,,0000,0000,0000,,哈喽  小帅哥\N{\r原文字幕}Hello, handsome.
+Dialogue: 0,0:43:24.77,0:43:28.12,Default,,0000,0000,0000,,怎么愁眉苦脸的\N{\r原文字幕}No. Why the long face?
+Dialogue: 0,0:43:28.21,0:43:29.82,Default,,0000,0000,0000,,没什么\N{\r原文字幕}Nothing.
+Dialogue: 0,0:43:32.39,0:43:34.69,Default,,0000,0000,0000,,-他们很嫉妒  -他们觉得我是个废物\N{\r原文字幕}- They're jealous. - They think I'm a fuckup.
+Dialogue: 0,0:43:34.78,0:43:36.09,Default,,0000,0000,0000,,不  不\N{\r原文字幕}No, no.
+Dialogue: 0,0:43:36.22,0:43:38.61,Default,,0000,0000,0000,,哈里根家的人不准这么说话\N{\r原文字幕}That's not the way a Harrigan talks.
+Dialogue: 0,0:43:38.70,0:43:41.40,Default,,0000,0000,0000,,过来吧\N{\r原文字幕}Come here.
+Dialogue: 0,0:43:41.49,0:43:43.36,Default,,0000,0000,0000,,来\N{\r原文字幕}Come on.
+Dialogue: 0,0:43:48.67,0:43:50.93,Default,,0000,0000,0000,,好了  没事没事\N{\r原文字幕}Oh, there, there.
+Dialogue: 0,0:43:51.02,0:43:53.80,Default,,0000,0000,0000,,你也知道  你妈本意是好的\N{\r原文字幕}You know, your mother means well,
+Dialogue: 0,0:43:53.89,0:43:56.59,Default,,0000,0000,0000,,但表现的很冷漠\N{\r原文字幕}but she's cold.
+Dialogue: 0,0:43:56.72,0:44:00.11,Default,,0000,0000,0000,,宝贝  我把你养大  把你教得很好\N{\r原文字幕}I raised you, baby, and I raised you right.
+Dialogue: 0,0:44:00.20,0:44:02.21,Default,,0000,0000,0000,,如果有人不尊重你  你得自己搞定\N{\r原文字幕}A man disrespects you, you take care of it.
+Dialogue: 0,0:44:02.29,0:44:04.73,Default,,0000,0000,0000,,这才是哈里根家的做法\N{\r原文字幕}That's the Harrigan way.
+Dialogue: 0,0:44:07.30,0:44:08.65,Default,,0000,0000,0000,,你做得很好\N{\r原文字幕}You did good.
+Dialogue: 0,0:44:10.57,0:44:11.96,Default,,0000,0000,0000,,是的\N{\r原文字幕}Yeah.
+Dialogue: 0,0:44:15.88,0:44:18.18,Default,,0000,0000,0000,,跟我说说  感觉怎么样\N{\r原文字幕}Tell me, how did it feel?
+Dialogue: 0,0:44:21.45,0:44:24.63,Default,,0000,0000,0000,,把刀捅进别人肚子里\N{\r原文字幕}Hmm? When you stuck that knife into him?
+Dialogue: 0,0:44:24.72,0:44:27.20,Default,,0000,0000,0000,,感觉怎么样\N{\r原文字幕}How did it feel?
+Dialogue: 0,0:44:30.95,0:44:32.95,Default,,0000,0000,0000,,感觉他妈爽爆了\N{\r原文字幕}It felt fucking great.
+Dialogue: 0,0:44:38.96,0:44:40.53,Default,,0000,0000,0000,,有可卡因吗\N{\r原文字幕}Have you got any coke?
+Dialogue: 0,0:44:40.62,0:44:43.45,Default,,0000,0000,0000,,没了  吸完了\N{\r原文字幕}No, I've had it all.
+Dialogue: 0,0:44:43.54,0:44:45.80,Default,,0000,0000,0000,,真可惜\N{\r原文字幕}That's a shame.
+Dialogue: 0,0:44:49.42,0:44:51.81,Default,,0000,0000,0000,,瞧瞧\N{\r原文字幕}Hello.
+Dialogue: 0,0:44:51.95,0:44:53.29,Default,,0000,0000,0000,,这是什么\N{\r原文字幕}What's this?
+Dialogue: 0,0:44:54.47,0:44:56.52,Default,,0000,0000,0000,,年度最佳奶奶\N{\r原文字幕}Nan of the year.
+Dialogue: 0,0:45:00.49,0:45:02.57,Default,,0000,0000,0000,,还有十分钟就到了\N{\r原文字幕}We're ten minutes out.
+Dialogue: 0,0:45:09.86,0:45:12.08,Default,,0000,0000,0000,,-你去哪了  -安慰埃迪\N{\r原文字幕}- Where have you been? - Comforting Eddie.
+Dialogue: 0,0:45:12.17,0:45:13.82,Default,,0000,0000,0000,,-老天爷  -他需要爱\N{\r原文字幕}- Oh, Jesus. - He needs love
+Dialogue: 0,0:45:13.91,0:45:15.00,Default,,0000,0000,0000,,和包容\N{\r原文字幕}and understanding.
+Dialogue: 0,0:45:15.09,0:45:16.83,Default,,0000,0000,0000,,他是个出色的哈里根人\N{\r原文字幕}He's a true Harrigan.
+Dialogue: 0,0:45:17.00,0:45:18.87,Default,,0000,0000,0000,,总有一天他会成功的  你等着瞧吧\N{\r原文字幕}He'll make a great man one day, you'll see.
+Dialogue: 0,0:45:18.96,0:45:21.66,Default,,0000,0000,0000,,他就是个不值一提的东西  一个累赘\N{\r原文字幕}That little fucking toe-rag, he's a liability.
+Dialogue: 0,0:45:21.76,0:45:24.76,Default,,0000,0000,0000,,他就他妈的是个累赘\N{\r原文字幕}That's what he is. He's a fucking liability.
+Dialogue: 0,0:45:24.89,0:45:28.29,Default,,0000,0000,0000,,别用那种眼神瞪我  你这个无情的王八蛋\N{\r原文字幕}Don't you try to stare me down, you poxy little card thief.
+Dialogue: 0,0:45:28.38,0:45:30.56,Default,,0000,0000,0000,,是我造就了你  是我造就了你们\N{\r原文字幕}I made you. I made all of you.
+Dialogue: 0,0:45:31.61,0:45:35.66,Default,,0000,0000,0000,,你根本不知道埃迪·哈里根有多优秀\N{\r原文字幕}You have no idea who Eddie Harrigan is.
+Dialogue: 0,0:45:35.79,0:45:38.01,Default,,0000,0000,0000,,目光短浅  你们所有人都是\N{\r原文字幕}You can't see it. None of you can.
+Dialogue: 0,0:45:38.10,0:45:40.28,Default,,0000,0000,0000,,但我看出来了\N{\r原文字幕}I can.
+Dialogue: 0,0:45:40.37,0:45:44.07,Default,,0000,0000,0000,,他知道我们是谁\N{\r原文字幕}You see, he understands who we are.
+Dialogue: 0,0:45:44.17,0:45:48.00,Default,,0000,0000,0000,,你首先是个爱尔兰黑帮\N{\r原文字幕}you're an Irish gangster first
+Dialogue: 0,0:45:48.09,0:45:50.79,Default,,0000,0000,0000,,其次才是个英国绅士\N{\r原文字幕}and an English gentleman second.
+Dialogue: 0,0:45:50.93,0:45:53.84,Default,,0000,0000,0000,,你是个冷血的爱尔兰杀手\N{\r原文字幕}You are a stone-cold Paddy killer.
+Dialogue: 0,0:45:53.94,0:45:56.68,Default,,0000,0000,0000,,我知道了  梅芙\N{\r原文字幕}Uhp. I hear you, Maeve. Hmm?
+Dialogue: 0,0:45:56.77,0:45:59.77,Default,,0000,0000,0000,,你在法庭上发过言了  我也听了控方的证词\N{\r原文字幕}You've had your moment in court, I've heard the prosecution.
+Dialogue: 0,0:45:59.87,0:46:01.87,Default,,0000,0000,0000,,你可能是个好律师\N{\r原文字幕}You may be a good lawyer,
+Dialogue: 0,0:46:02.05,0:46:05.58,Default,,0000,0000,0000,,但别忘了  我他妈才是法官\N{\r原文字幕}but don't forget, I'm still the fucking judge.
+Dialogue: 0,0:46:16.19,0:46:17.88,Default,,0000,0000,0000,,基科\N{\r原文字幕}Kiko.
+Dialogue: 0,0:46:30.15,0:46:31.54,Default,,0000,0000,0000,,准备好了吗\N{\r原文字幕}We're good?
+Dialogue: 0,0:46:31.64,0:46:32.94,Default,,0000,0000,0000,,准备好了  走吧\N{\r原文字幕}Yeah, we're good, mate. Let's go.
+Dialogue: 0,0:46:39.41,0:46:41.32,Default,,0000,0000,0000,,跟紧我\N{\r原文字幕}Yeah, stay with me.
+Dialogue: 0,0:46:49.06,0:46:50.32,Default,,0000,0000,0000,,等等\N{\r原文字幕}Hold up.
+Dialogue: 0,0:46:50.41,0:46:52.85,Default,,0000,0000,0000,,兄弟  走这边\N{\r原文字幕}Brother. This way.
+Dialogue: 0,0:46:52.99,0:46:54.99,Default,,0000,0000,0000,,-杰  -退后\N{\r原文字幕}- Jay. - Get back, man.
+Dialogue: 0,0:46:57.00,0:46:57.87,Default,,0000,0000,0000,,怎么了\N{\r原文字幕}What is it, man?
+Dialogue: 0,0:46:57.96,0:46:59.53,Default,,0000,0000,0000,,进去\N{\r原文字幕}Go inside.
+Dialogue: 0,0:46:59.67,0:47:01.63,Default,,0000,0000,0000,,还有你  杰  我们走吧\N{\r原文字幕}And you, Jay. Come on, let's go.
+Dialogue: 0,0:47:09.01,0:47:11.15,Default,,0000,0000,0000,,把手放在楼梯上\N{\r原文字幕}Put your hands on the stairway.
+Dialogue: 0,0:47:12.95,0:47:14.91,Default,,0000,0000,0000,,不管谁从楼上下来\N{\r原文字幕}Right. Anyone come from upstairs,
+Dialogue: 0,0:47:15.04,0:47:17.35,Default,,0000,0000,0000,,让他们滚开\N{\r原文字幕}yeah, you tell them "fuck off."
+Dialogue: 0,0:47:17.45,0:47:20.62,Default,,0000,0000,0000,,把对讲机给他  我回来时你得在这儿\N{\r原文字幕}Get him your rad. Be here when I get back.
+Dialogue: 0,0:48:04.40,0:48:06.40,Default,,0000,0000,0000,,汤米在哪里\N{\r原文字幕}Where's Tommy?
+Dialogue: 0,0:48:22.73,0:48:24.51,Default,,0000,0000,0000,,都趴下\N{\r原文字幕}Get down!
+Dialogue: 0,0:48:46.14,0:48:48.27,Default,,0000,0000,0000,,来吧  继续\N{\r原文字幕}Go on, then.
+Dialogue: 0,0:48:50.08,0:48:51.69,Default,,0000,0000,0000,,你他妈松手\N{\r原文字幕}Fuck off.
+Dialogue: 0,0:49:05.06,0:49:06.89,Default,,0000,0000,0000,,汤米在哪里\N{\r原文字幕}Where's Tommy?
+Dialogue: 0,0:49:07.03,0:49:09.90,Default,,0000,0000,0000,,我问你汤米在哪里\N{\r原文字幕}Huh? I said where's Tommy?
+Dialogue: 0,0:49:12.64,0:49:15.25,Default,,0000,0000,0000,,-我带你  -你说什么\N{\r原文字幕}- I-I'll show you... - I'm sorry, what'd you say?
+Dialogue: 0,0:49:15.36,0:49:17.05,Default,,0000,0000,0000,,-我带你去见他  -好\N{\r原文字幕}- I'll show you to him. - All right.
+Dialogue: 0,0:49:18.03,0:49:19.03,Default,,0000,0000,0000,,还磨蹭什么  我们走\N{\r原文字幕}Well, come on then, let's go.
+Dialogue: 0,0:49:26.50,0:49:29.30,Default,,0000,0000,0000,,除了这些傻逼书  什么都没有\N{\r原文字幕}There's nothing in there but fucking books.
+Dialogue: 0,0:49:29.33,0:49:31.60,Default,,0000,0000,0000,,开门\N{\r原文字幕}Open it up.
+Dialogue: 0,0:50:10.59,0:50:13.22,Default,,0000,0000,0000,,你干的吗？\N{\r原文字幕}Did you do that?
+Dialogue: 0,0:50:15.50,0:50:17.80,Default,,0000,0000,0000,,你一个人干的？\N{\r原文字幕}All on your own?
+Dialogue: 0,0:50:21.10,0:50:22.90,Default,,0000,0000,0000,,花了多长时间\N{\r原文字幕}How long did that take?
+Dialogue: 0,0:50:23.10,0:50:25.40,Default,,0000,0000,0000,,-大概三小时  -不可能\N{\r原文字幕}- About three hours. - No.
+Dialogue: 0,0:50:26.95,0:50:28.60,Default,,0000,0000,0000,,我爸以前是个屠夫\N{\r原文字幕}My dad was a butcher.
+Dialogue: 0,0:50:31.80,0:50:35.21,Default,,0000,0000,0000,,基可  来看看\N{\r原文字幕}Kiko. Have a look at that.
+Dialogue: 0,0:50:44.30,0:50:46.18,Default,,0000,0000,0000,,老天爷啊\N{\r原文字幕}La madre de Dios.
+Dialogue: 0,0:50:47.70,0:50:49.30,Default,,0000,0000,0000,,他的鸡巴跟马一样大\N{\r原文字幕}Parece la polla de un caballo.
+Dialogue: 0,0:50:52.80,0:50:54.40,Default,,0000,0000,0000,,要不要我翻译下\N{\r原文字幕}Do you want me to translate that?
+Dialogue: 0,0:50:55.00,0:50:57.70,Default,,0000,0000,0000,,我敢说他肯定提到了鸡巴的尺寸\N{\r原文字幕}I bet he said something about the size of his cock.
+Dialogue: 0,0:50:57.70,0:51:04.70,Default,,0000,0000,0000,,欢迎加入人人影视爱好者翻译组 admin@YYeTs.net
