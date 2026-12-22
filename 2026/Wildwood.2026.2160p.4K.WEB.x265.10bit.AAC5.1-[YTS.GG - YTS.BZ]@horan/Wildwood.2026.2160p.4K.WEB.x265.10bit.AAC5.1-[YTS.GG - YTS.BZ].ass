@@ -1,0 +1,1677 @@
+﻿[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+ScaledBorderAndShadow: Yes
+PlayResX: 1920
+PlayResY: 820
+Timer: 100.0000
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Segoe UI,18,&H00ffffff,&H0000ffff,&H00000000,&H90000000,-1,0,0,0,100.00,100.00,0.00,0.00,1,2.00,3.00,1,5,5,5,1
+Style: EN,Poppins Screen,40,&H00a0a0a0,&H000000ff,&H00000000,&H80000000,0,0,0,0,100.00,100.00,0.00,0.00,1,1.00,1.00,2,40,40,10,1
+Style: ZH,muyexing,64,&H33ffffff,&H000000ff,&H00000000,&H80000000,0,0,0,0,100.00,100.00,0.00,0.00,1,2.00,2.00,2,40,40,10,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:57.82,0:00:59.19,ZH,,0000,0000,0000,,{\rZH}阿列克谢？\N{\rEN}{\fs10}\N{\rEN}Alexei?
+Dialogue: 0,0:00:59.27,0:01:00.27,ZH,,0000,0000,0000,,{\rZH}阿列克谢\N{\rEN}{\fs10}\N{\rEN}Alexei,
+Dialogue: 0,0:01:00.36,0:01:01.36,ZH,,0000,0000,0000,,{\rZH}亲爱的 开门啊\N{\rEN}{\fs10}\N{\rEN}honey, open the door.
+Dialogue: 0,0:01:03.86,0:01:05.44,ZH,,0000,0000,0000,,{\rZH}阿列克谢 求你了\N{\rEN}{\fs10}\N{\rEN}Alexei, please.
+Dialogue: 0,0:01:17.71,0:01:19.84,ZH,,0000,0000,0000,,{\rZH}阿列克谢！\N{\rEN}{\fs10}\N{\rEN}Alexei!
+Dialogue: 0,0:01:30.10,0:01:31.55,ZH,,0000,0000,0000,,{\rZH}阿列克谢 求你了\N{\rEN}{\fs10}\N{\rEN}Alexei, please.
+Dialogue: 0,0:01:48.45,0:01:50.45,ZH,,0000,0000,0000,,{\rZH}不\N{\rEN}{\fs10}\N{\rEN}No.
+Dialogue: 0,0:01:53.45,0:01:55.37,ZH,,0000,0000,0000,,{\rZH}不！\N{\rEN}{\fs10}\N{\rEN}No!
+Dialogue: 0,0:02:18.60,0:02:20.23,ZH,,0000,0000,0000,,{\rZH}哦！\N{\rEN}{\fs10}\N{\rEN}Oh!
+Dialogue: 0,0:02:51.22,0:02:52.43,ZH,,0000,0000,0000,,{\rZH}哦\N{\rEN}{\fs10}\N{\rEN}Oh.
+Dialogue: 0,0:03:01.27,0:03:03.39,ZH,,0000,0000,0000,,{\rZH}把她带走！\N{\rEN}{\fs10}\N{\rEN}Take her away!
+Dialogue: 0,0:03:21.83,0:03:24.08,ZH,,0000,0000,0000,,{\rZH}世界上有些地方\N{\rEN}{\fs10}\N{\rEN}There are places in the world
+Dialogue: 0,0:03:24.16,0:03:25.58,ZH,,0000,0000,0000,,{\rZH}是人们……\N{\rEN}{\fs10}\N{\rEN}that people were...
+Dialogue: 0,0:03:25.66,0:03:27.62,ZH,,0000,0000,0000,,{\rZH}从来不该踏足的\N{\rEN}{\fs10}\N{\rEN}...were never meant to go.
+Dialogue: 0,0:03:30.55,0:03:35.67,ZH,,0000,0000,0000,,{\rZH}幽暗的森林里 树木藏着更深的秘密\N{\rEN}{\fs10}\N{\rEN}Dark forests where the trees hide darker secrets.
+Dialogue: 0,0:03:38.18,0:03:40.39,ZH,,0000,0000,0000,,{\rZH}当最早的定居者来到这里\N{\rEN}{\fs10}\N{\rEN}When the first settlers came here,
+Dialogue: 0,0:03:40.48,0:03:44.93,ZH,,0000,0000,0000,,{\rZH}他们把这片林子叫作「不可穿越荒野」\N{\rEN}{\fs10}\N{\rEN}they called these woods the "Impassable Wilderness."
+Dialogue: 0,0:03:46.18,0:03:48.39,ZH,,0000,0000,0000,,{\rZH}那算是一种警告……\N{\rEN}{\fs10}\N{\rEN}It was a warning of sorts...
+Dialogue: 0,0:03:49.69,0:03:51.82,ZH,,0000,0000,0000,,{\rZH}……让人别靠近\N{\rEN}{\fs10}\N{\rEN}...to keep away.
+Dialogue: 0,0:03:52.69,0:03:55.74,ZH,,0000,0000,0000,,{\rZH}所以我绝不希望你去那里\N{\rEN}{\fs10}\N{\rEN}So I don't ever want you going in there.
+Dialogue: 0,0:03:55.82,0:03:57.36,ZH,,0000,0000,0000,,{\rZH}听见了吗？\N{\rEN}{\fs10}\N{\rEN}You hear me?
+Dialogue: 0,0:03:57.45,0:03:59.79,ZH,,0000,0000,0000,,{\rZH}女士们先生们 这就叫\N{\rEN}{\fs10}\N{\rEN}And that, ladies and gentlemen,
+Dialogue: 0,0:03:59.87,0:04:01.12,ZH,,0000,0000,0000,,{\rZH}千万别这样给孩子讲\N{\rEN}{\fs10}\N{\rEN}is how not to tell
+Dialogue: 0,0:04:01.20,0:04:02.33,ZH,,0000,0000,0000,,{\rZH}睡前故事\N{\rEN}{\fs10}\N{\rEN}bedtime stories to kids.
+Dialogue: 0,0:04:02.41,0:04:04.16,ZH,,0000,0000,0000,,{\rZH}她说得有道理\N{\rEN}{\fs10}\N{\rEN}She has a point.
+Dialogue: 0,0:04:07.63,0:04:08.84,ZH,,0000,0000,0000,,{\rZH}哦\N{\rEN}{\fs10}\N{\rEN}Oh.
+Dialogue: 0,0:04:08.92,0:04:11.21,ZH,,0000,0000,0000,,{\rZH}爸爸想给你留下一辈子的心理阴影呢\N{\rEN}{\fs10}\N{\rEN}Dad's trying to scar you for life.
+Dialogue: 0,0:04:11.30,0:04:13.67,ZH,,0000,0000,0000,,{\rZH}哦 呵呵 真好笑\N{\rEN}{\fs10}\N{\rEN}Oh, ho, ho, hilarious.
+Dialogue: 0,0:04:13.76,0:04:16.30,ZH,,0000,0000,0000,,{\rZH}给他讲这种吓人的故事 是不是太早了点？\N{\rEN}{\fs10}\N{\rEN}Isn't he a little young for cautionary tales?
+Dialogue: 0,0:04:16.38,0:04:19.80,ZH,,0000,0000,0000,,{\rZH}再小也不嫌早 再大也不嫌晚\N{\rEN}{\fs10}\N{\rEN}Never too young. Or too old.
+Dialogue: 0,0:04:19.89,0:04:22.68,ZH,,0000,0000,0000,,{\rZH}省省吧 爸 我听过十亿遍了\N{\rEN}{\fs10}\N{\rEN}Save it, Dad. I've heard it a billion times.
+Dialogue: 0,0:04:25.35,0:04:26.77,ZH,,0000,0000,0000,,{\rZH}林子就是林子\N{\rEN}{\fs10}\N{\rEN}The woods are just woods.
+Dialogue: 0,0:04:26.85,0:04:28.64,ZH,,0000,0000,0000,,{\rZH}亲爱的 我知道你急着长大\N{\rEN}{\fs10}\N{\rEN}Honey, I know you're in a hurry to grow up,
+Dialogue: 0,0:04:28.73,0:04:31.19,ZH,,0000,0000,0000,,{\rZH}觉得自己什么都想明白了\N{\rEN}{\fs10}\N{\rEN}a-and you think you got it all figured out,
+Dialogue: 0,0:04:31.28,0:04:33.90,ZH,,0000,0000,0000,,{\rZH}但有很多事你还不懂\N{\rEN}{\fs10}\N{\rEN}but there are plenty of things that you don't understand.
+Dialogue: 0,0:04:35.28,0:04:37.69,ZH,,0000,0000,0000,,{\rZH}-啊！ -这个世界是有魔法的\N{\rEN}{\fs10}\N{\rEN}-Ah! -There's magic in this world.
+Dialogue: 0,0:04:37.79,0:04:39.70,ZH,,0000,0000,0000,,{\rZH}你身上也有魔法\N{\rEN}{\fs10}\N{\rEN}There's magic in you.
+Dialogue: 0,0:04:39.79,0:04:42.79,ZH,,0000,0000,0000,,{\rZH}行吧 爸 您高兴就好\N{\rEN}{\fs10}\N{\rEN}Okay, Dad. Whatever powers your flowers.
+Dialogue: 0,0:04:42.87,0:04:44.20,ZH,,0000,0000,0000,,{\rZH}好了 普鲁 够了\N{\rEN}{\fs10}\N{\rEN}Okay, Prue, that's enough.
+Dialogue: 0,0:04:44.29,0:04:45.29,ZH,,0000,0000,0000,,{\rZH}作业写完了吗？\N{\rEN}{\fs10}\N{\rEN}Did you finish your homework?
+Dialogue: 0,0:04:45.37,0:04:46.45,ZH,,0000,0000,0000,,{\rZH}写完了\N{\rEN}{\fs10}\N{\rEN}Finished.
+Dialogue: 0,0:04:46.54,0:04:47.87,ZH,,0000,0000,0000,,{\rZH}地上的衣服捡起来了吗？\N{\rEN}{\fs10}\N{\rEN}Pick the clothes up off your floor?
+Dialogue: 0,0:04:47.96,0:04:49.00,ZH,,0000,0000,0000,,{\rZH}捡了\N{\rEN}{\fs10}\N{\rEN}Picked up.
+Dialogue: 0,0:04:49.63,0:04:50.96,ZH,,0000,0000,0000,,{\rZH}花浇了吗？\N{\rEN}{\fs10}\N{\rEN}Water the plants?
+Dialogue: 0,0:04:51.05,0:04:52.80,ZH,,0000,0000,0000,,{\rZH}- 呃…… - 普鲁\N{\rEN}{\fs10}\N{\rEN}- Uh... - Prue,
+Dialogue: 0,0:04:52.88,0:04:54.21,ZH,,0000,0000,0000,,{\rZH}植物也是人 你知道吗\N{\rEN}{\fs10}\N{\rEN}plants are people too, you know.
+Dialogue: 0,0:04:54.30,0:04:56.09,ZH,,0000,0000,0000,,{\rZH}你得时不时喂喂它们\N{\rEN}{\fs10}\N{\rEN}You have to feed them occasionally.
+Dialogue: 0,0:04:56.17,0:04:58.25,ZH,,0000,0000,0000,,{\rZH}我这不是改过自新了嘛？\N{\rEN}{\fs10}\N{\rEN}I'm turning over a new leaf?
+Dialogue: 0,0:04:58.35,0:05:00.56,ZH,,0000,0000,0000,,{\rZH}你怎么什么事都有俏皮话？\N{\rEN}{\fs10}\N{\rEN}Why do you always have a smart answer for everything?
+Dialogue: 0,0:05:00.64,0:05:02.31,ZH,,0000,0000,0000,,{\rZH}这题别答\N{\rEN}{\fs10}\N{\rEN}Don't answer that.
+Dialogue: 0,0:05:02.39,0:05:04.35,ZH,,0000,0000,0000,,{\rZH}话说我们家怎么养这么多植物？\N{\rEN}{\fs10}\N{\rEN}Why do we have so many plants anyway?
+Dialogue: 0,0:05:04.43,0:05:05.97,ZH,,0000,0000,0000,,{\rZH}俄勒冈外面还不够宽敞吗？\N{\rEN}{\fs10}\N{\rEN}Does Oregon not have enough outside?
+Dialogue: 0,0:05:06.06,0:05:07.60,ZH,,0000,0000,0000,,{\rZH}还得把它们搬进屋？\N{\rEN}{\fs10}\N{\rEN}We need to bring them in?
+Dialogue: 0,0:05:07.69,0:05:09.23,ZH,,0000,0000,0000,,{\rZH}你听见了吗？\N{\rEN}{\fs10}\N{\rEN}Are you listening to this?
+Dialogue: 0,0:05:09.32,0:05:10.48,ZH,,0000,0000,0000,,{\rZH}我是说\N{\rEN}{\fs10}\N{\rEN}I mean,
+Dialogue: 0,0:05:10.57,0:05:11.90,ZH,,0000,0000,0000,,{\rZH}我正努力当没听见\N{\rEN}{\fs10}\N{\rEN}I'm trying to block it out.
+Dialogue: 0,0:05:11.98,0:05:13.82,ZH,,0000,0000,0000,,{\rZH}上楼 浇你的花去\N{\rEN}{\fs10}\N{\rEN}Upstairs, water your plant.
+Dialogue: 0,0:05:13.90,0:05:16.19,ZH,,0000,0000,0000,,{\rZH}唉 好吧\N{\rEN}{\fs10}\N{\rEN}Ugh, fine.
+Dialogue: 0,0:05:41.68,0:05:43.05,ZH,,0000,0000,0000,,{\rZH}你好啊 小植物\N{\rEN}{\fs10}\N{\rEN}What's up, plant?
+Dialogue: 0,0:05:43.14,0:05:45.47,ZH,,0000,0000,0000,,{\rZH}饿了？\N{\rEN}{\fs10}\N{\rEN}Feeling peckish?
+Dialogue: 0,0:05:45.55,0:05:47.55,ZH,,0000,0000,0000,,{\rZH}破植物\N{\rEN}{\fs10}\N{\rEN}Stupid plant.
+Dialogue: 0,0:06:27.73,0:06:29.35,ZH,,0000,0000,0000,,{\rZH}-嘿 爸 -早上好 普鲁\N{\rEN}{\fs10}\N{\rEN}-Hey, Dad. -Morning, Prue.
+Dialogue: 0,0:06:29.44,0:06:31.44,ZH,,0000,0000,0000,,{\rZH}普鲁！\N{\rEN}{\fs10}\N{\rEN}Prue!
+Dialogue: 0,0:06:31.52,0:06:33.19,ZH,,0000,0000,0000,,{\rZH}嘴真甜\N{\rEN}{\fs10}\N{\rEN}Sweet talker.
+Dialogue: 0,0:06:38.16,0:06:39.16,ZH,,0000,0000,0000,,{\rZH}呃——\N{\rEN}{\fs10}\N{\rEN}Um--
+Dialogue: 0,0:06:39.57,0:06:41.49,ZH,,0000,0000,0000,,{\rZH}昨晚有人听见那嚎叫声吗？\N{\rEN}{\fs10}\N{\rEN}Did anyone hear that howling last night?
+Dialogue: 0,0:06:41.57,0:06:43.16,ZH,,0000,0000,0000,,{\rZH}把我吓坏了\N{\rEN}{\fs10}\N{\rEN}It really freaked me out.
+Dialogue: 0,0:06:43.24,0:06:45.41,ZH,,0000,0000,0000,,{\rZH}大概是林子里的郊狼\N{\rEN}{\fs10}\N{\rEN}Probably just coyotes in the woods.
+Dialogue: 0,0:06:45.49,0:06:46.61,ZH,,0000,0000,0000,,{\rZH}对对\N{\rEN}{\fs10}\N{\rEN}Yeah, yeah,
+Dialogue: 0,0:06:46.70,0:06:47.70,ZH,,0000,0000,0000,,{\rZH}我怎么跟你说的？\N{\rEN}{\fs10}\N{\rEN}and what did I tell you?
+Dialogue: 0,0:06:47.79,0:06:49.75,ZH,,0000,0000,0000,,{\rZH}那是个警告\N{\rEN}{\fs10}\N{\rEN}It's a warning
+Dialogue: 0,0:06:49.83,0:06:53.54,ZH,,0000,0000,0000,,{\rZH}别靠近不可穿越荒野\N{\rEN}{\fs10}\N{\rEN}to keep out of the Impassable Wilderness.
+Dialogue: 0,0:06:53.62,0:06:55.87,ZH,,0000,0000,0000,,{\rZH}拜托 爸 别说了\N{\rEN}{\fs10}\N{\rEN}Come on, Dad. Let it go.
+Dialogue: 0,0:06:55.96,0:06:57.42,ZH,,0000,0000,0000,,{\rZH}对了 记着\N{\rEN}{\fs10}\N{\rEN}Hey, remember,
+Dialogue: 0,0:06:57.50,0:06:59.00,ZH,,0000,0000,0000,,{\rZH}我和你妈要去手工艺品集市\N{\rEN}{\fs10}\N{\rEN}your mother and I are going to the craft fair.
+Dialogue: 0,0:06:59.09,0:07:00.30,ZH,,0000,0000,0000,,{\rZH}你今天在家看着麦克\N{\rEN}{\fs10}\N{\rEN}You're watching Mac today.
+Dialogue: 0,0:07:00.38,0:07:01.59,ZH,,0000,0000,0000,,{\rZH}你们打算干点什么？\N{\rEN}{\fs10}\N{\rEN}What you got in mind?
+Dialogue: 0,0:07:01.68,0:07:03.30,ZH,,0000,0000,0000,,{\rZH}想着随便找个地方晃悠\N{\rEN}{\fs10}\N{\rEN}Figured we'd hang around somewhere.
+Dialogue: 0,0:07:03.38,0:07:05.76,ZH,,0000,0000,0000,,{\rZH}朝窗户扔石头 也许再偷点东西\N{\rEN}{\fs10}\N{\rEN}Throw rocks at windows, maybe shoplift some.
+Dialogue: 0,0:07:05.84,0:07:07.72,ZH,,0000,0000,0000,,{\rZH}真好笑 哈 哈\N{\rEN}{\fs10}\N{\rEN}Hilarious. Ha, ha.
+Dialogue: 0,0:07:07.81,0:07:09.98,ZH,,0000,0000,0000,,{\rZH}但你不许带他出门\N{\rEN}{\fs10}\N{\rEN}But you're not allowed to take him outside.
+Dialogue: 0,0:07:10.06,0:07:12.48,ZH,,0000,0000,0000,,{\rZH}-他总得出门吧 -不 不用\N{\rEN}{\fs10}\N{\rEN}-He's gotta go outside sometime. -No, he doesn't.
+Dialogue: 0,0:07:12.56,0:07:14.69,ZH,,0000,0000,0000,,{\rZH}-那上学呢？ -在家上学\N{\rEN}{\fs10}\N{\rEN}-Well, what about school? -Homeschool.
+Dialogue: 0,0:07:14.77,0:07:16.10,ZH,,0000,0000,0000,,{\rZH}运动呢？\N{\rEN}{\fs10}\N{\rEN}What about sports?
+Dialogue: 0,0:07:16.19,0:07:17.98,ZH,,0000,0000,0000,,{\rZH}世界上最棒的运动 踢沙包\N{\rEN}{\fs10}\N{\rEN}The best sport in the world, hacky sack.
+Dialogue: 0,0:07:18.07,0:07:19.11,ZH,,0000,0000,0000,,{\rZH}那他结婚以后呢？\N{\rEN}{\fs10}\N{\rEN}What about when he gets married?
+Dialogue: 0,0:07:19.20,0:07:21.32,ZH,,0000,0000,0000,,{\rZH}她 或者他 或者他们\N{\rEN}{\fs10}\N{\rEN}She or he or they
+Dialogue: 0,0:07:21.40,0:07:22.90,ZH,,0000,0000,0000,,{\rZH}可以跟我们住\N{\rEN}{\fs10}\N{\rEN}can live with us.
+Dialogue: 0,0:07:22.99,0:07:25.74,ZH,,0000,0000,0000,,{\rZH}你不觉得自己有点过度保护了吗？\N{\rEN}{\fs10}\N{\rEN}Don't you think you're being a little overprotective?
+Dialogue: 0,0:07:25.82,0:07:27.90,ZH,,0000,0000,0000,,{\rZH}我们这叫负责任\N{\rEN}{\fs10}\N{\rEN}We're being responsible,
+Dialogue: 0,0:07:28.00,0:07:29.50,ZH,,0000,0000,0000,,{\rZH}你也得负起这个责任\N{\rEN}{\fs10}\N{\rEN}and that's what you need to be.
+Dialogue: 0,0:07:29.58,0:07:31.37,ZH,,0000,0000,0000,,{\rZH}好了 你们两个\N{\rEN}{\fs10}\N{\rEN}All right, you two.
+Dialogue: 0,0:07:31.46,0:07:32.66,ZH,,0000,0000,0000,,{\rZH}我们去手工艺品集市\N{\rEN}{\fs10}\N{\rEN}We're going to the craft fair,
+Dialogue: 0,0:07:32.75,0:07:35.41,ZH,,0000,0000,0000,,{\rZH}你们在这儿看着麦克\N{\rEN}{\fs10}\N{\rEN}and you're watching Mac here.
+Dialogue: 0,0:07:35.50,0:07:36.58,ZH,,0000,0000,0000,,{\rZH}就在家里\N{\rEN}{\fs10}\N{\rEN}At home.
+Dialogue: 0,0:07:37.08,0:07:38.66,ZH,,0000,0000,0000,,{\rZH}答应我 别离开这栋房子\N{\rEN}{\fs10}\N{\rEN}Promise me you won't leave the house.
+Dialogue: 0,0:07:40.59,0:07:42.55,ZH,,0000,0000,0000,,{\rZH}-普鲁 -好吧\N{\rEN}{\fs10}\N{\rEN}-Prue. -Fine.
+Dialogue: 0,0:07:42.63,0:07:44.76,ZH,,0000,0000,0000,,{\rZH}我保证 我们不出门\N{\rEN}{\fs10}\N{\rEN}I promise we won't leave the house.
+Dialogue: 0,0:07:46.97,0:07:48.30,ZH,,0000,0000,0000,,{\rZH}普鲁\N{\rEN}{\fs10}\N{\rEN}Prue.
+Dialogue: 0,0:08:14.50,0:08:17.50,ZH,,0000,0000,0000,,{\rZH}♪ 波特兰 俄勒冈还有黑刺李金菲士 ♪\N{\rEN}{\fs10}\N{\rEN}♪ Well, Portland, Oregon And sloe gin fizz ♪
+Dialogue: 0,0:08:17.58,0:08:20.04,ZH,,0000,0000,0000,,{\rZH}♪ 如果那都不算爱 那你说算什么 ♪\N{\rEN}{\fs10}\N{\rEN}♪ If that ain't love Then tell me what is ♪
+Dialogue: 0,0:08:20.13,0:08:21.67,ZH,,0000,0000,0000,,{\rZH}♪ 嗯哼 ♪\N{\rEN}{\fs10}\N{\rEN}♪ Uh-huh ♪
+Dialogue: 0,0:08:21.76,0:08:24.05,ZH,,0000,0000,0000,,{\rZH}♪ 嗯哼 ♪\N{\rEN}{\fs10}\N{\rEN}♪ Uh-huh ♪
+Dialogue: 0,0:08:25.63,0:08:26.92,ZH,,0000,0000,0000,,{\rZH}♪ 我丢了心 ♪\N{\rEN}{\fs10}\N{\rEN}♪ Well, I lost my heart ♪
+Dialogue: 0,0:08:27.01,0:08:28.09,ZH,,0000,0000,0000,,{\rZH}♪ 一点没费工夫 ♪\N{\rEN}{\fs10}\N{\rEN}♪ It didn't take no time ♪
+Dialogue: 0,0:08:28.93,0:08:32.14,ZH,,0000,0000,0000,,{\rZH}♪ 可在俄勒冈 我丢的可不止是理智 ♪\N{\rEN}{\fs10}\N{\rEN}♪ But that ain't all I lost my mind in Oregon ♪
+Dialogue: 0,0:08:36.06,0:08:38.64,ZH,,0000,0000,0000,,{\rZH}♪ 角落里的小卡座 灯光昏昏暗暗 ♪\N{\rEN}{\fs10}\N{\rEN}♪ In a booth in the corner With the lights down low ♪
+Dialogue: 0,0:08:38.73,0:08:40.57,ZH,,0000,0000,0000,,{\rZH}♪ 我步步紧逼 ♪\N{\rEN}{\fs10}\N{\rEN}♪ I was moving in fast ♪
+Dialogue: 0,0:08:40.65,0:08:41.94,ZH,,0000,0000,0000,,{\rZH}♪ 她不慌不忙 ♪\N{\rEN}{\fs10}\N{\rEN}♪ She was taking it slow ♪
+Dialogue: 0,0:08:42.03,0:08:43.57,ZH,,0000,0000,0000,,{\rZH}♪ 嗯哼 ♪\N{\rEN}{\fs10}\N{\rEN}♪ Uh-huh ♪
+Dialogue: 0,0:08:43.65,0:08:45.36,ZH,,0000,0000,0000,,{\rZH}♪ 嗯哼 ♪\N{\rEN}{\fs10}\N{\rEN}♪ Uh-huh ♪
+Dialogue: 0,0:08:46.98,0:08:49.82,ZH,,0000,0000,0000,,{\rZH}♪ 我望向他 正好撞上他的目光 ♪\N{\rEN}{\fs10}\N{\rEN}♪ Well, I looked at him And caught him looking at me ♪
+Dialogue: 0,0:08:49.91,0:08:50.95,ZH,,0000,0000,0000,,{\rZH}♪ 那一刻我就知道 ♪\N{\rEN}{\fs10}\N{\rEN}♪ I knew right then ♪
+Dialogue: 0,0:08:51.62,0:08:53.08,ZH,,0000,0000,0000,,{\rZH}♪ 我们正玩得开心 ♪\N{\rEN}{\fs10}\N{\rEN}♪ We were playing ♪
+Dialogue: 0,0:08:53.16,0:08:54.16,ZH,,0000,0000,0000,,{\rZH}♪ 在俄勒冈自由自在 ♪\N{\rEN}{\fs10}\N{\rEN}♪ Free in Oregon ♪
+Dialogue: 0,0:09:09.97,0:09:13.10,ZH,,0000,0000,0000,,{\rZH}他爸妈知道你这么推着他到处跑吗？\N{\rEN}{\fs10}\N{\rEN}Do his parents know you're carting him around like that?
+Dialogue: 0,0:09:13.18,0:09:15.18,ZH,,0000,0000,0000,,{\rZH}当然不知道 我是趁他们不注意\N{\rEN}{\fs10}\N{\rEN}Of course not. I stole him from them
+Dialogue: 0,0:09:15.26,0:09:16.89,ZH,,0000,0000,0000,,{\rZH}把他偷出来的\N{\rEN}{\fs10}\N{\rEN}when they weren't looking.
+Dialogue: 0,0:09:18.69,0:09:21.57,ZH,,0000,0000,0000,,{\rZH}- 天啊 我 我真对不起 - 呃 没事——\N{\rEN}{\fs10}\N{\rEN}- Oh, my God. I-I'm so sorry. - Uh, it's--
+Dialogue: 0,0:09:21.65,0:09:23.69,ZH,,0000,0000,0000,,{\rZH}哦 嘿 柯蒂斯\N{\rEN}{\fs10}\N{\rEN}Oh, hey, Curtis.
+Dialogue: 0,0:09:23.77,0:09:25.57,ZH,,0000,0000,0000,,{\rZH}呃——来 我赔你一杯\N{\rEN}{\fs10}\N{\rEN}Uh-- Here, let me buy you another one.
+Dialogue: 0,0:09:25.65,0:09:28.48,ZH,,0000,0000,0000,,{\rZH}不用不用 没事 谢谢你\N{\rEN}{\fs10}\N{\rEN}No, no, i-it-- It's fine. Uh, thank you.
+Dialogue: 0,0:09:28.58,0:09:29.58,ZH,,0000,0000,0000,,{\rZH}是啊 还剩一点\N{\rEN}{\fs10}\N{\rEN}Yeah, there's still a little left
+Dialogue: 0,0:09:29.66,0:09:31.49,ZH,,0000,0000,0000,,{\rZH}在杯底\N{\rEN}{\fs10}\N{\rEN}in the bottom.
+Dialogue: 0,0:09:31.58,0:09:33.33,ZH,,0000,0000,0000,,{\rZH}好吧 没了\N{\rEN}{\fs10}\N{\rEN}Okay. No, it's gone.
+Dialogue: 0,0:09:33.41,0:09:34.58,ZH,,0000,0000,0000,,{\rZH}我再给你买一杯\N{\rEN}{\fs10}\N{\rEN}I'll buy you another one.
+Dialogue: 0,0:09:34.66,0:09:36.53,ZH,,0000,0000,0000,,{\rZH}真不用 没事的\N{\rEN}{\fs10}\N{\rEN}No, honestly, it's fine.
+Dialogue: 0,0:09:36.62,0:09:38.99,ZH,,0000,0000,0000,,{\rZH}拜托 别说了 咖啡？\N{\rEN}{\fs10}\N{\rEN}Please, shush. Coffee?
+Dialogue: 0,0:09:39.09,0:09:41.63,ZH,,0000,0000,0000,,{\rZH}呃……热可可\N{\rEN}{\fs10}\N{\rEN}Uh... Hot cocoa.
+Dialogue: 0,0:09:50.39,0:09:51.39,ZH,,0000,0000,0000,,{\rZH}谢谢 普鲁\N{\rEN}{\fs10}\N{\rEN}Thanks, Prue.
+Dialogue: 0,0:09:53.30,0:09:54.55,ZH,,0000,0000,0000,,{\rZH}啊……\N{\rEN}{\fs10}\N{\rEN}Ah...
+Dialogue: 0,0:09:54.64,0:09:58.76,ZH,,0000,0000,0000,,{\rZH}那你 呃 现在要去哪儿？\N{\rEN}{\fs10}\N{\rEN}So, uh, where are you headed now?
+Dialogue: 0,0:09:58.86,0:10:00.73,ZH,,0000,0000,0000,,{\rZH}- 外面 - 酷\N{\rEN}{\fs10}\N{\rEN}- Outside. - Cool.
+Dialogue: 0,0:10:00.81,0:10:02.15,ZH,,0000,0000,0000,,{\rZH}我也正想出去走走\N{\rEN}{\fs10}\N{\rEN}That's what I was thinking of doing, too.
+Dialogue: 0,0:10:03.44,0:10:05.23,ZH,,0000,0000,0000,,{\rZH}那你 呃 现在要去哪儿？\N{\rEN}{\fs10}\N{\rEN}So, uh, where are you headed now?
+Dialogue: 0,0:10:05.31,0:10:07.02,ZH,,0000,0000,0000,,{\rZH}嗯\N{\rEN}{\fs10}\N{\rEN}Um.
+Dialogue: 0,0:10:07.11,0:10:09.52,ZH,,0000,0000,0000,,{\rZH}我打算带他去学校的操场\N{\rEN}{\fs10}\N{\rEN}I was gonna take him to the school playground.
+Dialogue: 0,0:10:09.62,0:10:11.16,ZH,,0000,0000,0000,,{\rZH}他喜欢在那儿摔个脸着地\N{\rEN}{\fs10}\N{\rEN}He likes to fall on his face there.
+Dialogue: 0,0:10:11.24,0:10:12.82,ZH,,0000,0000,0000,,{\rZH}酷 呃 我也是\N{\rEN}{\fs10}\N{\rEN}Cool. Uh, me too.
+Dialogue: 0,0:10:13.37,0:10:14.66,ZH,,0000,0000,0000,,{\rZH}呃……\N{\rEN}{\fs10}\N{\rEN}Uh...
+Dialogue: 0,0:10:14.74,0:10:16.37,ZH,,0000,0000,0000,,{\rZH}- 我 呃——我—— - 等等\N{\rEN}{\fs10}\N{\rEN}- I, um-- I-I-- - Wait.
+Dialogue: 0,0:10:16.45,0:10:18.24,ZH,,0000,0000,0000,,{\rZH}- 我喜欢走路 你呢？ - 等等 走路\N{\rEN}{\fs10}\N{\rEN}- I love walking. Don't you? - Wait. Walk.
+Dialogue: 0,0:10:18.33,0:10:21.29,ZH,,0000,0000,0000,,{\rZH}- 算是吧 - 对 我也是\N{\rEN}{\fs10}\N{\rEN}- I guess. - Yeah, me too.
+Dialogue: 0,0:10:21.38,0:10:22.83,ZH,,0000,0000,0000,,{\rZH}你喜欢这儿吗？\N{\rEN}{\fs10}\N{\rEN}Do you like it here?
+Dialogue: 0,0:10:22.92,0:10:24.33,ZH,,0000,0000,0000,,{\rZH}我是说波特兰\N{\rEN}{\fs10}\N{\rEN}In Portland, I-I mean.
+Dialogue: 0,0:10:25.13,0:10:26.71,ZH,,0000,0000,0000,,{\rZH}我一直觉得这地方有点\N{\rEN}{\fs10}\N{\rEN}I-I always thought there was something a little
+Dialogue: 0,0:10:26.79,0:10:28.25,ZH,,0000,0000,0000,,{\rZH}怪怪的\N{\rEN}{\fs10}\N{\rEN}funny about this place.
+Dialogue: 0,0:10:28.34,0:10:30.22,ZH,,0000,0000,0000,,{\rZH}就是 有点邪门\N{\rEN}{\fs10}\N{\rEN}Like, a little weird.
+Dialogue: 0,0:10:30.30,0:10:31.34,ZH,,0000,0000,0000,,{\rZH}你有过这种感觉吗？\N{\rEN}{\fs10}\N{\rEN}You ever think that?
+Dialogue: 0,0:10:36.09,0:10:39.30,ZH,,0000,0000,0000,,{\rZH}-每天 -对 我也是\N{\rEN}{\fs10}\N{\rEN}-Every day. -Yeah, me too.
+Dialogue: 0,0:10:42.19,0:10:43.90,ZH,,0000,0000,0000,,{\rZH}在博伊西 我在诺德斯特龙里迷了路\N{\rEN}{\fs10}\N{\rEN}In Boise, I got lost in a Nordstrom
+Dialogue: 0,0:10:43.98,0:10:45.44,ZH,,0000,0000,0000,,{\rZH}因为埃尔茜吐的时候 我偷偷溜开了\N{\rEN}{\fs10}\N{\rEN}because I snuck away when Elsie threw up
+Dialogue: 0,0:10:45.52,0:10:46.73,ZH,,0000,0000,0000,,{\rZH}就在内衣区\N{\rEN}{\fs10}\N{\rEN}in the underwear section
+Dialogue: 0,0:10:46.81,0:10:48.69,ZH,,0000,0000,0000,,{\rZH}我妈哭了 我爸气得\N{\rEN}{\fs10}\N{\rEN}and my mom cried and my dad got so mad
+Dialogue: 0,0:10:48.78,0:10:51.11,ZH,,0000,0000,0000,,{\rZH}额头上的青筋都鼓了出来\N{\rEN}{\fs10}\N{\rEN}that a vein in his forehead popped out,
+Dialogue: 0,0:10:51.20,0:10:52.49,ZH,,0000,0000,0000,,{\rZH}而且到现在还鼓着呢\N{\rEN}{\fs10}\N{\rEN}and it's actually still there now.
+Dialogue: 0,0:10:52.57,0:10:54.57,ZH,,0000,0000,0000,,{\rZH}嗯哼……\N{\rEN}{\fs10}\N{\rEN}Uh-huh...
+Dialogue: 0,0:10:56.49,0:10:58.11,ZH,,0000,0000,0000,,{\rZH}你请便\N{\rEN}{\fs10}\N{\rEN}Knock yourself out.
+Dialogue: 0,0:11:07.62,0:11:09.83,ZH,,0000,0000,0000,,{\rZH}嘿 我正在组一帮玩家\N{\rEN}{\fs10}\N{\rEN}Hey, so I'm putting together a group of players
+Dialogue: 0,0:11:09.93,0:11:11.09,ZH,,0000,0000,0000,,{\rZH}来玩我新弄到的这个游戏\N{\rEN}{\fs10}\N{\rEN}for this new game I got
+Dialogue: 0,0:11:11.18,0:11:12.38,ZH,,0000,0000,0000,,{\rZH}你要组建一支军队\N{\rEN}{\fs10}\N{\rEN}where you're trying to build an army
+Dialogue: 0,0:11:12.47,0:11:13.84,ZH,,0000,0000,0000,,{\rZH}有战士 有巫师\N{\rEN}{\fs10}\N{\rEN}of warriors and wizards
+Dialogue: 0,0:11:13.93,0:11:15.80,ZH,,0000,0000,0000,,{\rZH}去打败一个超厉害的恶魔崽子\N{\rEN}{\fs10}\N{\rEN}to defeat this badass demon-spawn guy.
+Dialogue: 0,0:11:15.88,0:11:18.13,ZH,,0000,0000,0000,,{\rZH}里面有法术 还有怪物\N{\rEN}{\fs10}\N{\rEN}And there's, like, spells and-- and monsters
+Dialogue: 0,0:11:18.22,0:11:19.68,ZH,,0000,0000,0000,,{\rZH}还有血腥残暴的战斗\N{\rEN}{\fs10}\N{\rEN}and brutal bloody combat.
+Dialogue: 0,0:11:19.77,0:11:20.98,ZH,,0000,0000,0000,,{\rZH}听着挺刺激\N{\rEN}{\fs10}\N{\rEN}Sounds intense.
+Dialogue: 0,0:11:21.06,0:11:23.02,ZH,,0000,0000,0000,,{\rZH}那可不 你根本想象不到\N{\rEN}{\fs10}\N{\rEN}Oh, yeah, you have no idea.
+Dialogue: 0,0:11:23.10,0:11:26.69,ZH,,0000,0000,0000,,{\rZH}你掷骰子 然后翻卡牌\N{\rEN}{\fs10}\N{\rEN}You-- You roll dice and then turn over cards.
+Dialogue: 0,0:11:26.77,0:11:28.69,ZH,,0000,0000,0000,,{\rZH}-不是我的菜 -你确定？\N{\rEN}{\fs10}\N{\rEN}-Not really my thing. -You sure?
+Dialogue: 0,0:11:28.78,0:11:30.45,ZH,,0000,0000,0000,,{\rZH}也许你可以考虑一下？\N{\rEN}{\fs10}\N{\rEN}Maybe you could think about it?
+Dialogue: 0,0:11:30.53,0:11:31.86,ZH,,0000,0000,0000,,{\rZH}真的特别酷\N{\rEN}{\fs10}\N{\rEN}I-It's really cool.
+Dialogue: 0,0:11:31.95,0:11:33.57,ZH,,0000,0000,0000,,{\rZH}我已经不玩那种东西了\N{\rEN}{\fs10}\N{\rEN}I'm not into that kind of stuff anymore.
+Dialogue: 0,0:11:33.65,0:11:34.65,ZH,,0000,0000,0000,,{\rZH}抱歉\N{\rEN}{\fs10}\N{\rEN}Sorry.
+Dialogue: 0,0:11:35.24,0:11:36.95,ZH,,0000,0000,0000,,{\rZH}哦 它还配了个超酷的应用\N{\rEN}{\fs10}\N{\rEN}Oh, and it comes with this really cool app too.
+Dialogue: 0,0:11:37.03,0:11:39.15,ZH,,0000,0000,0000,,{\rZH}看 我把自己做成了兽人\N{\rEN}{\fs10}\N{\rEN}Look, I made myself into an orc.
+Dialogue: 0,0:11:39.25,0:11:40.83,ZH,,0000,0000,0000,,{\rZH}- 书呆子 - 不是——\N{\rEN}{\fs10}\N{\rEN}- Dork. - No, it--
+Dialogue: 0,0:11:40.91,0:11:43.25,ZH,,0000,0000,0000,,{\rZH}是……是「兽人」 你想试试吗？\N{\rEN}{\fs10}\N{\rEN}It's-- It's "orc." Do you want to try?
+Dialogue: 0,0:11:43.33,0:11:46.08,ZH,,0000,0000,0000,,{\rZH}柯蒂斯 我该怎么说呢？\N{\rEN}{\fs10}\N{\rEN}Curtis, how can I put this?
+Dialogue: 0,0:11:46.16,0:11:49.87,ZH,,0000,0000,0000,,{\rZH}我不是小孩了 我对……完全没兴趣\N{\rEN}{\fs10}\N{\rEN}I'm not a kid. I have zero interest in...
+Dialogue: 0,0:11:49.97,0:11:51.76,ZH,,0000,0000,0000,,{\rZH}-对…… -怪人\N{\rEN}{\fs10}\N{\rEN}-in... -Weird.
+Dialogue: 0,0:11:51.84,0:11:55.17,ZH,,0000,0000,0000,,{\rZH}对 没错 怪人\N{\rEN}{\fs10}\N{\rEN}Yeah, sure. Weird.
+Dialogue: 0,0:12:16.94,0:12:18.19,ZH,,0000,0000,0000,,{\rZH}搞什么……\N{\rEN}{\fs10}\N{\rEN}What the...
+Dialogue: 0,0:12:18.28,0:12:19.99,ZH,,0000,0000,0000,,{\rZH}哦……\N{\rEN}{\fs10}\N{\rEN}Ooh...
+Dialogue: 0,0:12:23.58,0:12:25.66,ZH,,0000,0000,0000,,{\rZH}不\N{\rEN}{\fs10}\N{\rEN}No.
+Dialogue: 0,0:12:32.13,0:12:34.13,ZH,,0000,0000,0000,,{\rZH}不！\N{\rEN}{\fs10}\N{\rEN}No!
+Dialogue: 0,0:12:35.96,0:12:37.96,ZH,,0000,0000,0000,,{\rZH}麦克！\N{\rEN}{\fs10}\N{\rEN}Mac!
+Dialogue: 0,0:12:38.05,0:12:40.55,ZH,,0000,0000,0000,,{\rZH}麦克！\N{\rEN}{\fs10}\N{\rEN}Mac!
+Dialogue: 0,0:12:45.06,0:12:47.81,ZH,,0000,0000,0000,,{\rZH}天啊 天啊 哇——\N{\rEN}{\fs10}\N{\rEN}Oh, my God. Oh, my God. Whoa--
+Dialogue: 0,0:12:54.23,0:12:55.98,ZH,,0000,0000,0000,,{\rZH}啊！ 哇\N{\rEN}{\fs10}\N{\rEN}Ah! Whoa.
+Dialogue: 0,0:12:57.82,0:12:58.82,ZH,,0000,0000,0000,,{\rZH}呃——\N{\rEN}{\fs10}\N{\rEN}Uh--
+Dialogue: 0,0:12:59.41,0:13:00.87,ZH,,0000,0000,0000,,{\rZH}♪ 全体起立 迎接指挥官 ♪\N{\rEN}{\fs10}\N{\rEN}♪ All rise For the commandant ♪
+Dialogue: 0,0:13:00.95,0:13:02.66,ZH,,0000,0000,0000,,{\rZH}小心车！ 有车！\N{\rEN}{\fs10}\N{\rEN}Watch the car! The car!
+Dialogue: 0,0:13:02.74,0:13:04.62,ZH,,0000,0000,0000,,{\rZH}♪ 他在步道上 向众人训话 ♪\N{\rEN}{\fs10}\N{\rEN}♪ As he addresses From the promenade ♪
+Dialogue: 0,0:13:07.41,0:13:08.45,ZH,,0000,0000,0000,,{\rZH}哦！\N{\rEN}{\fs10}\N{\rEN}Oh!
+Dialogue: 0,0:13:12.96,0:13:14.05,ZH,,0000,0000,0000,,{\rZH}小心！\N{\rEN}{\fs10}\N{\rEN}Watch out!
+Dialogue: 0,0:13:14.59,0:13:15.80,ZH,,0000,0000,0000,,{\rZH}看着点路！\N{\rEN}{\fs10}\N{\rEN}Watch where you're going!
+Dialogue: 0,0:13:15.88,0:13:17.46,ZH,,0000,0000,0000,,{\rZH}你有毛病啊？！\N{\rEN}{\fs10}\N{\rEN}What is wrong with you?!
+Dialogue: 0,0:13:17.55,0:13:18.55,ZH,,0000,0000,0000,,{\rZH}抱歉\N{\rEN}{\fs10}\N{\rEN}Sorry.
+Dialogue: 0,0:13:18.64,0:13:19.76,ZH,,0000,0000,0000,,{\rZH}借过 让一让\N{\rEN}{\fs10}\N{\rEN}Pardon us. Coming through.
+Dialogue: 0,0:13:23.93,0:13:25.35,ZH,,0000,0000,0000,,{\rZH}♪ 可他们全搞错了 ♪\N{\rEN}{\fs10}\N{\rEN}♪ But they got it all wrong ♪
+Dialogue: 0,0:13:25.43,0:13:27.14,ZH,,0000,0000,0000,,{\rZH}♪ 在治安局 ♪\N{\rEN}{\fs10}\N{\rEN}♪ At the FSO ♪
+Dialogue: 0,0:13:27.22,0:13:28.26,ZH,,0000,0000,0000,,{\rZH}♪ 把我们绷得紧紧的 ♪\N{\rEN}{\fs10}\N{\rEN}♪ They got us wound so taut ♪
+Dialogue: 0,0:13:29.19,0:13:30.19,ZH,,0000,0000,0000,,{\rZH}-♪ 恨不得立刻出发 ♪ -放开我弟弟！\N{\rEN}{\fs10}\N{\rEN}-♪ That we're champing to go ♪ -Let my brother go!
+Dialogue: 0,0:13:36.86,0:13:39.02,ZH,,0000,0000,0000,,{\rZH}别放开我弟弟！ 别放开我弟弟！\N{\rEN}{\fs10}\N{\rEN}Don't let my brother go! Don't let my brother go!
+Dialogue: 0,0:13:42.08,0:13:43.08,ZH,,0000,0000,0000,,{\rZH}哦！\N{\rEN}{\fs10}\N{\rEN}Oh!
+Dialogue: 0,0:14:03.64,0:14:05.93,ZH,,0000,0000,0000,,{\rZH}普鲁？ 你在干什么？\N{\rEN}{\fs10}\N{\rEN}Prue? What are you doing?
+Dialogue: 0,0:14:11.15,0:14:13.19,ZH,,0000,0000,0000,,{\rZH}啊！ 我们要死了 我们要死了！\N{\rEN}{\fs10}\N{\rEN}Ah! We're gonna die. We're gonna die!
+Dialogue: 0,0:14:14.94,0:14:16.52,ZH,,0000,0000,0000,,{\rZH}-慢点！ -我停不下来！\N{\rEN}{\fs10}\N{\rEN}-Slow down! -I can't!
+Dialogue: 0,0:14:16.61,0:14:18.52,ZH,,0000,0000,0000,,{\rZH}你在干什么？ 你在干什么？\N{\rEN}{\fs10}\N{\rEN}What are you doing? What are you doing?
+Dialogue: 0,0:14:18.62,0:14:20.37,ZH,,0000,0000,0000,,{\rZH}你在干什么？\N{\rEN}{\fs10}\N{\rEN}What are you doing?
+Dialogue: 0,0:14:23.57,0:14:26.70,ZH,,0000,0000,0000,,{\rZH}♪ 走走停停 走走停停 ♪\N{\rEN}{\fs10}\N{\rEN}♪ In fits and in starts In fits and in starts ♪
+Dialogue: 0,0:14:26.78,0:14:28.57,ZH,,0000,0000,0000,,{\rZH}♪ 走走停停 ♪\N{\rEN}{\fs10}\N{\rEN}♪ In fits and in starts ♪
+Dialogue: 0,0:14:31.17,0:14:33.21,ZH,,0000,0000,0000,,{\rZH}火车！\N{\rEN}{\fs10}\N{\rEN}Train!
+Dialogue: 0,0:14:34.38,0:14:35.38,ZH,,0000,0000,0000,,{\rZH}-普鲁！ -我看见了！\N{\rEN}{\fs10}\N{\rEN}-Prue! -I see it!
+Dialogue: 0,0:14:36.96,0:14:38.54,ZH,,0000,0000,0000,,{\rZH}我看见了！\N{\rEN}{\fs10}\N{\rEN}I see it!
+Dialogue: 0,0:14:48.55,0:14:50.84,ZH,,0000,0000,0000,,{\rZH}哎哟……\N{\rEN}{\fs10}\N{\rEN}Ow...
+Dialogue: 0,0:14:50.94,0:14:54.56,ZH,,0000,0000,0000,,{\rZH}要是可以的话 我不想再坐那辆推车了\N{\rEN}{\fs10}\N{\rEN}I don't wanna ride in that cart any more if that's okay.
+Dialogue: 0,0:14:54.65,0:14:56.40,ZH,,0000,0000,0000,,{\rZH}你不该跟来的\N{\rEN}{\fs10}\N{\rEN}You shouldn't have followed me.
+Dialogue: 0,0:14:56.48,0:14:58.73,ZH,,0000,0000,0000,,{\rZH}-哎哟…… -我还追得上他们\N{\rEN}{\fs10}\N{\rEN}-Ow... -I could still catch them.
+Dialogue: 0,0:15:00.32,0:15:02.53,ZH,,0000,0000,0000,,{\rZH}那……那就是不可穿越荒野\N{\rEN}{\fs10}\N{\rEN}That-- that's the Impassable Wilderness.
+Dialogue: 0,0:15:02.61,0:15:03.78,ZH,,0000,0000,0000,,{\rZH}你过不去的\N{\rEN}{\fs10}\N{\rEN}You can't pass through.
+Dialogue: 0,0:15:04.36,0:15:05.36,ZH,,0000,0000,0000,,{\rZH}这……\N{\rEN}{\fs10}\N{\rEN}That's...
+Dialogue: 0,0:15:05.78,0:15:08.86,ZH,,0000,0000,0000,,{\rZH}所以才叫「不可穿越」啊\N{\rEN}{\fs10}\N{\rEN}That's why they call it "impassable."
+Dialogue: 0,0:15:08.96,0:15:11.87,ZH,,0000,0000,0000,,{\rZH}我爸以前给我讲过这地方的故事\N{\rEN}{\fs10}\N{\rEN}My dad used to tell me stories about this place.
+Dialogue: 0,0:15:11.96,0:15:13.54,ZH,,0000,0000,0000,,{\rZH}是吗？\N{\rEN}{\fs10}\N{\rEN}Oh, yeah?
+Dialogue: 0,0:15:13.62,0:15:15.50,ZH,,0000,0000,0000,,{\rZH}他怎么说？\N{\rEN}{\fs10}\N{\rEN}What did he say?
+Dialogue: 0,0:15:15.58,0:15:16.58,ZH,,0000,0000,0000,,{\rZH}他说……\N{\rEN}{\fs10}\N{\rEN}He said...
+Dialogue: 0,0:15:17.42,0:15:18.71,ZH,,0000,0000,0000,,{\rZH}别进去\N{\rEN}{\fs10}\N{\rEN}don't go in there.
+Dialogue: 0,0:15:19.68,0:15:22.26,ZH,,0000,0000,0000,,{\rZH}这也算故事？\N{\rEN}{\fs10}\N{\rEN}That's not much of a story.
+Dialogue: 0,0:15:23.59,0:15:25.13,ZH,,0000,0000,0000,,{\rZH}我们也许该找人帮忙\N{\rEN}{\fs10}\N{\rEN}We should probably get some help.
+Dialogue: 0,0:15:25.22,0:15:28.80,ZH,,0000,0000,0000,,{\rZH}我弟弟就在这里面 我一定要找到他\N{\rEN}{\fs10}\N{\rEN}My brother is in here somewhere, and I'm gonna find him.
+Dialogue: 0,0:15:29.69,0:15:31.77,ZH,,0000,0000,0000,,{\rZH}我……我总觉得那片\N{\rEN}{\fs10}\N{\rEN}I-I'm not getting a very friendly vibe from
+Dialogue: 0,0:15:31.85,0:15:32.94,ZH,,0000,0000,0000,,{\rZH}常春藤不太友好\N{\rEN}{\fs10}\N{\rEN}all that ivy.
+Dialogue: 0,0:15:33.35,0:15:35.02,ZH,,0000,0000,0000,,{\rZH}我得进去\N{\rEN}{\fs10}\N{\rEN}I need to get in here.
+Dialogue: 0,0:15:38.69,0:15:41.35,ZH,,0000,0000,0000,,{\rZH}普鲁 我……我觉得我们不该来这儿\N{\rEN}{\fs10}\N{\rEN}Prue, I-I-- I don't think we should be here.
+Dialogue: 0,0:15:41.45,0:15:42.45,ZH,,0000,0000,0000,,{\rZH}我们要是往回走——\N{\rEN}{\fs10}\N{\rEN}If we head back--
+Dialogue: 0,0:15:42.95,0:15:45.36,ZH,,0000,0000,0000,,{\rZH}听着！ 我很感谢你想帮忙 但是……\N{\rEN}{\fs10}\N{\rEN}Look! I appreciate you trying to help, but...
+Dialogue: 0,0:15:45.45,0:15:46.99,ZH,,0000,0000,0000,,{\rZH}你还是回家吧\N{\rEN}{\fs10}\N{\rEN}But just go home.
+Dialogue: 0,0:15:47.07,0:15:48.15,ZH,,0000,0000,0000,,{\rZH}你帮不了我\N{\rEN}{\fs10}\N{\rEN}You can't help me.
+Dialogue: 0,0:15:48.24,0:15:50.11,ZH,,0000,0000,0000,,{\rZH}我当然能\N{\rEN}{\fs10}\N{\rEN}Sure I can.
+Dialogue: 0,0:15:50.21,0:15:51.66,ZH,,0000,0000,0000,,{\rZH}这就像「冒险模组」里\N{\rEN}{\fs10}\N{\rEN}This is just like the Adventure Module
+Dialogue: 0,0:15:51.75,0:15:52.87,ZH,,0000,0000,0000,,{\rZH}恐怖巫师的女儿\N{\rEN}{\fs10}\N{\rEN}when the Dire Wizard's daughter
+Dialogue: 0,0:15:53.50,0:15:55.29,ZH,,0000,0000,0000,,{\rZH}- 被石像鬼抓走那回 - 这不是游戏\N{\rEN}{\fs10}\N{\rEN}- was snatched by gargoyles. - This isn't a game.
+Dialogue: 0,0:15:55.37,0:15:58.08,ZH,,0000,0000,0000,,{\rZH}你不能靠掷骰子让一切变好\N{\rEN}{\fs10}\N{\rEN}You can't roll a dice to make everything better.
+Dialogue: 0,0:15:58.16,0:15:59.79,ZH,,0000,0000,0000,,{\rZH}-一颗\N{\rEN}{\fs10}\N{\rEN}-Die. -Excuse me?
+Dialogue: 0,0:15:59.88,0:16:01.30,ZH,,0000,0000,0000,,{\rZH}一颗骰子 不是一堆骰子\N{\rEN}{\fs10}\N{\rEN}One dice is a die.
+Dialogue: 0,0:16:02.92,0:16:05.05,ZH,,0000,0000,0000,,{\rZH}我弟弟被绑架了……\N{\rEN}{\fs10}\N{\rEN}My brother was kidnapped...
+Dialogue: 0,0:16:05.13,0:16:07.05,ZH,,0000,0000,0000,,{\rZH}……被一群乌鸦！\N{\rEN}{\fs10}\N{\rEN}...by a flock of crows!
+Dialogue: 0,0:16:07.13,0:16:08.84,ZH,,0000,0000,0000,,{\rZH}-谋杀 -什么？！\N{\rEN}{\fs10}\N{\rEN}-Murder. -What?!
+Dialogue: 0,0:16:08.93,0:16:12.02,ZH,,0000,0000,0000,,{\rZH}乌……乌鸦的一群叫「谋杀」 这是集合名词\N{\rEN}{\fs10}\N{\rEN}M-Murder of crows. It's a collective noun.
+Dialogue: 0,0:16:12.10,0:16:13.73,ZH,,0000,0000,0000,,{\rZH}这很危险 柯蒂斯\N{\rEN}{\fs10}\N{\rEN}This is dangerous, Curtis.
+Dialogue: 0,0:16:13.81,0:16:15.89,ZH,,0000,0000,0000,,{\rZH}这不是你那些破游戏\N{\rEN}{\fs10}\N{\rEN}It's not one of your stupid games.
+Dialogue: 0,0:16:53.60,0:16:56.10,ZH,,0000,0000,0000,,{\rZH}哇\N{\rEN}{\fs10}\N{\rEN}Wow.
+Dialogue: 0,0:16:59.03,0:17:03.57,ZH,,0000,0000,0000,,{\rZH}你看这些树 叶子真……真多\N{\rEN}{\fs10}\N{\rEN}Look at these trees. They're so-- so leafy.
+Dialogue: 0,0:17:03.65,0:17:06.44,ZH,,0000,0000,0000,,{\rZH}枝……枝杈真多 树皮也……也厚\N{\rEN}{\fs10}\N{\rEN}A-And branchy and-- and barky.
+Dialogue: 0,0:17:06.53,0:17:07.98,ZH,,0000,0000,0000,,{\rZH}太野了\N{\rEN}{\fs10}\N{\rEN}This is wild.
+Dialogue: 0,0:17:08.07,0:17:09.36,ZH,,0000,0000,0000,,{\rZH}嘘 你能小点声吗？\N{\rEN}{\fs10}\N{\rEN}Shush, can you keep it down?
+Dialogue: 0,0:17:09.45,0:17:11.33,ZH,,0000,0000,0000,,{\rZH}我得听听乌鸦的动静\N{\rEN}{\fs10}\N{\rEN}I need to listen for those crows.
+Dialogue: 0,0:17:11.41,0:17:13.70,ZH,,0000,0000,0000,,{\rZH}哦 好 好 抱歉\N{\rEN}{\fs10}\N{\rEN}Oh, yeah, sure. Sorry.
+Dialogue: 0,0:17:13.79,0:17:14.87,ZH,,0000,0000,0000,,{\rZH}那计划是什么？\N{\rEN}{\fs10}\N{\rEN}So what's the plan?
+Dialogue: 0,0:17:15.33,0:17:16.33,ZH,,0000,0000,0000,,{\rZH}你不用这么小声\N{\rEN}{\fs10}\N{\rEN}You don't have to whisper.
+Dialogue: 0,0:17:16.41,0:17:17.95,ZH,,0000,0000,0000,,{\rZH}你说要小点声\N{\rEN}{\fs10}\N{\rEN}You said keep your voice down.
+Dialogue: 0,0:17:18.04,0:17:19.79,ZH,,0000,0000,0000,,{\rZH}你压低声音\N{\rEN}{\fs10}\N{\rEN}You can keep your voice down
+Dialogue: 0,0:17:19.88,0:17:21.21,ZH,,0000,0000,0000,,{\rZH}也可以再大点声\N{\rEN}{\fs10}\N{\rEN}louder than that.
+Dialogue: 0,0:17:21.30,0:17:23.30,ZH,,0000,0000,0000,,{\rZH}我们一直走 直到找到我弟弟\N{\rEN}{\fs10}\N{\rEN}We keep going until we find my brother.
+Dialogue: 0,0:17:24.55,0:17:25.71,ZH,,0000,0000,0000,,{\rZH}嘿 你听见了吗？\N{\rEN}{\fs10}\N{\rEN}Hey, did you hear that?
+Dialogue: 0,0:17:25.80,0:17:28.75,ZH,,0000,0000,0000,,{\rZH}什么？ 你是说你在说话？ 对\N{\rEN}{\fs10}\N{\rEN}What? You mean you talking? Yes.
+Dialogue: 0,0:17:29.26,0:17:32.35,ZH,,0000,0000,0000,,{\rZH}别冲我摇头！\N{\rEN}{\fs10}\N{\rEN}Don't shake your head at me!
+Dialogue: 0,0:17:33.56,0:17:36.76,ZH,,0000,0000,0000,,{\rZH}普鲁 过来 是只郊狼\N{\rEN}{\fs10}\N{\rEN}Prue, come over here. It's a coyote.
+Dialogue: 0,0:17:36.85,0:17:38.51,ZH,,0000,0000,0000,,{\rZH}-一只什么？ -一只郊狼\N{\rEN}{\fs10}\N{\rEN}-A what? -A coyote.
+Dialogue: 0,0:17:38.60,0:17:41.18,ZH,,0000,0000,0000,,{\rZH}它在说话 我发誓\N{\rEN}{\fs10}\N{\rEN}It's talking, I swear.
+Dialogue: 0,0:17:42.69,0:17:45.69,ZH,,0000,0000,0000,,{\rZH}柯蒂斯 你在胡说八道什么 神经病？\N{\rEN}{\fs10}\N{\rEN}Curtis, what are you going on about, you psycho?
+Dialogue: 0,0:17:45.77,0:17:47.15,ZH,,0000,0000,0000,,{\rZH}根本没有什么……\N{\rEN}{\fs10}\N{\rEN}There's no such thing as...
+Dialogue: 0,0:17:47.23,0:17:49.02,ZH,,0000,0000,0000,,{\rZH}你在柴火上撒尿\N{\rEN}{\fs10}\N{\rEN}You peed on the firewood.
+Dialogue: 0,0:17:49.12,0:17:51.12,ZH,,0000,0000,0000,,{\rZH}……会说话的动物？\N{\rEN}{\fs10}\N{\rEN}...talking animals?
+Dialogue: 0,0:17:51.20,0:17:53.66,ZH,,0000,0000,0000,,{\rZH}别不承认 我都看见了\N{\rEN}{\fs10}\N{\rEN}Don't deny it. I saw you.
+Dialogue: 0,0:17:53.74,0:17:56.03,ZH,,0000,0000,0000,,{\rZH}对不起 指挥官 我在标记领地\N{\rEN}{\fs10}\N{\rEN}I'm sorry, Commandant. I was marking my territory.
+Dialogue: 0,0:17:56.12,0:17:58.20,ZH,,0000,0000,0000,,{\rZH}我忍不住 这是天性\N{\rEN}{\fs10}\N{\rEN}I can't help it. It's in my nature.
+Dialogue: 0,0:17:58.28,0:18:00.12,ZH,,0000,0000,0000,,{\rZH}谢尔盖也是这种天性\N{\rEN}{\fs10}\N{\rEN}It's in Sergei's nature, too.
+Dialogue: 0,0:18:00.21,0:18:02.04,ZH,,0000,0000,0000,,{\rZH}可你见过他\N{\rEN}{\fs10}\N{\rEN}But you don't see him
+Dialogue: 0,0:18:02.13,0:18:04.04,ZH,,0000,0000,0000,,{\rZH}在营地里到处撒尿吗！\N{\rEN}{\fs10}\N{\rEN}piddling all over base camp!
+Dialogue: 0,0:18:06.29,0:18:08.50,ZH,,0000,0000,0000,,{\rZH}真恶心！\N{\rEN}{\fs10}\N{\rEN}You disgust me!
+Dialogue: 0,0:18:08.59,0:18:13.88,ZH,,0000,0000,0000,,{\rZH}我们本该是文明权威的代言人\N{\rEN}{\fs10}\N{\rEN}We are supposed to be agents of civilized authority.
+Dialogue: 0,0:18:13.97,0:18:16.10,ZH,,0000,0000,0000,,{\rZH}寡居督主的精锐\N{\rEN}{\fs10}\N{\rEN}The Dowager Governess' elite.
+Dialogue: 0,0:18:18.10,0:18:19.47,ZH,,0000,0000,0000,,{\rZH}别说了\N{\rEN}{\fs10}\N{\rEN}Stop it.
+Dialogue: 0,0:18:21.56,0:18:23.36,ZH,,0000,0000,0000,,{\rZH}你们全都丢尽了\N{\rEN}{\fs10}\N{\rEN}You're all a disgrace
+Dialogue: 0,0:18:23.44,0:18:24.81,ZH,,0000,0000,0000,,{\rZH}寡居督主的脸！\N{\rEN}{\fs10}\N{\rEN}to the Dowager Governess!
+Dialogue: 0,0:18:24.90,0:18:26.65,ZH,,0000,0000,0000,,{\rZH}- 我的天 - 你们每一个……\N{\rEN}{\fs10}\N{\rEN}- Oh, my gosh. - Each and every...
+Dialogue: 0,0:18:26.73,0:18:27.90,ZH,,0000,0000,0000,,{\rZH}-太精彩了 -……都丢尽了！\N{\rEN}{\fs10}\N{\rEN}-This is amazing. -...one of you!
+Dialogue: 0,0:18:29.07,0:18:30.37,ZH,,0000,0000,0000,,{\rZH}天快黑了\N{\rEN}{\fs10}\N{\rEN}It's getting dark.
+Dialogue: 0,0:18:30.45,0:18:31.99,ZH,,0000,0000,0000,,{\rZH}德米特里 到灌木丛里去\N{\rEN}{\fs10}\N{\rEN}Dmitri, get into the brush
+Dialogue: 0,0:18:32.07,0:18:33.41,ZH,,0000,0000,0000,,{\rZH}多捡点柴火！\N{\rEN}{\fs10}\N{\rEN}and collect some more kindling!
+Dialogue: 0,0:18:33.49,0:18:34.99,ZH,,0000,0000,0000,,{\rZH}呃 是……是 指挥官\N{\rEN}{\fs10}\N{\rEN}Uh, y-yes, Commandant.
+Dialogue: 0,0:18:35.49,0:18:37.12,ZH,,0000,0000,0000,,{\rZH}狗娘养的\N{\rEN}{\fs10}\N{\rEN}Son of a bitch.
+Dialogue: 0,0:18:37.20,0:18:40.78,ZH,,0000,0000,0000,,{\rZH}什么？ 你叫我什么？\N{\rEN}{\fs10}\N{\rEN}What? What did you call me?
+Dialogue: 0,0:18:52.80,0:18:55.22,ZH,,0000,0000,0000,,{\rZH}呃……你们好\N{\rEN}{\fs10}\N{\rEN}Uh... Hello.
+Dialogue: 0,0:18:56.72,0:18:57.76,ZH,,0000,0000,0000,,{\rZH}跑\N{\rEN}{\fs10}\N{\rEN}Run.
+Dialogue: 0,0:18:59.10,0:19:00.31,ZH,,0000,0000,0000,,{\rZH}有奸细\N{\rEN}{\fs10}\N{\rEN}Spies.
+Dialogue: 0,0:19:00.40,0:19:01.98,ZH,,0000,0000,0000,,{\rZH}抓住他们！\N{\rEN}{\fs10}\N{\rEN}Get them!
+Dialogue: 0,0:19:04.94,0:19:06.48,ZH,,0000,0000,0000,,{\rZH}天啊 天啊\N{\rEN}{\fs10}\N{\rEN}Oh, my God. Oh, my God.
+Dialogue: 0,0:19:06.56,0:19:07.73,ZH,,0000,0000,0000,,{\rZH}天啊\N{\rEN}{\fs10}\N{\rEN}Oh, my God.
+Dialogue: 0,0:19:08.90,0:19:11.31,ZH,,0000,0000,0000,,{\rZH}我去……\N{\rEN}{\fs10}\N{\rEN}Holy...
+Dialogue: 0,0:19:15.86,0:19:17.91,ZH,,0000,0000,0000,,{\rZH}我不喜欢这样 我不喜欢这样\N{\rEN}{\fs10}\N{\rEN}I don't like this. I don't like this.
+Dialogue: 0,0:19:17.99,0:19:19.78,ZH,,0000,0000,0000,,{\rZH}我不喜欢这样\N{\rEN}{\fs10}\N{\rEN}I don't like this.
+Dialogue: 0,0:19:29.26,0:19:31.88,ZH,,0000,0000,0000,,{\rZH}-普鲁 -什么？ 我们不能停\N{\rEN}{\fs10}\N{\rEN}-Prue. -What? We can't stop.
+Dialogue: 0,0:19:31.97,0:19:34.26,ZH,,0000,0000,0000,,{\rZH}我……我把他们引开 你……你去找人帮忙\N{\rEN}{\fs10}\N{\rEN}I'll-- I'll lead them away. You-- You go get help.
+Dialogue: 0,0:19:34.34,0:19:36.30,ZH,,0000,0000,0000,,{\rZH}什么？ 你以为这是什么？\N{\rEN}{\fs10}\N{\rEN}What? What do you think this is?
+Dialogue: 0,0:19:36.38,0:19:37.63,ZH,,0000,0000,0000,,{\rZH}他们会吃了你\N{\rEN}{\fs10}\N{\rEN}They will eat you.
+Dialogue: 0,0:19:38.09,0:19:39.68,ZH,,0000,0000,0000,,{\rZH}这也许是救回你弟弟的唯一机会\N{\rEN}{\fs10}\N{\rEN}It might be the only chance to get your brother back.
+Dialogue: 0,0:19:40.89,0:19:42.64,ZH,,0000,0000,0000,,{\rZH}-柯蒂斯 我…… -快走！\N{\rEN}{\fs10}\N{\rEN}-Curtis, I-I... -Go!
+Dialogue: 0,0:19:54.20,0:19:55.24,ZH,,0000,0000,0000,,{\rZH}这边！\N{\rEN}{\fs10}\N{\rEN}This way!
+Dialogue: 0,0:20:29.53,0:20:32.74,ZH,,0000,0000,0000,,{\rZH}救命！\N{\rEN}{\fs10}\N{\rEN}Help!
+Dialogue: 0,0:20:45.50,0:20:47.79,ZH,,0000,0000,0000,,{\rZH}别愣着 上车\N{\rEN}{\fs10}\N{\rEN}Don't just stand there. Get in.
+Dialogue: 0,0:20:53.71,0:20:55.30,ZH,,0000,0000,0000,,{\rZH}呃\N{\rEN}{\fs10}\N{\rEN}Oof.
+Dialogue: 0,0:21:09.78,0:21:12.57,ZH,,0000,0000,0000,,{\rZH}我在这条路上开了四十年邮车\N{\rEN}{\fs10}\N{\rEN}I-I've been driving a mail van down this road for 40 years,
+Dialogue: 0,0:21:12.65,0:21:14.61,ZH,,0000,0000,0000,,{\rZH}从没见过这种事\N{\rEN}{\fs10}\N{\rEN}and I've never seen anything like it.
+Dialogue: 0,0:21:14.69,0:21:17.11,ZH,,0000,0000,0000,,{\rZH}我知道情况不好 可这也……\N{\rEN}{\fs10}\N{\rEN}I-I knew things were bad, but this...
+Dialogue: 0,0:21:17.19,0:21:19.53,ZH,,0000,0000,0000,,{\rZH}求你了 我弟弟 柯蒂斯 他们——\N{\rEN}{\fs10}\N{\rEN}Please, my brother, Curtis, they're--
+Dialogue: 0,0:21:19.62,0:21:21.16,ZH,,0000,0000,0000,,{\rZH}他们还在外面\N{\rEN}{\fs10}\N{\rEN}they're still out there.
+Dialogue: 0,0:21:21.24,0:21:22.54,ZH,,0000,0000,0000,,{\rZH}我们得去救他们\N{\rEN}{\fs10}\N{\rEN}We have to help them.
+Dialogue: 0,0:21:22.62,0:21:24.49,ZH,,0000,0000,0000,,{\rZH}想都别想 小姐 抱歉\N{\rEN}{\fs10}\N{\rEN}Not on your life, Miss. Sorry.
+Dialogue: 0,0:21:24.58,0:21:26.70,ZH,,0000,0000,0000,,{\rZH}可你要是被郊狼吃了\N{\rEN}{\fs10}\N{\rEN}But you'll be no use to either of them
+Dialogue: 0,0:21:26.79,0:21:28.54,ZH,,0000,0000,0000,,{\rZH}对他们俩都没用\N{\rEN}{\fs10}\N{\rEN}if you're eaten by coyotes.
+Dialogue: 0,0:21:28.62,0:21:31.58,ZH,,0000,0000,0000,,{\rZH}我需要你帮忙 求你了\N{\rEN}{\fs10}\N{\rEN}I need your help. Please.
+Dialogue: 0,0:21:33.09,0:21:34.09,ZH,,0000,0000,0000,,{\rZH}求你了\N{\rEN}{\fs10}\N{\rEN}Please.
+Dialogue: 0,0:21:36.84,0:21:38.21,ZH,,0000,0000,0000,,{\rZH}好吧\N{\rEN}{\fs10}\N{\rEN}All right.
+Dialogue: 0,0:21:38.30,0:21:39.71,ZH,,0000,0000,0000,,{\rZH}我要去南林\N{\rEN}{\fs10}\N{\rEN}I'm heading to South Wood.
+Dialogue: 0,0:21:39.81,0:21:42.06,ZH,,0000,0000,0000,,{\rZH}也许能在那边帮你找到人\N{\rEN}{\fs10}\N{\rEN}Maybe we can get you some help there.
+Dialogue: 0,0:22:10.04,0:22:11.84,ZH,,0000,0000,0000,,{\rZH}这是什么地方？\N{\rEN}{\fs10}\N{\rEN}What is this place?
+Dialogue: 0,0:22:11.92,0:22:13.67,ZH,,0000,0000,0000,,{\rZH}怎么 你住山洞里吗？\N{\rEN}{\fs10}\N{\rEN}What, you been living in a cave?
+Dialogue: 0,0:22:13.75,0:22:15.75,ZH,,0000,0000,0000,,{\rZH}这里是飞禽公国\N{\rEN}{\fs10}\N{\rEN}This here is the Avian Principality,
+Dialogue: 0,0:22:15.84,0:22:18.34,ZH,,0000,0000,0000,,{\rZH}鸟类的王国\N{\rEN}{\fs10}\N{\rEN}the kingdom of birds.
+Dialogue: 0,0:22:18.42,0:22:20.21,ZH,,0000,0000,0000,,{\rZH}乌鸦住这儿吗？\N{\rEN}{\fs10}\N{\rEN}Do the crows live here?
+Dialogue: 0,0:22:20.30,0:22:21.47,ZH,,0000,0000,0000,,{\rZH}哦 不\N{\rEN}{\fs10}\N{\rEN}Oh, no.
+Dialogue: 0,0:22:22.01,0:22:24.76,ZH,,0000,0000,0000,,{\rZH}很多年前 乌鸦就从公国分裂出去了\N{\rEN}{\fs10}\N{\rEN}The crows broke away from the Principality years ago.
+Dialogue: 0,0:22:24.85,0:22:28.47,ZH,,0000,0000,0000,,{\rZH}从那以后就一直没干好事\N{\rEN}{\fs10}\N{\rEN}They've been up to no good ever since.
+Dialogue: 0,0:22:34.65,0:22:36.73,ZH,,0000,0000,0000,,{\rZH}这地方怎么了？\N{\rEN}{\fs10}\N{\rEN}What happened to this place?
+Dialogue: 0,0:22:36.81,0:22:39.73,ZH,,0000,0000,0000,,{\rZH}强盗 我猜 或者是郊狼\N{\rEN}{\fs10}\N{\rEN}Bandits, I should think. Or coyotes.
+Dialogue: 0,0:22:39.82,0:22:41.57,ZH,,0000,0000,0000,,{\rZH}这年头很难分清\N{\rEN}{\fs10}\N{\rEN}Hard to keep track these days.
+Dialogue: 0,0:22:41.66,0:22:43.49,ZH,,0000,0000,0000,,{\rZH}大家都互相掐着脖子\N{\rEN}{\fs10}\N{\rEN}Everyone at each other's throats.
+Dialogue: 0,0:22:44.07,0:22:46.53,ZH,,0000,0000,0000,,{\rZH}世道不比从前了\N{\rEN}{\fs10}\N{\rEN}Things ain't what they used to be.
+Dialogue: 0,0:23:04.01,0:23:05.80,ZH,,0000,0000,0000,,{\rZH}嘿！ 嘿！ 当心车漆！\N{\rEN}{\fs10}\N{\rEN}Hey! Hey! Mind the paintwork!
+Dialogue: 0,0:23:16.73,0:23:19.94,ZH,,0000,0000,0000,,{\rZH}你已进入飞禽公国\N{\rEN}{\fs10}\N{\rEN}You have entered the Avian Principality.
+Dialogue: 0,0:23:20.03,0:23:21.16,ZH,,0000,0000,0000,,{\rZH}报上名来\N{\rEN}{\fs10}\N{\rEN}State your business.
+Dialogue: 0,0:23:21.24,0:23:23.24,ZH,,0000,0000,0000,,{\rZH}只是例行公事 将军\N{\rEN}{\fs10}\N{\rEN}Just doing my job, General.
+Dialogue: 0,0:23:23.32,0:23:24.95,ZH,,0000,0000,0000,,{\rZH}我的文件都齐了\N{\rEN}{\fs10}\N{\rEN}I've got all the paperwork in order.
+Dialogue: 0,0:23:25.03,0:23:27.86,ZH,,0000,0000,0000,,{\rZH}将军 求你了 我需要帮忙\N{\rEN}{\fs10}\N{\rEN}General, please. I need your help.
+Dialogue: 0,0:23:27.95,0:23:29.66,ZH,,0000,0000,0000,,{\rZH}我在找一些乌鸦\N{\rEN}{\fs10}\N{\rEN}I'm looking for some crows.
+Dialogue: 0,0:23:29.75,0:23:30.79,ZH,,0000,0000,0000,,{\rZH}乌鸦？\N{\rEN}{\fs10}\N{\rEN}Crows?
+Dialogue: 0,0:23:36.21,0:23:39.46,ZH,,0000,0000,0000,,{\rZH}我们跟乌鸦早就没有瓜葛了\N{\rEN}{\fs10}\N{\rEN}We have no kinship with crows any longer.
+Dialogue: 0,0:23:39.54,0:23:42.12,ZH,,0000,0000,0000,,{\rZH}- 一群讨厌的家伙 - 可怕的生物\N{\rEN}{\fs10}\N{\rEN}- Nasty, nasty lot. - Dreadful creatures.
+Dialogue: 0,0:23:42.22,0:23:43.72,ZH,,0000,0000,0000,,{\rZH}他们抓走了我弟弟\N{\rEN}{\fs10}\N{\rEN}They took my brother.
+Dialogue: 0,0:23:43.80,0:23:45.63,ZH,,0000,0000,0000,,{\rZH}-哦 天啊 -稳住 恩伯\N{\rEN}{\fs10}\N{\rEN}-Oh, dear. -Keep it together, Ember.
+Dialogue: 0,0:23:45.72,0:23:47.13,ZH,,0000,0000,0000,,{\rZH}我们跟着他们进了林子\N{\rEN}{\fs10}\N{\rEN}We followed them into the woods,
+Dialogue: 0,0:23:47.22,0:23:48.88,ZH,,0000,0000,0000,,{\rZH}可……可那些郊狼追我们\N{\rEN}{\fs10}\N{\rEN}but-- but these coyotes chased us.
+Dialogue: 0,0:23:48.97,0:23:51.68,ZH,,0000,0000,0000,,{\rZH}-进了林子？ -对\N{\rEN}{\fs10}\N{\rEN}-Into the woods? -Yes.
+Dialogue: 0,0:23:51.77,0:23:53.14,ZH,,0000,0000,0000,,{\rZH}从外面进去的？\N{\rEN}{\fs10}\N{\rEN}From outside?
+Dialogue: 0,0:23:53.56,0:23:55.44,ZH,,0000,0000,0000,,{\rZH}呃…… 对？\N{\rEN}{\fs10}\N{\rEN}Uh... Yes?
+Dialogue: 0,0:23:58.73,0:24:00.23,ZH,,0000,0000,0000,,{\rZH}你是外来者\N{\rEN}{\fs10}\N{\rEN}You're an outsider.
+Dialogue: 0,0:24:00.32,0:24:03.45,ZH,,0000,0000,0000,,{\rZH}外来者？ 我不知道 她没告诉我\N{\rEN}{\fs10}\N{\rEN}An outsider? I didn't know. She didn't tell me.
+Dialogue: 0,0:24:03.53,0:24:04.90,ZH,,0000,0000,0000,,{\rZH}你没告诉我\N{\rEN}{\fs10}\N{\rEN}You didn't tell me.
+Dialogue: 0,0:24:04.99,0:24:07.45,ZH,,0000,0000,0000,,{\rZH}你是怎么找到路进来的？\N{\rEN}{\fs10}\N{\rEN}How did you find your way in here?
+Dialogue: 0,0:24:07.53,0:24:09.53,ZH,,0000,0000,0000,,{\rZH}我……我就是进来了\N{\rEN}{\fs10}\N{\rEN}I-I just did.
+Dialogue: 0,0:24:09.61,0:24:10.90,ZH,,0000,0000,0000,,{\rZH}不可能\N{\rEN}{\fs10}\N{\rEN}That can't be.
+Dialogue: 0,0:24:11.00,0:24:13.33,ZH,,0000,0000,0000,,{\rZH}可……可我就是进来了\N{\rEN}{\fs10}\N{\rEN}Well, I-I did it anyway.
+Dialogue: 0,0:24:13.41,0:24:14.62,ZH,,0000,0000,0000,,{\rZH}哦 天啊 哦 天啊 哦 天啊\N{\rEN}{\fs10}\N{\rEN}Oh, dear. Oh, dear. Oh, dear.
+Dialogue: 0,0:24:14.71,0:24:17.12,ZH,,0000,0000,0000,,{\rZH}我们必须立刻通知猫头鹰雷克斯\N{\rEN}{\fs10}\N{\rEN}We must inform Owl Rex immediately.
+Dialogue: 0,0:24:17.21,0:24:18.83,ZH,,0000,0000,0000,,{\rZH}恩伯 快去\N{\rEN}{\fs10}\N{\rEN}Ember, hop to it.
+Dialogue: 0,0:24:18.91,0:24:21.79,ZH,,0000,0000,0000,,{\rZH}你们要带她去哪儿？\N{\rEN}{\fs10}\N{\rEN}And where are you taking her?
+Dialogue: 0,0:24:21.88,0:24:25.30,ZH,,0000,0000,0000,,{\rZH}去皮托克庄园求助\N{\rEN}{\fs10}\N{\rEN}Pittock Mansion to get help.
+Dialogue: 0,0:24:25.38,0:24:29.47,ZH,,0000,0000,0000,,{\rZH}那儿帮不了什么忙 不过你们非去不可就去吧\N{\rEN}{\fs10}\N{\rEN}There'll be no help there, but go if you must.
+Dialogue: 0,0:24:30.93,0:24:33.98,ZH,,0000,0000,0000,,{\rZH}希望你能找回失去的\N{\rEN}{\fs10}\N{\rEN}I hope you find what you have lost.
+Dialogue: 0,0:24:34.06,0:24:35.81,ZH,,0000,0000,0000,,{\rZH}可是……不！\N{\rEN}{\fs10}\N{\rEN}But... no!
+Dialogue: 0,0:24:35.89,0:24:37.93,ZH,,0000,0000,0000,,{\rZH}等……等等！ 你们不能帮帮我吗？\N{\rEN}{\fs10}\N{\rEN}Wai-- Wait! Can't you help me?
+Dialogue: 0,0:24:39.48,0:24:40.85,ZH,,0000,0000,0000,,{\rZH}回来！\N{\rEN}{\fs10}\N{\rEN}Come back!
+Dialogue: 0,0:24:45.61,0:24:47.90,ZH,,0000,0000,0000,,{\rZH}你知道 你真该告诉我\N{\rEN}{\fs10}\N{\rEN}You know, you really should have told me
+Dialogue: 0,0:24:47.99,0:24:49.28,ZH,,0000,0000,0000,,{\rZH}你是外来者\N{\rEN}{\fs10}\N{\rEN}you were an outsider.
+Dialogue: 0,0:24:49.36,0:24:52.32,ZH,,0000,0000,0000,,{\rZH}抱歉 我不知道还有这回事\N{\rEN}{\fs10}\N{\rEN}Sorry. I didn't know that was a thing.
+Dialogue: 0,0:24:57.45,0:24:59.75,ZH,,0000,0000,0000,,{\rZH}那些鸟 一群没定性的家伙\N{\rEN}{\fs10}\N{\rEN}A flighty bunch, those birds.
+Dialogue: 0,0:24:59.84,0:25:01.34,ZH,,0000,0000,0000,,{\rZH}觉得自己高人一等\N{\rEN}{\fs10}\N{\rEN}Think they're above everyone.
+Dialogue: 0,0:25:02.55,0:25:04.71,ZH,,0000,0000,0000,,{\rZH}听着 别担心\N{\rEN}{\fs10}\N{\rEN}Look, don't worry.
+Dialogue: 0,0:25:04.80,0:25:06.88,ZH,,0000,0000,0000,,{\rZH}我……我带你去找庄园里的人\N{\rEN}{\fs10}\N{\rEN}I-I'll get you to the folk at the mansion.
+Dialogue: 0,0:25:06.96,0:25:08.88,ZH,,0000,0000,0000,,{\rZH}他们会帮你找弟弟\N{\rEN}{\fs10}\N{\rEN}They'll help you find your brother.
+Dialogue: 0,0:25:08.96,0:25:12.42,ZH,,0000,0000,0000,,{\rZH}-还有柯蒂斯 -对 他也一起\N{\rEN}{\fs10}\N{\rEN}-And Curtis. -Sure, him too.
+Dialogue: 0,0:25:19.72,0:25:22.93,ZH,,0000,0000,0000,,{\rZH}好了好了 轻一点\N{\rEN}{\fs10}\N{\rEN}There, there. Gently now.
+Dialogue: 0,0:25:24.48,0:25:27.03,ZH,,0000,0000,0000,,{\rZH}你摔得不轻\N{\rEN}{\fs10}\N{\rEN}You had a nasty fall.
+Dialogue: 0,0:25:27.11,0:25:29.90,ZH,,0000,0000,0000,,{\rZH}郊狼……会说话的郊狼\N{\rEN}{\fs10}\N{\rEN}Coyotes... talking coyotes.
+Dialogue: 0,0:25:29.99,0:25:33.91,ZH,,0000,0000,0000,,{\rZH}吃吧 是鹿肉炖菜 你最爱吃的\N{\rEN}{\fs10}\N{\rEN}Eat. It's venison stew. Your favorite.
+Dialogue: 0,0:25:33.99,0:25:37.24,ZH,,0000,0000,0000,,{\rZH}不太算 你有麦片吗？\N{\rEN}{\fs10}\N{\rEN}Not exactly. You got any cereal?
+Dialogue: 0,0:25:37.33,0:25:39.20,ZH,,0000,0000,0000,,{\rZH}我真想吃点麦圈\N{\rEN}{\fs10}\N{\rEN}I could really go for some Cheerios.
+Dialogue: 0,0:25:41.75,0:25:44.67,ZH,,0000,0000,0000,,{\rZH}什么？ 我在哪儿？\N{\rEN}{\fs10}\N{\rEN}What? Where am I?
+Dialogue: 0,0:25:45.80,0:25:47.21,ZH,,0000,0000,0000,,{\rZH}你……你是谁？\N{\rEN}{\fs10}\N{\rEN}W-Who are you?
+Dialogue: 0,0:25:56.64,0:25:57.64,ZH,,0000,0000,0000,,{\rZH}哦……\N{\rEN}{\fs10}\N{\rEN}Oh...
+Dialogue: 0,0:26:04.69,0:26:07.07,ZH,,0000,0000,0000,,{\rZH}孩子 你叫什么名字？\N{\rEN}{\fs10}\N{\rEN}What is your name, child?
+Dialogue: 0,0:26:07.15,0:26:08.36,ZH,,0000,0000,0000,,{\rZH}柯蒂斯\N{\rEN}{\fs10}\N{\rEN}Curtis.
+Dialogue: 0,0:26:08.44,0:26:11.77,ZH,,0000,0000,0000,,{\rZH}你是战士吗 柯蒂斯？\N{\rEN}{\fs10}\N{\rEN}Are you a warrior, Curtis?
+Dialogue: 0,0:26:11.87,0:26:13.16,ZH,,0000,0000,0000,,{\rZH}一个什么？\N{\rEN}{\fs10}\N{\rEN}A what?
+Dialogue: 0,0:26:13.24,0:26:16.16,ZH,,0000,0000,0000,,{\rZH}战士 英雄\N{\rEN}{\fs10}\N{\rEN}A warrior. A hero.
+Dialogue: 0,0:26:16.24,0:26:18.28,ZH,,0000,0000,0000,,{\rZH}我听说你表现得很勇敢\N{\rEN}{\fs10}\N{\rEN}I heard you acted bravely.
+Dialogue: 0,0:26:18.37,0:26:19.78,ZH,,0000,0000,0000,,{\rZH}你身上有那股气质\N{\rEN}{\fs10}\N{\rEN}And you have that look about you.
+Dialogue: 0,0:26:19.88,0:26:23.38,ZH,,0000,0000,0000,,{\rZH}哦 是啊 呃 不 也不算\N{\rEN}{\fs10}\N{\rEN}Oh, yeah. Well, no. Not exactly.
+Dialogue: 0,0:26:23.46,0:26:27.38,ZH,,0000,0000,0000,,{\rZH}我是说 我在考虑 也许高中毕业以后\N{\rEN}{\fs10}\N{\rEN}I mean, I'm thinking about it. After high school, maybe.
+Dialogue: 0,0:26:27.46,0:26:30.59,ZH,,0000,0000,0000,,{\rZH}欢迎来到我们的兽穴 柯蒂斯\N{\rEN}{\fs10}\N{\rEN}Welcome to our warren, Curtis.
+Dialogue: 0,0:26:30.68,0:26:32.30,ZH,,0000,0000,0000,,{\rZH}我叫亚历山德拉\N{\rEN}{\fs10}\N{\rEN}My name is Alexandra.
+Dialogue: 0,0:26:32.39,0:26:35.01,ZH,,0000,0000,0000,,{\rZH}不过大多数人都叫我寡居督主\N{\rEN}{\fs10}\N{\rEN}Though most call me the Dowager Governess.
+Dialogue: 0,0:26:35.10,0:26:38.26,ZH,,0000,0000,0000,,{\rZH}我们这儿都是淳朴的人 我们保护自己人\N{\rEN}{\fs10}\N{\rEN}We're simple folk here. We protect our own.
+Dialogue: 0,0:26:38.35,0:26:40.72,ZH,,0000,0000,0000,,{\rZH}所以我的士兵才追捕你\N{\rEN}{\fs10}\N{\rEN}That's why my soldiers chased you down.
+Dialogue: 0,0:26:40.81,0:26:44.36,ZH,,0000,0000,0000,,{\rZH}他们怕你是那些野蛮强盗中的一员\N{\rEN}{\fs10}\N{\rEN}They feared you might have been one of those savage bandits
+Dialogue: 0,0:26:44.44,0:26:46.36,ZH,,0000,0000,0000,,{\rZH}在我们的边境游荡\N{\rEN}{\fs10}\N{\rEN}roaming our borders.
+Dialogue: 0,0:26:46.44,0:26:48.94,ZH,,0000,0000,0000,,{\rZH}所以我必须问一句\N{\rEN}{\fs10}\N{\rEN}And so, I must ask,
+Dialogue: 0,0:26:49.44,0:26:52.11,ZH,,0000,0000,0000,,{\rZH}是什么把你带进这片林子的？\N{\rEN}{\fs10}\N{\rEN}what brought you into these woods?
+Dialogue: 0,0:26:52.20,0:26:53.37,ZH,,0000,0000,0000,,{\rZH}呃……\N{\rEN}{\fs10}\N{\rEN}Um...
+Dialogue: 0,0:26:53.45,0:26:56.32,ZH,,0000,0000,0000,,{\rZH}我就是出来散步\N{\rEN}{\fs10}\N{\rEN}I was just out walking.
+Dialogue: 0,0:26:56.41,0:26:57.99,ZH,,0000,0000,0000,,{\rZH}哦 柯蒂斯\N{\rEN}{\fs10}\N{\rEN}Oh, Curtis.
+Dialogue: 0,0:26:58.07,0:27:00.62,ZH,,0000,0000,0000,,{\rZH}这根本不可能\N{\rEN}{\fs10}\N{\rEN}That is simply not possible.
+Dialogue: 0,0:27:00.71,0:27:02.17,ZH,,0000,0000,0000,,{\rZH}不可能？\N{\rEN}{\fs10}\N{\rEN}It's not?
+Dialogue: 0,0:27:02.25,0:27:05.38,ZH,,0000,0000,0000,,{\rZH}有一道强大的咒语保护着这里\N{\rEN}{\fs10}\N{\rEN}There is a powerful spell that protects this place
+Dialogue: 0,0:27:05.46,0:27:07.58,ZH,,0000,0000,0000,,{\rZH}隔绝外面的世界\N{\rEN}{\fs10}\N{\rEN}from the world outside.
+Dialogue: 0,0:27:07.67,0:27:11.25,ZH,,0000,0000,0000,,{\rZH}而你是外来者 对不对？\N{\rEN}{\fs10}\N{\rEN}And you are an outsider, are you not?
+Dialogue: 0,0:27:11.34,0:27:12.34,ZH,,0000,0000,0000,,{\rZH}呃——\N{\rEN}{\fs10}\N{\rEN}Uh--
+Dialogue: 0,0:27:12.43,0:27:14.55,ZH,,0000,0000,0000,,{\rZH}我……算是吧？\N{\rEN}{\fs10}\N{\rEN}I... guess so?
+Dialogue: 0,0:27:15.09,0:27:16.26,ZH,,0000,0000,0000,,{\rZH}奇怪\N{\rEN}{\fs10}\N{\rEN}Curious.
+Dialogue: 0,0:27:16.34,0:27:18.72,ZH,,0000,0000,0000,,{\rZH}进入这片林子的唯一办法\N{\rEN}{\fs10}\N{\rEN}The only way to enter these woods
+Dialogue: 0,0:27:18.80,0:27:21.09,ZH,,0000,0000,0000,,{\rZH}就是你生来带着魔法\N{\rEN}{\fs10}\N{\rEN}is if you were born of magic.
+Dialogue: 0,0:27:21.19,0:27:24.02,ZH,,0000,0000,0000,,{\rZH}可我在你身上感觉不到魔法\N{\rEN}{\fs10}\N{\rEN}Yet I sense no magic in you.
+Dialogue: 0,0:27:24.65,0:27:26.35,ZH,,0000,0000,0000,,{\rZH}你是跟谁一起来的吗？\N{\rEN}{\fs10}\N{\rEN}Did you come here with someone?
+Dialogue: 0,0:27:27.52,0:27:29.69,ZH,,0000,0000,0000,,{\rZH}呃——没有\N{\rEN}{\fs10}\N{\rEN}Uh-- No.
+Dialogue: 0,0:27:30.24,0:27:31.24,ZH,,0000,0000,0000,,{\rZH}嗯\N{\rEN}{\fs10}\N{\rEN}Hm.
+Dialogue: 0,0:27:31.82,0:27:35.07,ZH,,0000,0000,0000,,{\rZH}总之 好好休息 亲爱的\N{\rEN}{\fs10}\N{\rEN}Anyway, rest up, dear heart.
+Dialogue: 0,0:27:44.42,0:27:46.71,ZH,,0000,0000,0000,,{\rZH}嘿 小家伙 我是塞普蒂玛\N{\rEN}{\fs10}\N{\rEN}Hey, there, kiddo. I'm Septima.
+Dialogue: 0,0:27:46.79,0:27:48.75,ZH,,0000,0000,0000,,{\rZH}天啊 好恶心\N{\rEN}{\fs10}\N{\rEN}Oh, my god. Gross.
+Dialogue: 0,0:27:48.83,0:27:50.25,ZH,,0000,0000,0000,,{\rZH}哦 真会说话\N{\rEN}{\fs10}\N{\rEN}Well, that's just lovely.
+Dialogue: 0,0:27:50.34,0:27:52.59,ZH,,0000,0000,0000,,{\rZH}- 我……我 对不起 - 只是——\N{\rEN}{\fs10}\N{\rEN}- I-I'm-- I'm sorry. - It's just--
+Dialogue: 0,0:27:52.68,0:27:54.26,ZH,,0000,0000,0000,,{\rZH}你刚才真的干呕了吗？\N{\rEN}{\fs10}\N{\rEN}Did you actually just dry heave?
+Dialogue: 0,0:27:54.34,0:27:55.63,ZH,,0000,0000,0000,,{\rZH}你在干呕吗？\N{\rEN}{\fs10}\N{\rEN}Are you dry heaving?
+Dialogue: 0,0:27:55.72,0:27:57.97,ZH,,0000,0000,0000,,{\rZH}抱歉 你突然冒出来 就这样\N{\rEN}{\fs10}\N{\rEN}Sorry. You snuck up on me, that's all.
+Dialogue: 0,0:27:58.05,0:27:59.55,ZH,,0000,0000,0000,,{\rZH}-对 我是只老鼠 -我……\N{\rEN}{\fs10}\N{\rEN}-Yeah, I'm a rat. -I...
+Dialogue: 0,0:27:59.63,0:28:02.43,ZH,,0000,0000,0000,,{\rZH}我不认识几只老鼠 呃……\N{\rEN}{\fs10}\N{\rEN}I don't know many rats. Um...
+Dialogue: 0,0:28:02.52,0:28:05.39,ZH,,0000,0000,0000,,{\rZH}我表哥威利以前养过一只白化的\N{\rEN}{\fs10}\N{\rEN}Well, I guess my cousin Willy used to have an albino one
+Dialogue: 0,0:28:05.48,0:28:07.73,ZH,,0000,0000,0000,,{\rZH}老把它放在肩膀上带着 可是——\N{\rEN}{\fs10}\N{\rEN}that he'd carry around on his shoulder, but--
+Dialogue: 0,0:28:07.81,0:28:09.23,ZH,,0000,0000,0000,,{\rZH}我觉得它死了\N{\rEN}{\fs10}\N{\rEN}I think it died.
+Dialogue: 0,0:28:09.31,0:28:11.23,ZH,,0000,0000,0000,,{\rZH}而且据我所知它不会说话 所以……\N{\rEN}{\fs10}\N{\rEN}And it didn't talk as far as I know, so...
+Dialogue: 0,0:28:11.32,0:28:14.03,ZH,,0000,0000,0000,,{\rZH}这故事太好了 我太喜欢了\N{\rEN}{\fs10}\N{\rEN}That's such a good story. I love that story so much.
+Dialogue: 0,0:28:14.11,0:28:15.40,ZH,,0000,0000,0000,,{\rZH}嘿 你那儿有吃的吗？\N{\rEN}{\fs10}\N{\rEN}Hey, you got any food there?
+Dialogue: 0,0:28:15.49,0:28:18.32,ZH,,0000,0000,0000,,{\rZH}哦 有 随便吃\N{\rEN}{\fs10}\N{\rEN}Oh, yeah, sure. Help yourself.
+Dialogue: 0,0:28:18.40,0:28:20.57,ZH,,0000,0000,0000,,{\rZH}他还养过一只鬣蜥 叫伊吉\N{\rEN}{\fs10}\N{\rEN}He had an iguana, too, called Iggy.
+Dialogue: 0,0:28:20.66,0:28:22.50,ZH,,0000,0000,0000,,{\rZH}你一直都这样吗？\N{\rEN}{\fs10}\N{\rEN}Is this how you always are?
+Dialogue: 0,0:28:22.58,0:28:25.37,ZH,,0000,0000,0000,,{\rZH}不知道 你得去问别人\N{\rEN}{\fs10}\N{\rEN}I don't know. I guess you'd have to ask everyone else.
+Dialogue: 0,0:28:25.46,0:28:27.87,ZH,,0000,0000,0000,,{\rZH}-对了 我叫柯蒂斯 -哦 好 行\N{\rEN}{\fs10}\N{\rEN}-I'm Curtis, by the way. -Oh, okay. Yeah.
+Dialogue: 0,0:28:31.38,0:28:32.63,ZH,,0000,0000,0000,,{\rZH}嗯\N{\rEN}{\fs10}\N{\rEN}Mmm.
+Dialogue: 0,0:28:34.84,0:28:36.01,ZH,,0000,0000,0000,,{\rZH}你要来点吗？\N{\rEN}{\fs10}\N{\rEN}Would you like some?
+Dialogue: 0,0:28:36.09,0:28:38.63,ZH,,0000,0000,0000,,{\rZH}呃 不用了 谢谢\N{\rEN}{\fs10}\N{\rEN}Uh, I'm good. Thanks.
+Dialogue: 0,0:28:38.72,0:28:41.05,ZH,,0000,0000,0000,,{\rZH}我刚才踩到吃的了\N{\rEN}{\fs10}\N{\rEN}I stood in some food earlier.
+Dialogue: 0,0:28:41.14,0:28:43.56,ZH,,0000,0000,0000,,{\rZH}你跟这儿的其他人不一样\N{\rEN}{\fs10}\N{\rEN}You're not like the others around here.
+Dialogue: 0,0:28:44.77,0:28:46.14,ZH,,0000,0000,0000,,{\rZH}你穿着裤子\N{\rEN}{\fs10}\N{\rEN}You're wearing pants.
+Dialogue: 0,0:28:46.23,0:28:47.98,ZH,,0000,0000,0000,,{\rZH}首先 你没想吃掉我\N{\rEN}{\fs10}\N{\rEN}You're not trying to eat me, for one thing.
+Dialogue: 0,0:28:48.43,0:28:50.98,ZH,,0000,0000,0000,,{\rZH}你大概不该来这儿\N{\rEN}{\fs10}\N{\rEN}You probably shouldn't be here.
+Dialogue: 0,0:28:52.53,0:28:55.57,ZH,,0000,0000,0000,,{\rZH}我……我是说 你看起来是个好孩子\N{\rEN}{\fs10}\N{\rEN}Wh-What I mean is, you seem like a nice kid,
+Dialogue: 0,0:28:55.65,0:28:58.40,ZH,,0000,0000,0000,,{\rZH}这地方可不太友好\N{\rEN}{\fs10}\N{\rEN}and this is not a very nice place.
+Dialogue: 0,0:28:58.49,0:29:00.40,ZH,,0000,0000,0000,,{\rZH}可你住在这儿\N{\rEN}{\fs10}\N{\rEN}But you live here.
+Dialogue: 0,0:29:00.50,0:29:03.70,ZH,,0000,0000,0000,,{\rZH}对 我是害兽 不过待遇不错\N{\rEN}{\fs10}\N{\rEN}Yeah, I'm vermin, and I got a good deal.
+Dialogue: 0,0:29:03.79,0:29:05.37,ZH,,0000,0000,0000,,{\rZH}郊狼吃东西很邋遢\N{\rEN}{\fs10}\N{\rEN}Coyotes are very messy eaters.
+Dialogue: 0,0:29:05.45,0:29:09.62,ZH,,0000,0000,0000,,{\rZH}我觉得这地方挺酷的\N{\rEN}{\fs10}\N{\rEN}Well, I think this place is kind of awesome.
+Dialogue: 0,0:29:10.96,0:29:12.46,ZH,,0000,0000,0000,,{\rZH}别说我没警告过你\N{\rEN}{\fs10}\N{\rEN}Don't say I didn't warn you.
+Dialogue: 0,0:30:12.69,0:30:14.65,ZH,,0000,0000,0000,,{\rZH}好了 到了\N{\rEN}{\fs10}\N{\rEN}Well, here it is.
+Dialogue: 0,0:30:15.57,0:30:17.07,ZH,,0000,0000,0000,,{\rZH}皮托克庄园\N{\rEN}{\fs10}\N{\rEN}Pittock Mansion.
+Dialogue: 0,0:30:36.84,0:30:39.04,ZH,,0000,0000,0000,,{\rZH}登记官的办公时间\N{\rEN}{\fs10}\N{\rEN}The Registrar's office hours
+Dialogue: 0,0:30:39.13,0:30:41.59,ZH,,0000,0000,0000,,{\rZH}是中午十二点到下午三点\N{\rEN}{\fs10}\N{\rEN}are from noon to three,
+Dialogue: 0,0:30:42.10,0:30:44.01,ZH,,0000,0000,0000,,{\rZH}周三和周五\N{\rEN}{\fs10}\N{\rEN}Wednesdays and Fridays.
+Dialogue: 0,0:30:46.10,0:30:47.47,ZH,,0000,0000,0000,,{\rZH}对 我袋子里有\N{\rEN}{\fs10}\N{\rEN}Yes, I have it here in my pouch.
+Dialogue: 0,0:30:50.14,0:30:53.22,ZH,,0000,0000,0000,,{\rZH}官僚主义是不是很美？\N{\rEN}{\fs10}\N{\rEN}Ain't bureaucracy beautiful?
+Dialogue: 0,0:31:02.28,0:31:04.53,ZH,,0000,0000,0000,,{\rZH}我预约了好几个星期了\N{\rEN}{\fs10}\N{\rEN}I've had an appointment scheduled for weeks now.
+Dialogue: 0,0:31:04.62,0:31:06.82,ZH,,0000,0000,0000,,{\rZH}大家都有难处 小姐\N{\rEN}{\fs10}\N{\rEN}We all got problems, Miss.
+Dialogue: 0,0:31:10.96,0:31:13.46,ZH,,0000,0000,0000,,{\rZH}-你还好吗？ -……还好？\N{\rEN}{\fs10}\N{\rEN}-You okay? -...Yes?
+Dialogue: 0,0:31:13.54,0:31:17.21,ZH,,0000,0000,0000,,{\rZH}我都不知道这是吓人还是可爱\N{\rEN}{\fs10}\N{\rEN}I don't know whether this is terrifying or adorable.
+Dialogue: 0,0:31:17.29,0:31:20.67,ZH,,0000,0000,0000,,{\rZH}只要别摸任何东西 你就没事\N{\rEN}{\fs10}\N{\rEN}Just don't pet anything. You'll be good.
+Dialogue: 0,0:31:22.76,0:31:25.72,ZH,,0000,0000,0000,,{\rZH}那边那位就是你要找的人\N{\rEN}{\fs10}\N{\rEN}That there's the fella you need to talk to.
+Dialogue: 0,0:31:25.80,0:31:27.39,ZH,,0000,0000,0000,,{\rZH}我去想想办法\N{\rEN}{\fs10}\N{\rEN}Let me see what I can do.
+Dialogue: 0,0:31:31.85,0:31:34.44,ZH,,0000,0000,0000,,{\rZH}一个外来者？ 在这儿？\N{\rEN}{\fs10}\N{\rEN}An outsider? Here?
+Dialogue: 0,0:31:52.08,0:31:54.42,ZH,,0000,0000,0000,,{\rZH}这边请\N{\rEN}{\fs10}\N{\rEN}This way, if you will.
+Dialogue: 0,0:31:54.50,0:31:57.00,ZH,,0000,0000,0000,,{\rZH}太感谢了\N{\rEN}{\fs10}\N{\rEN}Thank you so much.
+Dialogue: 0,0:31:57.08,0:31:58.08,ZH,,0000,0000,0000,,{\rZH}嗯哼\N{\rEN}{\fs10}\N{\rEN}Mm-hmm.
+Dialogue: 0,0:31:59.75,0:32:00.75,ZH,,0000,0000,0000,,{\rZH}下一个\N{\rEN}{\fs10}\N{\rEN}Next.
+Dialogue: 0,0:32:12.69,0:32:15.85,ZH,,0000,0000,0000,,{\rZH}那 呃 要我再讲一遍吗？\N{\rEN}{\fs10}\N{\rEN}So, uh, should I go through it again or?
+Dialogue: 0,0:32:15.94,0:32:17.89,ZH,,0000,0000,0000,,{\rZH}寡居督主？\N{\rEN}{\fs10}\N{\rEN}The Dowager Governess?
+Dialogue: 0,0:32:17.98,0:32:20.52,ZH,,0000,0000,0000,,{\rZH}你……你确定郊狼是这么说的？\N{\rEN}{\fs10}\N{\rEN}A-Are you sure that's what the coyotes said?
+Dialogue: 0,0:32:20.61,0:32:22.57,ZH,,0000,0000,0000,,{\rZH}疯女人的胡言乱语\N{\rEN}{\fs10}\N{\rEN}The ramblings of a mad woman.
+Dialogue: 0,0:32:22.65,0:32:26.24,ZH,,0000,0000,0000,,{\rZH}说实话 我觉得很多内容挺无聊的\N{\rEN}{\fs10}\N{\rEN}And to be honest, I thought a lot of it was quite boring.
+Dialogue: 0,0:32:26.32,0:32:27.61,ZH,,0000,0000,0000,,{\rZH}但是……\N{\rEN}{\fs10}\N{\rEN}But...
+Dialogue: 0,0:32:27.70,0:32:28.78,ZH,,0000,0000,0000,,{\rZH}先生 您更关心的是\N{\rEN}{\fs10}\N{\rEN}What you're more concerned about, sir,
+Dialogue: 0,0:32:28.86,0:32:30.15,ZH,,0000,0000,0000,,{\rZH}这一点我也同意\N{\rEN}{\fs10}\N{\rEN}and I agree with you,
+Dialogue: 0,0:32:30.24,0:32:33.95,ZH,,0000,0000,0000,,{\rZH}外来者究竟怎么进来的\N{\rEN}{\fs10}\N{\rEN}is how an outsider got in here at all.
+Dialogue: 0,0:32:34.04,0:32:36.04,ZH,,0000,0000,0000,,{\rZH}对 这 呃……\N{\rEN}{\fs10}\N{\rEN}Yes, it's, uh...
+Dialogue: 0,0:32:36.62,0:32:38.50,ZH,,0000,0000,0000,,{\rZH}就是——\N{\rEN}{\fs10}\N{\rEN}Well, it's--
+Dialogue: 0,0:32:38.58,0:32:41.00,ZH,,0000,0000,0000,,{\rZH}-这是前所未有的 -正是\N{\rEN}{\fs10}\N{\rEN}-It's unprecedented. -Exactly that.
+Dialogue: 0,0:32:41.09,0:32:42.22,ZH,,0000,0000,0000,,{\rZH}-对 -可是——\N{\rEN}{\fs10}\N{\rEN}-Yes. -But--
+Dialogue: 0,0:32:42.72,0:32:44.59,ZH,,0000,0000,0000,,{\rZH}可我们能说回寡居督主那部分吗？\N{\rEN}{\fs10}\N{\rEN}But can we just go back to the Dowager Governess part?
+Dialogue: 0,0:32:44.67,0:32:46.72,ZH,,0000,0000,0000,,{\rZH}这女孩不祥 先生\N{\rEN}{\fs10}\N{\rEN}This girl bodes ill, sir.
+Dialogue: 0,0:32:46.80,0:32:48.30,ZH,,0000,0000,0000,,{\rZH}她到底怎么进来的？\N{\rEN}{\fs10}\N{\rEN}How did she even get in here?
+Dialogue: 0,0:32:48.38,0:32:50.13,ZH,,0000,0000,0000,,{\rZH}您觉得咒语出现裂缝了吗？\N{\rEN}{\fs10}\N{\rEN}Do you suppose there's a rift in the spell?
+Dialogue: 0,0:32:50.22,0:32:52.30,ZH,,0000,0000,0000,,{\rZH}万一是常春藤出了问题呢？\N{\rEN}{\fs10}\N{\rEN}What if something's wrong with the ivy?
+Dialogue: 0,0:32:58.10,0:32:59.85,ZH,,0000,0000,0000,,{\rZH}常春藤没问题 先生\N{\rEN}{\fs10}\N{\rEN}Nothing's wrong with the ivy, sir.
+Dialogue: 0,0:32:59.93,0:33:01.18,ZH,,0000,0000,0000,,{\rZH}要不要问问秘士？\N{\rEN}{\fs10}\N{\rEN}Should we check with the Mystics?
+Dialogue: 0,0:33:01.28,0:33:03.69,ZH,,0000,0000,0000,,{\rZH}这毕竟是他们的本行\N{\rEN}{\fs10}\N{\rEN}This is their thing, after all.
+Dialogue: 0,0:33:03.78,0:33:06.07,ZH,,0000,0000,0000,,{\rZH}什么？ 然后让那些鸟 还有强盗\N{\rEN}{\fs10}\N{\rEN}What? And have the birds and the bandits
+Dialogue: 0,0:33:06.15,0:33:08.07,ZH,,0000,0000,0000,,{\rZH}还有北边那些土包子\N{\rEN}{\fs10}\N{\rEN}and those backwards bumpkins up north
+Dialogue: 0,0:33:08.15,0:33:09.57,ZH,,0000,0000,0000,,{\rZH}抱怨你无能\N{\rEN}{\fs10}\N{\rEN}whine about your inability
+Dialogue: 0,0:33:09.65,0:33:10.90,ZH,,0000,0000,0000,,{\rZH}连林子都守不住？\N{\rEN}{\fs10}\N{\rEN}to keep the woods safe?
+Dialogue: 0,0:33:11.00,0:33:12.41,ZH,,0000,0000,0000,,{\rZH}不会 先生\N{\rEN}{\fs10}\N{\rEN}No, sir.
+Dialogue: 0,0:33:12.50,0:33:14.83,ZH,,0000,0000,0000,,{\rZH}这女孩是个麻烦\N{\rEN}{\fs10}\N{\rEN}This girl is trouble.
+Dialogue: 0,0:33:14.91,0:33:17.29,ZH,,0000,0000,0000,,{\rZH}我们必须处理这件事\N{\rEN}{\fs10}\N{\rEN}We must take care of this.
+Dialogue: 0,0:33:17.37,0:33:18.50,ZH,,0000,0000,0000,,{\rZH}那 我们怎么处置她？\N{\rEN}{\fs10}\N{\rEN}Well, what are we going to do with her?
+Dialogue: 0,0:33:18.95,0:33:20.95,ZH,,0000,0000,0000,,{\rZH}总不能任由一个外来者到处乱走\N{\rEN}{\fs10}\N{\rEN}We can't just have an outsider wandering around.
+Dialogue: 0,0:33:21.05,0:33:22.46,ZH,,0000,0000,0000,,{\rZH}我相信这位外——\N{\rEN}{\fs10}\N{\rEN}I'm sure the outs--
+Dialogue: 0,0:33:22.55,0:33:27.13,ZH,,0000,0000,0000,,{\rZH}麦克基尔女士经历了这么多 一定累坏了\N{\rEN}{\fs10}\N{\rEN}Ms. McKeel must be exhausted from her ordeal.
+Dialogue: 0,0:33:29.63,0:33:31.13,ZH,,0000,0000,0000,,{\rZH}你的脸怎么了？\N{\rEN}{\fs10}\N{\rEN}What's wrong with your face?
+Dialogue: 0,0:33:32.18,0:33:33.60,ZH,,0000,0000,0000,,{\rZH}你……你病了吗？\N{\rEN}{\fs10}\N{\rEN}A-Are you sick?
+Dialogue: 0,0:33:33.68,0:33:35.27,ZH,,0000,0000,0000,,{\rZH}我知道最近在流行什么\N{\rEN}{\fs10}\N{\rEN}Because I know there's something going around.
+Dialogue: 0,0:33:35.35,0:33:37.64,ZH,,0000,0000,0000,,{\rZH}也许麦克基尔女士会觉得好受些\N{\rEN}{\fs10}\N{\rEN}Perhaps Ms. McKeel might feel better
+Dialogue: 0,0:33:37.72,0:33:40.77,ZH,,0000,0000,0000,,{\rZH}如果她 呃 休息一会儿？\N{\rEN}{\fs10}\N{\rEN}if she, uh, rests a while?
+Dialogue: 0,0:33:41.57,0:33:43.57,ZH,,0000,0000,0000,,{\rZH}哦 当然 对\N{\rEN}{\fs10}\N{\rEN}Oh, of course, yes.
+Dialogue: 0,0:33:44.03,0:33:48.32,ZH,,0000,0000,0000,,{\rZH}亲爱的 你休息一会儿会好受些\N{\rEN}{\fs10}\N{\rEN}My dear, you would feel better if you rest a while.
+Dialogue: 0,0:33:48.40,0:33:51.48,ZH,,0000,0000,0000,,{\rZH}我们坚持请你留在庄园做客\N{\rEN}{\fs10}\N{\rEN}We insist you stay here as a guest of the mansion.
+Dialogue: 0,0:33:51.58,0:33:53.70,ZH,,0000,0000,0000,,{\rZH}不 我不能留在这儿\N{\rEN}{\fs10}\N{\rEN}No, I can't stay here.
+Dialogue: 0,0:33:53.79,0:33:56.16,ZH,,0000,0000,0000,,{\rZH}-你一定累了 -不 我不累\N{\rEN}{\fs10}\N{\rEN}-You must be tired. -No, I'm not.
+Dialogue: 0,0:33:56.24,0:33:57.99,ZH,,0000,0000,0000,,{\rZH}我只需要有人帮帮我\N{\rEN}{\fs10}\N{\rEN}I just need someone to help me.
+Dialogue: 0,0:33:58.41,0:34:00.62,ZH,,0000,0000,0000,,{\rZH}我弟弟和柯蒂斯还在外面某个地方\N{\rEN}{\fs10}\N{\rEN}My brother and Curtis are still out there somewhere.
+Dialogue: 0,0:34:00.71,0:34:01.84,ZH,,0000,0000,0000,,{\rZH}听着——\N{\rEN}{\fs10}\N{\rEN}Look--
+Dialogue: 0,0:34:01.92,0:34:03.80,ZH,,0000,0000,0000,,{\rZH}她几乎歇斯底里了 先生\N{\rEN}{\fs10}\N{\rEN}She's practically hysterical, sir.
+Dialogue: 0,0:34:03.88,0:34:06.88,ZH,,0000,0000,0000,,{\rZH}对 小姐 也许我该把话说清楚\N{\rEN}{\fs10}\N{\rEN}Yes. Young lady, perhaps I should make myself clear.
+Dialogue: 0,0:34:06.96,0:34:08.38,ZH,,0000,0000,0000,,{\rZH}我真正的意思是\N{\rEN}{\fs10}\N{\rEN}What I actually mean is
+Dialogue: 0,0:34:08.46,0:34:10.13,ZH,,0000,0000,0000,,{\rZH}你将被违背意愿地扣留在这里\N{\rEN}{\fs10}\N{\rEN}you will be detained here against your will.
+Dialogue: 0,0:34:10.21,0:34:11.46,ZH,,0000,0000,0000,,{\rZH}而且你要是反抗 说不定会\N{\rEN}{\fs10}\N{\rEN}And you may or may not
+Dialogue: 0,0:34:11.56,0:34:12.85,ZH,,0000,0000,0000,,{\rZH}吃点苦头\N{\rEN}{\fs10}\N{\rEN}be roughed up a little if you resist.
+Dialogue: 0,0:34:12.93,0:34:14.31,ZH,,0000,0000,0000,,{\rZH}完全明白 先生\N{\rEN}{\fs10}\N{\rEN}Absolutely, sir.
+Dialogue: 0,0:34:14.39,0:34:17.22,ZH,,0000,0000,0000,,{\rZH}鲍里斯 把她关进北塔\N{\rEN}{\fs10}\N{\rEN}Boris, put her in the North Tower.
+Dialogue: 0,0:34:17.68,0:34:20.18,ZH,,0000,0000,0000,,{\rZH}什么？ 不！ 你不能这样！\N{\rEN}{\fs10}\N{\rEN}What? No! You can't do this!
+Dialogue: 0,0:34:20.26,0:34:21.72,ZH,,0000,0000,0000,,{\rZH}我是总督\N{\rEN}{\fs10}\N{\rEN}I'm the governor.
+Dialogue: 0,0:34:21.82,0:34:23.98,ZH,,0000,0000,0000,,{\rZH}我想做什么就做什么\N{\rEN}{\fs10}\N{\rEN}I can do whatever I like.
+Dialogue: 0,0:34:24.90,0:34:26.52,ZH,,0000,0000,0000,,{\rZH}对不对 罗杰？\N{\rEN}{\fs10}\N{\rEN}Can't I, Roger?
+Dialogue: 0,0:34:27.07,0:34:29.44,ZH,,0000,0000,0000,,{\rZH}听着 你真的不能关我——\N{\rEN}{\fs10}\N{\rEN}Look, you really can't keep me--
+Dialogue: 0,0:34:38.03,0:34:39.49,ZH,,0000,0000,0000,,{\rZH}坏狗\N{\rEN}{\fs10}\N{\rEN}Bad dog.
+Dialogue: 0,0:34:43.67,0:34:45.50,ZH,,0000,0000,0000,,{\rZH}对了 这身制服\N{\rEN}{\fs10}\N{\rEN}Yeah, about this uniform.
+Dialogue: 0,0:34:45.96,0:34:47.13,ZH,,0000,0000,0000,,{\rZH}我是说……\N{\rEN}{\fs10}\N{\rEN}I mean...
+Dialogue: 0,0:34:47.21,0:34:48.29,ZH,,0000,0000,0000,,{\rZH}……挺帅的 什么的\N{\rEN}{\fs10}\N{\rEN}...it's pretty sweet and everything,
+Dialogue: 0,0:34:48.38,0:34:49.63,ZH,,0000,0000,0000,,{\rZH}特别是肩章\N{\rEN}{\fs10}\N{\rEN}especially the epaulettes,
+Dialogue: 0,0:34:49.71,0:34:51.13,ZH,,0000,0000,0000,,{\rZH}可它……它有点湿狗味儿\N{\rEN}{\fs10}\N{\rEN}but i-it smells a little like wet dog.
+Dialogue: 0,0:34:51.22,0:34:52.72,ZH,,0000,0000,0000,,{\rZH}-我在想是不是—— -哦 闭上你的嘴\N{\rEN}{\fs10}\N{\rEN}-I wonder if-- -Oh, shut your yap.
+Dialogue: 0,0:34:52.80,0:34:54.26,ZH,,0000,0000,0000,,{\rZH}可我们要去哪儿？\N{\rEN}{\fs10}\N{\rEN}But where are we going?
+Dialogue: 0,0:34:54.35,0:34:55.55,ZH,,0000,0000,0000,,{\rZH}我们收到消息强盗王\N{\rEN}{\fs10}\N{\rEN}We've had word the Bandit King
+Dialogue: 0,0:34:55.64,0:34:57.05,ZH,,0000,0000,0000,,{\rZH}被围困在下面的峡谷里\N{\rEN}{\fs10}\N{\rEN}is cornered down in the ravine.
+Dialogue: 0,0:34:57.14,0:34:58.39,ZH,,0000,0000,0000,,{\rZH}寡居督主要你\N{\rEN}{\fs10}\N{\rEN}The Dowager Governess wants you
+Dialogue: 0,0:34:58.47,0:34:59.64,ZH,,0000,0000,0000,,{\rZH}跟她一起上前线\N{\rEN}{\fs10}\N{\rEN}with her at the front line.
+Dialogue: 0,0:34:59.72,0:35:01.05,ZH,,0000,0000,0000,,{\rZH}她要什么？\N{\rEN}{\fs10}\N{\rEN}She wants what?
+Dialogue: 0,0:35:10.31,0:35:11.90,ZH,,0000,0000,0000,,{\rZH}来吧 孩子\N{\rEN}{\fs10}\N{\rEN}Come now, child.
+Dialogue: 0,0:35:12.49,0:35:14.87,ZH,,0000,0000,0000,,{\rZH}站到你母亲身边\N{\rEN}{\fs10}\N{\rEN}Take your place beside your mother
+Dialogue: 0,0:35:15.45,0:35:16.78,ZH,,0000,0000,0000,,{\rZH}那是你该待的地方\N{\rEN}{\fs10}\N{\rEN}where you belong.
+Dialogue: 0,0:35:16.87,0:35:18.03,ZH,,0000,0000,0000,,{\rZH}我……\N{\rEN}{\fs10}\N{\rEN}I...
+Dialogue: 0,0:35:18.12,0:35:19.12,ZH,,0000,0000,0000,,{\rZH}我想你可能把我\N{\rEN}{\fs10}\N{\rEN}I think you might be getting me
+Dialogue: 0,0:35:19.20,0:35:20.57,ZH,,0000,0000,0000,,{\rZH}跟别人搞混了\N{\rEN}{\fs10}\N{\rEN}confused with someone else.
+Dialogue: 0,0:35:21.04,0:35:22.25,ZH,,0000,0000,0000,,{\rZH}我——\N{\rEN}{\fs10}\N{\rEN}I--
+Dialogue: 0,0:35:22.33,0:35:24.46,ZH,,0000,0000,0000,,{\rZH}我……我不确定我能做到\N{\rEN}{\fs10}\N{\rEN}I-I'm-- I'm not sure I can do this.
+Dialogue: 0,0:35:24.54,0:35:26.96,ZH,,0000,0000,0000,,{\rZH}我……我不会打架 我是悲观主义者\N{\rEN}{\fs10}\N{\rEN}I-I can't fight. I-I'm a pessimist.
+Dialogue: 0,0:35:27.04,0:35:28.21,ZH,,0000,0000,0000,,{\rZH}一个什么？\N{\rEN}{\fs10}\N{\rEN}A what?
+Dialogue: 0,0:35:28.29,0:35:31.25,ZH,,0000,0000,0000,,{\rZH}我是说和平主义者 呃 大概\N{\rEN}{\fs10}\N{\rEN}I-I mean a pacifist. Uh, I think.
+Dialogue: 0,0:35:31.34,0:35:33.05,ZH,,0000,0000,0000,,{\rZH}反正我肯定是个「和」字头的\N{\rEN}{\fs10}\N{\rEN}I'm definitely a P-word.
+Dialogue: 0,0:35:33.14,0:35:36.80,ZH,,0000,0000,0000,,{\rZH}柯蒂斯 这是你成为强大战士的机会\N{\rEN}{\fs10}\N{\rEN}Curtis, this is your chance to be a mighty warrior.
+Dialogue: 0,0:35:36.89,0:35:38.68,ZH,,0000,0000,0000,,{\rZH}一个真正的英雄\N{\rEN}{\fs10}\N{\rEN}A true hero.
+Dialogue: 0,0:35:38.76,0:35:40.59,ZH,,0000,0000,0000,,{\rZH}这不是你想要的吗？\N{\rEN}{\fs10}\N{\rEN}Isn't that what you wanted?
+Dialogue: 0,0:35:42.19,0:35:44.31,ZH,,0000,0000,0000,,{\rZH}呃 是……是的\N{\rEN}{\fs10}\N{\rEN}Well, y-yes.
+Dialogue: 0,0:35:44.40,0:35:45.65,ZH,,0000,0000,0000,,{\rZH}那就上马\N{\rEN}{\fs10}\N{\rEN}Then get on the horse.
+Dialogue: 0,0:35:47.60,0:35:49.73,ZH,,0000,0000,0000,,{\rZH}我们去杀几个强盗\N{\rEN}{\fs10}\N{\rEN}Let's go kill some bandits.
+Dialogue: 0,0:35:50.40,0:35:51.40,ZH,,0000,0000,0000,,{\rZH}呃……\N{\rEN}{\fs10}\N{\rEN}Uh...
+Dialogue: 0,0:35:51.91,0:35:53.61,ZH,,0000,0000,0000,,{\rZH}-哇！ -好孩子\N{\rEN}{\fs10}\N{\rEN}-Whoa! -There's a good boy.
+Dialogue: 0,0:36:42.29,0:36:45.12,ZH,,0000,0000,0000,,{\rZH}督主 我们抓住他了\N{\rEN}{\fs10}\N{\rEN}Governess, we have him.
+Dialogue: 0,0:36:45.21,0:36:47.41,ZH,,0000,0000,0000,,{\rZH}我们抓住了强盗王\N{\rEN}{\fs10}\N{\rEN}We've captured the Bandit King.
+Dialogue: 0,0:36:56.51,0:36:58.05,ZH,,0000,0000,0000,,{\rZH}向督主鞠躬\N{\rEN}{\fs10}\N{\rEN}Bow before the Governess.
+Dialogue: 0,0:37:07.64,0:37:09.77,ZH,,0000,0000,0000,,{\rZH}陛下\N{\rEN}{\fs10}\N{\rEN}Your Majesty.
+Dialogue: 0,0:37:11.86,0:37:14.28,ZH,,0000,0000,0000,,{\rZH}你当初有机会的时候 就该加入我\N{\rEN}{\fs10}\N{\rEN}You should have joined me when you had the chance.
+Dialogue: 0,0:37:14.78,0:37:17.90,ZH,,0000,0000,0000,,{\rZH}我本会让你在这林子里畅行无阻 还有更多\N{\rEN}{\fs10}\N{\rEN}I'd have given you your run of the woods, and more.
+Dialogue: 0,0:37:18.65,0:37:21.53,ZH,,0000,0000,0000,,{\rZH}我的族人在这片林子里生活了好几代\N{\rEN}{\fs10}\N{\rEN}My people have lived in these woods for generations.
+Dialogue: 0,0:37:21.62,0:37:23.79,ZH,,0000,0000,0000,,{\rZH}畅行不是你能赏赐的\N{\rEN}{\fs10}\N{\rEN}The run of it is not yours to offer.
+Dialogue: 0,0:37:23.87,0:37:25.62,ZH,,0000,0000,0000,,{\rZH}我就是要改变这一点\N{\rEN}{\fs10}\N{\rEN}I mean to change that.
+Dialogue: 0,0:37:25.70,0:37:27.54,ZH,,0000,0000,0000,,{\rZH}我不知道你在搞什么名堂 女巫\N{\rEN}{\fs10}\N{\rEN}I don't know what you're up to, witch,
+Dialogue: 0,0:37:27.62,0:37:29.00,ZH,,0000,0000,0000,,{\rZH}但你休想把我们\N{\rEN}{\fs10}\N{\rEN}but you will not drive us
+Dialogue: 0,0:37:29.08,0:37:30.25,ZH,,0000,0000,0000,,{\rZH}赶出家园！\N{\rEN}{\fs10}\N{\rEN}out of our home!
+Dialogue: 0,0:37:30.33,0:37:33.87,ZH,,0000,0000,0000,,{\rZH}你的家园早就毁了\N{\rEN}{\fs10}\N{\rEN}Your home was destroyed long ago.
+Dialogue: 0,0:37:33.96,0:37:35.80,ZH,,0000,0000,0000,,{\rZH}常春藤干的\N{\rEN}{\fs10}\N{\rEN}The ivy saw to that.
+Dialogue: 0,0:37:35.88,0:37:37.59,ZH,,0000,0000,0000,,{\rZH}这地方是我们与生俱来的权利\N{\rEN}{\fs10}\N{\rEN}This place is our birthright.
+Dialogue: 0,0:37:38.26,0:37:40.76,ZH,,0000,0000,0000,,{\rZH}先民的血脉在我们血管里流淌\N{\rEN}{\fs10}\N{\rEN}The ancients' blood runs through our veins,
+Dialogue: 0,0:37:40.84,0:37:42.76,ZH,,0000,0000,0000,,{\rZH}等我走了 还会有更多人\N{\rEN}{\fs10}\N{\rEN}and when I'm gone, there'll be plenty more
+Dialogue: 0,0:37:42.85,0:37:44.97,ZH,,0000,0000,0000,,{\rZH}站起来为它跟你战斗\N{\rEN}{\fs10}\N{\rEN}who'll rise up to fight you for it.
+Dialogue: 0,0:37:45.06,0:37:48.43,ZH,,0000,0000,0000,,{\rZH}那我的军队就把他们打回去\N{\rEN}{\fs10}\N{\rEN}Then my army will just have to fight them right back.
+Dialogue: 0,0:37:48.85,0:37:50.52,ZH,,0000,0000,0000,,{\rZH}你挡不了我的路\N{\rEN}{\fs10}\N{\rEN}You can't stand in my way.
+Dialogue: 0,0:37:51.06,0:37:52.64,ZH,,0000,0000,0000,,{\rZH}你已经没什么力气反抗了\N{\rEN}{\fs10}\N{\rEN}There's little fight left in you.
+Dialogue: 0,0:37:52.73,0:37:54.07,ZH,,0000,0000,0000,,{\rZH}把他带回兽穴\N{\rEN}{\fs10}\N{\rEN}Take him to the warren.
+Dialogue: 0,0:37:54.15,0:37:55.28,ZH,,0000,0000,0000,,{\rZH}站起来\N{\rEN}{\fs10}\N{\rEN}On your feet.
+Dialogue: 0,0:37:56.61,0:37:58.73,ZH,,0000,0000,0000,,{\rZH}-快走！ -把你的爪子拿开！\N{\rEN}{\fs10}\N{\rEN}-Move it! -Get your paws off me!
+Dialogue: 0,0:37:58.82,0:38:01.11,ZH,,0000,0000,0000,,{\rZH}-疯狗 -你统治不了这片林子！\N{\rEN}{\fs10}\N{\rEN}-Rabid beasts. -You don't rule these woods!
+Dialogue: 0,0:38:06.33,0:38:09.08,ZH,,0000,0000,0000,,{\rZH}柯蒂斯\N{\rEN}{\fs10}\N{\rEN}Curtis.
+Dialogue: 0,0:38:09.16,0:38:10.66,ZH,,0000,0000,0000,,{\rZH}这个强盗受伤了\N{\rEN}{\fs10}\N{\rEN}This bandit is wounded.
+Dialogue: 0,0:38:10.74,0:38:12.12,ZH,,0000,0000,0000,,{\rZH}帮帮我\N{\rEN}{\fs10}\N{\rEN}Help me.
+Dialogue: 0,0:38:12.55,0:38:14.21,ZH,,0000,0000,0000,,{\rZH}-杀了他 -什么？\N{\rEN}{\fs10}\N{\rEN}-Kill him. -What?
+Dialogue: 0,0:38:19.80,0:38:20.80,ZH,,0000,0000,0000,,{\rZH}不\N{\rEN}{\fs10}\N{\rEN}No.
+Dialogue: 0,0:38:22.89,0:38:24.93,ZH,,0000,0000,0000,,{\rZH}我做不到\N{\rEN}{\fs10}\N{\rEN}I can't.
+Dialogue: 0,0:38:26.26,0:38:27.76,ZH,,0000,0000,0000,,{\rZH}- 真遗憾 - 不\N{\rEN}{\fs10}\N{\rEN}- A shame. - No.
+Dialogue: 0,0:38:29.47,0:38:31.35,ZH,,0000,0000,0000,,{\rZH}你要明白 柯蒂斯\N{\rEN}{\fs10}\N{\rEN}Understand, Curtis.
+Dialogue: 0,0:38:31.44,0:38:34.27,ZH,,0000,0000,0000,,{\rZH}如果你渴望手握武器……\N{\rEN}{\fs10}\N{\rEN}If you are keen to hold a weapon in your hand...
+Dialogue: 0,0:38:35.61,0:38:37.61,ZH,,0000,0000,0000,,{\rZH}……就该明白使用它意味着什么\N{\rEN}{\fs10}\N{\rEN}...know what it means to use it.
+Dialogue: 0,0:38:51.42,0:38:52.88,ZH,,0000,0000,0000,,{\rZH}- 小姐？ - 哦！\N{\rEN}{\fs10}\N{\rEN}- Miss? - Oh!
+Dialogue: 0,0:38:52.96,0:38:54.09,ZH,,0000,0000,0000,,{\rZH}你吓我一跳\N{\rEN}{\fs10}\N{\rEN}You startled me.
+Dialogue: 0,0:38:54.54,0:38:57.59,ZH,,0000,0000,0000,,{\rZH}他们让我把这个给你 小姐 帮你入睡\N{\rEN}{\fs10}\N{\rEN}They asked me to give you this, Miss, to help you sleep.
+Dialogue: 0,0:38:57.67,0:38:59.38,ZH,,0000,0000,0000,,{\rZH}只是别吃太多\N{\rEN}{\fs10}\N{\rEN}Only don't take too much.
+Dialogue: 0,0:38:59.46,0:39:02.21,ZH,,0000,0000,0000,,{\rZH}药劲很大 能让你直接昏睡\N{\rEN}{\fs10}\N{\rEN}It's powerful stuff. Knock you right out.
+Dialogue: 0,0:39:05.51,0:39:08.30,ZH,,0000,0000,0000,,{\rZH}还需要我拿什么吗 小姐？\N{\rEN}{\fs10}\N{\rEN}Is there anything else I can get for you, Miss?
+Dialogue: 0,0:39:08.39,0:39:10.39,ZH,,0000,0000,0000,,{\rZH}不用 谢谢 我不会待太久\N{\rEN}{\fs10}\N{\rEN}No, thank you. I won't be staying long.
+Dialogue: 0,0:39:10.47,0:39:14.30,ZH,,0000,0000,0000,,{\rZH}哦 这话真有意思 小姐 您好好睡\N{\rEN}{\fs10}\N{\rEN}Oh, that's a good one, Miss. Now you sleep tight.
+Dialogue: 0,0:39:25.41,0:39:28.91,ZH,,0000,0000,0000,,{\rZH}亲爱的麦克基尔女士 你身处极大的危险\N{\rEN}{\fs10}\N{\rEN}Dear Miss McKeel, you are in terrible danger.
+Dialogue: 0,0:39:28.99,0:39:30.70,ZH,,0000,0000,0000,,{\rZH}立刻逃离庄园\N{\rEN}{\fs10}\N{\rEN}Flee the mansion immediately.
+Dialogue: 0,0:39:30.78,0:39:34.41,ZH,,0000,0000,0000,,{\rZH}今晚来瑟蒙德街86号 白石房子\N{\rEN}{\fs10}\N{\rEN}Come to the white stone house, 86 Rue Thurmond tonight.
+Dialogue: 0,0:39:34.50,0:39:36.63,ZH,,0000,0000,0000,,{\rZH}确保没人跟踪你\N{\rEN}{\fs10}\N{\rEN}Make sure no one follows you.
+Dialogue: 0,0:39:37.29,0:39:38.58,ZH,,0000,0000,0000,,{\rZH}猫头鹰雷克斯 敬上\N{\rEN}{\fs10}\N{\rEN}Signed, Owl Rex.
+Dialogue: 0,0:40:34.60,0:40:36.27,ZH,,0000,0000,0000,,{\rZH}哦？\N{\rEN}{\fs10}\N{\rEN}Oh?
+Dialogue: 0,0:40:38.60,0:40:39.60,ZH,,0000,0000,0000,,{\rZH}谢谢\N{\rEN}{\fs10}\N{\rEN}Thanks.
+Dialogue: 0,0:40:52.25,0:40:53.25,ZH,,0000,0000,0000,,{\rZH}看那边！ 她跑了！\N{\rEN}{\fs10}\N{\rEN}Look there! She's escaped!
+Dialogue: 0,0:40:53.33,0:40:55.25,ZH,,0000,0000,0000,,{\rZH}-你！ -哦……\N{\rEN}{\fs10}\N{\rEN}-You! -Oh...
+Dialogue: 0,0:40:55.33,0:40:56.54,ZH,,0000,0000,0000,,{\rZH}-抓住她！ -是 先生！\N{\rEN}{\fs10}\N{\rEN}-Get her! -Yes, sir!
+Dialogue: 0,0:40:56.62,0:40:57.96,ZH,,0000,0000,0000,,{\rZH}别让她跑了！\N{\rEN}{\fs10}\N{\rEN}Don't let her escape!
+Dialogue: 0,0:40:58.04,0:40:59.25,ZH,,0000,0000,0000,,{\rZH}拦住她！\N{\rEN}{\fs10}\N{\rEN}Stop her!
+Dialogue: 0,0:41:00.41,0:41:02.29,ZH,,0000,0000,0000,,{\rZH}追！\N{\rEN}{\fs10}\N{\rEN}After her!
+Dialogue: 0,0:41:02.38,0:41:03.67,ZH,,0000,0000,0000,,{\rZH}哦 我的天\N{\rEN}{\fs10}\N{\rEN}Oh, my goodness.
+Dialogue: 0,0:41:03.76,0:41:06.05,ZH,,0000,0000,0000,,{\rZH}哦 那些刚熨好的\N{\rEN}{\fs10}\N{\rEN}Oh. Those are freshly pressed.
+Dialogue: 0,0:41:15.73,0:41:17.18,ZH,,0000,0000,0000,,{\rZH}哦……\N{\rEN}{\fs10}\N{\rEN}Oh...
+Dialogue: 0,0:41:17.81,0:41:18.89,ZH,,0000,0000,0000,,{\rZH}呃……\N{\rEN}{\fs10}\N{\rEN}Uh...
+Dialogue: 0,0:41:18.98,0:41:20.64,ZH,,0000,0000,0000,,{\rZH}捡回来？\N{\rEN}{\fs10}\N{\rEN}Fetch?
+Dialogue: 0,0:41:27.90,0:41:29.15,ZH,,0000,0000,0000,,{\rZH}-她在那边！ -抓住她\N{\rEN}{\fs10}\N{\rEN}-There she is! -Get her.
+Dialogue: 0,0:41:30.86,0:41:32.03,ZH,,0000,0000,0000,,{\rZH}-抓住她！ -拦住她！\N{\rEN}{\fs10}\N{\rEN}-Catch her! -Stop her!
+Dialogue: 0,0:41:33.20,0:41:34.50,ZH,,0000,0000,0000,,{\rZH}看 在这边！ 别跑了！\N{\rEN}{\fs10}\N{\rEN}Look, over here! Stop running!
+Dialogue: 0,0:41:34.58,0:41:35.66,ZH,,0000,0000,0000,,{\rZH}扣住她！\N{\rEN}{\fs10}\N{\rEN}Detain her!
+Dialogue: 0,0:41:57.56,0:41:58.97,ZH,,0000,0000,0000,,{\rZH}追！\N{\rEN}{\fs10}\N{\rEN}After her!
+Dialogue: 0,0:42:08.98,0:42:10.48,ZH,,0000,0000,0000,,{\rZH}好\N{\rEN}{\fs10}\N{\rEN}Okay.
+Dialogue: 0,0:42:15.87,0:42:17.29,ZH,,0000,0000,0000,,{\rZH}好 我的天\N{\rEN}{\fs10}\N{\rEN}Okay. Oh, my gosh.
+Dialogue: 0,0:42:18.54,0:42:19.54,ZH,,0000,0000,0000,,{\rZH}我的天\N{\rEN}{\fs10}\N{\rEN}Oh, my gosh.
+Dialogue: 0,0:42:28.84,0:42:30.13,ZH,,0000,0000,0000,,{\rZH}哦\N{\rEN}{\fs10}\N{\rEN}Oh.
+Dialogue: 0,0:42:34.39,0:42:36.01,ZH,,0000,0000,0000,,{\rZH}好\N{\rEN}{\fs10}\N{\rEN}Okay.
+Dialogue: 0,0:42:42.23,0:42:44.94,ZH,,0000,0000,0000,,{\rZH}好 我的天\N{\rEN}{\fs10}\N{\rEN}Okay. Oh, my gosh.
+Dialogue: 0,0:42:45.94,0:42:46.94,ZH,,0000,0000,0000,,{\rZH}我的天\N{\rEN}{\fs10}\N{\rEN}Oh, my gosh.
+Dialogue: 0,0:42:50.69,0:42:52.86,ZH,,0000,0000,0000,,{\rZH}我的天 我的天 我的天\N{\rEN}{\fs10}\N{\rEN}Oh, my gosh. Oh, my gosh. Oh, my gosh.
+Dialogue: 0,0:42:56.12,0:42:57.74,ZH,,0000,0000,0000,,{\rZH}啊！\N{\rEN}{\fs10}\N{\rEN}Ah!
+Dialogue: 0,0:43:05.79,0:43:07.42,ZH,,0000,0000,0000,,{\rZH}沃尔特勋爵的车？\N{\rEN}{\fs10}\N{\rEN}Cab for Lord Walter?
+Dialogue: 0,0:43:07.50,0:43:09.71,ZH,,0000,0000,0000,,{\rZH}呃…… 是？\N{\rEN}{\fs10}\N{\rEN}Uh... Yes?
+Dialogue: 0,0:43:10.88,0:43:14.38,ZH,,0000,0000,0000,,{\rZH}-您是沃尔特勋爵？ -呃…… 是\N{\rEN}{\fs10}\N{\rEN}-You're Lord Walter? -Uh... Yes.
+Dialogue: 0,0:43:15.43,0:43:18.05,ZH,,0000,0000,0000,,{\rZH}沃尔特勋爵？\N{\rEN}{\fs10}\N{\rEN}Lord Walter?
+Dialogue: 0,0:43:18.14,0:43:19.47,ZH,,0000,0000,0000,,{\rZH}没错\N{\rEN}{\fs10}\N{\rEN}That's right.
+Dialogue: 0,0:43:21.26,0:43:22.89,ZH,,0000,0000,0000,,{\rZH}好 去哪儿？\N{\rEN}{\fs10}\N{\rEN}Okay. Where to?
+Dialogue: 0,0:43:22.98,0:43:24.19,ZH,,0000,0000,0000,,{\rZH}瑟蒙德街\N{\rEN}{\fs10}\N{\rEN}Rue Thurmond.
+Dialogue: 0,0:43:26.06,0:43:28.27,ZH,,0000,0000,0000,,{\rZH}那 你看橄榄球吗？\N{\rEN}{\fs10}\N{\rEN}So, you follow football?
+Dialogue: 0,0:43:28.36,0:43:29.86,ZH,,0000,0000,0000,,{\rZH}鸭队最近怎么样？\N{\rEN}{\fs10}\N{\rEN}How about those Ducks, huh?
+Dialogue: 0,0:43:29.94,0:43:32.73,ZH,,0000,0000,0000,,{\rZH}它们那小蹼脚倒腾得可快了\N{\rEN}{\fs10}\N{\rEN}I mean, those little webbed feet of theirs can move.
+Dialogue: 0,0:44:12.07,0:44:15.24,ZH,,0000,0000,0000,,{\rZH}晚上好 普鲁·麦克基尔\N{\rEN}{\fs10}\N{\rEN}Good evening, Prue McKeel.
+Dialogue: 0,0:44:15.32,0:44:17.49,ZH,,0000,0000,0000,,{\rZH}请坐\N{\rEN}{\fs10}\N{\rEN}Please, sit.
+Dialogue: 0,0:44:20.07,0:44:21.20,ZH,,0000,0000,0000,,{\rZH}呃……\N{\rEN}{\fs10}\N{\rEN}Um...
+Dialogue: 0,0:44:21.28,0:44:22.28,ZH,,0000,0000,0000,,{\rZH}猫头鹰雷克斯？\N{\rEN}{\fs10}\N{\rEN}Owl Rex?
+Dialogue: 0,0:44:22.75,0:44:23.75,ZH,,0000,0000,0000,,{\rZH}没错\N{\rEN}{\fs10}\N{\rEN}That's right.
+Dialogue: 0,0:44:24.62,0:44:26.29,ZH,,0000,0000,0000,,{\rZH}我收到你的纸条了\N{\rEN}{\fs10}\N{\rEN}I got your note.
+Dialogue: 0,0:44:26.37,0:44:29.21,ZH,,0000,0000,0000,,{\rZH}这里到底怎么回事？ 我弟弟呢？\N{\rEN}{\fs10}\N{\rEN}What's going on here? Where's my brother?
+Dialogue: 0,0:44:30.96,0:44:33.12,ZH,,0000,0000,0000,,{\rZH}-呼？ -乌鸦抓走了他\N{\rEN}{\fs10}\N{\rEN}-Hoo? -The crows took him.
+Dialogue: 0,0:44:33.22,0:44:35.93,ZH,,0000,0000,0000,,{\rZH}我怎么会知道这种事？\N{\rEN}{\fs10}\N{\rEN}Why would I know anything about that?
+Dialogue: 0,0:44:36.01,0:44:38.47,ZH,,0000,0000,0000,,{\rZH}我不知道 你是只鸟\N{\rEN}{\fs10}\N{\rEN}I don't know. You're a bird.
+Dialogue: 0,0:44:38.55,0:44:39.76,ZH,,0000,0000,0000,,{\rZH}他们也是鸟\N{\rEN}{\fs10}\N{\rEN}They're birds.
+Dialogue: 0,0:44:39.84,0:44:41.22,ZH,,0000,0000,0000,,{\rZH}我已经尽力在想了\N{\rEN}{\fs10}\N{\rEN}I'm trying the best I can here.
+Dialogue: 0,0:44:41.30,0:44:43.55,ZH,,0000,0000,0000,,{\rZH}不只是只鸟 多谢\N{\rEN}{\fs10}\N{\rEN}Not just a bird. Thank you very much.
+Dialogue: 0,0:44:45.10,0:44:48.52,ZH,,0000,0000,0000,,{\rZH}我是王储效忠于飞禽公国\N{\rEN}{\fs10}\N{\rEN}I'm Crown Prince of the Avian Principality.
+Dialogue: 0,0:44:48.60,0:44:50.35,ZH,,0000,0000,0000,,{\rZH}你为什么把我带来这儿？\N{\rEN}{\fs10}\N{\rEN}Why did you bring me here?
+Dialogue: 0,0:44:51.23,0:44:53.06,ZH,,0000,0000,0000,,{\rZH}-利他主义 -好\N{\rEN}{\fs10}\N{\rEN}-Altruism. -Okay.
+Dialogue: 0,0:44:53.15,0:44:54.70,ZH,,0000,0000,0000,,{\rZH}我……我不懂那是什么意思\N{\rEN}{\fs10}\N{\rEN}I-I don't know what that means.
+Dialogue: 0,0:44:54.78,0:44:56.24,ZH,,0000,0000,0000,,{\rZH}-意思是…… -哦——\N{\rEN}{\fs10}\N{\rEN}-It means... -Oh--
+Dialogue: 0,0:44:56.32,0:44:59.45,ZH,,0000,0000,0000,,{\rZH}……我在为你的最大利益着想\N{\rEN}{\fs10}\N{\rEN}...I'm looking out for your best interests.
+Dialogue: 0,0:44:59.53,0:45:02.03,ZH,,0000,0000,0000,,{\rZH}你身上有特别之处 普鲁·麦克基尔\N{\rEN}{\fs10}\N{\rEN}There's something special about you, Prue McKeel.
+Dialogue: 0,0:45:02.46,0:45:04.25,ZH,,0000,0000,0000,,{\rZH}某种魔法般的东西\N{\rEN}{\fs10}\N{\rEN}Something magical.
+Dialogue: 0,0:45:04.33,0:45:05.83,ZH,,0000,0000,0000,,{\rZH}你说话的口气像我爸\N{\rEN}{\fs10}\N{\rEN}You sound like my dad.
+Dialogue: 0,0:45:06.54,0:45:07.54,ZH,,0000,0000,0000,,{\rZH}一个睿智的人\N{\rEN}{\fs10}\N{\rEN}A wise fellow.
+Dialogue: 0,0:45:07.96,0:45:10.41,ZH,,0000,0000,0000,,{\rZH}他是个收藏小摆件的成年人\N{\rEN}{\fs10}\N{\rEN}He's a grown man with a figurine collection.
+Dialogue: 0,0:45:10.50,0:45:13.08,ZH,,0000,0000,0000,,{\rZH}反正 我根本不信魔法\N{\rEN}{\fs10}\N{\rEN}Anyway, I don't even believe in magic.
+Dialogue: 0,0:45:13.17,0:45:15.22,ZH,,0000,0000,0000,,{\rZH}可你还不是来了\N{\rEN}{\fs10}\N{\rEN}And yet, here you are,
+Dialogue: 0,0:45:15.30,0:45:18.67,ZH,,0000,0000,0000,,{\rZH}跟一只穿马甲的猫头鹰说话\N{\rEN}{\fs10}\N{\rEN}talking to an owl in a waistcoat.
+Dialogue: 0,0:45:19.88,0:45:22.47,ZH,,0000,0000,0000,,{\rZH}我只想知道这里到底怎么回事\N{\rEN}{\fs10}\N{\rEN}I just wish I knew what was going on here.
+Dialogue: 0,0:45:22.89,0:45:25.93,ZH,,0000,0000,0000,,{\rZH}你来得正是最不安稳的时候\N{\rEN}{\fs10}\N{\rEN}You have come at a most unsettling time.
+Dialogue: 0,0:45:26.02,0:45:28.60,ZH,,0000,0000,0000,,{\rZH}黑暗正在林子里滋长\N{\rEN}{\fs10}\N{\rEN}A darkness grows in the woods.
+Dialogue: 0,0:45:29.10,0:45:32.14,ZH,,0000,0000,0000,,{\rZH}总督太瞎了 看不见\N{\rEN}{\fs10}\N{\rEN}The Governor is too blind to see it,
+Dialogue: 0,0:45:32.65,0:45:36.11,ZH,,0000,0000,0000,,{\rZH}可林子已经变成一个野蛮之地\N{\rEN}{\fs10}\N{\rEN}but the woods have become a savage place,
+Dialogue: 0,0:45:36.19,0:45:38.36,ZH,,0000,0000,0000,,{\rZH}被寡居督主\N{\rEN}{\fs10}\N{\rEN}overrun by the Dowager Governess
+Dialogue: 0,0:45:38.44,0:45:40.15,ZH,,0000,0000,0000,,{\rZH}和她的郊狼群霸占了\N{\rEN}{\fs10}\N{\rEN}and her pack of coyotes.
+Dialogue: 0,0:45:40.24,0:45:41.53,ZH,,0000,0000,0000,,{\rZH}又是她\N{\rEN}{\fs10}\N{\rEN}Her again.
+Dialogue: 0,0:45:41.61,0:45:44.07,ZH,,0000,0000,0000,,{\rZH}这位寡居督主到底是什么人？\N{\rEN}{\fs10}\N{\rEN}Who is this Dowager Governess anyway?
+Dialogue: 0,0:45:44.16,0:45:48.08,ZH,,0000,0000,0000,,{\rZH}啊 这个故事 亲爱的\N{\rEN}{\fs10}\N{\rEN}Ah, that story, my dear,
+Dialogue: 0,0:45:48.16,0:45:51.00,ZH,,0000,0000,0000,,{\rZH}就是一切麻烦的开端\N{\rEN}{\fs10}\N{\rEN}is where all this trouble began.
+Dialogue: 0,0:45:54.38,0:45:58.34,ZH,,0000,0000,0000,,{\rZH}亚历山德拉曾是前任总督的妻子\N{\rEN}{\fs10}\N{\rEN}Alexandra was once the wife of the former governor.
+Dialogue: 0,0:46:09.47,0:46:13.43,ZH,,0000,0000,0000,,{\rZH}他们有个独子 视若珍宝\N{\rEN}{\fs10}\N{\rEN}They had an only child on whom they doted.
+Dialogue: 0,0:46:14.03,0:46:15.28,ZH,,0000,0000,0000,,{\rZH}阿列克谢\N{\rEN}{\fs10}\N{\rEN}Alexei.
+Dialogue: 0,0:46:53.23,0:46:56.36,ZH,,0000,0000,0000,,{\rZH}那个可怕的日子 他才十二岁\N{\rEN}{\fs10}\N{\rEN}He was only 12 years old on that dreadful day
+Dialogue: 0,0:46:56.44,0:46:59.86,ZH,,0000,0000,0000,,{\rZH}母亲 父亲和儿子一起骑马出游\N{\rEN}{\fs10}\N{\rEN}when mother, father and son rode out together.
+Dialogue: 0,0:48:01.96,0:48:05.79,ZH,,0000,0000,0000,,{\rZH}总督和亚历山德拉找了几个月\N{\rEN}{\fs10}\N{\rEN}The governor and Alexandra searched for months,
+Dialogue: 0,0:48:06.47,0:48:09.34,ZH,,0000,0000,0000,,{\rZH}却始终没找到阿列克谢的遗体\N{\rEN}{\fs10}\N{\rEN}but never found Alexei's body.
+Dialogue: 0,0:48:10.64,0:48:12.43,ZH,,0000,0000,0000,,{\rZH}它至今还在外面\N{\rEN}{\fs10}\N{\rEN}It remains out there still.
+Dialogue: 0,0:48:15.65,0:48:19.94,ZH,,0000,0000,0000,,{\rZH}一座被树木保守秘密的坟墓\N{\rEN}{\fs10}\N{\rEN}A grave kept secret by the trees.
+Dialogue: 0,0:48:54.10,0:48:56.85,ZH,,0000,0000,0000,,{\rZH}她蒙蔽了理智和常理\N{\rEN}{\fs10}\N{\rEN}Blind to sense and reason,
+Dialogue: 0,0:48:56.94,0:49:01.14,ZH,,0000,0000,0000,,{\rZH}另寻他法 想把她心爱的儿子带回来\N{\rEN}{\fs10}\N{\rEN}she looked elsewhere for a way to bring her beloved boy back.
+Dialogue: 0,0:49:07.40,0:49:10.20,ZH,,0000,0000,0000,,{\rZH}世上有善良的魔法\N{\rEN}{\fs10}\N{\rEN}For there is good magic in the world.
+Dialogue: 0,0:49:14.12,0:49:16.08,ZH,,0000,0000,0000,,{\rZH}也有它的阴影\N{\rEN}{\fs10}\N{\rEN}And there is its shadow.
+Dialogue: 0,0:49:19.08,0:49:22.21,ZH,,0000,0000,0000,,{\rZH}她开始涉猎黑魔法\N{\rEN}{\fs10}\N{\rEN}She began to dabble in dark arts.
+Dialogue: 0,0:49:29.63,0:49:33.67,ZH,,0000,0000,0000,,{\rZH}她用从黑暗女巫团学来的秘术\N{\rEN}{\fs10}\N{\rEN}Using secrets learned from her dark coven,
+Dialogue: 0,0:49:33.77,0:49:36.93,ZH,,0000,0000,0000,,{\rZH}取走了阿列克谢最后一颗乳牙……\N{\rEN}{\fs10}\N{\rEN}she took Alexei's last baby tooth...
+Dialogue: 0,0:49:46.61,0:49:50.19,ZH,,0000,0000,0000,,{\rZH}用它把他离世的灵魂\N{\rEN}{\fs10}\N{\rEN}and with it, bound his departed soul
+Dialogue: 0,0:49:50.28,0:49:54.74,ZH,,0000,0000,0000,,{\rZH}封进了一具精美的机械复制品里 那是她死去的儿子\N{\rEN}{\fs10}\N{\rEN}into a magnificent mechanical replica of her dead son.
+Dialogue: 0,0:50:00.62,0:50:03.66,ZH,,0000,0000,0000,,{\rZH}这个秘密被严密保守\N{\rEN}{\fs10}\N{\rEN}It was a secret kept close.
+Dialogue: 0,0:50:03.76,0:50:05.38,ZH,,0000,0000,0000,,{\rZH}人们被引导相信\N{\rEN}{\fs10}\N{\rEN}The people were led to believe
+Dialogue: 0,0:50:05.46,0:50:08.76,ZH,,0000,0000,0000,,{\rZH}阿列克谢被活着找回来了\N{\rEN}{\fs10}\N{\rEN}that Alexei had been found alive.
+Dialogue: 0,0:50:11.26,0:50:13.34,ZH,,0000,0000,0000,,{\rZH}连那个男孩自己也被骗了……\N{\rEN}{\fs10}\N{\rEN}Even the boy himself was fooled...
+Dialogue: 0,0:50:15.56,0:50:16.89,ZH,,0000,0000,0000,,{\rZH}有一阵子\N{\rEN}{\fs10}\N{\rEN}for a time.
+Dialogue: 0,0:50:22.14,0:50:26.72,ZH,,0000,0000,0000,,{\rZH}阿列克谢偶然得知了自己身世的真相\N{\rEN}{\fs10}\N{\rEN}Alexei by chance learned the truth of who he was,
+Dialogue: 0,0:50:27.44,0:50:29.40,ZH,,0000,0000,0000,,{\rZH}知道自己是什么\N{\rEN}{\fs10}\N{\rEN}what he was.
+Dialogue: 0,0:50:33.12,0:50:35.70,ZH,,0000,0000,0000,,{\rZH}他选择了死亡\N{\rEN}{\fs10}\N{\rEN}He chose death instead.
+Dialogue: 0,0:50:39.58,0:50:43.62,ZH,,0000,0000,0000,,{\rZH}寡居督主被逮捕 以女巫的身份受审\N{\rEN}{\fs10}\N{\rEN}The Dowager Governess was arrested and tried as a witch.
+Dialogue: 0,0:50:43.71,0:50:46.92,ZH,,0000,0000,0000,,{\rZH}她的惩罚——流放到最深\N{\rEN}{\fs10}\N{\rEN}Her punishment-- exile to the deepest,
+Dialogue: 0,0:50:47.00,0:50:49.21,ZH,,0000,0000,0000,,{\rZH}最黑暗的森林深处\N{\rEN}{\fs10}\N{\rEN}blackest heart of the woods.
+Dialogue: 0,0:50:52.34,0:50:56.21,ZH,,0000,0000,0000,,{\rZH}可她被带走时发誓 她还没完\N{\rEN}{\fs10}\N{\rEN}But as she went, she swore she was not done.
+Dialogue: 0,0:50:57.81,0:50:59.89,ZH,,0000,0000,0000,,{\rZH}无论要付出什么……\N{\rEN}{\fs10}\N{\rEN}No matter what it would take...
+Dialogue: 0,0:51:03.27,0:51:05.19,ZH,,0000,0000,0000,,{\rZH}……无论代价多大\N{\rEN}{\fs10}\N{\rEN}...no matter what the cost,
+Dialogue: 0,0:51:07.44,0:51:11.11,ZH,,0000,0000,0000,,{\rZH}她都要让失去的东西回到身边\N{\rEN}{\fs10}\N{\rEN}she would see the return of what was lost to her.
+Dialogue: 0,0:51:14.45,0:51:15.78,ZH,,0000,0000,0000,,{\rZH}无论如何\N{\rEN}{\fs10}\N{\rEN}Somehow,
+Dialogue: 0,0:51:16.83,0:51:17.95,ZH,,0000,0000,0000,,{\rZH}总有一天……\N{\rEN}{\fs10}\N{\rEN}someday...
+Dialogue: 0,0:51:19.83,0:51:21.37,ZH,,0000,0000,0000,,{\rZH}……她会找到办法\N{\rEN}{\fs10}\N{\rEN}...she would find a way.
+Dialogue: 0,0:51:26.63,0:51:29.00,ZH,,0000,0000,0000,,{\rZH}没事的\N{\rEN}{\fs10}\N{\rEN}It's okay.
+Dialogue: 0,0:51:35.14,0:51:36.93,ZH,,0000,0000,0000,,{\rZH}没事的\N{\rEN}{\fs10}\N{\rEN}It's okay.
+Dialogue: 0,0:51:37.01,0:51:38.47,ZH,,0000,0000,0000,,{\rZH}会没事的\N{\rEN}{\fs10}\N{\rEN}It's gonna be okay.
+Dialogue: 0,0:51:38.55,0:51:40.18,ZH,,0000,0000,0000,,{\rZH}我……我带你出去\N{\rEN}{\fs10}\N{\rEN}I'll... I'll get you out of here.
+Dialogue: 0,0:51:40.26,0:51:41.80,ZH,,0000,0000,0000,,{\rZH}我带你回家\N{\rEN}{\fs10}\N{\rEN}I'm gonna take you home.
+Dialogue: 0,0:51:41.89,0:51:43.80,ZH,,0000,0000,0000,,{\rZH}不 你带不走\N{\rEN}{\fs10}\N{\rEN}No, you won't.
+Dialogue: 0,0:51:43.90,0:51:45.36,ZH,,0000,0000,0000,,{\rZH}你要把他怎么样？\N{\rEN}{\fs10}\N{\rEN}What are you gonna do with him?
+Dialogue: 0,0:51:45.44,0:51:47.40,ZH,,0000,0000,0000,,{\rZH}我要把他喂给常春藤\N{\rEN}{\fs10}\N{\rEN}I'm going to feed him to the ivy.
+Dialogue: 0,0:51:47.86,0:51:51.77,ZH,,0000,0000,0000,,{\rZH}一个在魔法中受孕\N{\rEN}{\fs10}\N{\rEN}The blood of a child conceived in magic
+Dialogue: 0,0:51:52.52,0:51:54.56,ZH,,0000,0000,0000,,{\rZH}在自然中诞生的孩子的血\N{\rEN}{\fs10}\N{\rEN}and born in nature.
+Dialogue: 0,0:51:54.66,0:51:58.03,ZH,,0000,0000,0000,,{\rZH}他的血会唤醒常春藤\N{\rEN}{\fs10}\N{\rEN}His blood will awaken the ivy,
+Dialogue: 0,0:51:58.12,0:52:00.82,ZH,,0000,0000,0000,,{\rZH}然后它就会听我号令\N{\rEN}{\fs10}\N{\rEN}and then it will be mine to command.
+Dialogue: 0,0:52:00.91,0:52:05.16,ZH,,0000,0000,0000,,{\rZH}常春藤的藤蔓会翻遍每一片叶 每一块石\N{\rEN}{\fs10}\N{\rEN}The ivy's fingers will turn over every leaf and stone
+Dialogue: 0,0:52:05.25,0:52:08.33,ZH,,0000,0000,0000,,{\rZH}把这片可憎的森林\N{\rEN}{\fs10}\N{\rEN}and return what this wretched forest
+Dialogue: 0,0:52:08.42,0:52:09.88,ZH,,0000,0000,0000,,{\rZH}从我这里夺走的东西还给我\N{\rEN}{\fs10}\N{\rEN}took from me.
+Dialogue: 0,0:52:09.96,0:52:13.92,ZH,,0000,0000,0000,,{\rZH}它会把我孩子的尸骨还给我\N{\rEN}{\fs10}\N{\rEN}It'll give me back the bones of my boy,
+Dialogue: 0,0:52:14.01,0:52:17.59,ZH,,0000,0000,0000,,{\rZH}我要用它们让他复活\N{\rEN}{\fs10}\N{\rEN}and with them I will make him live again.
+Dialogue: 0,0:52:21.14,0:52:24.09,ZH,,0000,0000,0000,,{\rZH}林子没有像收走她的孩子那样收走她\N{\rEN}{\fs10}\N{\rEN}The woods did not claim her like they did her child,
+Dialogue: 0,0:52:24.19,0:52:26.52,ZH,,0000,0000,0000,,{\rZH}现在她在集结军队\N{\rEN}{\fs10}\N{\rEN}and now she's raising an army.
+Dialogue: 0,0:52:27.02,0:52:29.85,ZH,,0000,0000,0000,,{\rZH}她在谋划什么 很可怕的事\N{\rEN}{\fs10}\N{\rEN}She's planning something. Something terrible.
+Dialogue: 0,0:52:29.94,0:52:30.98,ZH,,0000,0000,0000,,{\rZH}可是……\N{\rEN}{\fs10}\N{\rEN}But...
+Dialogue: 0,0:52:31.69,0:52:34.69,ZH,,0000,0000,0000,,{\rZH}可这跟我 跟我弟弟有什么关系？\N{\rEN}{\fs10}\N{\rEN}But what does this have to do with me, with my brother?
+Dialogue: 0,0:52:34.78,0:52:36.41,ZH,,0000,0000,0000,,{\rZH}这我看不出来\N{\rEN}{\fs10}\N{\rEN}This I cannot see.
+Dialogue: 0,0:52:36.49,0:52:37.95,ZH,,0000,0000,0000,,{\rZH}- 那谁能看出来？ - 呃——\N{\rEN}{\fs10}\N{\rEN}- Then who can? - Uh--
+Dialogue: 0,0:52:38.03,0:52:40.24,ZH,,0000,0000,0000,,{\rZH}先生 呃 也许秘士？\N{\rEN}{\fs10}\N{\rEN}Sir, uh, perhaps the Mystics?
+Dialogue: 0,0:52:40.32,0:52:42.61,ZH,,0000,0000,0000,,{\rZH}这姑娘需要答案\N{\rEN}{\fs10}\N{\rEN}The girl needs answers,
+Dialogue: 0,0:52:42.71,0:52:45.00,ZH,,0000,0000,0000,,{\rZH}不是一群疯疯癫癫的老德鲁伊\N{\rEN}{\fs10}\N{\rEN}not a bunch of daft old Druids.
+Dialogue: 0,0:52:45.08,0:52:46.42,ZH,,0000,0000,0000,,{\rZH}可伊菲革涅亚呢？\N{\rEN}{\fs10}\N{\rEN}But Iphigenia?
+Dialogue: 0,0:52:46.50,0:52:47.50,ZH,,0000,0000,0000,,{\rZH}嗯\N{\rEN}{\fs10}\N{\rEN}Hmm.
+Dialogue: 0,0:52:47.58,0:52:50.04,ZH,,0000,0000,0000,,{\rZH}也许那只老鸟\N{\rEN}{\fs10}\N{\rEN}Perhaps that old bird
+Dialogue: 0,0:52:50.12,0:52:51.87,ZH,,0000,0000,0000,,{\rZH}最靠谱\N{\rEN}{\fs10}\N{\rEN}might be the best bet.
+Dialogue: 0,0:52:51.96,0:52:52.96,ZH,,0000,0000,0000,,{\rZH}她往这边去了\N{\rEN}{\fs10}\N{\rEN}She went this way.
+Dialogue: 0,0:52:53.05,0:52:54.05,ZH,,0000,0000,0000,,{\rZH}他们来了\N{\rEN}{\fs10}\N{\rEN}They're here.
+Dialogue: 0,0:52:54.13,0:52:55.38,ZH,,0000,0000,0000,,{\rZH}他们找到你了\N{\rEN}{\fs10}\N{\rEN}They found you.
+Dialogue: 0,0:52:56.84,0:52:58.51,ZH,,0000,0000,0000,,{\rZH}肯定是那猪猡告的密\N{\rEN}{\fs10}\N{\rEN}The pig must have squealed.
+Dialogue: 0,0:52:58.59,0:53:00.97,ZH,,0000,0000,0000,,{\rZH}哦 太早了 这逼我动翅膀了\N{\rEN}{\fs10}\N{\rEN}Oh, too soon. This forces my wing.
+Dialogue: 0,0:53:01.05,0:53:03.26,ZH,,0000,0000,0000,,{\rZH}我们送你去秘士那儿 他们就在北林\N{\rEN}{\fs10}\N{\rEN}We'll get you to the Mystics of North Wood.
+Dialogue: 0,0:53:03.35,0:53:05.23,ZH,,0000,0000,0000,,{\rZH}但愿他们能帮你\N{\rEN}{\fs10}\N{\rEN}I pray they can help you.
+Dialogue: 0,0:53:05.31,0:53:06.98,ZH,,0000,0000,0000,,{\rZH}-恩伯！ -这边 普鲁·麦克基尔\N{\rEN}{\fs10}\N{\rEN}-Ember! -This way, Prue McKeel.
+Dialogue: 0,0:53:07.06,0:53:08.10,ZH,,0000,0000,0000,,{\rZH}该飞出笼子了\N{\rEN}{\fs10}\N{\rEN}Time to fly the coop.
+Dialogue: 0,0:53:08.81,0:53:10.85,ZH,,0000,0000,0000,,{\rZH}无意冒犯 可我觉得我们需要一只更大的鸟\N{\rEN}{\fs10}\N{\rEN}No offense, but I think we're gonna need a bigger bird.
+Dialogue: 0,0:53:10.94,0:53:13.73,ZH,,0000,0000,0000,,{\rZH}哦 不 普鲁·麦克基尔 不是我 是她\N{\rEN}{\fs10}\N{\rEN}Oh, no, Prue McKeel. Not me. Her.
+Dialogue: 0,0:53:17.70,0:53:18.78,ZH,,0000,0000,0000,,{\rZH}开门！\N{\rEN}{\fs10}\N{\rEN}Open this door!
+Dialogue: 0,0:53:18.86,0:53:20.78,ZH,,0000,0000,0000,,{\rZH}-哇—— -保重 普鲁·麦克基尔\N{\rEN}{\fs10}\N{\rEN}-Whoa-- -Take care, Prue McKeel.
+Dialogue: 0,0:53:20.86,0:53:22.15,ZH,,0000,0000,0000,,{\rZH}鲍里斯 把门撞开！\N{\rEN}{\fs10}\N{\rEN}Boris, break it down!
+Dialogue: 0,0:53:22.57,0:53:24.28,ZH,,0000,0000,0000,,{\rZH}拦住她！\N{\rEN}{\fs10}\N{\rEN}Stop her!
+Dialogue: 0,0:53:25.79,0:53:27.50,ZH,,0000,0000,0000,,{\rZH}会飞的就开枪！\N{\rEN}{\fs10}\N{\rEN}Shoot anything that flaps!
+Dialogue: 0,0:53:28.91,0:53:30.29,ZH,,0000,0000,0000,,{\rZH}他们在朝我们开枪！\N{\rEN}{\fs10}\N{\rEN}They're shooting at us!
+Dialogue: 0,0:53:30.37,0:53:31.37,ZH,,0000,0000,0000,,{\rZH}把头低下！\N{\rEN}{\fs10}\N{\rEN}Keep your head down!
+Dialogue: 0,0:53:35.13,0:53:36.59,ZH,,0000,0000,0000,,{\rZH}雷克斯先生会怎么样？\N{\rEN}{\fs10}\N{\rEN}What will happen to Mr. Rex?
+Dialogue: 0,0:53:36.67,0:53:38.67,ZH,,0000,0000,0000,,{\rZH}监禁 或者更糟\N{\rEN}{\fs10}\N{\rEN}Imprisonment, or worse.
+Dialogue: 0,0:53:38.76,0:53:40.84,ZH,,0000,0000,0000,,{\rZH}哦 不 这是我的错\N{\rEN}{\fs10}\N{\rEN}Oh, no. This is my fault.
+Dialogue: 0,0:53:40.92,0:53:44.55,ZH,,0000,0000,0000,,{\rZH}不 外来者 这火早就点着了\N{\rEN}{\fs10}\N{\rEN}No, outsider. This flame was already lit.
+Dialogue: 0,0:53:44.64,0:53:46.39,ZH,,0000,0000,0000,,{\rZH}你只是扇了扇风\N{\rEN}{\fs10}\N{\rEN}You merely fanned it.
+Dialogue: 0,0:53:58.40,0:54:00.24,ZH,,0000,0000,0000,,{\rZH}怕飞？\N{\rEN}{\fs10}\N{\rEN}Scared of flying?
+Dialogue: 0,0:54:00.32,0:54:02.82,ZH,,0000,0000,0000,,{\rZH}我通常不在飞机外面\N{\rEN}{\fs10}\N{\rEN}I'm not usually on the outside of the plane.
+Dialogue: 0,0:54:10.12,0:54:11.66,ZH,,0000,0000,0000,,{\rZH}呃……\N{\rEN}{\fs10}\N{\rEN}Uh...
+Dialogue: 0,0:54:11.75,0:54:15.25,ZH,,0000,0000,0000,,{\rZH}那这些秘士 他们像嬉皮士？\N{\rEN}{\fs10}\N{\rEN}So these Mystics, they're like hippies?
+Dialogue: 0,0:54:15.34,0:54:17.55,ZH,,0000,0000,0000,,{\rZH}他们是一个古老的团体 有男有女\N{\rEN}{\fs10}\N{\rEN}They are an ancient order of men and women
+Dialogue: 0,0:54:17.63,0:54:20.63,ZH,,0000,0000,0000,,{\rZH}与自然世界有灵魂上的联系\N{\rEN}{\fs10}\N{\rEN}with a spiritual connection to the natural world.
+Dialogue: 0,0:54:20.71,0:54:23.51,ZH,,0000,0000,0000,,{\rZH}他们通过冥想和心灵交流\N{\rEN}{\fs10}\N{\rEN}They seek wisdom through meditation and communion
+Dialogue: 0,0:54:23.60,0:54:25.93,ZH,,0000,0000,0000,,{\rZH}与神圣的议事树相通\N{\rEN}{\fs10}\N{\rEN}with their hallowed council tree.
+Dialogue: 0,0:54:26.02,0:54:27.31,ZH,,0000,0000,0000,,{\rZH}他们跟一棵树说话？\N{\rEN}{\fs10}\N{\rEN}They talk to a tree?
+Dialogue: 0,0:54:27.39,0:54:29.22,ZH,,0000,0000,0000,,{\rZH}那是林子里最古老的树\N{\rEN}{\fs10}\N{\rEN}It's the oldest tree in the woods.
+Dialogue: 0,0:54:29.31,0:54:32.06,ZH,,0000,0000,0000,,{\rZH}他们相信它的根把我们所有人连在一起\N{\rEN}{\fs10}\N{\rEN}They believe its roots connect us all.
+Dialogue: 0,0:54:32.14,0:54:34.22,ZH,,0000,0000,0000,,{\rZH}他们跟一棵树说话？\N{\rEN}{\fs10}\N{\rEN}They talk to a tree?
+Dialogue: 0,0:54:34.32,0:54:35.57,ZH,,0000,0000,0000,,{\rZH}对\N{\rEN}{\fs10}\N{\rEN}Yes.
+Dialogue: 0,0:54:36.53,0:54:37.57,ZH,,0000,0000,0000,,{\rZH}嬉皮士\N{\rEN}{\fs10}\N{\rEN}Hippies.
+Dialogue: 0,0:55:14.23,0:55:17.32,ZH,,0000,0000,0000,,{\rZH}那声音 听起来像……\N{\rEN}{\fs10}\N{\rEN}That noise, it sounds like...
+Dialogue: 0,0:55:18.94,0:55:19.94,ZH,,0000,0000,0000,,{\rZH}哦 不\N{\rEN}{\fs10}\N{\rEN}Oh, no.
+Dialogue: 0,0:55:21.77,0:55:23.07,ZH,,0000,0000,0000,,{\rZH}抓紧！\N{\rEN}{\fs10}\N{\rEN}Hold tight!
+Dialogue: 0,0:55:31.91,0:55:33.78,ZH,,0000,0000,0000,,{\rZH}你挺享受的 是吧？\N{\rEN}{\fs10}\N{\rEN}You're enjoying this, aren't you?
+Dialogue: 0,0:55:33.88,0:55:36.34,ZH,,0000,0000,0000,,{\rZH}追逐的快感！\N{\rEN}{\fs10}\N{\rEN}The thrill of the chase!
+Dialogue: 0,0:55:37.38,0:55:39.50,ZH,,0000,0000,0000,,{\rZH}可他们是在追我们！\N{\rEN}{\fs10}\N{\rEN}But they are chasing us!
+Dialogue: 0,0:56:26.59,0:56:28.30,ZH,,0000,0000,0000,,{\rZH}-抓紧！ -抓什么？\N{\rEN}{\fs10}\N{\rEN}-Hold on! -To what?
+Dialogue: 0,0:56:52.91,0:56:54.16,ZH,,0000,0000,0000,,{\rZH}看右边！\N{\rEN}{\fs10}\N{\rEN}Eyes right!
+Dialogue: 0,0:56:55.96,0:56:56.96,ZH,,0000,0000,0000,,{\rZH}我的右边！\N{\rEN}{\fs10}\N{\rEN}My right!
+Dialogue: 0,0:57:18.35,0:57:21.60,ZH,,0000,0000,0000,,{\rZH}成功了 甩掉他们了！\N{\rEN}{\fs10}\N{\rEN}We did it. We lost them!
+Dialogue: 0,0:57:21.69,0:57:24.56,ZH,,0000,0000,0000,,{\rZH}是啊 外来者 甩掉了\N{\rEN}{\fs10}\N{\rEN}That we did, outsider. That we did.
+Dialogue: 0,0:57:44.30,0:57:45.30,ZH,,0000,0000,0000,,{\rZH}将军？\N{\rEN}{\fs10}\N{\rEN}General?
+Dialogue: 0,0:57:49.55,0:57:52.47,ZH,,0000,0000,0000,,{\rZH}好啊 好啊\N{\rEN}{\fs10}\N{\rEN}Well, well.
+Dialogue: 0,0:57:52.55,0:57:56.05,ZH,,0000,0000,0000,,{\rZH}看看这只受伤的小麻雀\N{\rEN}{\fs10}\N{\rEN}Take a look at this little wounded sparrow.
+Dialogue: 0,0:58:01.48,0:58:03.68,ZH,,0000,0000,0000,,{\rZH}放弃希望吧 囚犯\N{\rEN}{\fs10}\N{\rEN}Abandon hope, prisoner.
+Dialogue: 0,0:58:03.78,0:58:06.15,ZH,,0000,0000,0000,,{\rZH}想都别想逃跑\N{\rEN}{\fs10}\N{\rEN}Don't even think about escaping.
+Dialogue: 0,0:58:06.78,0:58:08.36,ZH,,0000,0000,0000,,{\rZH}我真没想\N{\rEN}{\fs10}\N{\rEN}I really wasn't.
+Dialogue: 0,0:58:26.96,0:58:28.13,ZH,,0000,0000,0000,,{\rZH}他们抓了谁？\N{\rEN}{\fs10}\N{\rEN}Who'd they get?
+Dialogue: 0,0:58:28.55,0:58:30.30,ZH,,0000,0000,0000,,{\rZH}他太瘦小了 不是我们的人\N{\rEN}{\fs10}\N{\rEN}He's too scrawny to be one of ours.
+Dialogue: 0,0:58:30.38,0:58:31.84,ZH,,0000,0000,0000,,{\rZH}就是那只小黄鼠狼\N{\rEN}{\fs10}\N{\rEN}It's that little weasel
+Dialogue: 0,0:58:31.92,0:58:33.76,ZH,,0000,0000,0000,,{\rZH}跟寡居督主的部队混在一起的那个\N{\rEN}{\fs10}\N{\rEN}who was with the Dowager's troops.
+Dialogue: 0,0:58:33.85,0:58:35.14,ZH,,0000,0000,0000,,{\rZH}你够得着他吗？\N{\rEN}{\fs10}\N{\rEN}Can you reach him?
+Dialogue: 0,0:58:39.85,0:58:41.14,ZH,,0000,0000,0000,,{\rZH}够不着\N{\rEN}{\fs10}\N{\rEN}No.
+Dialogue: 0,0:58:42.77,0:58:44.31,ZH,,0000,0000,0000,,{\rZH}你本可以扭断他的脖子\N{\rEN}{\fs10}\N{\rEN}You could have snapped his neck.
+Dialogue: 0,0:58:44.40,0:58:45.69,ZH,,0000,0000,0000,,{\rZH}什么？ 为什么？\N{\rEN}{\fs10}\N{\rEN}What? Why?
+Dialogue: 0,0:58:45.78,0:58:47.44,ZH,,0000,0000,0000,,{\rZH}因为我们不同情叛徒\N{\rEN}{\fs10}\N{\rEN}Because we have no pity for turncoats
+Dialogue: 0,0:58:47.53,0:58:49.86,ZH,,0000,0000,0000,,{\rZH}跟这些杀人的狗混在一起的\N{\rEN}{\fs10}\N{\rEN}who run with the likes of these murdering dogs.
+Dialogue: 0,0:58:49.94,0:58:51.32,ZH,,0000,0000,0000,,{\rZH}背叛树林的家伙\N{\rEN}{\fs10}\N{\rEN}Traitors to the trees.
+Dialogue: 0,0:58:51.40,0:58:53.07,ZH,,0000,0000,0000,,{\rZH}那个疯女巫的走狗\N{\rEN}{\fs10}\N{\rEN}Lackies of that deranged witch.
+Dialogue: 0,0:58:53.49,0:58:54.91,ZH,,0000,0000,0000,,{\rZH}你比他好不到哪去\N{\rEN}{\fs10}\N{\rEN}You're no better than him.
+Dialogue: 0,0:58:54.99,0:58:56.49,ZH,,0000,0000,0000,,{\rZH}跟你那类人蹲角落去吧\N{\rEN}{\fs10}\N{\rEN}Go sit in the corner with your kind.
+Dialogue: 0,0:58:56.58,0:58:58.58,ZH,,0000,0000,0000,,{\rZH}嘿 别把我扯进来\N{\rEN}{\fs10}\N{\rEN}Hey, don't bring me into this.
+Dialogue: 0,0:58:58.66,0:59:01.99,ZH,,0000,0000,0000,,{\rZH}怎么了 叛徒？ 不听命令了？\N{\rEN}{\fs10}\N{\rEN}What happened, turncoat? Didn't do as you were told?
+Dialogue: 0,0:59:02.08,0:59:03.99,ZH,,0000,0000,0000,,{\rZH}牵引绳拉太紧了？\N{\rEN}{\fs10}\N{\rEN}Pull too hard on your leash?
+Dialogue: 0,0:59:04.09,0:59:05.80,ZH,,0000,0000,0000,,{\rZH}我才不在乎谁统治林子\N{\rEN}{\fs10}\N{\rEN}I couldn't care less who rules the woods.
+Dialogue: 0,0:59:05.88,0:59:07.21,ZH,,0000,0000,0000,,{\rZH}得有人堵上他的嘴\N{\rEN}{\fs10}\N{\rEN}Someone needs to muzzle him.
+Dialogue: 0,0:59:07.30,0:59:10.21,ZH,,0000,0000,0000,,{\rZH}我是被征召的 行吗？ 我是被征召的\N{\rEN}{\fs10}\N{\rEN}I was drafted. Okay? I was drafted.
+Dialogue: 0,0:59:10.30,0:59:11.46,ZH,,0000,0000,0000,,{\rZH}哦 可怜哦\N{\rEN}{\fs10}\N{\rEN}Oh, boo-hoo.
+Dialogue: 0,0:59:11.55,0:59:12.75,ZH,,0000,0000,0000,,{\rZH}我咬掉你的脑袋！\N{\rEN}{\fs10}\N{\rEN}I'll eat the head off you!
+Dialogue: 0,0:59:12.84,0:59:14.55,ZH,,0000,0000,0000,,{\rZH}下一个就是你 你这恶心的马屁精！\N{\rEN}{\fs10}\N{\rEN}You're next, you grotty bootlicker!
+Dialogue: 0,0:59:20.10,0:59:22.14,ZH,,0000,0000,0000,,{\rZH}嘿 对这孩子宽容点 伙计们\N{\rEN}{\fs10}\N{\rEN}Hey, cut the kid some slack, fellas.
+Dialogue: 0,0:59:22.22,0:59:24.06,ZH,,0000,0000,0000,,{\rZH}她跟他说你们是暴徒和杀人犯\N{\rEN}{\fs10}\N{\rEN}She told him you were thugs and murderers.
+Dialogue: 0,0:59:24.15,0:59:26.57,ZH,,0000,0000,0000,,{\rZH}我们看起来像暴徒和杀人犯吗？\N{\rEN}{\fs10}\N{\rEN}Do we look like thugs and murderers?
+Dialogue: 0,0:59:28.65,0:59:30.36,ZH,,0000,0000,0000,,{\rZH}呃……\N{\rEN}{\fs10}\N{\rEN}Well...
+Dialogue: 0,0:59:30.44,0:59:31.86,ZH,,0000,0000,0000,,{\rZH}他不是你们想的那样\N{\rEN}{\fs10}\N{\rEN}He's not what you think.
+Dialogue: 0,0:59:31.94,0:59:34.40,ZH,,0000,0000,0000,,{\rZH}他是外来者 不是他们一伙的\N{\rEN}{\fs10}\N{\rEN}He's an outsider. He's not one of them.
+Dialogue: 0,0:59:34.49,0:59:36.83,ZH,,0000,0000,0000,,{\rZH}是啊 我看得出来\N{\rEN}{\fs10}\N{\rEN}Aye, I see that right enough.
+Dialogue: 0,0:59:37.24,0:59:38.99,ZH,,0000,0000,0000,,{\rZH}他不是战士\N{\rEN}{\fs10}\N{\rEN}He's no warrior.
+Dialogue: 0,0:59:39.08,0:59:41.83,ZH,,0000,0000,0000,,{\rZH}只是个不属于这里的傻小子\N{\rEN}{\fs10}\N{\rEN}Just a foolish boy who doesn't belong.
+Dialogue: 0,0:59:51.17,0:59:52.29,ZH,,0000,0000,0000,,{\rZH}嘿\N{\rEN}{\fs10}\N{\rEN}Hey.
+Dialogue: 0,0:59:52.38,0:59:53.63,ZH,,0000,0000,0000,,{\rZH}先别绝望\N{\rEN}{\fs10}\N{\rEN}Don't despair just yet.
+Dialogue: 0,0:59:53.72,0:59:55.05,ZH,,0000,0000,0000,,{\rZH}为什么？\N{\rEN}{\fs10}\N{\rEN}Why not?
+Dialogue: 0,0:59:55.14,0:59:58.64,ZH,,0000,0000,0000,,{\rZH}因为情况很可能会更糟\N{\rEN}{\fs10}\N{\rEN}Because this is likely to get much worse.
+Dialogue: 0,0:59:59.55,1:00:01.93,ZH,,0000,0000,0000,,{\rZH}哦 谢谢\N{\rEN}{\fs10}\N{\rEN}Oh. Thanks.
+Dialogue: 0,1:00:02.60,1:00:04.18,ZH,,0000,0000,0000,,{\rZH}听着 我知道现在看起来\N{\rEN}{\fs10}\N{\rEN}Look, I know things may seem
+Dialogue: 0,1:00:04.27,1:00:06.06,ZH,,0000,0000,0000,,{\rZH}有点惨 可是……\N{\rEN}{\fs10}\N{\rEN}a little bleak right now, but...
+Dialogue: 0,1:00:06.15,1:00:09.11,ZH,,0000,0000,0000,,{\rZH}就……让我一个人待着\N{\rEN}{\fs10}\N{\rEN}Just... just leave me alone.
+Dialogue: 0,1:00:18.20,1:00:22.87,ZH,,0000,0000,0000,,{\rZH}♪ 就在那边 山峦之外 ♪\N{\rEN}{\fs10}\N{\rEN}♪ For there Beyond the mountains ♪
+Dialogue: 0,1:00:24.79,1:00:29.13,ZH,,0000,0000,0000,,{\rZH}♪ 穿过高高的树冠 ♪\N{\rEN}{\fs10}\N{\rEN}♪ From through The canopy high ♪
+Dialogue: 0,1:00:31.25,1:00:35.63,ZH,,0000,0000,0000,,{\rZH}♪ 一个声音回应 如泉水 ♪\N{\rEN}{\fs10}\N{\rEN}♪ A voice called back Like a fountain ♪
+Dialogue: 0,1:00:37.18,1:00:41.68,ZH,,0000,0000,0000,,{\rZH}♪ 她真爱那悦耳的呼唤 ♪\N{\rEN}{\fs10}\N{\rEN}♪ Her true love's Tuneful cry ♪
+Dialogue: 0,1:00:43.60,1:00:47.27,ZH,,0000,0000,0000,,{\rZH}♪ 可听 她真心在跳动 ♪\N{\rEN}{\fs10}\N{\rEN}♪ But hear Her true heart beating ♪
+Dialogue: 0,1:00:49.90,1:00:54.31,ZH,,0000,0000,0000,,{\rZH}♪ 她把一切抛在身后 ♪\N{\rEN}{\fs10}\N{\rEN}♪ She's left it all behind ♪
+Dialogue: 0,1:00:56.24,1:01:00.36,ZH,,0000,0000,0000,,{\rZH}♪ 因为旧爱仍在跳动 ♪\N{\rEN}{\fs10}\N{\rEN}♪ For while Her old love's beating ♪
+Dialogue: 0,1:01:02.57,1:01:07.28,ZH,,0000,0000,0000,,{\rZH}♪ 她却跟强盗走了 ♪\N{\rEN}{\fs10}\N{\rEN}♪ She's gone With the bandit kind ♪
+Dialogue: 0,1:01:09.37,1:01:14.71,ZH,,0000,0000,0000,,{\rZH}♪ 唱着歌 大家跟着和 ♪\N{\rEN}{\fs10}\N{\rEN}♪ Singing her song As they all sing along ♪
+Dialogue: 0,1:01:15.13,1:01:20.34,ZH,,0000,0000,0000,,{\rZH}♪ 我们属于强盗 ♪\N{\rEN}{\fs10}\N{\rEN}♪ We belong To the bandit kind ♪
+Dialogue: 0,1:01:20.43,1:01:22.76,ZH,,0000,0000,0000,,{\rZH}♪ 我们属于 ♪\N{\rEN}{\fs10}\N{\rEN}♪ We belong ♪
+Dialogue: 0,1:01:22.84,1:01:25.51,ZH,,0000,0000,0000,,{\rZH}♪ 强盗这一族 ♪\N{\rEN}{\fs10}\N{\rEN}♪ To the bandit kind ♪
+Dialogue: 0,1:01:25.60,1:01:27.48,ZH,,0000,0000,0000,,{\rZH}柯蒂斯！ 柯蒂斯！\N{\rEN}{\fs10}\N{\rEN}Curtis! Curtis!
+Dialogue: 0,1:01:30.69,1:01:32.19,ZH,,0000,0000,0000,,{\rZH}这可不算让我一个人待着\N{\rEN}{\fs10}\N{\rEN}This isn't really leaving me alone.
+Dialogue: 0,1:01:32.27,1:01:34.02,ZH,,0000,0000,0000,,{\rZH}她来了！ 你的朋友\N{\rEN}{\fs10}\N{\rEN}She's here! Your friend.
+Dialogue: 0,1:01:34.11,1:01:35.86,ZH,,0000,0000,0000,,{\rZH}你的外来者朋友 在兽穴里\N{\rEN}{\fs10}\N{\rEN}Your outsider friend. In the warren.
+Dialogue: 0,1:01:35.95,1:01:37.45,ZH,,0000,0000,0000,,{\rZH}那个外来者朋友在兽穴里\N{\rEN}{\fs10}\N{\rEN}The outsider friend's in the warren.
+Dialogue: 0,1:01:37.53,1:01:38.53,ZH,,0000,0000,0000,,{\rZH}普鲁来了？\N{\rEN}{\fs10}\N{\rEN}Prue's here?
+Dialogue: 0,1:01:38.61,1:01:40.03,ZH,,0000,0000,0000,,{\rZH}普鲁！\N{\rEN}{\fs10}\N{\rEN}Prue!
+Dialogue: 0,1:01:40.11,1:01:42.57,ZH,,0000,0000,0000,,{\rZH}你得离开这儿！ 她很危险！\N{\rEN}{\fs10}\N{\rEN}You've got to get out of here! She's dangerous!
+Dialogue: 0,1:01:57.92,1:01:59.55,ZH,,0000,0000,0000,,{\rZH}一个外来者的孩子\N{\rEN}{\fs10}\N{\rEN}An outsider child.
+Dialogue: 0,1:02:05.23,1:02:07.39,ZH,,0000,0000,0000,,{\rZH}你真美\N{\rEN}{\fs10}\N{\rEN}How beautiful you are.
+Dialogue: 0,1:02:08.73,1:02:11.77,ZH,,0000,0000,0000,,{\rZH}看来你引起了不小的轰动\N{\rEN}{\fs10}\N{\rEN}Seems you've caused quite a stir.
+Dialogue: 0,1:02:12.43,1:02:14.06,ZH,,0000,0000,0000,,{\rZH}但我失礼了\N{\rEN}{\fs10}\N{\rEN}But I'm forgetting myself.
+Dialogue: 0,1:02:14.53,1:02:16.11,ZH,,0000,0000,0000,,{\rZH}我叫亚历山德拉\N{\rEN}{\fs10}\N{\rEN}My name is Alexandra.
+Dialogue: 0,1:02:16.19,1:02:18.78,ZH,,0000,0000,0000,,{\rZH}相信我的士兵待你还算温和\N{\rEN}{\fs10}\N{\rEN}I trust my soldiers treated you gently.
+Dialogue: 0,1:02:18.86,1:02:20.49,ZH,,0000,0000,0000,,{\rZH}他们把我们从天上打了下来\N{\rEN}{\fs10}\N{\rEN}They shot us out of the sky.
+Dialogue: 0,1:02:20.57,1:02:23.90,ZH,,0000,0000,0000,,{\rZH}对 呃……那之后就不算\N{\rEN}{\fs10}\N{\rEN}Yes. Well... after that part.
+Dialogue: 0,1:02:24.00,1:02:27.45,ZH,,0000,0000,0000,,{\rZH}我的郊狼反应过度了\N{\rEN}{\fs10}\N{\rEN}My coyotes overreacted.
+Dialogue: 0,1:02:27.54,1:02:29.62,ZH,,0000,0000,0000,,{\rZH}可是 亲爱的 你得明白\N{\rEN}{\fs10}\N{\rEN}But, my dear, you have to understand.
+Dialogue: 0,1:02:29.70,1:02:32.54,ZH,,0000,0000,0000,,{\rZH}那些鸟很危险\N{\rEN}{\fs10}\N{\rEN}Those birds are a dangerous lot.
+Dialogue: 0,1:02:32.62,1:02:35.66,ZH,,0000,0000,0000,,{\rZH}尤其是那些可恶的乌鸦\N{\rEN}{\fs10}\N{\rEN}Especially those foul crows.
+Dialogue: 0,1:02:35.76,1:02:37.34,ZH,,0000,0000,0000,,{\rZH}总是俯冲下来\N{\rEN}{\fs10}\N{\rEN}Forever swooping down
+Dialogue: 0,1:02:37.42,1:02:40.51,ZH,,0000,0000,0000,,{\rZH}掳走毫无防备的郊狼幼崽\N{\rEN}{\fs10}\N{\rEN}and making off with defenseless coyote pups.
+Dialogue: 0,1:02:40.96,1:02:43.46,ZH,,0000,0000,0000,,{\rZH}我们绝不能容许这种事\N{\rEN}{\fs10}\N{\rEN}We simply can't allow that to happen.
+Dialogue: 0,1:02:44.18,1:02:45.35,ZH,,0000,0000,0000,,{\rZH}你明白吗？\N{\rEN}{\fs10}\N{\rEN}Don't you see?
+Dialogue: 0,1:02:50.27,1:02:51.64,ZH,,0000,0000,0000,,{\rZH}那是什么声音？\N{\rEN}{\fs10}\N{\rEN}What's that noise?
+Dialogue: 0,1:02:51.72,1:02:54.72,ZH,,0000,0000,0000,,{\rZH}我们在郊狼的兽穴里 亲爱的\N{\rEN}{\fs10}\N{\rEN}We're in a coyote warren, dearest.
+Dialogue: 0,1:02:54.82,1:02:58.73,ZH,,0000,0000,0000,,{\rZH}他们是一群好斗的小子\N{\rEN}{\fs10}\N{\rEN}They can be a feisty group of boys.
+Dialogue: 0,1:02:58.82,1:02:59.82,ZH,,0000,0000,0000,,{\rZH}马克西姆！\N{\rEN}{\fs10}\N{\rEN}Maksim!
+Dialogue: 0,1:03:00.61,1:03:03.11,ZH,,0000,0000,0000,,{\rZH}他们只是需要母亲般的引导\N{\rEN}{\fs10}\N{\rEN}They just need a mother's guiding hand
+Dialogue: 0,1:03:03.19,1:03:04.48,ZH,,0000,0000,0000,,{\rZH}偶尔而已\N{\rEN}{\fs10}\N{\rEN}once in a while.
+Dialogue: 0,1:03:06.62,1:03:07.99,ZH,,0000,0000,0000,,{\rZH}是 督主\N{\rEN}{\fs10}\N{\rEN}Yes, Governess.
+Dialogue: 0,1:03:08.08,1:03:12.12,ZH,,0000,0000,0000,,{\rZH}我很抱歉 我们不常招待客人\N{\rEN}{\fs10}\N{\rEN}I do apologize. We don't often welcome guests.
+Dialogue: 0,1:03:16.96,1:03:20.05,ZH,,0000,0000,0000,,{\rZH}你觉得呢？ 总比对着月亮嚎叫强\N{\rEN}{\fs10}\N{\rEN}What do you think? Beats howling at the moon.
+Dialogue: 0,1:03:22.17,1:03:24.17,ZH,,0000,0000,0000,,{\rZH}普鲁 别听她的！\N{\rEN}{\fs10}\N{\rEN}Prue, don't listen to her!
+Dialogue: 0,1:03:27.22,1:03:29.18,ZH,,0000,0000,0000,,{\rZH}放我出去！ 这些家伙疯了！\N{\rEN}{\fs10}\N{\rEN}Let me out of here! These guys are crazy!
+Dialogue: 0,1:03:29.26,1:03:30.51,ZH,,0000,0000,0000,,{\rZH}别把我留在这儿！\N{\rEN}{\fs10}\N{\rEN}Don't leave me here!
+Dialogue: 0,1:03:30.60,1:03:33.26,ZH,,0000,0000,0000,,{\rZH}住手！ 你们都冷静点！\N{\rEN}{\fs10}\N{\rEN}Stop that! Chill out, the lot of you!
+Dialogue: 0,1:03:33.35,1:03:36.35,ZH,,0000,0000,0000,,{\rZH}你们能不能停下？ 你们像野兽一样\N{\rEN}{\fs10}\N{\rEN}Would you cut it out? You behaving like animals.
+Dialogue: 0,1:03:36.44,1:03:38.65,ZH,,0000,0000,0000,,{\rZH}你们为什么不听我的？\N{\rEN}{\fs10}\N{\rEN}Why aren't you listening to me?
+Dialogue: 0,1:03:39.32,1:03:42.77,ZH,,0000,0000,0000,,{\rZH}这里我说了算 我说了算 真的！\N{\rEN}{\fs10}\N{\rEN}I'm in charge here. I am. I really am!
+Dialogue: 0,1:03:42.86,1:03:44.61,ZH,,0000,0000,0000,,{\rZH}普鲁 听我说！\N{\rEN}{\fs10}\N{\rEN}Prue, listen to me!
+Dialogue: 0,1:03:44.70,1:03:45.83,ZH,,0000,0000,0000,,{\rZH}准备……\N{\rEN}{\fs10}\N{\rEN}Ready...
+Dialogue: 0,1:03:45.91,1:03:46.91,ZH,,0000,0000,0000,,{\rZH}你得走！\N{\rEN}{\fs10}\N{\rEN}You've gotta go!
+Dialogue: 0,1:03:46.99,1:03:48.41,ZH,,0000,0000,0000,,{\rZH}瞄准……\N{\rEN}{\fs10}\N{\rEN}Aim...
+Dialogue: 0,1:03:50.70,1:03:51.70,ZH,,0000,0000,0000,,{\rZH}开火\N{\rEN}{\fs10}\N{\rEN}Fire.
+Dialogue: 0,1:03:54.29,1:03:55.50,ZH,,0000,0000,0000,,{\rZH}啊！\N{\rEN}{\fs10}\N{\rEN}Aah!
+Dialogue: 0,1:03:55.59,1:03:56.79,ZH,,0000,0000,0000,,{\rZH}不！\N{\rEN}{\fs10}\N{\rEN}No!
+Dialogue: 0,1:04:09.30,1:04:10.72,ZH,,0000,0000,0000,,{\rZH}好多了\N{\rEN}{\fs10}\N{\rEN}Better.
+Dialogue: 0,1:04:19.31,1:04:22.11,ZH,,0000,0000,0000,,{\rZH}有件事 我可爱漂亮的孩子\N{\rEN}{\fs10}\N{\rEN}Here's a thing, my sweet, pretty child.
+Dialogue: 0,1:04:22.61,1:04:26.48,ZH,,0000,0000,0000,,{\rZH}你这么年幼 离家这么远\N{\rEN}{\fs10}\N{\rEN}You are so very young and so very far from home
+Dialogue: 0,1:04:26.57,1:04:28.87,ZH,,0000,0000,0000,,{\rZH}不管你可能听说了什么\N{\rEN}{\fs10}\N{\rEN}and despite what you might have heard,
+Dialogue: 0,1:04:28.95,1:04:31.95,ZH,,0000,0000,0000,,{\rZH}这片荒野里有很多生物\N{\rEN}{\fs10}\N{\rEN}there are many creatures in this wild place
+Dialogue: 0,1:04:32.03,1:04:33.41,ZH,,0000,0000,0000,,{\rZH}都想伤害你\N{\rEN}{\fs10}\N{\rEN}who mean you harm.
+Dialogue: 0,1:04:33.91,1:04:35.62,ZH,,0000,0000,0000,,{\rZH}别以为这里的鸟兽\N{\rEN}{\fs10}\N{\rEN}Don't think the birds and beasts here
+Dialogue: 0,1:04:35.71,1:04:38.67,ZH,,0000,0000,0000,,{\rZH}会乐意给你唱欢快的歌 或者……\N{\rEN}{\fs10}\N{\rEN}are happy to sing you cheerful songs or...
+Dialogue: 0,1:04:41.25,1:04:42.71,ZH,,0000,0000,0000,,{\rZH}什么？\N{\rEN}{\fs10}\N{\rEN}Yes?
+Dialogue: 0,1:04:42.79,1:04:44.71,ZH,,0000,0000,0000,,{\rZH}我能打断你一下吗？\N{\rEN}{\fs10}\N{\rEN}Can I just stop you there?
+Dialogue: 0,1:04:45.18,1:04:46.93,ZH,,0000,0000,0000,,{\rZH}我知道这套路\N{\rEN}{\fs10}\N{\rEN}I know how this goes.
+Dialogue: 0,1:04:47.01,1:04:49.89,ZH,,0000,0000,0000,,{\rZH}你演一位威严又优雅的女王\N{\rEN}{\fs10}\N{\rEN}You act the majestic, oh, so graceful queen
+Dialogue: 0,1:04:49.97,1:04:51.76,ZH,,0000,0000,0000,,{\rZH}否认做过任何错事\N{\rEN}{\fs10}\N{\rEN}and deny doing anything wrong
+Dialogue: 0,1:04:51.84,1:04:53.01,ZH,,0000,0000,0000,,{\rZH}用财宝诱惑我\N{\rEN}{\fs10}\N{\rEN}and tempt me with treasures
+Dialogue: 0,1:04:53.09,1:04:54.72,ZH,,0000,0000,0000,,{\rZH}巧克力 还有甜言蜜语\N{\rEN}{\fs10}\N{\rEN}and chocolates and soothing words
+Dialogue: 0,1:04:54.81,1:04:55.81,ZH,,0000,0000,0000,,{\rZH}然后我完全上钩\N{\rEN}{\fs10}\N{\rEN}and I get totally suckered in
+Dialogue: 0,1:04:56.40,1:04:57.85,ZH,,0000,0000,0000,,{\rZH}再也分不清对错\N{\rEN}{\fs10}\N{\rEN}and don't know what's right from wrong anymore.
+Dialogue: 0,1:04:57.94,1:05:00.35,ZH,,0000,0000,0000,,{\rZH}抱歉 我不吃这套\N{\rEN}{\fs10}\N{\rEN}Well, sorry. I'm not buying it.
+Dialogue: 0,1:05:00.44,1:05:02.85,ZH,,0000,0000,0000,,{\rZH}我不想参与你的童话\N{\rEN}{\fs10}\N{\rEN}I don't want any part of your fairy tale.
+Dialogue: 0,1:05:02.94,1:05:05.85,ZH,,0000,0000,0000,,{\rZH}我只想要我弟弟\N{\rEN}{\fs10}\N{\rEN}I just want my brother.
+Dialogue: 0,1:05:09.24,1:05:12.66,ZH,,0000,0000,0000,,{\rZH}他们……他们告诉我你的事了\N{\rEN}{\fs10}\N{\rEN}They... they told me what happened to you.
+Dialogue: 0,1:05:13.07,1:05:14.28,ZH,,0000,0000,0000,,{\rZH}你儿子的事\N{\rEN}{\fs10}\N{\rEN}To your son.
+Dialogue: 0,1:05:15.87,1:05:16.92,ZH,,0000,0000,0000,,{\rZH}是真的吗？\N{\rEN}{\fs10}\N{\rEN}Is it true?
+Dialogue: 0,1:05:18.04,1:05:20.46,ZH,,0000,0000,0000,,{\rZH}那部分 是真的\N{\rEN}{\fs10}\N{\rEN}That much, yes.
+Dialogue: 0,1:05:22.00,1:05:23.83,ZH,,0000,0000,0000,,{\rZH}你为什么要那么做？\N{\rEN}{\fs10}\N{\rEN}Why did you do it?
+Dialogue: 0,1:05:25.01,1:05:27.09,ZH,,0000,0000,0000,,{\rZH}我想让我的孩子回来\N{\rEN}{\fs10}\N{\rEN}I wanted my boy back.
+Dialogue: 0,1:05:28.72,1:05:31.97,ZH,,0000,0000,0000,,{\rZH}如果我有力量 我会做得更多\N{\rEN}{\fs10}\N{\rEN}I would have done more had I the power.
+Dialogue: 0,1:05:33.22,1:05:34.97,ZH,,0000,0000,0000,,{\rZH}你知道那种感受\N{\rEN}{\fs10}\N{\rEN}You know how that feels.
+Dialogue: 0,1:05:36.77,1:05:38.77,ZH,,0000,0000,0000,,{\rZH}我被悲伤蒙蔽了\N{\rEN}{\fs10}\N{\rEN}I was blinded by grief.
+Dialogue: 0,1:05:39.94,1:05:41.77,ZH,,0000,0000,0000,,{\rZH}我放不下他\N{\rEN}{\fs10}\N{\rEN}I couldn't let him go.
+Dialogue: 0,1:05:43.56,1:05:45.60,ZH,,0000,0000,0000,,{\rZH}别犯同样的错\N{\rEN}{\fs10}\N{\rEN}Don't make the same mistake.
+Dialogue: 0,1:05:47.49,1:05:50.49,ZH,,0000,0000,0000,,{\rZH}你必须回到父母身边\N{\rEN}{\fs10}\N{\rEN}You must return to your parents.
+Dialogue: 0,1:05:51.28,1:05:52.49,ZH,,0000,0000,0000,,{\rZH}我……\N{\rEN}{\fs10}\N{\rEN}I...
+Dialogue: 0,1:05:52.57,1:05:55.07,ZH,,0000,0000,0000,,{\rZH}没有弟弟 我回不去\N{\rEN}{\fs10}\N{\rEN}I can't go back without my brother.
+Dialogue: 0,1:05:55.54,1:05:57.16,ZH,,0000,0000,0000,,{\rZH}我真的做不到\N{\rEN}{\fs10}\N{\rEN}I just can't.
+Dialogue: 0,1:05:57.25,1:05:58.91,ZH,,0000,0000,0000,,{\rZH}求你了 孩子\N{\rEN}{\fs10}\N{\rEN}Please, child.
+Dialogue: 0,1:05:59.00,1:06:00.33,ZH,,0000,0000,0000,,{\rZH}他就在这儿某处\N{\rEN}{\fs10}\N{\rEN}He's here somewhere
+Dialogue: 0,1:06:01.41,1:06:02.71,ZH,,0000,0000,0000,,{\rZH}在这片林子里\N{\rEN}{\fs10}\N{\rEN}in these woods.
+Dialogue: 0,1:06:03.21,1:06:04.96,ZH,,0000,0000,0000,,{\rZH}我还能找到他\N{\rEN}{\fs10}\N{\rEN}I can still find him.
+Dialogue: 0,1:06:05.05,1:06:07.59,ZH,,0000,0000,0000,,{\rZH}不 孩子 你找不到\N{\rEN}{\fs10}\N{\rEN}No, child. You cannot.
+Dialogue: 0,1:06:07.67,1:06:09.30,ZH,,0000,0000,0000,,{\rZH}我能\N{\rEN}{\fs10}\N{\rEN}Yes, I can.
+Dialogue: 0,1:06:09.72,1:06:11.09,ZH,,0000,0000,0000,,{\rZH}我不离开他\N{\rEN}{\fs10}\N{\rEN}I'm not leaving him.
+Dialogue: 0,1:06:11.17,1:06:12.51,ZH,,0000,0000,0000,,{\rZH}原谅我\N{\rEN}{\fs10}\N{\rEN}Forgive me.
+Dialogue: 0,1:06:12.59,1:06:15.92,ZH,,0000,0000,0000,,{\rZH}我希望还有别的办法说服你\N{\rEN}{\fs10}\N{\rEN}I wish there was another way to convince you.
+Dialogue: 0,1:06:16.02,1:06:18.39,ZH,,0000,0000,0000,,{\rZH}你……你从哪儿弄来的？\N{\rEN}{\fs10}\N{\rEN}Where-- where did you get this?
+Dialogue: 0,1:06:18.48,1:06:20.73,ZH,,0000,0000,0000,,{\rZH}我的郊狼在林子里找到的\N{\rEN}{\fs10}\N{\rEN}My coyotes found this in the woods.
+Dialogue: 0,1:06:20.81,1:06:22.06,ZH,,0000,0000,0000,,{\rZH}不 不\N{\rEN}{\fs10}\N{\rEN}No. No.
+Dialogue: 0,1:06:22.14,1:06:23.93,ZH,,0000,0000,0000,,{\rZH}对不起 亲爱的\N{\rEN}{\fs10}\N{\rEN}I'm sorry, my dear.
+Dialogue: 0,1:06:24.02,1:06:26.18,ZH,,0000,0000,0000,,{\rZH}我知道你心里沉重\N{\rEN}{\fs10}\N{\rEN}I know your heart is heavy,
+Dialogue: 0,1:06:26.28,1:06:28.44,ZH,,0000,0000,0000,,{\rZH}可你必须回到父母身边\N{\rEN}{\fs10}\N{\rEN}but you must return to your parents.
+Dialogue: 0,1:06:28.53,1:06:30.69,ZH,,0000,0000,0000,,{\rZH}-我不能 -你必须\N{\rEN}{\fs10}\N{\rEN}-I can't. -You must.
+Dialogue: 0,1:06:30.78,1:06:32.11,ZH,,0000,0000,0000,,{\rZH}他们有权知道\N{\rEN}{\fs10}\N{\rEN}They deserve to know.
+Dialogue: 0,1:06:32.19,1:06:34.49,ZH,,0000,0000,0000,,{\rZH}我答应过会照顾他\N{\rEN}{\fs10}\N{\rEN}I promised I'd take care of him.
+Dialogue: 0,1:06:35.16,1:06:37.66,ZH,,0000,0000,0000,,{\rZH}我答应过不带他出门\N{\rEN}{\fs10}\N{\rEN}I promised I wouldn't take him out.
+Dialogue: 0,1:06:37.75,1:06:38.79,ZH,,0000,0000,0000,,{\rZH}听我说\N{\rEN}{\fs10}\N{\rEN}Listen to me.
+Dialogue: 0,1:06:39.45,1:06:42.95,ZH,,0000,0000,0000,,{\rZH}一个母亲有权为失去的孩子哀悼\N{\rEN}{\fs10}\N{\rEN}A mother has the right to grieve her lost baby.
+Dialogue: 0,1:06:43.04,1:06:44.70,ZH,,0000,0000,0000,,{\rZH}这一点我懂\N{\rEN}{\fs10}\N{\rEN}This much I understand.
+Dialogue: 0,1:06:45.34,1:06:48.30,ZH,,0000,0000,0000,,{\rZH}别延长他们的痛苦\N{\rEN}{\fs10}\N{\rEN}Do not prolong their suffering.
+Dialogue: 0,1:06:50.26,1:06:51.26,ZH,,0000,0000,0000,,{\rZH}好\N{\rEN}{\fs10}\N{\rEN}Okay.
+Dialogue: 0,1:08:20.51,1:08:21.85,ZH,,0000,0000,0000,,{\rZH}那对你没好处\N{\rEN}{\fs10}\N{\rEN}That can't be good for you.
+Dialogue: 0,1:08:23.22,1:08:24.51,ZH,,0000,0000,0000,,{\rZH}高纤维\N{\rEN}{\fs10}\N{\rEN}High fiber.
+Dialogue: 0,1:08:26.36,1:08:27.90,ZH,,0000,0000,0000,,{\rZH}你知道吗 我给你弄来那些钥匙时\N{\rEN}{\fs10}\N{\rEN}You know, when I got you those keys,
+Dialogue: 0,1:08:27.98,1:08:29.90,ZH,,0000,0000,0000,,{\rZH}我以为你心情会好一点\N{\rEN}{\fs10}\N{\rEN}I thought your mood might improve a little.
+Dialogue: 0,1:08:29.98,1:08:34.69,ZH,,0000,0000,0000,,{\rZH}我们被关在这么高的地方 钥匙有什么用？\N{\rEN}{\fs10}\N{\rEN}What use are keys when we're all the way up?
+Dialogue: 0,1:08:36.66,1:08:37.82,ZH,,0000,0000,0000,,{\rZH}什么？\N{\rEN}{\fs10}\N{\rEN}What?
+Dialogue: 0,1:08:46.67,1:08:48.13,ZH,,0000,0000,0000,,{\rZH}还要多久 老鼠？\N{\rEN}{\fs10}\N{\rEN}How much longer, rat?
+Dialogue: 0,1:08:48.21,1:08:50.29,ZH,,0000,0000,0000,,{\rZH}我已经在尽力了\N{\rEN}{\fs10}\N{\rEN}I am doing the best I can here.
+Dialogue: 0,1:08:51.63,1:08:54.13,ZH,,0000,0000,0000,,{\rZH}我是说 一杯水总不至于……\N{\rEN}{\fs10}\N{\rEN}I mean, a glass of water wouldn't...
+Dialogue: 0,1:08:58.72,1:08:59.93,ZH,,0000,0000,0000,,{\rZH}哇！\N{\rEN}{\fs10}\N{\rEN}Whoa!
+Dialogue: 0,1:09:12.40,1:09:14.02,ZH,,0000,0000,0000,,{\rZH}你没事吧？\N{\rEN}{\fs10}\N{\rEN}Are you okay?
+Dialogue: 0,1:09:14.44,1:09:16.44,ZH,,0000,0000,0000,,{\rZH}再好不过\N{\rEN}{\fs10}\N{\rEN}Never better.
+Dialogue: 0,1:09:16.53,1:09:18.61,ZH,,0000,0000,0000,,{\rZH}尼芙的臂力我可不敢说\N{\rEN}{\fs10}\N{\rEN}I can't say the same about Niamh's grip.
+Dialogue: 0,1:09:18.70,1:09:21.32,ZH,,0000,0000,0000,,{\rZH}这孩子比看上去沉 行吗？\N{\rEN}{\fs10}\N{\rEN}The kid's heavier than he looks. Okay?
+Dialogue: 0,1:09:21.41,1:09:23.41,ZH,,0000,0000,0000,,{\rZH}-还给你 -好吧 有什么招使出来\N{\rEN}{\fs10}\N{\rEN}-Back to ya. -Well, give me what you got.
+Dialogue: 0,1:09:23.49,1:09:24.49,ZH,,0000,0000,0000,,{\rZH}天啊 天啊 天啊\N{\rEN}{\fs10}\N{\rEN}Man, oh, man, oh, man, oh, man.
+Dialogue: 0,1:09:42.01,1:09:43.01,ZH,,0000,0000,0000,,{\rZH}谢谢\N{\rEN}{\fs10}\N{\rEN}Thanks.
+Dialogue: 0,1:09:43.09,1:09:44.80,ZH,,0000,0000,0000,,{\rZH}嗯哼！\N{\rEN}{\fs10}\N{\rEN}Uh-huh!
+Dialogue: 0,1:09:48.81,1:09:50.35,ZH,,0000,0000,0000,,{\rZH}哇！\N{\rEN}{\fs10}\N{\rEN}Whoa!
+Dialogue: 0,1:09:51.23,1:09:53.31,ZH,,0000,0000,0000,,{\rZH}我好像尿裤子了\N{\rEN}{\fs10}\N{\rEN}I think I might have wet myself.
+Dialogue: 0,1:09:53.39,1:09:56.64,ZH,,0000,0000,0000,,{\rZH}给我一个不松手的好理由\N{\rEN}{\fs10}\N{\rEN}Give me one good reason why I shouldn't let you fall.
+Dialogue: 0,1:09:56.74,1:09:59.07,ZH,,0000,0000,0000,,{\rZH}因为我要帮你逃跑\N{\rEN}{\fs10}\N{\rEN}Because I'm gonna help you escape.
+Dialogue: 0,1:10:00.07,1:10:01.15,ZH,,0000,0000,0000,,{\rZH}够了\N{\rEN}{\fs10}\N{\rEN}Good enough.
+Dialogue: 0,1:10:01.70,1:10:03.24,ZH,,0000,0000,0000,,{\rZH}-尼芙！ -怎么了？\N{\rEN}{\fs10}\N{\rEN}-Niamh! -Yeah?
+Dialogue: 0,1:10:03.32,1:10:05.20,ZH,,0000,0000,0000,,{\rZH}你的叛徒掉了\N{\rEN}{\fs10}\N{\rEN}You dropped your turncoat.
+Dialogue: 0,1:10:28.18,1:10:30.35,ZH,,0000,0000,0000,,{\rZH}天啊 天啊 天啊\N{\rEN}{\fs10}\N{\rEN}Oh, my God. Oh, my God. Oh, my God.
+Dialogue: 0,1:10:38.86,1:10:40.24,ZH,,0000,0000,0000,,{\rZH}哇 哇 哇\N{\rEN}{\fs10}\N{\rEN}Whoa, whoa, whoa.
+Dialogue: 0,1:10:46.37,1:10:48.29,ZH,,0000,0000,0000,,{\rZH}对一个瘦弱的小崽子来说不错\N{\rEN}{\fs10}\N{\rEN}Not bad for a weedy little runt.
+Dialogue: 0,1:10:57.42,1:10:58.92,ZH,,0000,0000,0000,,{\rZH}你刚才干得不错\N{\rEN}{\fs10}\N{\rEN}You did good back there.
+Dialogue: 0,1:10:59.01,1:11:01.51,ZH,,0000,0000,0000,,{\rZH}就当你们是荣誉强盗吧\N{\rEN}{\fs10}\N{\rEN}Consider yourselves honorary bandits.
+Dialogue: 0,1:11:01.59,1:11:03.67,ZH,,0000,0000,0000,,{\rZH}-哦 不 真的 -你们不用这样\N{\rEN}{\fs10}\N{\rEN}-Oh. No, really. -You don't have to do that.
+Dialogue: 0,1:11:05.02,1:11:06.68,ZH,,0000,0000,0000,,{\rZH}-好吧 -太好了\N{\rEN}{\fs10}\N{\rEN}-Okay. -Great.
+Dialogue: 0,1:11:17.28,1:11:18.28,ZH,,0000,0000,0000,,{\rZH}什么？\N{\rEN}{\fs10}\N{\rEN}What?
+Dialogue: 0,1:11:18.78,1:11:19.78,ZH,,0000,0000,0000,,{\rZH}他们不见了\N{\rEN}{\fs10}\N{\rEN}They're gone.
+Dialogue: 0,1:11:19.86,1:11:22.28,ZH,,0000,0000,0000,,{\rZH}哦 那女巫在搞什么鬼？\N{\rEN}{\fs10}\N{\rEN}Oh, what is that witch up to?
+Dialogue: 0,1:11:22.36,1:11:24.28,ZH,,0000,0000,0000,,{\rZH}哦 哦 我知道 我知道\N{\rEN}{\fs10}\N{\rEN}Oh, oh, I know, I know.
+Dialogue: 0,1:11:25.58,1:11:27.33,ZH,,0000,0000,0000,,{\rZH}呃…… 呃……\N{\rEN}{\fs10}\N{\rEN}Uh... uh...
+Dialogue: 0,1:11:27.41,1:11:30.66,ZH,,0000,0000,0000,,{\rZH}她说她要用普鲁的小弟弟献祭\N{\rEN}{\fs10}\N{\rEN}She said she was gonna sacrifice Prue's baby brother.
+Dialogue: 0,1:11:31.87,1:11:32.99,ZH,,0000,0000,0000,,{\rZH}她说她要杀了他\N{\rEN}{\fs10}\N{\rEN}She said she was gonna kill him
+Dialogue: 0,1:11:33.08,1:11:34.37,ZH,,0000,0000,0000,,{\rZH}这样她就能控制常春藤\N{\rEN}{\fs10}\N{\rEN}so that she could control the ivy.
+Dialogue: 0,1:11:34.45,1:11:36.62,ZH,,0000,0000,0000,,{\rZH}-不 -我觉得是某种……\N{\rEN}{\fs10}\N{\rEN}-No. -I think it's some kind of...
+Dialogue: 0,1:11:36.71,1:11:38.09,ZH,,0000,0000,0000,,{\rZH}黑魔法之类的东西\N{\rEN}{\fs10}\N{\rEN}black magic type thing.
+Dialogue: 0,1:11:38.17,1:11:39.50,ZH,,0000,0000,0000,,{\rZH}常春藤\N{\rEN}{\fs10}\N{\rEN}The ivy.
+Dialogue: 0,1:11:39.59,1:11:41.30,ZH,,0000,0000,0000,,{\rZH}难怪她骚扰我们这么久\N{\rEN}{\fs10}\N{\rEN}That's why she's harried us for so long.
+Dialogue: 0,1:11:41.38,1:11:43.59,ZH,,0000,0000,0000,,{\rZH}她朝先民之林去了\N{\rEN}{\fs10}\N{\rEN}She's headed for the Ancients' Grove.
+Dialogue: 0,1:11:43.67,1:11:45.21,ZH,,0000,0000,0000,,{\rZH}她想从我们手里夺走它\N{\rEN}{\fs10}\N{\rEN}She means to take it from us.
+Dialogue: 0,1:11:45.31,1:11:47.01,ZH,,0000,0000,0000,,{\rZH}先民之林？\N{\rEN}{\fs10}\N{\rEN}The Ancients' Grove?
+Dialogue: 0,1:11:47.10,1:11:49.43,ZH,,0000,0000,0000,,{\rZH}对常春藤的主根\N{\rEN}{\fs10}\N{\rEN}Aye, the taproot of the ivy.
+Dialogue: 0,1:11:49.51,1:11:50.93,ZH,,0000,0000,0000,,{\rZH}它生长的地方\N{\rEN}{\fs10}\N{\rEN}The place from which it grows
+Dialogue: 0,1:11:51.01,1:11:52.35,ZH,,0000,0000,0000,,{\rZH}也是它如今沉睡的地方\N{\rEN}{\fs10}\N{\rEN}and where it now sleeps.
+Dialogue: 0,1:11:52.43,1:11:53.76,ZH,,0000,0000,0000,,{\rZH}那是我们的家\N{\rEN}{\fs10}\N{\rEN}It's our home.
+Dialogue: 0,1:11:53.85,1:11:56.26,ZH,,0000,0000,0000,,{\rZH}不能让她把常春藤控制在手里\N{\rEN}{\fs10}\N{\rEN}We can't let her get the ivy under her hand.
+Dialogue: 0,1:11:56.36,1:11:57.44,ZH,,0000,0000,0000,,{\rZH}她会让我们全都窒息\N{\rEN}{\fs10}\N{\rEN}She'll smother us all.
+Dialogue: 0,1:11:58.07,1:11:59.73,ZH,,0000,0000,0000,,{\rZH}那我们就得确保先到那儿\N{\rEN}{\fs10}\N{\rEN}Then we'll have to make sure we get there first.
+Dialogue: 0,1:11:59.82,1:12:02.82,ZH,,0000,0000,0000,,{\rZH}她带着那么多部队和大炮 走不快\N{\rEN}{\fs10}\N{\rEN}She'll move slow with all those troops and cannons.
+Dialogue: 0,1:12:02.90,1:12:04.57,ZH,,0000,0000,0000,,{\rZH}她会走大路\N{\rEN}{\fs10}\N{\rEN}She'll stick to the roads.
+Dialogue: 0,1:12:05.12,1:12:07.78,ZH,,0000,0000,0000,,{\rZH}我们就拼命跑\N{\rEN}{\fs10}\N{\rEN}And we'll run like hell.
+Dialogue: 0,1:12:53.32,1:12:54.49,ZH,,0000,0000,0000,,{\rZH}妈妈？\N{\rEN}{\fs10}\N{\rEN}Mom?
+Dialogue: 0,1:12:54.57,1:12:55.95,ZH,,0000,0000,0000,,{\rZH}爸爸？\N{\rEN}{\fs10}\N{\rEN}Dad?
+Dialogue: 0,1:12:56.04,1:12:57.08,ZH,,0000,0000,0000,,{\rZH}宝贝\N{\rEN}{\fs10}\N{\rEN}Sweetheart.
+Dialogue: 0,1:12:57.75,1:13:01.08,ZH,,0000,0000,0000,,{\rZH}我真对不起\N{\rEN}{\fs10}\N{\rEN}I'm so sorry.
+Dialogue: 0,1:13:01.63,1:13:03.83,ZH,,0000,0000,0000,,{\rZH}都是我的错\N{\rEN}{\fs10}\N{\rEN}This is all my fault.
+Dialogue: 0,1:13:03.92,1:13:06.38,ZH,,0000,0000,0000,,{\rZH}-哦 亲爱的 -普鲁 不\N{\rEN}{\fs10}\N{\rEN}-Oh, honey. -Prue. No.
+Dialogue: 0,1:13:06.47,1:13:07.72,ZH,,0000,0000,0000,,{\rZH}是我们的错\N{\rEN}{\fs10}\N{\rEN}It's ours.
+Dialogue: 0,1:13:09.01,1:13:11.09,ZH,,0000,0000,0000,,{\rZH}一直都是我们的错\N{\rEN}{\fs10}\N{\rEN}It's always been our fault.
+Dialogue: 0,1:13:12.72,1:13:14.14,ZH,,0000,0000,0000,,{\rZH}从一开始就是\N{\rEN}{\fs10}\N{\rEN}All along.
+Dialogue: 0,1:13:14.22,1:13:16.47,ZH,,0000,0000,0000,,{\rZH}-亲爱的 求你了 -她该知道\N{\rEN}{\fs10}\N{\rEN}-Honey, please. -She needs to know.
+Dialogue: 0,1:13:16.56,1:13:18.40,ZH,,0000,0000,0000,,{\rZH}该知道什么？\N{\rEN}{\fs10}\N{\rEN}Needs to know what?
+Dialogue: 0,1:13:20.48,1:13:23.69,ZH,,0000,0000,0000,,{\rZH}也许你 呃 最好坐下听\N{\rEN}{\fs10}\N{\rEN}Maybe you should, um, sit down for this.
+Dialogue: 0,1:13:30.41,1:13:31.66,ZH,,0000,0000,0000,,{\rZH}这个 呃……\N{\rEN}{\fs10}\N{\rEN}This, um...
+Dialogue: 0,1:13:32.16,1:13:34.53,ZH,,0000,0000,0000,,{\rZH}你跟我们说的那个女人\N{\rEN}{\fs10}\N{\rEN}This woman that you told us about,
+Dialogue: 0,1:13:34.61,1:13:36.11,ZH,,0000,0000,0000,,{\rZH}那个寡居督主\N{\rEN}{\fs10}\N{\rEN}that Dowager Governess.
+Dialogue: 0,1:13:38.12,1:13:41.75,ZH,,0000,0000,0000,,{\rZH}很久很久以前 在你出生之前\N{\rEN}{\fs10}\N{\rEN}Long, long ago, before you were born,
+Dialogue: 0,1:13:43.12,1:13:44.42,ZH,,0000,0000,0000,,{\rZH}我们见过她\N{\rEN}{\fs10}\N{\rEN}we met her.
+Dialogue: 0,1:13:47.55,1:13:49.26,ZH,,0000,0000,0000,,{\rZH}我全都告诉你\N{\rEN}{\fs10}\N{\rEN}I'll tell you everything.
+Dialogue: 0,1:13:49.93,1:13:53.47,ZH,,0000,0000,0000,,{\rZH}但请你答应 只是听\N{\rEN}{\fs10}\N{\rEN}But please, promise you'll just listen.
+Dialogue: 0,1:13:54.30,1:13:55.30,ZH,,0000,0000,0000,,{\rZH}好吗？\N{\rEN}{\fs10}\N{\rEN}Okay?
+Dialogue: 0,1:13:57.10,1:13:58.44,ZH,,0000,0000,0000,,{\rZH}好\N{\rEN}{\fs10}\N{\rEN}Okay.
+Dialogue: 0,1:13:59.14,1:14:01.73,ZH,,0000,0000,0000,,{\rZH}很久以前 你妈妈和我相识\N{\rEN}{\fs10}\N{\rEN}A long time ago, your mother and I met,
+Dialogue: 0,1:14:01.81,1:14:06.44,ZH,,0000,0000,0000,,{\rZH}我们相爱 结婚 然后……\N{\rEN}{\fs10}\N{\rEN}and we fell in love, and we got married, and...
+Dialogue: 0,1:14:06.53,1:14:08.40,ZH,,0000,0000,0000,,{\rZH}然后买了这栋房子\N{\rEN}{\fs10}\N{\rEN}and we bought this house.
+Dialogue: 0,1:14:09.11,1:14:12.49,ZH,,0000,0000,0000,,{\rZH}我们的童话生活只差一步\N{\rEN}{\fs10}\N{\rEN}And all that was left before our fairytale life
+Dialogue: 0,1:14:12.57,1:14:17.45,ZH,,0000,0000,0000,,{\rZH}就能迎来幸福结局 就差生个孩子\N{\rEN}{\fs10}\N{\rEN}got its happy ever after was for us to have a baby.
+Dialogue: 0,1:14:18.58,1:14:20.25,ZH,,0000,0000,0000,,{\rZH}可是 呃……\N{\rEN}{\fs10}\N{\rEN}But, um...
+Dialogue: 0,1:14:20.33,1:14:22.46,ZH,,0000,0000,0000,,{\rZH}可就是没能如愿 你知道吗？\N{\rEN}{\fs10}\N{\rEN}But it wasn't to be, you know?
+Dialogue: 0,1:14:23.00,1:14:24.87,ZH,,0000,0000,0000,,{\rZH}一直没怀上\N{\rEN}{\fs10}\N{\rEN}It just never happened.
+Dialogue: 0,1:14:25.84,1:14:27.76,ZH,,0000,0000,0000,,{\rZH}我们心都碎了\N{\rEN}{\fs10}\N{\rEN}And we were heartbroken.
+Dialogue: 0,1:14:29.72,1:14:32.92,ZH,,0000,0000,0000,,{\rZH}我们看过治疗师 针灸师\N{\rEN}{\fs10}\N{\rEN}We saw healers, acupuncturists,
+Dialogue: 0,1:14:33.01,1:14:35.01,ZH,,0000,0000,0000,,{\rZH}连……连西医也看过\N{\rEN}{\fs10}\N{\rEN}e-even Western doctors.
+Dialogue: 0,1:14:35.10,1:14:37.93,ZH,,0000,0000,0000,,{\rZH}什么都试过了\N{\rEN}{\fs10}\N{\rEN}You name it, we tried everything.
+Dialogue: 0,1:14:38.39,1:14:42.43,ZH,,0000,0000,0000,,{\rZH}然后有一天 办法自己找上门了\N{\rEN}{\fs10}\N{\rEN}And then one day, a solution presented itself.
+Dialogue: 0,1:14:42.98,1:14:45.35,ZH,,0000,0000,0000,,{\rZH}我们看到一则广告\N{\rEN}{\fs10}\N{\rEN}We saw this ad.
+Dialogue: 0,1:14:45.44,1:14:49.28,ZH,,0000,0000,0000,,{\rZH}把我们引到一个奇怪的小市场摊位\N{\rEN}{\fs10}\N{\rEN}It directed us to a strange little market stall.
+Dialogue: 0,1:14:50.44,1:14:51.44,ZH,,0000,0000,0000,,{\rZH}呃……\N{\rEN}{\fs10}\N{\rEN}Um...
+Dialogue: 0,1:14:51.53,1:14:52.86,ZH,,0000,0000,0000,,{\rZH}我是说 我知道我们以前\N{\rEN}{\fs10}\N{\rEN}I mean, I know we've done
+Dialogue: 0,1:14:52.94,1:14:54.57,ZH,,0000,0000,0000,,{\rZH}干过一些挺怪的事 可是……\N{\rEN}{\fs10}\N{\rEN}some pretty weird stuff in the past, but...
+Dialogue: 0,1:14:54.65,1:14:56.65,ZH,,0000,0000,0000,,{\rZH}你答应过不再提火人节的\N{\rEN}{\fs10}\N{\rEN}You promised you wouldn't bring up Burning Man again.
+Dialogue: 0,1:14:56.75,1:14:57.75,ZH,,0000,0000,0000,,{\rZH}拜托\N{\rEN}{\fs10}\N{\rEN}Come on.
+Dialogue: 0,1:14:57.83,1:14:59.20,ZH,,0000,0000,0000,,{\rZH}♪ 哦 喂——哦 ♪\N{\rEN}{\fs10}\N{\rEN}♪ Oh way-oh ♪
+Dialogue: 0,1:15:00.54,1:15:04.16,ZH,,0000,0000,0000,,{\rZH}♪ 现在我们看清了警告和征兆 ♪\N{\rEN}{\fs10}\N{\rEN}♪ Now we can see the warnings And the signs ♪
+Dialogue: 0,1:15:04.25,1:15:05.58,ZH,,0000,0000,0000,,{\rZH}♪ 读懂了字里行间的意思…… ♪\N{\rEN}{\fs10}\N{\rEN}♪ Reading between The lines... ♪
+Dialogue: 0,1:15:06.01,1:15:09.38,ZH,,0000,0000,0000,,{\rZH}对 那是撒旦教的 那是撒旦教的符号\N{\rEN}{\fs10}\N{\rEN}Yeah, those are Satanic. Those are Satanic symbols.
+Dialogue: 0,1:15:09.46,1:15:10.80,ZH,,0000,0000,0000,,{\rZH}这可不太妙\N{\rEN}{\fs10}\N{\rEN}That's not ideal.
+Dialogue: 0,1:15:11.30,1:15:13.71,ZH,,0000,0000,0000,,{\rZH}欢迎 欢迎\N{\rEN}{\fs10}\N{\rEN}Welcome, welcome.
+Dialogue: 0,1:15:14.26,1:15:17.05,ZH,,0000,0000,0000,,{\rZH}别磨蹭 靠近点\N{\rEN}{\fs10}\N{\rEN}Don't dawdle. Come closer.
+Dialogue: 0,1:15:21.10,1:15:22.81,ZH,,0000,0000,0000,,{\rZH}只是友好地咬一口\N{\rEN}{\fs10}\N{\rEN}Just a friendly nip.
+Dialogue: 0,1:15:22.89,1:15:24.14,ZH,,0000,0000,0000,,{\rZH}差点把我手指咬掉\N{\rEN}{\fs10}\N{\rEN}It almost took my finger off.
+Dialogue: 0,1:15:25.40,1:15:26.53,ZH,,0000,0000,0000,,{\rZH}它很友好\N{\rEN}{\fs10}\N{\rEN}It's very friendly.
+Dialogue: 0,1:15:26.61,1:15:28.03,ZH,,0000,0000,0000,,{\rZH}那么 我能帮什么忙？\N{\rEN}{\fs10}\N{\rEN}Now, how might I help?
+Dialogue: 0,1:15:28.44,1:15:31.28,ZH,,0000,0000,0000,,{\rZH}呃 我们不确定是不是——\N{\rEN}{\fs10}\N{\rEN}Well, uh, we're not totally sure there's--
+Dialogue: 0,1:15:31.36,1:15:32.53,ZH,,0000,0000,0000,,{\rZH}我们生不了孩子\N{\rEN}{\fs10}\N{\rEN}We can't have children.
+Dialogue: 0,1:15:34.15,1:15:36.28,ZH,,0000,0000,0000,,{\rZH}我们太想要个孩子了\N{\rEN}{\fs10}\N{\rEN}And we want a baby so much.
+Dialogue: 0,1:15:36.37,1:15:38.45,ZH,,0000,0000,0000,,{\rZH}你的……你的广告上说 呃……\N{\rEN}{\fs10}\N{\rEN}And your-- your ad said, um...
+Dialogue: 0,1:15:38.54,1:15:40.12,ZH,,0000,0000,0000,,{\rZH}说实话\N{\rEN}{\fs10}\N{\rEN}I mean, to be honest,
+Dialogue: 0,1:15:40.20,1:15:41.74,ZH,,0000,0000,0000,,{\rZH}我们不知道该怎么理解\N{\rEN}{\fs10}\N{\rEN}we didn't know what to make of it.
+Dialogue: 0,1:15:42.29,1:15:45.37,ZH,,0000,0000,0000,,{\rZH}那要看你们想怎么理解\N{\rEN}{\fs10}\N{\rEN}That all depends on what you want to make of it,
+Dialogue: 0,1:15:45.46,1:15:49.00,ZH,,0000,0000,0000,,{\rZH}以及你们愿意走多远\N{\rEN}{\fs10}\N{\rEN}and how far you're willing to go.
+Dialogue: 0,1:15:49.42,1:15:50.92,ZH,,0000,0000,0000,,{\rZH}不惜一切代价\N{\rEN}{\fs10}\N{\rEN}Whatever it takes.
+Dialogue: 0,1:15:51.80,1:15:53.00,ZH,,0000,0000,0000,,{\rZH}你们确定？\N{\rEN}{\fs10}\N{\rEN}You're sure?
+Dialogue: 0,1:15:53.09,1:15:55.42,ZH,,0000,0000,0000,,{\rZH}不惜一切代价\N{\rEN}{\fs10}\N{\rEN}Whatever it takes.
+Dialogue: 0,1:15:55.51,1:15:56.81,ZH,,0000,0000,0000,,{\rZH}太好了\N{\rEN}{\fs10}\N{\rEN}Perfect.
+Dialogue: 0,1:16:05.57,1:16:07.36,ZH,,0000,0000,0000,,{\rZH}走开！ 走开！\N{\rEN}{\fs10}\N{\rEN}Shoo! Shoo!
+Dialogue: 0,1:16:11.02,1:16:16.11,ZH,,0000,0000,0000,,{\rZH}日落时分 到河对岸的悬崖上\N{\rEN}{\fs10}\N{\rEN}At the set of sun upon the bluffs over the river,
+Dialogue: 0,1:16:16.20,1:16:19.41,ZH,,0000,0000,0000,,{\rZH}带着这个铃铛 摇响它\N{\rEN}{\fs10}\N{\rEN}there take this bell and ring it
+Dialogue: 0,1:16:19.49,1:16:23.53,ZH,,0000,0000,0000,,{\rZH}等着雾里出来的东西\N{\rEN}{\fs10}\N{\rEN}and wait for what comes through the fog.
+Dialogue: 0,1:16:52.11,1:16:53.94,ZH,,0000,0000,0000,,{\rZH}呃……\N{\rEN}{\fs10}\N{\rEN}Uh...
+Dialogue: 0,1:16:54.02,1:16:57.06,ZH,,0000,0000,0000,,{\rZH}我不知道 我感觉不太妙\N{\rEN}{\fs10}\N{\rEN}I don't know. I'm getting bad vibes.
+Dialogue: 0,1:16:58.32,1:17:00.78,ZH,,0000,0000,0000,,{\rZH}这地方看着就像\N{\rEN}{\fs10}\N{\rEN}This just seems like where
+Dialogue: 0,1:17:00.87,1:17:02.53,ZH,,0000,0000,0000,,{\rZH}你我这种人会被谋杀掉的地方\N{\rEN}{\fs10}\N{\rEN}people like you and me get murdered.
+Dialogue: 0,1:17:02.62,1:17:03.70,ZH,,0000,0000,0000,,{\rZH}看！\N{\rEN}{\fs10}\N{\rEN}Look!
+Dialogue: 0,1:17:23.26,1:17:25.72,ZH,,0000,0000,0000,,{\rZH}呃…… 你好\N{\rEN}{\fs10}\N{\rEN}Um... Hi.
+Dialogue: 0,1:17:26.40,1:17:28.94,ZH,,0000,0000,0000,,{\rZH}你们想要孩子？\N{\rEN}{\fs10}\N{\rEN}You wish to have a baby?
+Dialogue: 0,1:17:29.02,1:17:30.52,ZH,,0000,0000,0000,,{\rZH}哦 比什么都想\N{\rEN}{\fs10}\N{\rEN}Oh, more than anything.
+Dialogue: 0,1:17:30.60,1:17:32.98,ZH,,0000,0000,0000,,{\rZH}我会让你怀上孩子\N{\rEN}{\fs10}\N{\rEN}I'll make you with child.
+Dialogue: 0,1:17:33.06,1:17:34.73,ZH,,0000,0000,0000,,{\rZH}但有代价\N{\rEN}{\fs10}\N{\rEN}But there is a price.
+Dialogue: 0,1:17:35.19,1:17:37.77,ZH,,0000,0000,0000,,{\rZH}第一个孩子归你们抚养\N{\rEN}{\fs10}\N{\rEN}The first child is yours to raise
+Dialogue: 0,1:17:37.86,1:17:40.57,ZH,,0000,0000,0000,,{\rZH}疼爱 珍惜\N{\rEN}{\fs10}\N{\rEN}and love and cherish.
+Dialogue: 0,1:17:41.16,1:17:46.11,ZH,,0000,0000,0000,,{\rZH}但第二个孩子归我\N{\rEN}{\fs10}\N{\rEN}But the second child belongs to me.
+Dialogue: 0,1:17:46.83,1:17:48.67,ZH,,0000,0000,0000,,{\rZH}我……我不确定我……\N{\rEN}{\fs10}\N{\rEN}I-I'm not sure I...
+Dialogue: 0,1:17:48.75,1:17:50.21,ZH,,0000,0000,0000,,{\rZH}我们能单独谈一分钟吗？\N{\rEN}{\fs10}\N{\rEN}Could we have a minute?
+Dialogue: 0,1:17:51.08,1:17:53.08,ZH,,0000,0000,0000,,{\rZH}她疯了 我们不干\N{\rEN}{\fs10}\N{\rEN}She's insane. We're not doing this.
+Dialogue: 0,1:17:53.17,1:17:55.08,ZH,,0000,0000,0000,,{\rZH}-可万一呢？ -万一什么？\N{\rEN}{\fs10}\N{\rEN}-But what if? -What if what?
+Dialogue: 0,1:17:55.17,1:17:56.46,ZH,,0000,0000,0000,,{\rZH}万一真成了呢？\N{\rEN}{\fs10}\N{\rEN}What if it works?
+Dialogue: 0,1:17:56.55,1:17:59.84,ZH,,0000,0000,0000,,{\rZH}亲爱的 就算——好 就算这是个大万一——\N{\rEN}{\fs10}\N{\rEN}Honey, even if-- okay, and it's a big if--
+Dialogue: 0,1:17:59.93,1:18:01.55,ZH,,0000,0000,0000,,{\rZH}她说的那些呢？\N{\rEN}{\fs10}\N{\rEN}what she's saying?
+Dialogue: 0,1:18:01.63,1:18:05.51,ZH,,0000,0000,0000,,{\rZH}送走我们的第二个孩子？ 这……\N{\rEN}{\fs10}\N{\rEN}Give away our second child? I mean, that's--
+Dialogue: 0,1:18:05.60,1:18:06.69,ZH,,0000,0000,0000,,{\rZH}嗯？\N{\rEN}{\fs10}\N{\rEN}Hmm?
+Dialogue: 0,1:18:07.19,1:18:11.35,ZH,,0000,0000,0000,,{\rZH}那我们就确保只生一个\N{\rEN}{\fs10}\N{\rEN}Then we'll make absolutely sure we only have one.
+Dialogue: 0,1:18:11.44,1:18:14.02,ZH,,0000,0000,0000,,{\rZH}- 我不知道 - 万一呢？\N{\rEN}{\fs10}\N{\rEN}- I don't know. - What if?
+Dialogue: 0,1:18:19.82,1:18:20.99,ZH,,0000,0000,0000,,{\rZH}-好 -好\N{\rEN}{\fs10}\N{\rEN}-Yes. -Yes.
+Dialogue: 0,1:18:26.83,1:18:28.62,ZH,,0000,0000,0000,,{\rZH}交易达成\N{\rEN}{\fs10}\N{\rEN}The deal is done.
+Dialogue: 0,1:18:35.92,1:18:38.22,ZH,,0000,0000,0000,,{\rZH}然后就有了你\N{\rEN}{\fs10}\N{\rEN}And then there was you.
+Dialogue: 0,1:18:39.01,1:18:40.88,ZH,,0000,0000,0000,,{\rZH}你那么完美\N{\rEN}{\fs10}\N{\rEN}And you were perfect.
+Dialogue: 0,1:18:41.38,1:18:44.72,ZH,,0000,0000,0000,,{\rZH}我们从没打算再要一个\N{\rEN}{\fs10}\N{\rEN}We never intended to have another.
+Dialogue: 0,1:18:44.80,1:18:46.92,ZH,,0000,0000,0000,,{\rZH}我们甚至觉得不可能\N{\rEN}{\fs10}\N{\rEN}We didn't even think it was possible.
+Dialogue: 0,1:18:47.60,1:18:51.81,ZH,,0000,0000,0000,,{\rZH}可 呃 麦克来了 然后 呃……\N{\rEN}{\fs10}\N{\rEN}But, um, Mac came along and, um...
+Dialogue: 0,1:18:54.48,1:18:59.77,ZH,,0000,0000,0000,,{\rZH}那么 呃…… 你想说什么吗 宝贝？\N{\rEN}{\fs10}\N{\rEN}So, um... do you want to say anything, sweetheart?
+Dialogue: 0,1:19:00.28,1:19:03.90,ZH,,0000,0000,0000,,{\rZH}我不…… 我是说 什么？\N{\rEN}{\fs10}\N{\rEN}I don't... I mean, what?
+Dialogue: 0,1:19:03.99,1:19:06.74,ZH,,0000,0000,0000,,{\rZH}哦 普鲁 我们……我们搞砸了\N{\rEN}{\fs10}\N{\rEN}Oh, Prue, we... we screwed up.
+Dialogue: 0,1:19:06.83,1:19:08.41,ZH,,0000,0000,0000,,{\rZH}你们怎么能瞒着我？\N{\rEN}{\fs10}\N{\rEN}How could you keep this from me?
+Dialogue: 0,1:19:08.50,1:19:10.50,ZH,,0000,0000,0000,,{\rZH}我们犯了个可怕的错误\N{\rEN}{\fs10}\N{\rEN}We made a terrible mistake.
+Dialogue: 0,1:19:10.58,1:19:14.33,ZH,,0000,0000,0000,,{\rZH}可要不是那样 就不会有你\N{\rEN}{\fs10}\N{\rEN}But if we hadn't, we wouldn't have you.
+Dialogue: 0,1:19:15.20,1:19:16.66,ZH,,0000,0000,0000,,{\rZH}我们的家\N{\rEN}{\fs10}\N{\rEN}Our family.
+Dialogue: 0,1:19:16.76,1:19:19.05,ZH,,0000,0000,0000,,{\rZH}我们怎么会后悔呢？\N{\rEN}{\fs10}\N{\rEN}I mean, how could we ever regret that?
+Dialogue: 0,1:19:22.34,1:19:24.42,ZH,,0000,0000,0000,,{\rZH}她从一开始就想要麦克\N{\rEN}{\fs10}\N{\rEN}She wanted Mac from the beginning.
+Dialogue: 0,1:19:25.21,1:19:27.63,ZH,,0000,0000,0000,,{\rZH}这……这全是她的计划\N{\rEN}{\fs10}\N{\rEN}It-- It was her plan all along.
+Dialogue: 0,1:19:28.27,1:19:32.56,ZH,,0000,0000,0000,,{\rZH}她什么都撒谎了！\N{\rEN}{\fs10}\N{\rEN}She lied about everything!
+Dialogue: 0,1:19:33.02,1:19:34.97,ZH,,0000,0000,0000,,{\rZH}是她派乌鸦抓走麦克的\N{\rEN}{\fs10}\N{\rEN}She sent the crows to take Mac.
+Dialogue: 0,1:19:35.47,1:19:37.02,ZH,,0000,0000,0000,,{\rZH}你知道这意味着什么吗？\N{\rEN}{\fs10}\N{\rEN}Do you know what that means?
+Dialogue: 0,1:19:37.53,1:19:39.19,ZH,,0000,0000,0000,,{\rZH}他还活着！\N{\rEN}{\fs10}\N{\rEN}He's still alive!
+Dialogue: 0,1:19:40.32,1:19:42.94,ZH,,0000,0000,0000,,{\rZH}别光坐着 做点什么！\N{\rEN}{\fs10}\N{\rEN}Don't just sit there. Do something!
+Dialogue: 0,1:19:43.03,1:19:45.86,ZH,,0000,0000,0000,,{\rZH}我们报警了 发了安珀警报\N{\rEN}{\fs10}\N{\rEN}We called the police. There was an Amber alert.
+Dialogue: 0,1:19:45.95,1:19:48.37,ZH,,0000,0000,0000,,{\rZH}警察进不去 谁都进不去\N{\rEN}{\fs10}\N{\rEN}The police can't go in there. Nobody can.
+Dialogue: 0,1:19:48.45,1:19:50.04,ZH,,0000,0000,0000,,{\rZH}那我们该怎么办？\N{\rEN}{\fs10}\N{\rEN}Then what are we supposed to do?
+Dialogue: 0,1:19:50.12,1:19:52.70,ZH,,0000,0000,0000,,{\rZH}我们怎么跟不理解的东西斗？\N{\rEN}{\fs10}\N{\rEN}How do we fight something that we don't understand?
+Dialogue: 0,1:19:52.79,1:19:55.83,ZH,,0000,0000,0000,,{\rZH}这是魔法 普鲁 真正的魔法\N{\rEN}{\fs10}\N{\rEN}This is magic, Prue. Real magic.
+Dialogue: 0,1:19:55.92,1:19:58.13,ZH,,0000,0000,0000,,{\rZH}是啊 是真的\N{\rEN}{\fs10}\N{\rEN}Yeah. It is.
+Dialogue: 0,1:19:58.75,1:19:59.88,ZH,,0000,0000,0000,,{\rZH}我要回去\N{\rEN}{\fs10}\N{\rEN}I'm going back.
+Dialogue: 0,1:19:59.96,1:20:01.75,ZH,,0000,0000,0000,,{\rZH}-什么？ 不！ -你不能回去\N{\rEN}{\fs10}\N{\rEN}-What? No! -You are not going back
+Dialogue: 0,1:20:01.84,1:20:03.25,ZH,,0000,0000,0000,,{\rZH}-不能回那片林子！ -你少来告诉我\N{\rEN}{\fs10}\N{\rEN}-into those woods! -Don't you dare tell me
+Dialogue: 0,1:20:03.34,1:20:05.09,ZH,,0000,0000,0000,,{\rZH}我能做什么 不能做什么！\N{\rEN}{\fs10}\N{\rEN}what I can or can't do!
+Dialogue: 0,1:20:05.93,1:20:07.56,ZH,,0000,0000,0000,,{\rZH}尤其是在你们做了那种事之后\N{\rEN}{\fs10}\N{\rEN}Not after what you've done.
+Dialogue: 0,1:20:10.47,1:20:11.47,ZH,,0000,0000,0000,,{\rZH}那 呃……\N{\rEN}{\fs10}\N{\rEN}Then, um...
+Dialogue: 0,1:20:12.72,1:20:14.93,ZH,,0000,0000,0000,,{\rZH}我去 就 呃……\N{\rEN}{\fs10}\N{\rEN}I'll go. Just, uh...
+Dialogue: 0,1:20:15.01,1:20:18.01,ZH,,0000,0000,0000,,{\rZH}告诉我该去哪儿 我就 呃……\N{\rEN}{\fs10}\N{\rEN}Just tell me where to go and I'll, um...
+Dialogue: 0,1:20:18.11,1:20:19.36,ZH,,0000,0000,0000,,{\rZH}我……我把他带回来\N{\rEN}{\fs10}\N{\rEN}I'll-- I'll bring him home.
+Dialogue: 0,1:20:19.44,1:20:21.61,ZH,,0000,0000,0000,,{\rZH}你不行 只有我能\N{\rEN}{\fs10}\N{\rEN}You can't. I'm the only one who can.
+Dialogue: 0,1:20:21.69,1:20:23.15,ZH,,0000,0000,0000,,{\rZH}哦 普鲁 求你了\N{\rEN}{\fs10}\N{\rEN}Oh, Prue, please.
+Dialogue: 0,1:20:23.23,1:20:25.19,ZH,,0000,0000,0000,,{\rZH}我们刚把女儿找回来\N{\rEN}{\fs10}\N{\rEN}We just got our little girl back.
+Dialogue: 0,1:20:26.03,1:20:27.53,ZH,,0000,0000,0000,,{\rZH}我看她已经走了\N{\rEN}{\fs10}\N{\rEN}I think she's gone.
+Dialogue: 0,1:20:29.28,1:20:30.74,ZH,,0000,0000,0000,,{\rZH}普鲁 我们不能再失去你\N{\rEN}{\fs10}\N{\rEN}Prue, we won't lose you.
+Dialogue: 0,1:20:30.83,1:20:33.03,ZH,,0000,0000,0000,,{\rZH}我们能想办法 我们联系联调局\N{\rEN}{\fs10}\N{\rEN}We can figure this out. We'll contact the FBI.
+Dialogue: 0,1:20:33.12,1:20:34.58,ZH,,0000,0000,0000,,{\rZH}我们请 呃 私家侦探\N{\rEN}{\fs10}\N{\rEN}We'll do, uh, private investigators.
+Dialogue: 0,1:20:34.66,1:20:35.87,ZH,,0000,0000,0000,,{\rZH}我们组织搜救队\N{\rEN}{\fs10}\N{\rEN}We'll do a search party.
+Dialogue: 0,1:20:35.96,1:20:39.00,ZH,,0000,0000,0000,,{\rZH}求你了 普鲁 我们一起面对\N{\rEN}{\fs10}\N{\rEN}Please, Prue. We'll do this together.
+Dialogue: 0,1:20:39.50,1:20:41.09,ZH,,0000,0000,0000,,{\rZH}不惜一切代价\N{\rEN}{\fs10}\N{\rEN}Whatever it takes.
+Dialogue: 0,1:20:44.13,1:20:46.17,ZH,,0000,0000,0000,,{\rZH}好 好\N{\rEN}{\fs10}\N{\rEN}Okay. Okay.
+Dialogue: 0,1:20:46.26,1:20:47.64,ZH,,0000,0000,0000,,{\rZH}我去泡点茶\N{\rEN}{\fs10}\N{\rEN}I'll make some tea.
+Dialogue: 0,1:20:49.01,1:20:50.55,ZH,,0000,0000,0000,,{\rZH}我们都需要冷静\N{\rEN}{\fs10}\N{\rEN}We all need to calm down.
+Dialogue: 0,1:20:51.35,1:20:52.89,ZH,,0000,0000,0000,,{\rZH}早上再谈\N{\rEN}{\fs10}\N{\rEN}We can talk about this in the morning.
+Dialogue: 0,1:21:08.12,1:21:09.66,ZH,,0000,0000,0000,,{\rZH}坚持住 麦克\N{\rEN}{\fs10}\N{\rEN}Hold on, Mac.
+Dialogue: 0,1:21:09.74,1:21:11.12,ZH,,0000,0000,0000,,{\rZH}我来了\N{\rEN}{\fs10}\N{\rEN}I'm coming.
+Dialogue: 0,1:21:48.11,1:21:49.20,ZH,,0000,0000,0000,,{\rZH}啊\N{\rEN}{\fs10}\N{\rEN}Ahh.
+Dialogue: 0,1:21:49.28,1:21:52.20,ZH,,0000,0000,0000,,{\rZH}很好 很好\N{\rEN}{\fs10}\N{\rEN}Very good. Very good.
+Dialogue: 0,1:21:54.66,1:21:56.07,ZH,,0000,0000,0000,,{\rZH}各就各位\N{\rEN}{\fs10}\N{\rEN}As you were.
+Dialogue: 0,1:22:00.58,1:22:02.04,ZH,,0000,0000,0000,,{\rZH}伊菲革涅亚 女士\N{\rEN}{\fs10}\N{\rEN}Iphigenia, ma'am.
+Dialogue: 0,1:22:02.12,1:22:03.67,ZH,,0000,0000,0000,,{\rZH}哦！\N{\rEN}{\fs10}\N{\rEN}Oh!
+Dialogue: 0,1:22:03.75,1:22:05.12,ZH,,0000,0000,0000,,{\rZH}治安官塞缪尔\N{\rEN}{\fs10}\N{\rEN}Constable Samuel.
+Dialogue: 0,1:22:05.21,1:22:07.00,ZH,,0000,0000,0000,,{\rZH}恕我打扰 伊菲革涅亚 女士\N{\rEN}{\fs10}\N{\rEN}Pardon the intrusion, Iphigenia, ma'am.
+Dialogue: 0,1:22:07.09,1:22:08.43,ZH,,0000,0000,0000,,{\rZH}紧急警务\N{\rEN}{\fs10}\N{\rEN}Urgent police business.
+Dialogue: 0,1:22:08.51,1:22:11.01,ZH,,0000,0000,0000,,{\rZH}-什么事 治安官？ -一个外来者 女士\N{\rEN}{\fs10}\N{\rEN}-What is it, Constable? -An outsider, ma'am.
+Dialogue: 0,1:22:11.84,1:22:13.26,ZH,,0000,0000,0000,,{\rZH}发现她在边境游荡\N{\rEN}{\fs10}\N{\rEN}Found her wandering the border.
+Dialogue: 0,1:22:15.18,1:22:16.93,ZH,,0000,0000,0000,,{\rZH}是吗？\N{\rEN}{\fs10}\N{\rEN}Is that so?
+Dialogue: 0,1:22:17.02,1:22:18.48,ZH,,0000,0000,0000,,{\rZH}我审问过她 女士\N{\rEN}{\fs10}\N{\rEN}I interrogated her, ma'am,
+Dialogue: 0,1:22:18.56,1:22:20.31,ZH,,0000,0000,0000,,{\rZH}可她说不清自己什么来路\N{\rEN}{\fs10}\N{\rEN}but she doesn't have much to say for herself.
+Dialogue: 0,1:22:20.39,1:22:21.94,ZH,,0000,0000,0000,,{\rZH}我来北林找秘士\N{\rEN}{\fs10}\N{\rEN}I came to North Wood to see the Mystics
+Dialogue: 0,1:22:22.02,1:22:24.14,ZH,,0000,0000,0000,,{\rZH}因为寡居督主绑架了我弟弟\N{\rEN}{\fs10}\N{\rEN}because the Dowager Governess has kidnapped my brother
+Dialogue: 0,1:22:24.23,1:22:25.52,ZH,,0000,0000,0000,,{\rZH}她彻底疯了\N{\rEN}{\fs10}\N{\rEN}and has completely lost her mind
+Dialogue: 0,1:22:25.60,1:22:26.89,ZH,,0000,0000,0000,,{\rZH}还在集结军队\N{\rEN}{\fs10}\N{\rEN}and is raising an army
+Dialogue: 0,1:22:26.99,1:22:29.03,ZH,,0000,0000,0000,,{\rZH}很可能打算发动战争\N{\rEN}{\fs10}\N{\rEN}and is probably planning on starting a war.
+Dialogue: 0,1:22:31.49,1:22:32.95,ZH,,0000,0000,0000,,{\rZH}这条倒是新消息\N{\rEN}{\fs10}\N{\rEN}That bit's new.
+Dialogue: 0,1:22:33.90,1:22:36.99,ZH,,0000,0000,0000,,{\rZH}小姑娘 你是谁？\N{\rEN}{\fs10}\N{\rEN}Young lady, who are you?
+Dialogue: 0,1:22:37.08,1:22:38.46,ZH,,0000,0000,0000,,{\rZH}普鲁·麦克基尔\N{\rEN}{\fs10}\N{\rEN}Prue McKeel.
+Dialogue: 0,1:22:38.54,1:22:40.75,ZH,,0000,0000,0000,,{\rZH}我穿过林子来找您\N{\rEN}{\fs10}\N{\rEN}I rode through the woods to find you.
+Dialogue: 0,1:22:41.66,1:22:43.16,ZH,,0000,0000,0000,,{\rZH}勇敢的姑娘\N{\rEN}{\fs10}\N{\rEN}Brave girl.
+Dialogue: 0,1:22:43.25,1:22:46.00,ZH,,0000,0000,0000,,{\rZH}您会帮我的 对吧？ 我找过总督\N{\rEN}{\fs10}\N{\rEN}You'll help me, won't you? I tried the Governor.
+Dialogue: 0,1:22:46.09,1:22:48.47,ZH,,0000,0000,0000,,{\rZH}啊 你还不如去求风\N{\rEN}{\fs10}\N{\rEN}Ah, you may as well ask the wind for help.
+Dialogue: 0,1:22:48.55,1:22:50.42,ZH,,0000,0000,0000,,{\rZH}还有那些鸟\N{\rEN}{\fs10}\N{\rEN}And the birds.
+Dialogue: 0,1:22:50.51,1:22:52.26,ZH,,0000,0000,0000,,{\rZH}他们怎么说？\N{\rEN}{\fs10}\N{\rEN}And what did they have to say?
+Dialogue: 0,1:22:52.34,1:22:53.92,ZH,,0000,0000,0000,,{\rZH}他们说来找您\N{\rEN}{\fs10}\N{\rEN}They said to find you.
+Dialogue: 0,1:22:56.77,1:22:58.23,ZH,,0000,0000,0000,,{\rZH}求您了\N{\rEN}{\fs10}\N{\rEN}Please.
+Dialogue: 0,1:23:04.81,1:23:07.23,ZH,,0000,0000,0000,,{\rZH}我必须和其他秘士商议\N{\rEN}{\fs10}\N{\rEN}I must consult with the other Mystics.
+Dialogue: 0,1:23:07.82,1:23:09.82,ZH,,0000,0000,0000,,{\rZH}如果林子里真有麻烦\N{\rEN}{\fs10}\N{\rEN}If there is indeed trouble in the wood,
+Dialogue: 0,1:23:09.90,1:23:12.03,ZH,,0000,0000,0000,,{\rZH}我们必须请大议事树\N{\rEN}{\fs10}\N{\rEN}we must ask the Great Council Tree
+Dialogue: 0,1:23:12.11,1:23:13.44,ZH,,0000,0000,0000,,{\rZH}指引我们的行动\N{\rEN}{\fs10}\N{\rEN}to guide our actions.
+Dialogue: 0,1:23:13.53,1:23:15.82,ZH,,0000,0000,0000,,{\rZH}你们要让一棵树来决定？\N{\rEN}{\fs10}\N{\rEN}You're gonna let a tree decide?
+Dialogue: 0,1:23:15.90,1:23:17.07,ZH,,0000,0000,0000,,{\rZH}哎 哎 哎！\N{\rEN}{\fs10}\N{\rEN}Ah, ah, ah!
+Dialogue: 0,1:23:17.16,1:23:20.29,ZH,,0000,0000,0000,,{\rZH}这就是我们的规矩 孩子 尊重它\N{\rEN}{\fs10}\N{\rEN}Such is our way, child. Respect it.
+Dialogue: 0,1:23:20.37,1:23:22.87,ZH,,0000,0000,0000,,{\rZH}塞缪尔 召集秘士\N{\rEN}{\fs10}\N{\rEN}Samuel, gather the Mystics.
+Dialogue: 0,1:23:38.81,1:23:41.93,ZH,,0000,0000,0000,,{\rZH}对了 那些黑莓丛……\N{\rEN}{\fs10}\N{\rEN}So, about those blackberry bushes...
+Dialogue: 0,1:23:42.02,1:23:43.18,ZH,,0000,0000,0000,,{\rZH}怎么了？\N{\rEN}{\fs10}\N{\rEN}What about them?
+Dialogue: 0,1:23:43.27,1:23:45.43,ZH,,0000,0000,0000,,{\rZH}你用念力挪动了它们\N{\rEN}{\fs10}\N{\rEN}You moved them with your mind.
+Dialogue: 0,1:23:45.52,1:23:48.52,ZH,,0000,0000,0000,,{\rZH}- 我没有 - 我看见了\N{\rEN}{\fs10}\N{\rEN}- I did not. - I saw you.
+Dialogue: 0,1:23:48.61,1:23:51.44,ZH,,0000,0000,0000,,{\rZH}我是客气地请它们挪一挪\N{\rEN}{\fs10}\N{\rEN}I asked them to move politely.
+Dialogue: 0,1:23:51.53,1:23:54.03,ZH,,0000,0000,0000,,{\rZH}跟黑莓打交道 得有礼貌\N{\rEN}{\fs10}\N{\rEN}Gotta mind your manners with blackberries, you know.
+Dialogue: 0,1:23:59.12,1:24:00.99,ZH,,0000,0000,0000,,{\rZH}轻一点\N{\rEN}{\fs10}\N{\rEN}Easy now.
+Dialogue: 0,1:24:01.74,1:24:04.70,ZH,,0000,0000,0000,,{\rZH}植物一般不听人话\N{\rEN}{\fs10}\N{\rEN}Plants don't usually do what people tell them to.
+Dialogue: 0,1:24:04.79,1:24:06.24,ZH,,0000,0000,0000,,{\rZH}那要看是谁\N{\rEN}{\fs10}\N{\rEN}Depends on the people.
+Dialogue: 0,1:24:06.34,1:24:08.59,ZH,,0000,0000,0000,,{\rZH}你不试试怎么知道？\N{\rEN}{\fs10}\N{\rEN}And how do you know if you haven't tried it?
+Dialogue: 0,1:24:12.17,1:24:14.30,ZH,,0000,0000,0000,,{\rZH}林子里最古老的树\N{\rEN}{\fs10}\N{\rEN}Oldest tree in the wood.
+Dialogue: 0,1:24:14.38,1:24:17.05,ZH,,0000,0000,0000,,{\rZH}在任何人或动物之前就存在\N{\rEN}{\fs10}\N{\rEN}Here before any man or animal.
+Dialogue: 0,1:24:17.51,1:24:21.43,ZH,,0000,0000,0000,,{\rZH}它对这世界的了解 超越任何生物\N{\rEN}{\fs10}\N{\rEN}It knows this world unlike any other living thing.
+Dialogue: 0,1:24:22.31,1:24:25.76,ZH,,0000,0000,0000,,{\rZH}其他年长的秘士会和我一起冥想\N{\rEN}{\fs10}\N{\rEN}The other elder Mystics will join me in meditation.
+Dialogue: 0,1:24:25.85,1:24:28.43,ZH,,0000,0000,0000,,{\rZH}我们来看看该怎么处置你\N{\rEN}{\fs10}\N{\rEN}We shall see what is to be done about you.
+Dialogue: 0,1:25:11.90,1:25:14.69,ZH,,0000,0000,0000,,{\rZH}恐怕不是好消息 孩子\N{\rEN}{\fs10}\N{\rEN}I'm afraid it's not good news, child.
+Dialogue: 0,1:25:14.77,1:25:17.11,ZH,,0000,0000,0000,,{\rZH}树没有对我们说话\N{\rEN}{\fs10}\N{\rEN}The tree did not speak to us.
+Dialogue: 0,1:25:17.20,1:25:21.16,ZH,,0000,0000,0000,,{\rZH}你会找到答案的 我在你身上看到了\N{\rEN}{\fs10}\N{\rEN}You'll find an answer. I see it in you.
+Dialogue: 0,1:25:21.24,1:25:23.20,ZH,,0000,0000,0000,,{\rZH}你不是那种会放弃的人\N{\rEN}{\fs10}\N{\rEN}You're not the kind to give up.
+Dialogue: 0,1:25:23.91,1:25:25.12,ZH,,0000,0000,0000,,{\rZH}孩子！\N{\rEN}{\fs10}\N{\rEN}Child!
+Dialogue: 0,1:25:28.71,1:25:29.92,ZH,,0000,0000,0000,,{\rZH}帮帮我\N{\rEN}{\fs10}\N{\rEN}Help me.
+Dialogue: 0,1:25:30.00,1:25:31.63,ZH,,0000,0000,0000,,{\rZH}求你了\N{\rEN}{\fs10}\N{\rEN}Please.
+Dialogue: 0,1:25:31.71,1:25:33.08,ZH,,0000,0000,0000,,{\rZH}给我点提示\N{\rEN}{\fs10}\N{\rEN}Give me something.
+Dialogue: 0,1:25:33.79,1:25:34.92,ZH,,0000,0000,0000,,{\rZH}什么都行\N{\rEN}{\fs10}\N{\rEN}Anything.
+Dialogue: 0,1:25:46.69,1:25:48.40,ZH,,0000,0000,0000,,{\rZH}一个孩子的血\N{\rEN}{\fs10}\N{\rEN}The blood of a child
+Dialogue: 0,1:25:48.48,1:25:51.56,ZH,,0000,0000,0000,,{\rZH}在魔法中受孕 在自然中诞生\N{\rEN}{\fs10}\N{\rEN}conceived in magic and born in nature.
+Dialogue: 0,1:25:55.77,1:25:57.81,ZH,,0000,0000,0000,,{\rZH}它……它跟我说话了\N{\rEN}{\fs10}\N{\rEN}It... It talked to me.
+Dialogue: 0,1:25:58.82,1:26:01.03,ZH,,0000,0000,0000,,{\rZH}它说她要杀我弟弟\N{\rEN}{\fs10}\N{\rEN}It said she's gonna kill my brother.
+Dialogue: 0,1:26:02.61,1:26:03.86,ZH,,0000,0000,0000,,{\rZH}把他喂给常春藤\N{\rEN}{\fs10}\N{\rEN}Feed him to the ivy.
+Dialogue: 0,1:26:05.03,1:26:06.20,ZH,,0000,0000,0000,,{\rZH}我们得救他！\N{\rEN}{\fs10}\N{\rEN}We have to save him!
+Dialogue: 0,1:26:06.28,1:26:08.91,ZH,,0000,0000,0000,,{\rZH}可是 可是 可是 孩子\N{\rEN}{\fs10}\N{\rEN}But, but, but, child,
+Dialogue: 0,1:26:09.00,1:26:10.92,ZH,,0000,0000,0000,,{\rZH}我们已经问过议事树了\N{\rEN}{\fs10}\N{\rEN}we've already asked the Council Tree.
+Dialogue: 0,1:26:11.00,1:26:12.33,ZH,,0000,0000,0000,,{\rZH}我们什么都没听到\N{\rEN}{\fs10}\N{\rEN}We heard nothing.
+Dialogue: 0,1:26:28.52,1:26:33.35,ZH,,0000,0000,0000,,{\rZH}也许我们再问一次\N{\rEN}{\fs10}\N{\rEN}Perhaps we will ask it again.
+Dialogue: 0,1:26:48.41,1:26:50.66,ZH,,0000,0000,0000,,{\rZH}我想我……我从你身上沾了只跳蚤\N{\rEN}{\fs10}\N{\rEN}I think I... I think I caught a flea off you.
+Dialogue: 0,1:26:50.75,1:26:53.58,ZH,,0000,0000,0000,,{\rZH}我没有跳蚤 是牛皮癣\N{\rEN}{\fs10}\N{\rEN}I don't have fleas. It's psoriasis.
+Dialogue: 0,1:26:53.66,1:26:56.29,ZH,,0000,0000,0000,,{\rZH}那我就是从你身上沾了牛皮癣\N{\rEN}{\fs10}\N{\rEN}So, then I caught psoriasis off you.
+Dialogue: 0,1:26:56.37,1:26:57.83,ZH,,0000,0000,0000,,{\rZH}嘿 伙计\N{\rEN}{\fs10}\N{\rEN}Hey, buddy.
+Dialogue: 0,1:26:57.92,1:27:00.30,ZH,,0000,0000,0000,,{\rZH}我每二十分钟舔一次毛\N{\rEN}{\fs10}\N{\rEN}I lick myself clean every 20 minutes.
+Dialogue: 0,1:27:00.38,1:27:02.22,ZH,,0000,0000,0000,,{\rZH}你上次洗澡是什么时候？\N{\rEN}{\fs10}\N{\rEN}When was the last time you took a bath?
+Dialogue: 0,1:27:02.30,1:27:03.59,ZH,,0000,0000,0000,,{\rZH}反正你闻起来怪怪的\N{\rEN}{\fs10}\N{\rEN}Well, you smell funny.
+Dialogue: 0,1:27:05.22,1:27:07.76,ZH,,0000,0000,0000,,{\rZH}你现在是强盗了 小子 最好习惯\N{\rEN}{\fs10}\N{\rEN}You're a bandit now, lad. Best get used to it.
+Dialogue: 0,1:27:07.85,1:27:09.35,ZH,,0000,0000,0000,,{\rZH}布伦丹先生\N{\rEN}{\fs10}\N{\rEN}Mr. Brendan, sir,
+Dialogue: 0,1:27:09.43,1:27:12.02,ZH,,0000,0000,0000,,{\rZH}你说过先民之林是你们的家\N{\rEN}{\fs10}\N{\rEN}you said the Ancients' Grove was your home.
+Dialogue: 0,1:27:12.10,1:27:14.06,ZH,,0000,0000,0000,,{\rZH}那你们就是先民吗？\N{\rEN}{\fs10}\N{\rEN}Does that mean you guys are the Ancients?
+Dialogue: 0,1:27:14.14,1:27:17.02,ZH,,0000,0000,0000,,{\rZH}很久以前 我们是\N{\rEN}{\fs10}\N{\rEN}Once we were, a long time ago.
+Dialogue: 0,1:27:17.11,1:27:19.19,ZH,,0000,0000,0000,,{\rZH}我们曾是骄傲而威严的民族\N{\rEN}{\fs10}\N{\rEN}We were once a proud and majestic people.
+Dialogue: 0,1:27:19.65,1:27:22.11,ZH,,0000,0000,0000,,{\rZH}现在他们叫我们「强盗」\N{\rEN}{\fs10}\N{\rEN}Now they call us "bandits."
+Dialogue: 0,1:27:22.19,1:27:25.24,ZH,,0000,0000,0000,,{\rZH}可你们并不真的偷东西 对吧？\N{\rEN}{\fs10}\N{\rEN}But you don't actually steal stuff, do you?
+Dialogue: 0,1:27:25.32,1:27:27.61,ZH,,0000,0000,0000,,{\rZH}当然偷 我们是强盗\N{\rEN}{\fs10}\N{\rEN}Of course we do. We're bandits.
+Dialogue: 0,1:27:28.50,1:27:30.37,ZH,,0000,0000,0000,,{\rZH}但我们只拿活命所需\N{\rEN}{\fs10}\N{\rEN}But we only take what we need to survive.
+Dialogue: 0,1:27:30.45,1:27:32.37,ZH,,0000,0000,0000,,{\rZH}而且只拿那些出得起的人\N{\rEN}{\fs10}\N{\rEN}And only from those who can afford it.
+Dialogue: 0,1:27:32.45,1:27:35.58,ZH,,0000,0000,0000,,{\rZH}哦 有点像罗宾汉和他的绿林好汉\N{\rEN}{\fs10}\N{\rEN}Oh, kind of like Robin Hood and his Merry Men.
+Dialogue: 0,1:27:35.66,1:27:36.66,ZH,,0000,0000,0000,,{\rZH}谁？\N{\rEN}{\fs10}\N{\rEN}Who?
+Dialogue: 0,1:27:42.51,1:27:44.30,ZH,,0000,0000,0000,,{\rZH}呃…… 算了\N{\rEN}{\fs10}\N{\rEN}Uh... Never mind.
+Dialogue: 0,1:27:46.21,1:27:47.21,ZH,,0000,0000,0000,,{\rZH}我们到了\N{\rEN}{\fs10}\N{\rEN}We're here.
+Dialogue: 0,1:28:01.98,1:28:03.65,ZH,,0000,0000,0000,,{\rZH}先民之林\N{\rEN}{\fs10}\N{\rEN}The Ancients' Grove.
+Dialogue: 0,1:28:04.19,1:28:05.28,ZH,,0000,0000,0000,,{\rZH}是啊 小子\N{\rEN}{\fs10}\N{\rEN}Aye, lad.
+Dialogue: 0,1:28:05.90,1:28:07.15,ZH,,0000,0000,0000,,{\rZH}甜蜜的家\N{\rEN}{\fs10}\N{\rEN}Home sweet home.
+Dialogue: 0,1:28:13.16,1:28:15.79,ZH,,0000,0000,0000,,{\rZH}很久以前常春藤曾是\N{\rEN}{\fs10}\N{\rEN}Long ago, the ivy was the ruin
+Dialogue: 0,1:28:15.87,1:28:19.20,ZH,,0000,0000,0000,,{\rZH}这片林子里一个伟大文明的毁灭者\N{\rEN}{\fs10}\N{\rEN}of a great civilization in these woods.
+Dialogue: 0,1:28:20.55,1:28:23.92,ZH,,0000,0000,0000,,{\rZH}先民相信他们能控制它\N{\rEN}{\fs10}\N{\rEN}The Ancients believed they could control it.
+Dialogue: 0,1:28:25.00,1:28:26.30,ZH,,0000,0000,0000,,{\rZH}他们错了\N{\rEN}{\fs10}\N{\rEN}They were wrong.
+Dialogue: 0,1:28:27.22,1:28:31.14,ZH,,0000,0000,0000,,{\rZH}常春藤凶残 饥饿\N{\rEN}{\fs10}\N{\rEN}The ivy is ferocious. Hungry.
+Dialogue: 0,1:28:38.98,1:28:42.07,ZH,,0000,0000,0000,,{\rZH}它几乎把一切彻底抹去\N{\rEN}{\fs10}\N{\rEN}It almost wiped out everything completely.
+Dialogue: 0,1:28:48.37,1:28:50.99,ZH,,0000,0000,0000,,{\rZH}我们不能让它再次醒来\N{\rEN}{\fs10}\N{\rEN}We cannot let it wake again.
+Dialogue: 0,1:28:58.09,1:29:00.50,ZH,,0000,0000,0000,,{\rZH}亚历山德拉会去先民之林\N{\rEN}{\fs10}\N{\rEN}Alexandra will go to the Ancients' Grove,
+Dialogue: 0,1:29:00.59,1:29:03.59,ZH,,0000,0000,0000,,{\rZH}就在常春藤主根沉睡的地方\N{\rEN}{\fs10}\N{\rEN}where the taproot of the ivy sleeps.
+Dialogue: 0,1:29:03.67,1:29:05.54,ZH,,0000,0000,0000,,{\rZH}如果亚历山德拉把它唤醒\N{\rEN}{\fs10}\N{\rEN}If Alexandra raises it,
+Dialogue: 0,1:29:06.04,1:29:07.59,ZH,,0000,0000,0000,,{\rZH}我们的世界就完了\N{\rEN}{\fs10}\N{\rEN}our world is finished.
+Dialogue: 0,1:29:08.14,1:29:11.64,ZH,,0000,0000,0000,,{\rZH}我们会召集所有人 无论男女 还有野兽\N{\rEN}{\fs10}\N{\rEN}We will gather every man, woman, and beast,
+Dialogue: 0,1:29:11.72,1:29:15.18,ZH,,0000,0000,0000,,{\rZH}然后迎头抗击这股邪恶\N{\rEN}{\fs10}\N{\rEN}and we'll ride out to meet this evil head on.
+Dialogue: 0,1:29:15.26,1:29:18.18,ZH,,0000,0000,0000,,{\rZH}会有人因为我而死\N{\rEN}{\fs10}\N{\rEN}People will die because of me.
+Dialogue: 0,1:29:18.27,1:29:20.48,ZH,,0000,0000,0000,,{\rZH}不 不 孩子\N{\rEN}{\fs10}\N{\rEN}No, no, child.
+Dialogue: 0,1:29:20.56,1:29:24.11,ZH,,0000,0000,0000,,{\rZH}有更大的事在运作 远比你大\N{\rEN}{\fs10}\N{\rEN}Bigger events are at play. Far bigger than you.
+Dialogue: 0,1:29:24.19,1:29:26.40,ZH,,0000,0000,0000,,{\rZH}你对这一切的掌控\N{\rEN}{\fs10}\N{\rEN}You have as much control over this
+Dialogue: 0,1:29:26.48,1:29:28.98,ZH,,0000,0000,0000,,{\rZH}就像落叶在坠落时一样\N{\rEN}{\fs10}\N{\rEN}as the leaf does in the time of its falling.
+Dialogue: 0,1:29:29.49,1:29:31.07,ZH,,0000,0000,0000,,{\rZH}我们只能顺势而为\N{\rEN}{\fs10}\N{\rEN}We must simply follow.
+Dialogue: 0,1:29:32.20,1:29:34.95,ZH,,0000,0000,0000,,{\rZH}可这些人 他们只是——\N{\rEN}{\fs10}\N{\rEN}But these people, they're just--
+Dialogue: 0,1:29:35.03,1:29:38.57,ZH,,0000,0000,0000,,{\rZH}他们是善良诚实的人 他们该活下去 亲爱的\N{\rEN}{\fs10}\N{\rEN}They're good, honest folk who deserve to live, my dear.
+Dialogue: 0,1:29:39.08,1:29:42.50,ZH,,0000,0000,0000,,{\rZH}如果这意味着要战斗 那就战斗\N{\rEN}{\fs10}\N{\rEN}And if that means fighting, then so be it.
+Dialogue: 0,1:31:24.73,1:31:26.23,ZH,,0000,0000,0000,,{\rZH}布伦丹\N{\rEN}{\fs10}\N{\rEN}Brendan,
+Dialogue: 0,1:31:26.31,1:31:29.27,ZH,,0000,0000,0000,,{\rZH}有支军队正在墙外的路上行进\N{\rEN}{\fs10}\N{\rEN}a force marches on the road just outside the walls.
+Dialogue: 0,1:31:40.08,1:31:41.08,ZH,,0000,0000,0000,,{\rZH}看\N{\rEN}{\fs10}\N{\rEN}Look.
+Dialogue: 0,1:31:44.95,1:31:46.66,ZH,,0000,0000,0000,,{\rZH}他是谁？\N{\rEN}{\fs10}\N{\rEN}Who is he?
+Dialogue: 0,1:31:46.75,1:31:49.12,ZH,,0000,0000,0000,,{\rZH}就是强盗王从野林来的\N{\rEN}{\fs10}\N{\rEN}The Bandit King of Wildwood.
+Dialogue: 0,1:31:49.21,1:31:51.67,ZH,,0000,0000,0000,,{\rZH}他们说他是个怪物\N{\rEN}{\fs10}\N{\rEN}They say he's a monster.
+Dialogue: 0,1:31:52.30,1:31:54.38,ZH,,0000,0000,0000,,{\rZH}我看就是个男人\N{\rEN}{\fs10}\N{\rEN}Looks like a man to me.
+Dialogue: 0,1:32:04.39,1:32:05.52,ZH,,0000,0000,0000,,{\rZH}你好\N{\rEN}{\fs10}\N{\rEN}Hello.
+Dialogue: 0,1:32:16.82,1:32:18.15,ZH,,0000,0000,0000,,{\rZH}普鲁？\N{\rEN}{\fs10}\N{\rEN}Prue?
+Dialogue: 0,1:32:18.24,1:32:19.24,ZH,,0000,0000,0000,,{\rZH}柯蒂斯？\N{\rEN}{\fs10}\N{\rEN}Curtis?
+Dialogue: 0,1:32:19.33,1:32:20.49,ZH,,0000,0000,0000,,{\rZH}那……那就是她\N{\rEN}{\fs10}\N{\rEN}That-- that's her.
+Dialogue: 0,1:32:20.58,1:32:21.70,ZH,,0000,0000,0000,,{\rZH}就是我跟你说的那个\N{\rEN}{\fs10}\N{\rEN}She's the one I was telling you about.
+Dialogue: 0,1:32:21.79,1:32:23.70,ZH,,0000,0000,0000,,{\rZH}我猜也是\N{\rEN}{\fs10}\N{\rEN}Thought it might be.
+Dialogue: 0,1:32:23.79,1:32:27.66,ZH,,0000,0000,0000,,{\rZH}哦 柯蒂斯 这一切我太抱歉了\N{\rEN}{\fs10}\N{\rEN}Oh, Curtis, I'm so sorry for everything.
+Dialogue: 0,1:32:27.75,1:32:30.63,ZH,,0000,0000,0000,,{\rZH}为了推车 郊狼 还有寡居督主\N{\rEN}{\fs10}\N{\rEN}For the cart and the coyotes and the Dowager Governess
+Dialogue: 0,1:32:30.71,1:32:31.96,ZH,,0000,0000,0000,,{\rZH}为了叫你闭嘴\N{\rEN}{\fs10}\N{\rEN}and for telling you to shush
+Dialogue: 0,1:32:32.05,1:32:33.38,ZH,,0000,0000,0000,,{\rZH}为了觉得你是个失败者\N{\rEN}{\fs10}\N{\rEN}and for thinking you were a loser
+Dialogue: 0,1:32:33.46,1:32:35.17,ZH,,0000,0000,0000,,{\rZH}还有发生的一切\N{\rEN}{\fs10}\N{\rEN}and everything else that happened.
+Dialogue: 0,1:32:35.25,1:32:37.30,ZH,,0000,0000,0000,,{\rZH}你……你觉得我是个失败者？\N{\rEN}{\fs10}\N{\rEN}Y-You thought I was a loser?
+Dialogue: 0,1:32:37.39,1:32:40.43,ZH,,0000,0000,0000,,{\rZH}那是以前 总之 对不起\N{\rEN}{\fs10}\N{\rEN}That was before. Anyway, I'm sorry.
+Dialogue: 0,1:32:41.85,1:32:44.22,ZH,,0000,0000,0000,,{\rZH}强盗王 陛下\N{\rEN}{\fs10}\N{\rEN}Bandit King, Your Majesty.
+Dialogue: 0,1:32:45.56,1:32:47.68,ZH,,0000,0000,0000,,{\rZH}我知道你和北林人\N{\rEN}{\fs10}\N{\rEN}I know you and the North Wooders
+Dialogue: 0,1:32:47.77,1:32:49.82,ZH,,0000,0000,0000,,{\rZH}和南林人\N{\rEN}{\fs10}\N{\rEN}and the South Wooders
+Dialogue: 0,1:32:49.90,1:32:54.36,ZH,,0000,0000,0000,,{\rZH}还有鸟儿 呃 几乎所有人\N{\rEN}{\fs10}\N{\rEN}and the birds and, um, pretty much everyone,
+Dialogue: 0,1:32:54.44,1:32:56.98,ZH,,0000,0000,0000,,{\rZH}并不总是意见一致 可是……\N{\rEN}{\fs10}\N{\rEN}haven't always seen eye to eye, but...
+Dialogue: 0,1:32:57.78,1:33:01.08,ZH,,0000,0000,0000,,{\rZH}问题是 你们谁都没法独自取胜\N{\rEN}{\fs10}\N{\rEN}the thing is, none of you can win this on your own.
+Dialogue: 0,1:33:01.16,1:33:02.99,ZH,,0000,0000,0000,,{\rZH}你们现在都有麻烦\N{\rEN}{\fs10}\N{\rEN}You're all in trouble right now,
+Dialogue: 0,1:33:03.08,1:33:05.78,ZH,,0000,0000,0000,,{\rZH}所以我……我觉得最好\N{\rEN}{\fs10}\N{\rEN}so I-I think it'd be great
+Dialogue: 0,1:33:05.87,1:33:08.03,ZH,,0000,0000,0000,,{\rZH}你和你的人能加入我们\N{\rEN}{\fs10}\N{\rEN}if you and your people could join us.
+Dialogue: 0,1:33:09.46,1:33:12.88,ZH,,0000,0000,0000,,{\rZH}每个人都需要一点帮助……有时候\N{\rEN}{\fs10}\N{\rEN}Everybody needs a little help... sometimes.
+Dialogue: 0,1:33:14.63,1:33:17.50,ZH,,0000,0000,0000,,{\rZH}哦 你真是个勇敢的小家伙\N{\rEN}{\fs10}\N{\rEN}Oh, you're a brave wee thing, aren't you?
+Dialogue: 0,1:33:18.39,1:33:21.14,ZH,,0000,0000,0000,,{\rZH}看来我们有共同的目标 小姑娘\N{\rEN}{\fs10}\N{\rEN}Seems we have a common purpose, young lady.
+Dialogue: 0,1:33:21.22,1:33:23.68,ZH,,0000,0000,0000,,{\rZH}她在干什么？\N{\rEN}{\fs10}\N{\rEN}What is she doing?
+Dialogue: 0,1:33:23.76,1:33:26.01,ZH,,0000,0000,0000,,{\rZH}她在跟他说话\N{\rEN}{\fs10}\N{\rEN}She's talking to him.
+Dialogue: 0,1:33:40.70,1:33:43.45,ZH,,0000,0000,0000,,{\rZH}♪ 在山谷深处 ♪\N{\rEN}{\fs10}\N{\rEN}♪ Down in the valley ♪
+Dialogue: 0,1:33:43.53,1:33:46.20,ZH,,0000,0000,0000,,{\rZH}♪ 在低低的草甸 ♪\N{\rEN}{\fs10}\N{\rEN}♪ Low in the meadow ♪
+Dialogue: 0,1:33:46.28,1:33:51.24,ZH,,0000,0000,0000,,{\rZH}♪ 草地鹨的歌声响起 ♪\N{\rEN}{\fs10}\N{\rEN}♪ The song Of the meadowlark sounds ♪
+Dialogue: 0,1:33:52.83,1:33:55.83,ZH,,0000,0000,0000,,{\rZH}♪ 睡吧 小宝贝 ♪\N{\rEN}{\fs10}\N{\rEN}♪ Sleep, little baby ♪
+Dialogue: 0,1:33:55.92,1:33:58.50,ZH,,0000,0000,0000,,{\rZH}♪ 安静 小宝贝 ♪\N{\rEN}{\fs10}\N{\rEN}♪ Calm, little baby ♪
+Dialogue: 0,1:33:58.59,1:34:01.26,ZH,,0000,0000,0000,,{\rZH}♪ 炮声已沉寂 ♪\N{\rEN}{\fs10}\N{\rEN}♪ The cannonade's quiet ♪
+Dialogue: 0,1:34:01.34,1:34:06.43,ZH,,0000,0000,0000,,{\rZH}♪ 今夜一切都安静了 ♪\N{\rEN}{\fs10}\N{\rEN}♪ And everything's silent Tonight ♪
+Dialogue: 0,1:34:07.48,1:34:10.77,ZH,,0000,0000,0000,,{\rZH}嘘 小家伙 不用哭\N{\rEN}{\fs10}\N{\rEN}Hush now, little one, there's no need to cry.
+Dialogue: 0,1:34:10.85,1:34:13.98,ZH,,0000,0000,0000,,{\rZH}很快你在这世上就再无烦恼\N{\rEN}{\fs10}\N{\rEN}Soon you won't have another care in this world.
+Dialogue: 0,1:34:15.35,1:34:18.27,ZH,,0000,0000,0000,,{\rZH}真是个好孩子 对 你就是\N{\rEN}{\fs10}\N{\rEN}There's a good boy. Yes, you are.
+Dialogue: 0,1:34:21.91,1:34:23.66,ZH,,0000,0000,0000,,{\rZH}哦 别碰那个\N{\rEN}{\fs10}\N{\rEN}Oh, now, don't touch that.
+Dialogue: 0,1:34:23.74,1:34:25.74,ZH,,0000,0000,0000,,{\rZH}那是妈妈的献祭刀\N{\rEN}{\fs10}\N{\rEN}That's mommy's sacrificial knife.
+Dialogue: 0,1:34:25.82,1:34:27.36,ZH,,0000,0000,0000,,{\rZH}很危险\N{\rEN}{\fs10}\N{\rEN}It's dangerous.
+Dialogue: 0,1:34:32.75,1:34:34.46,ZH,,0000,0000,0000,,{\rZH}抱歉\N{\rEN}{\fs10}\N{\rEN}Sorry.
+Dialogue: 0,1:34:35.33,1:34:36.67,ZH,,0000,0000,0000,,{\rZH}我们要利用这一点\N{\rEN}{\fs10}\N{\rEN}We'll use it to our advantage
+Dialogue: 0,1:34:36.75,1:34:37.75,ZH,,0000,0000,0000,,{\rZH}把前线布置在\N{\rEN}{\fs10}\N{\rEN}and position our front line
+Dialogue: 0,1:34:37.84,1:34:39.55,ZH,,0000,0000,0000,,{\rZH}这一排柱廊边\N{\rEN}{\fs10}\N{\rEN}along this colonnade here.
+Dialogue: 0,1:34:39.63,1:34:42.43,ZH,,0000,0000,0000,,{\rZH}郊狼会从下层大殿那边出来\N{\rEN}{\fs10}\N{\rEN}The coyotes will emerge along the lower basilica.
+Dialogue: 0,1:34:42.51,1:34:44.76,ZH,,0000,0000,0000,,{\rZH}亚历山德拉会倾巢而出\N{\rEN}{\fs10}\N{\rEN}Alexandra will bring everything she's got,
+Dialogue: 0,1:34:44.84,1:34:47.13,ZH,,0000,0000,0000,,{\rZH}但我估计我们这些强盗能拖住他们够久\N{\rEN}{\fs10}\N{\rEN}but I reckon we bandits can hold them off long enough
+Dialogue: 0,1:34:47.22,1:34:49.93,ZH,,0000,0000,0000,,{\rZH}让你们北林人从背后包抄\N{\rEN}{\fs10}\N{\rEN}for you North Wooders to sneak up behind them.
+Dialogue: 0,1:34:50.02,1:34:52.06,ZH,,0000,0000,0000,,{\rZH}我们从正面逼近\N{\rEN}{\fs10}\N{\rEN}We'll close in from the front.
+Dialogue: 0,1:34:52.14,1:34:54.98,ZH,,0000,0000,0000,,{\rZH}他们以为只会遇到一小撮强盗\N{\rEN}{\fs10}\N{\rEN}They're not expecting anything but a handful of bandits.
+Dialogue: 0,1:34:55.06,1:34:56.77,ZH,,0000,0000,0000,,{\rZH}是啊 想想她会有多吃惊\N{\rEN}{\fs10}\N{\rEN}Yeah. Imagine her surprise
+Dialogue: 0,1:34:56.85,1:34:58.44,ZH,,0000,0000,0000,,{\rZH}当他们面对的是一小撮强盗\N{\rEN}{\fs10}\N{\rEN}when they're faced with a handful of bandits
+Dialogue: 0,1:34:58.53,1:35:00.53,ZH,,0000,0000,0000,,{\rZH}还有一小撮农夫\N{\rEN}{\fs10}\N{\rEN}and a handful of farmers.
+Dialogue: 0,1:35:03.74,1:35:06.28,ZH,,0000,0000,0000,,{\rZH}她说得对 我们不是战士\N{\rEN}{\fs10}\N{\rEN}She's right. We're not warriors.
+Dialogue: 0,1:35:06.36,1:35:09.20,ZH,,0000,0000,0000,,{\rZH}你们能行 你们都能行\N{\rEN}{\fs10}\N{\rEN}You'll do. You'll all do.
+Dialogue: 0,1:35:09.29,1:35:10.79,ZH,,0000,0000,0000,,{\rZH}最重要的是\N{\rEN}{\fs10}\N{\rEN}Above all else,
+Dialogue: 0,1:35:10.87,1:35:13.37,ZH,,0000,0000,0000,,{\rZH}亚历山德拉绝不能到那个基座\N{\rEN}{\fs10}\N{\rEN}Alexandra must not reach that plinth,
+Dialogue: 0,1:35:13.46,1:35:15.29,ZH,,0000,0000,0000,,{\rZH}否则这一切都白费了\N{\rEN}{\fs10}\N{\rEN}or none of this will have mattered.
+Dialogue: 0,1:35:15.37,1:35:16.75,ZH,,0000,0000,0000,,{\rZH}交给我\N{\rEN}{\fs10}\N{\rEN}Leave that to me.
+Dialogue: 0,1:35:16.83,1:35:19.25,ZH,,0000,0000,0000,,{\rZH}我会试着跟她讲道理\N{\rEN}{\fs10}\N{\rEN}I shall try and reason with her.
+Dialogue: 0,1:35:19.34,1:35:21.17,ZH,,0000,0000,0000,,{\rZH}那女巫根本没法讲道理\N{\rEN}{\fs10}\N{\rEN}There's no reason to that witch.
+Dialogue: 0,1:35:21.26,1:35:22.76,ZH,,0000,0000,0000,,{\rZH}从前是有的\N{\rEN}{\fs10}\N{\rEN}There was once.
+Dialogue: 0,1:35:22.84,1:35:25.42,ZH,,0000,0000,0000,,{\rZH}她心里曾有一个能行善的女人\N{\rEN}{\fs10}\N{\rEN}There was a woman there capable of good.
+Dialogue: 0,1:35:25.51,1:35:27.30,ZH,,0000,0000,0000,,{\rZH}哈！ 她行善了吗？\N{\rEN}{\fs10}\N{\rEN}Ha! Was she doing good
+Dialogue: 0,1:35:27.39,1:35:30.23,ZH,,0000,0000,0000,,{\rZH}派她的狗烧我们的森林时？\N{\rEN}{\fs10}\N{\rEN}when she sent her dogs to burn our forests?
+Dialogue: 0,1:35:30.31,1:35:32.35,ZH,,0000,0000,0000,,{\rZH}威胁我们的家人时？\N{\rEN}{\fs10}\N{\rEN}Threaten our families?
+Dialogue: 0,1:35:32.89,1:35:34.31,ZH,,0000,0000,0000,,{\rZH}看看你周围\N{\rEN}{\fs10}\N{\rEN}Look around you.
+Dialogue: 0,1:35:34.39,1:35:37.39,ZH,,0000,0000,0000,,{\rZH}看看常春藤对我们的家做了什么\N{\rEN}{\fs10}\N{\rEN}Look what the ivy did to our home.
+Dialogue: 0,1:35:37.49,1:35:40.40,ZH,,0000,0000,0000,,{\rZH}它扼杀它触碰的一切生命\N{\rEN}{\fs10}\N{\rEN}It chokes the life out of everything it touches.
+Dialogue: 0,1:35:41.24,1:35:42.74,ZH,,0000,0000,0000,,{\rZH}如果她唤醒它\N{\rEN}{\fs10}\N{\rEN}And if she wakes it,
+Dialogue: 0,1:35:44.19,1:35:46.03,ZH,,0000,0000,0000,,{\rZH}常春藤会把我们全杀光\N{\rEN}{\fs10}\N{\rEN}the ivy will kill us all.
+Dialogue: 0,1:35:47.54,1:35:49.16,ZH,,0000,0000,0000,,{\rZH}所以……\N{\rEN}{\fs10}\N{\rEN}So...
+Dialogue: 0,1:35:50.37,1:35:51.66,ZH,,0000,0000,0000,,{\rZH}我们战斗\N{\rEN}{\fs10}\N{\rEN}We fight.
+Dialogue: 0,1:35:51.75,1:35:54.91,ZH,,0000,0000,0000,,{\rZH}我们战斗 我们战斗\N{\rEN}{\fs10}\N{\rEN}We fight. We fight.
+Dialogue: 0,1:35:55.00,1:35:56.16,ZH,,0000,0000,0000,,{\rZH}外来者\N{\rEN}{\fs10}\N{\rEN}Outsider,
+Dialogue: 0,1:35:56.58,1:35:58.70,ZH,,0000,0000,0000,,{\rZH}你躲在树林里 等我的信号\N{\rEN}{\fs10}\N{\rEN}you stay hidden in the trees and wait for my signal.
+Dialogue: 0,1:35:58.80,1:36:01.01,ZH,,0000,0000,0000,,{\rZH}我会把那恶魔引开 到时候\N{\rEN}{\fs10}\N{\rEN}I'll run the demon down, and when I do,
+Dialogue: 0,1:36:01.09,1:36:04.26,ZH,,0000,0000,0000,,{\rZH}你必须抓住机会夺回你弟弟\N{\rEN}{\fs10}\N{\rEN}you must use that chance to take back your brother.
+Dialogue: 0,1:36:04.80,1:36:07.05,ZH,,0000,0000,0000,,{\rZH}记住 你只有那一次机会\N{\rEN}{\fs10}\N{\rEN}You'll get just that one chance, mind.
+Dialogue: 0,1:36:15.39,1:36:16.43,ZH,,0000,0000,0000,,{\rZH}紧张？\N{\rEN}{\fs10}\N{\rEN}Nervous?
+Dialogue: 0,1:36:17.06,1:36:18.27,ZH,,0000,0000,0000,,{\rZH}也许有一点\N{\rEN}{\fs10}\N{\rEN}Maybe a little.
+Dialogue: 0,1:36:19.44,1:36:21.73,ZH,,0000,0000,0000,,{\rZH}其实 很紧张\N{\rEN}{\fs10}\N{\rEN}Actually, a lot.
+Dialogue: 0,1:36:21.82,1:36:25.07,ZH,,0000,0000,0000,,{\rZH}我紧张得想吐 想哭\N{\rEN}{\fs10}\N{\rEN}I'm so nervous, I want to throw up and cry.
+Dialogue: 0,1:36:25.15,1:36:27.40,ZH,,0000,0000,0000,,{\rZH}我觉得我做不到 这些我都做不到\N{\rEN}{\fs10}\N{\rEN}I don't think I can do this. Any of it.
+Dialogue: 0,1:36:27.49,1:36:29.20,ZH,,0000,0000,0000,,{\rZH}这地方 太过了\N{\rEN}{\fs10}\N{\rEN}This place, it's too much.
+Dialogue: 0,1:36:29.29,1:36:32.66,ZH,,0000,0000,0000,,{\rZH}女巫 魔法 还有……还有会说话的动物\N{\rEN}{\fs10}\N{\rEN}Witches and magic and-- and talking animals,
+Dialogue: 0,1:36:32.74,1:36:34.95,ZH,,0000,0000,0000,,{\rZH}我很久以前就不信这些东西了\N{\rEN}{\fs10}\N{\rEN}I stopped believing in this stuff a long time ago.
+Dialogue: 0,1:36:35.04,1:36:36.70,ZH,,0000,0000,0000,,{\rZH}可你还不是在这儿\N{\rEN}{\fs10}\N{\rEN}And yet here you are.
+Dialogue: 0,1:36:39.38,1:36:42.92,ZH,,0000,0000,0000,,{\rZH}你一心认定这世上没有魔法\N{\rEN}{\fs10}\N{\rEN}You're so intent on seeing no magic in the world
+Dialogue: 0,1:36:43.00,1:36:44.34,ZH,,0000,0000,0000,,{\rZH}反而错过了它\N{\rEN}{\fs10}\N{\rEN}that you miss it
+Dialogue: 0,1:36:44.42,1:36:47.84,ZH,,0000,0000,0000,,{\rZH}在每一片草叶 每一个花苞里\N{\rEN}{\fs10}\N{\rEN}in every blade of grass and budding flower.
+Dialogue: 0,1:36:48.26,1:36:50.60,ZH,,0000,0000,0000,,{\rZH}你以为你长大了 不再需要魔法\N{\rEN}{\fs10}\N{\rEN}You think you outgrew magic,
+Dialogue: 0,1:36:50.68,1:36:52.89,ZH,,0000,0000,0000,,{\rZH}可魔法没有离开你\N{\rEN}{\fs10}\N{\rEN}but magic didn't outgrow you.
+Dialogue: 0,1:36:56.18,1:36:57.97,ZH,,0000,0000,0000,,{\rZH}这一定是个梦\N{\rEN}{\fs10}\N{\rEN}This has to be a dream.
+Dialogue: 0,1:36:58.44,1:37:00.02,ZH,,0000,0000,0000,,{\rZH}-这像梦吗？ -哎哟！\N{\rEN}{\fs10}\N{\rEN}-That feel like a dream? -Ow!
+Dialogue: 0,1:37:00.11,1:37:01.11,ZH,,0000,0000,0000,,{\rZH}不像！\N{\rEN}{\fs10}\N{\rEN}No!
+Dialogue: 0,1:37:02.02,1:37:04.69,ZH,,0000,0000,0000,,{\rZH}那就不是梦 打起精神 跟我来\N{\rEN}{\fs10}\N{\rEN}Then you're not dreaming, so suck it up and come along.
+Dialogue: 0,1:37:04.77,1:37:06.94,ZH,,0000,0000,0000,,{\rZH}我们还有场仗要赢\N{\rEN}{\fs10}\N{\rEN}We've got a war to win.
+Dialogue: 0,1:37:44.40,1:37:46.02,ZH,,0000,0000,0000,,{\rZH}准备！\N{\rEN}{\fs10}\N{\rEN}Ready!
+Dialogue: 0,1:37:57.20,1:37:58.66,ZH,,0000,0000,0000,,{\rZH}他们在哪儿？\N{\rEN}{\fs10}\N{\rEN}Where are they?
+Dialogue: 0,1:37:59.58,1:38:02.08,ZH,,0000,0000,0000,,{\rZH}空气里有他们的气味\N{\rEN}{\fs10}\N{\rEN}Their scent is in the air.
+Dialogue: 0,1:38:03.00,1:38:04.42,ZH,,0000,0000,0000,,{\rZH}他们很近\N{\rEN}{\fs10}\N{\rEN}They're close.
+Dialogue: 0,1:38:42.54,1:38:43.54,ZH,,0000,0000,0000,,{\rZH}放箭！\N{\rEN}{\fs10}\N{\rEN}Fire!
+Dialogue: 0,1:38:53.80,1:38:54.93,ZH,,0000,0000,0000,,{\rZH}拉弓！\N{\rEN}{\fs10}\N{\rEN}Draw!
+Dialogue: 0,1:38:55.51,1:38:56.68,ZH,,0000,0000,0000,,{\rZH}放！\N{\rEN}{\fs10}\N{\rEN}Loose!
+Dialogue: 0,1:39:03.81,1:39:05.73,ZH,,0000,0000,0000,,{\rZH}进攻！\N{\rEN}{\fs10}\N{\rEN}Attack!
+Dialogue: 0,1:39:45.23,1:39:46.64,ZH,,0000,0000,0000,,{\rZH}哦 不\N{\rEN}{\fs10}\N{\rEN}Oh, no.
+Dialogue: 0,1:39:57.32,1:39:59.69,ZH,,0000,0000,0000,,{\rZH}看天上！ 乌鸦！\N{\rEN}{\fs10}\N{\rEN}Look to the skies! Crows!
+Dialogue: 0,1:41:19.41,1:41:21.83,ZH,,0000,0000,0000,,{\rZH}树上有郊狼哨兵\N{\rEN}{\fs10}\N{\rEN}Coyote sentries in the trees.
+Dialogue: 0,1:41:24.33,1:41:26.12,ZH,,0000,0000,0000,,{\rZH}啊 真可惜\N{\rEN}{\fs10}\N{\rEN}Ah, it's a shame.
+Dialogue: 0,1:41:26.20,1:41:27.95,ZH,,0000,0000,0000,,{\rZH}算了 我们已经尽力了\N{\rEN}{\fs10}\N{\rEN}Well, we gave it a good try.
+Dialogue: 0,1:41:28.04,1:41:30.29,ZH,,0000,0000,0000,,{\rZH}不 不能回头\N{\rEN}{\fs10}\N{\rEN}No, there's no going back.
+Dialogue: 0,1:41:30.38,1:41:33.09,ZH,,0000,0000,0000,,{\rZH}我们必须过去 否则布伦丹就完了\N{\rEN}{\fs10}\N{\rEN}We have to get past them or Brendan is lost.
+Dialogue: 0,1:41:35.96,1:41:37.46,ZH,,0000,0000,0000,,{\rZH}那我们怎么办？\N{\rEN}{\fs10}\N{\rEN}So what do we do?
+Dialogue: 0,1:41:37.54,1:41:39.63,ZH,,0000,0000,0000,,{\rZH}不能让他们给部队报信\N{\rEN}{\fs10}\N{\rEN}We can't let them warn the troops.
+Dialogue: 0,1:41:39.72,1:41:41.26,ZH,,0000,0000,0000,,{\rZH}我们得把他们引出来\N{\rEN}{\fs10}\N{\rEN}We have to draw them out.
+Dialogue: 0,1:41:41.85,1:41:42.89,ZH,,0000,0000,0000,,{\rZH}诱饵\N{\rEN}{\fs10}\N{\rEN}Bait.
+Dialogue: 0,1:41:56.69,1:41:58.40,ZH,,0000,0000,0000,,{\rZH}呃 好吧 我来了\N{\rEN}{\fs10}\N{\rEN}Ugh, all right. Here it goes.
+Dialogue: 0,1:41:59.03,1:42:01.07,ZH,,0000,0000,0000,,{\rZH}救命！\N{\rEN}{\fs10}\N{\rEN}Help me!
+Dialogue: 0,1:42:01.16,1:42:03.87,ZH,,0000,0000,0000,,{\rZH}哦 谁来救救我！\N{\rEN}{\fs10}\N{\rEN}Oh, somebody help me!
+Dialogue: 0,1:42:04.53,1:42:08.32,ZH,,0000,0000,0000,,{\rZH}我被强盗伏击了！ 哦 这些强盗！\N{\rEN}{\fs10}\N{\rEN}I was ambushed by bandits! Oh, these bandits!
+Dialogue: 0,1:42:08.42,1:42:09.79,ZH,,0000,0000,0000,,{\rZH}你知道那种人 对吧？\N{\rEN}{\fs10}\N{\rEN}You know the type, right?
+Dialogue: 0,1:42:09.88,1:42:12.08,ZH,,0000,0000,0000,,{\rZH}带着刀……\N{\rEN}{\fs10}\N{\rEN}With their knives...
+Dialogue: 0,1:42:12.17,1:42:15.08,ZH,,0000,0000,0000,,{\rZH}到处是纹身……\N{\rEN}{\fs10}\N{\rEN}and their tattoos everywhere...
+Dialogue: 0,1:42:16.46,1:42:20.67,ZH,,0000,0000,0000,,{\rZH}……还有他们的民歌！\N{\rEN}{\fs10}\N{\rEN}...and their folk songs!
+Dialogue: 0,1:42:20.76,1:42:25.72,ZH,,0000,0000,0000,,{\rZH}可怕的民歌！\N{\rEN}{\fs10}\N{\rEN}The terrible folk songs!
+Dialogue: 0,1:42:25.80,1:42:26.80,ZH,,0000,0000,0000,,{\rZH}哦！\N{\rEN}{\fs10}\N{\rEN}Ohh!
+Dialogue: 0,1:42:26.89,1:42:28.59,ZH,,0000,0000,0000,,{\rZH}我要死了！\N{\rEN}{\fs10}\N{\rEN}I'm dying!
+Dialogue: 0,1:42:29.81,1:42:31.06,ZH,,0000,0000,0000,,{\rZH}他们射中了我！\N{\rEN}{\fs10}\N{\rEN}They shot me!
+Dialogue: 0,1:42:31.69,1:42:34.19,ZH,,0000,0000,0000,,{\rZH}还捅了我！\N{\rEN}{\fs10}\N{\rEN}And they stabbed me!
+Dialogue: 0,1:42:35.81,1:42:37.23,ZH,,0000,0000,0000,,{\rZH}我要流血而死了！\N{\rEN}{\fs10}\N{\rEN}I'm bleeding out!
+Dialogue: 0,1:42:37.31,1:42:38.90,ZH,,0000,0000,0000,,{\rZH}我这样的时候好疼！\N{\rEN}{\fs10}\N{\rEN}And it hurts when I do this!
+Dialogue: 0,1:42:41.66,1:42:43.20,ZH,,0000,0000,0000,,{\rZH}看见没？\N{\rEN}{\fs10}\N{\rEN}See?
+Dialogue: 0,1:42:45.16,1:42:47.78,ZH,,0000,0000,0000,,{\rZH}说实话 他演得不错\N{\rEN}{\fs10}\N{\rEN}I mean, he's actually not bad.
+Dialogue: 0,1:42:47.86,1:42:48.86,ZH,,0000,0000,0000,,{\rZH}看\N{\rEN}{\fs10}\N{\rEN}Look.
+Dialogue: 0,1:43:01.30,1:43:03.55,ZH,,0000,0000,0000,,{\rZH}哦 嘿 伙计们 怎么样？\N{\rEN}{\fs10}\N{\rEN}Oh, hey, guys. How's it going?
+Dialogue: 0,1:43:03.63,1:43:06.05,ZH,,0000,0000,0000,,{\rZH}等等 怎么回事？ 你没受伤\N{\rEN}{\fs10}\N{\rEN}Wait, what is this? You're not injured.
+Dialogue: 0,1:43:06.68,1:43:07.76,ZH,,0000,0000,0000,,{\rZH}骗到你了\N{\rEN}{\fs10}\N{\rEN}Gotcha.
+Dialogue: 0,1:43:31.54,1:43:33.16,ZH,,0000,0000,0000,,{\rZH}把他们烧成灰！\N{\rEN}{\fs10}\N{\rEN}Burn them to the ground!
+Dialogue: 0,1:43:37.66,1:43:38.83,ZH,,0000,0000,0000,,{\rZH}点火！\N{\rEN}{\fs10}\N{\rEN}Light them up!
+Dialogue: 0,1:43:43.88,1:43:44.88,ZH,,0000,0000,0000,,{\rZH}开火！\N{\rEN}{\fs10}\N{\rEN}Fire!
+Dialogue: 0,1:44:17.33,1:44:18.75,ZH,,0000,0000,0000,,{\rZH}机会来了\N{\rEN}{\fs10}\N{\rEN}Now's our chance.
+Dialogue: 0,1:44:18.84,1:44:21.51,ZH,,0000,0000,0000,,{\rZH}我们必须前进！\N{\rEN}{\fs10}\N{\rEN}We must push forward!
+Dialogue: 0,1:44:35.10,1:44:36.52,ZH,,0000,0000,0000,,{\rZH}不\N{\rEN}{\fs10}\N{\rEN}No.
+Dialogue: 0,1:44:38.94,1:44:41.11,ZH,,0000,0000,0000,,{\rZH}天啊！ 天啊！ 天啊！\N{\rEN}{\fs10}\N{\rEN}Oh, my God! Oh, my God! Oh, my God!
+Dialogue: 0,1:44:47.86,1:44:49.23,ZH,,0000,0000,0000,,{\rZH}啊！\N{\rEN}{\fs10}\N{\rEN}Aah!
+Dialogue: 0,1:44:57.12,1:44:58.62,ZH,,0000,0000,0000,,{\rZH}大家上！ 推！\N{\rEN}{\fs10}\N{\rEN}Come on, everyone! Push!
+Dialogue: 0,1:45:01.42,1:45:03.13,ZH,,0000,0000,0000,,{\rZH}推！\N{\rEN}{\fs10}\N{\rEN}Push!
+Dialogue: 0,1:45:04.21,1:45:06.30,ZH,,0000,0000,0000,,{\rZH}把他们推下山脊！\N{\rEN}{\fs10}\N{\rEN}Push them over the ridge!
+Dialogue: 0,1:45:12.51,1:45:13.72,ZH,,0000,0000,0000,,{\rZH}柯蒂斯！\N{\rEN}{\fs10}\N{\rEN}Curtis!
+Dialogue: 0,1:45:37.24,1:45:39.33,ZH,,0000,0000,0000,,{\rZH}啊！\N{\rEN}{\fs10}\N{\rEN}Ah!
+Dialogue: 0,1:45:46.71,1:45:48.29,ZH,,0000,0000,0000,,{\rZH}她在那儿！\N{\rEN}{\fs10}\N{\rEN}There she is!
+Dialogue: 0,1:45:48.38,1:45:49.92,ZH,,0000,0000,0000,,{\rZH}马克西姆\N{\rEN}{\fs10}\N{\rEN}Maksim.
+Dialogue: 0,1:45:50.01,1:45:52.01,ZH,,0000,0000,0000,,{\rZH}我来挡住他们 快走！\N{\rEN}{\fs10}\N{\rEN}I'll hold them off. Go!
+Dialogue: 0,1:46:07.86,1:46:09.02,ZH,,0000,0000,0000,,{\rZH}麦克！\N{\rEN}{\fs10}\N{\rEN}Mac!
+Dialogue: 0,1:46:32.84,1:46:33.84,ZH,,0000,0000,0000,,{\rZH}麦克！\N{\rEN}{\fs10}\N{\rEN}Mac!
+Dialogue: 0,1:46:34.97,1:46:36.26,ZH,,0000,0000,0000,,{\rZH}紧跟着我\N{\rEN}{\fs10}\N{\rEN}Stay close to me.
+Dialogue: 0,1:46:38.65,1:46:40.77,ZH,,0000,0000,0000,,{\rZH}现在 我们去救你弟弟\N{\rEN}{\fs10}\N{\rEN}Now, let's get your brother.
+Dialogue: 0,1:46:49.41,1:46:50.41,ZH,,0000,0000,0000,,{\rZH}不！\N{\rEN}{\fs10}\N{\rEN}No!
+Dialogue: 0,1:46:53.16,1:46:54.24,ZH,,0000,0000,0000,,{\rZH}拦住她\N{\rEN}{\fs10}\N{\rEN}Stop her.
+Dialogue: 0,1:46:59.71,1:47:00.75,ZH,,0000,0000,0000,,{\rZH}麦克！\N{\rEN}{\fs10}\N{\rEN}Mac!
+Dialogue: 0,1:47:05.87,1:47:08.12,ZH,,0000,0000,0000,,{\rZH}她朝那边去了\N{\rEN}{\fs10}\N{\rEN}That's where she's headed.
+Dialogue: 0,1:47:10.76,1:47:12.05,ZH,,0000,0000,0000,,{\rZH}快走！\N{\rEN}{\fs10}\N{\rEN}Go!
+Dialogue: 0,1:47:38.96,1:47:39.96,ZH,,0000,0000,0000,,{\rZH}柯蒂斯！\N{\rEN}{\fs10}\N{\rEN}Curtis!
+Dialogue: 0,1:47:44.75,1:47:45.91,ZH,,0000,0000,0000,,{\rZH}别碰那孩子！\N{\rEN}{\fs10}\N{\rEN}Leave the kid alone!
+Dialogue: 0,1:47:58.81,1:47:59.81,ZH,,0000,0000,0000,,{\rZH}塞普蒂玛！\N{\rEN}{\fs10}\N{\rEN}Septima!
+Dialogue: 0,1:48:00.43,1:48:02.73,ZH,,0000,0000,0000,,{\rZH}塞普蒂玛 你没事吧？\N{\rEN}{\fs10}\N{\rEN}Septima, are you okay?
+Dialogue: 0,1:48:04.77,1:48:06.81,ZH,,0000,0000,0000,,{\rZH}恐怕不好 孩子\N{\rEN}{\fs10}\N{\rEN}I don't think so, kid.
+Dialogue: 0,1:48:06.89,1:48:08.31,ZH,,0000,0000,0000,,{\rZH}你救了我\N{\rEN}{\fs10}\N{\rEN}You saved me.
+Dialogue: 0,1:48:08.39,1:48:10.35,ZH,,0000,0000,0000,,{\rZH}是啊 我救了你 对吧？\N{\rEN}{\fs10}\N{\rEN}Yeah, I did, didn't I?
+Dialogue: 0,1:48:10.94,1:48:12.65,ZH,,0000,0000,0000,,{\rZH}我可是个英雄\N{\rEN}{\fs10}\N{\rEN}Regular hero here.
+Dialogue: 0,1:48:12.74,1:48:13.78,ZH,,0000,0000,0000,,{\rZH}真没想到\N{\rEN}{\fs10}\N{\rEN}Go figure.
+Dialogue: 0,1:48:13.86,1:48:15.49,ZH,,0000,0000,0000,,{\rZH}我……我能帮你\N{\rEN}{\fs10}\N{\rEN}I-I can help you.
+Dialogue: 0,1:48:16.32,1:48:17.61,ZH,,0000,0000,0000,,{\rZH}我能治好你\N{\rEN}{\fs10}\N{\rEN}I can fix this.
+Dialogue: 0,1:48:17.69,1:48:18.94,ZH,,0000,0000,0000,,{\rZH}没事 孩子\N{\rEN}{\fs10}\N{\rEN}It's okay, kid.
+Dialogue: 0,1:48:19.58,1:48:20.62,ZH,,0000,0000,0000,,{\rZH}没事\N{\rEN}{\fs10}\N{\rEN}It's okay.
+Dialogue: 0,1:48:21.75,1:48:23.54,ZH,,0000,0000,0000,,{\rZH}反正我寿命短\N{\rEN}{\fs10}\N{\rEN}Short lifespan anyway.
+Dialogue: 0,1:48:25.20,1:48:27.25,ZH,,0000,0000,0000,,{\rZH}那就让你的活得值当些\N{\rEN}{\fs10}\N{\rEN}Just make yours count.
+Dialogue: 0,1:48:33.34,1:48:34.71,ZH,,0000,0000,0000,,{\rZH}柯蒂斯 我真对不起\N{\rEN}{\fs10}\N{\rEN}Curtis, I am so sorry.
+Dialogue: 0,1:48:40.18,1:48:41.18,ZH,,0000,0000,0000,,{\rZH}哦！\N{\rEN}{\fs10}\N{\rEN}Oh!
+Dialogue: 0,1:48:44.85,1:48:47.72,ZH,,0000,0000,0000,,{\rZH}是你干的\N{\rEN}{\fs10}\N{\rEN}You did this.
+Dialogue: 0,1:48:49.48,1:48:50.73,ZH,,0000,0000,0000,,{\rZH}趴下！\N{\rEN}{\fs10}\N{\rEN}Stay down!
+Dialogue: 0,1:48:52.19,1:48:54.98,ZH,,0000,0000,0000,,{\rZH}全是你的错！\N{\rEN}{\fs10}\N{\rEN}This is all your fault!
+Dialogue: 0,1:48:57.19,1:48:58.19,ZH,,0000,0000,0000,,{\rZH}啊！\N{\rEN}{\fs10}\N{\rEN}Ah!
+Dialogue: 0,1:50:22.03,1:50:23.03,ZH,,0000,0000,0000,,{\rZH}快走！\N{\rEN}{\fs10}\N{\rEN}Go!
+Dialogue: 0,1:50:24.12,1:50:25.32,ZH,,0000,0000,0000,,{\rZH}去救你弟弟\N{\rEN}{\fs10}\N{\rEN}Save your brother.
+Dialogue: 0,1:51:00.95,1:51:02.45,ZH,,0000,0000,0000,,{\rZH}亚历山德拉！\N{\rEN}{\fs10}\N{\rEN}Alexandra!
+Dialogue: 0,1:51:02.53,1:51:04.82,ZH,,0000,0000,0000,,{\rZH}你敢伤害那孩子试试\N{\rEN}{\fs10}\N{\rEN}Don't you dare hurt that child.
+Dialogue: 0,1:51:05.32,1:51:07.82,ZH,,0000,0000,0000,,{\rZH}你真的堕落到这个地步了？\N{\rEN}{\fs10}\N{\rEN}Have you really fallen so far?
+Dialogue: 0,1:51:07.91,1:51:10.11,ZH,,0000,0000,0000,,{\rZH}这么渴望复仇？\N{\rEN}{\fs10}\N{\rEN}Become so hungry for revenge?
+Dialogue: 0,1:51:10.21,1:51:11.58,ZH,,0000,0000,0000,,{\rZH}复仇？\N{\rEN}{\fs10}\N{\rEN}Revenge?
+Dialogue: 0,1:51:12.00,1:51:15.62,ZH,,0000,0000,0000,,{\rZH}愚蠢的老东西 留着你的林子吧\N{\rEN}{\fs10}\N{\rEN}Stupid old fool. Keep your woods.
+Dialogue: 0,1:51:15.71,1:51:17.71,ZH,,0000,0000,0000,,{\rZH}我要的是我的儿子\N{\rEN}{\fs10}\N{\rEN}It's my son I want.
+Dialogue: 0,1:51:18.71,1:51:20.37,ZH,,0000,0000,0000,,{\rZH}一旦常春藤被释放\N{\rEN}{\fs10}\N{\rEN}Once the ivy is unleashed,
+Dialogue: 0,1:51:20.47,1:51:24.01,ZH,,0000,0000,0000,,{\rZH}我会把这森林一棵树一棵树地拆掉\N{\rEN}{\fs10}\N{\rEN}I will tear apart this forest tree by tree
+Dialogue: 0,1:51:24.72,1:51:27.34,ZH,,0000,0000,0000,,{\rZH}直到把我的孩子带回我身边\N{\rEN}{\fs10}\N{\rEN}until I can bring my boy back to me.
+Dialogue: 0,1:51:28.72,1:51:30.63,ZH,,0000,0000,0000,,{\rZH}你疯了\N{\rEN}{\fs10}\N{\rEN}You've lost your mind.
+Dialogue: 0,1:51:30.73,1:51:32.27,ZH,,0000,0000,0000,,{\rZH}常春藤会毁灭一切\N{\rEN}{\fs10}\N{\rEN}The ivy will destroy everything.
+Dialogue: 0,1:51:32.35,1:51:34.14,ZH,,0000,0000,0000,,{\rZH}我愿意杀一千个人\N{\rEN}{\fs10}\N{\rEN}I'd kill a thousand men
+Dialogue: 0,1:51:34.23,1:51:37.39,ZH,,0000,0000,0000,,{\rZH}只要能换阿列克谢多呼吸一口气\N{\rEN}{\fs10}\N{\rEN}if it meant Alexei could take just a single breath more.
+Dialogue: 0,1:51:37.48,1:51:39.77,ZH,,0000,0000,0000,,{\rZH}常春藤也会吞掉你\N{\rEN}{\fs10}\N{\rEN}The ivy will consume you too.
+Dialogue: 0,1:51:39.86,1:51:41.57,ZH,,0000,0000,0000,,{\rZH}别以为你能控制它\N{\rEN}{\fs10}\N{\rEN}Don't think you can control it.
+Dialogue: 0,1:51:41.65,1:51:43.86,ZH,,0000,0000,0000,,{\rZH}你低估我了\N{\rEN}{\fs10}\N{\rEN}You underestimate me.
+Dialogue: 0,1:51:44.28,1:51:46.32,ZH,,0000,0000,0000,,{\rZH}这轮子一旦转起来\N{\rEN}{\fs10}\N{\rEN}Once you've started this wheel in motion,
+Dialogue: 0,1:51:46.40,1:51:47.45,ZH,,0000,0000,0000,,{\rZH}就停不下来了！\N{\rEN}{\fs10}\N{\rEN}there's no stopping it!
+Dialogue: 0,1:51:47.53,1:51:49.15,ZH,,0000,0000,0000,,{\rZH}别挡我的路！\N{\rEN}{\fs10}\N{\rEN}Do not come in my way!
+Dialogue: 0,1:51:49.25,1:51:50.29,ZH,,0000,0000,0000,,{\rZH}不！\N{\rEN}{\fs10}\N{\rEN}No!
+Dialogue: 0,1:51:52.16,1:51:53.33,ZH,,0000,0000,0000,,{\rZH}还有你\N{\rEN}{\fs10}\N{\rEN}And you.
+Dialogue: 0,1:51:53.79,1:51:56.62,ZH,,0000,0000,0000,,{\rZH}我履行了你父母那笔交易里我的部分\N{\rEN}{\fs10}\N{\rEN}I kept my side of your parents' bargain.
+Dialogue: 0,1:51:56.71,1:51:58.62,ZH,,0000,0000,0000,,{\rZH}你也该履行他们的\N{\rEN}{\fs10}\N{\rEN}You should honor theirs.
+Dialogue: 0,1:51:58.71,1:52:00.66,ZH,,0000,0000,0000,,{\rZH}别阻止我\N{\rEN}{\fs10}\N{\rEN}Do not keep me from this.
+Dialogue: 0,1:52:00.76,1:52:04.42,ZH,,0000,0000,0000,,{\rZH}求你了 他是我弟弟 是我父母的儿子\N{\rEN}{\fs10}\N{\rEN}Please, he's my brother. He's my parents' son.
+Dialogue: 0,1:52:04.51,1:52:06.97,ZH,,0000,0000,0000,,{\rZH}你不记得失去孩子是什么滋味吗？\N{\rEN}{\fs10}\N{\rEN}Don't you remember how it felt to lose yours?
+Dialogue: 0,1:52:07.05,1:52:10.88,ZH,,0000,0000,0000,,{\rZH}我每时每刻都记得！\N{\rEN}{\fs10}\N{\rEN}I remember every waking moment!
+Dialogue: 0,1:52:16.43,1:52:17.81,ZH,,0000,0000,0000,,{\rZH}阿列克谢已经死了\N{\rEN}{\fs10}\N{\rEN}Alexei is gone.
+Dialogue: 0,1:52:19.40,1:52:21.53,ZH,,0000,0000,0000,,{\rZH}你必须放下他\N{\rEN}{\fs10}\N{\rEN}You have to let him go.
+Dialogue: 0,1:52:23.15,1:52:24.32,ZH,,0000,0000,0000,,{\rZH}我做不到\N{\rEN}{\fs10}\N{\rEN}I can't.
+Dialogue: 0,1:52:24.90,1:52:25.90,ZH,,0000,0000,0000,,{\rZH}不！\N{\rEN}{\fs10}\N{\rEN}No!
+Dialogue: 0,1:52:29.03,1:52:30.40,ZH,,0000,0000,0000,,{\rZH}啊！\N{\rEN}{\fs10}\N{\rEN}Ah!
+Dialogue: 0,1:52:31.70,1:52:32.95,ZH,,0000,0000,0000,,{\rZH}呀！\N{\rEN}{\fs10}\N{\rEN}Yah!
+Dialogue: 0,1:52:51.68,1:52:53.39,ZH,,0000,0000,0000,,{\rZH}一个孩子的血……\N{\rEN}{\fs10}\N{\rEN}The blood of a child...
+Dialogue: 0,1:52:55.64,1:52:57.10,ZH,,0000,0000,0000,,{\rZH}在魔法中受孕……\N{\rEN}{\fs10}\N{\rEN}conceived in magic...
+Dialogue: 0,1:53:00.82,1:53:01.86,ZH,,0000,0000,0000,,{\rZH}……在自然中诞生\N{\rEN}{\fs10}\N{\rEN}...and born in nature.
+Dialogue: 0,1:53:07.57,1:53:10.11,ZH,,0000,0000,0000,,{\rZH}求你了 帮帮我\N{\rEN}{\fs10}\N{\rEN}Please, help me.
+Dialogue: 0,1:53:33.22,1:53:34.81,ZH,,0000,0000,0000,,{\rZH}麦克！\N{\rEN}{\fs10}\N{\rEN}Mac!
+Dialogue: 0,1:54:20.31,1:54:22.86,ZH,,0000,0000,0000,,{\rZH}-一个孩子的血…… -不！ 停下！\N{\rEN}{\fs10}\N{\rEN}-The blood of a child... -No! Stop!
+Dialogue: 0,1:54:22.94,1:54:25.36,ZH,,0000,0000,0000,,{\rZH}-……在魔法中受孕…… -求你了 停下！\N{\rEN}{\fs10}\N{\rEN}-...conceived in magic... -Please, stop!
+Dialogue: 0,1:54:26.48,1:54:28.27,ZH,,0000,0000,0000,,{\rZH}……在自然中诞生\N{\rEN}{\fs10}\N{\rEN}...and born in nature.
+Dialogue: 0,1:54:28.36,1:54:29.81,ZH,,0000,0000,0000,,{\rZH}停下！\N{\rEN}{\fs10}\N{\rEN}Stop!
+Dialogue: 0,1:54:50.64,1:54:51.64,ZH,,0000,0000,0000,,{\rZH}麦克！\N{\rEN}{\fs10}\N{\rEN}Mac!
+Dialogue: 0,1:54:52.34,1:54:53.34,ZH,,0000,0000,0000,,{\rZH}麦克！\N{\rEN}{\fs10}\N{\rEN}Mac!
+Dialogue: 0,1:54:54.80,1:54:55.80,ZH,,0000,0000,0000,,{\rZH}麦克！\N{\rEN}{\fs10}\N{\rEN}Mac!
+Dialogue: 0,1:55:01.48,1:55:02.81,ZH,,0000,0000,0000,,{\rZH}常春藤醒了！\N{\rEN}{\fs10}\N{\rEN}The ivy is awake!
+Dialogue: 0,1:55:03.23,1:55:05.77,ZH,,0000,0000,0000,,{\rZH}普鲁 你必须阻止它\N{\rEN}{\fs10}\N{\rEN}Prue, you must stop it.
+Dialogue: 0,1:55:06.77,1:55:08.31,ZH,,0000,0000,0000,,{\rZH}跟它说话\N{\rEN}{\fs10}\N{\rEN}Speak to it.
+Dialogue: 0,1:55:11.24,1:55:12.91,ZH,,0000,0000,0000,,{\rZH}求你了 睡吧\N{\rEN}{\fs10}\N{\rEN}Please, sleep.
+Dialogue: 0,1:55:47.85,1:55:48.98,ZH,,0000,0000,0000,,{\rZH}普鲁！\N{\rEN}{\fs10}\N{\rEN}Prue!
+Dialogue: 0,1:55:58.28,1:55:59.40,ZH,,0000,0000,0000,,{\rZH}万岁！\N{\rEN}{\fs10}\N{\rEN}Huzzah!
+Dialogue: 0,1:56:02.08,1:56:03.66,ZH,,0000,0000,0000,,{\rZH}耶！\N{\rEN}{\fs10}\N{\rEN}Yeah!
+Dialogue: 0,1:56:40.87,1:56:44.45,ZH,,0000,0000,0000,,{\rZH}我就知道你身上有非凡之处\N{\rEN}{\fs10}\N{\rEN}I knew there was something remarkable about you.
+Dialogue: 0,1:56:45.12,1:56:46.66,ZH,,0000,0000,0000,,{\rZH}你做到了\N{\rEN}{\fs10}\N{\rEN}You did it.
+Dialogue: 0,1:56:51.01,1:56:53.30,ZH,,0000,0000,0000,,{\rZH}不 我们还没完\N{\rEN}{\fs10}\N{\rEN}No, we're not done yet.
+Dialogue: 0,1:56:56.92,1:56:59.21,ZH,,0000,0000,0000,,{\rZH}这是怎么回事？\N{\rEN}{\fs10}\N{\rEN}What is the meaning of this?
+Dialogue: 0,1:56:59.30,1:57:01.63,ZH,,0000,0000,0000,,{\rZH}这里不能骑自行车\N{\rEN}{\fs10}\N{\rEN}You can't ride a bicycle in here.
+Dialogue: 0,1:57:01.72,1:57:04.02,ZH,,0000,0000,0000,,{\rZH}她怎么上楼的？\N{\rEN}{\fs10}\N{\rEN}How did she get up the stairs?
+Dialogue: 0,1:57:04.10,1:57:05.85,ZH,,0000,0000,0000,,{\rZH}都听好了\N{\rEN}{\fs10}\N{\rEN}Listen up.
+Dialogue: 0,1:57:05.93,1:57:08.18,ZH,,0000,0000,0000,,{\rZH}这是一场「政…变」\N{\rEN}{\fs10}\N{\rEN}This is a "coup d'ét."
+Dialogue: 0,1:57:08.85,1:57:10.18,ZH,,0000,0000,0000,,{\rZH}一场「政…」\N{\rEN}{\fs10}\N{\rEN}Is a "coup d'ét"...
+Dialogue: 0,1:57:10.28,1:57:12.69,ZH,,0000,0000,0000,,{\rZH}你是在找「政变」这个词吗？\N{\rEN}{\fs10}\N{\rEN}Are you looking for the words "coup d'état"?
+Dialogue: 0,1:57:12.78,1:57:13.86,ZH,,0000,0000,0000,,{\rZH}对 差不多\N{\rEN}{\fs10}\N{\rEN}Yes, one of them.
+Dialogue: 0,1:57:14.53,1:57:17.40,ZH,,0000,0000,0000,,{\rZH}你要释放猫头鹰雷克斯并给他完全赦免……\N{\rEN}{\fs10}\N{\rEN}You're gonna free Owl Rex and grant him a full pardon...
+Dialogue: 0,1:57:17.48,1:57:18.57,ZH,,0000,0000,0000,,{\rZH}……或者不管你们\N{\rEN}{\fs10}\N{\rEN}...or whatever it is
+Dialogue: 0,1:57:18.65,1:57:19.82,ZH,,0000,0000,0000,,{\rZH}那叫什么程序\N{\rEN}{\fs10}\N{\rEN}that you do,
+Dialogue: 0,1:57:19.91,1:57:20.99,ZH,,0000,0000,0000,,{\rZH}还有其他所有囚犯\N{\rEN}{\fs10}\N{\rEN}and all the other prisoners too.
+Dialogue: 0,1:57:21.49,1:57:25.12,ZH,,0000,0000,0000,,{\rZH}然后你要辞去总督的职务\N{\rEN}{\fs10}\N{\rEN}And then you are going to step down as governor.
+Dialogue: 0,1:57:25.20,1:57:27.41,ZH,,0000,0000,0000,,{\rZH}哦 是吗 他要辞职？\N{\rEN}{\fs10}\N{\rEN}Oh, he is, is he?
+Dialogue: 0,1:57:32.67,1:57:34.38,ZH,,0000,0000,0000,,{\rZH}对 他要\N{\rEN}{\fs10}\N{\rEN}Yes, he is.
+Dialogue: 0,1:57:34.46,1:57:35.50,ZH,,0000,0000,0000,,{\rZH}你要\N{\rEN}{\fs10}\N{\rEN}You are.
+Dialogue: 0,1:57:35.59,1:57:37.25,ZH,,0000,0000,0000,,{\rZH}罗杰 你被解雇了\N{\rEN}{\fs10}\N{\rEN}Roger, you're fired.
+Dialogue: 0,1:57:37.34,1:57:39.38,ZH,,0000,0000,0000,,{\rZH}哦 太晚了 你不能解雇我\N{\rEN}{\fs10}\N{\rEN}Ooh, too late. You can't fire me.
+Dialogue: 0,1:57:39.46,1:57:40.84,ZH,,0000,0000,0000,,{\rZH}你刚辞职了\N{\rEN}{\fs10}\N{\rEN}You just stepped down.
+Dialogue: 0,1:57:40.93,1:57:42.97,ZH,,0000,0000,0000,,{\rZH}哎 你这个阴湿的寄生虫\N{\rEN}{\fs10}\N{\rEN}Why, you clammy parasite.
+Dialogue: 0,1:57:43.06,1:57:45.43,ZH,,0000,0000,0000,,{\rZH}你敢 你这愚蠢的蠢货？\N{\rEN}{\fs10}\N{\rEN}How dare you, you fatuous lout?
+Dialogue: 0,1:57:45.51,1:57:48.14,ZH,,0000,0000,0000,,{\rZH}没有我你什么都不是 你这油滑的癞蛤蟆！\N{\rEN}{\fs10}\N{\rEN}You'd be nothing without me, you oily toad!
+Dialogue: 0,1:58:32.36,1:58:35.31,ZH,,0000,0000,0000,,{\rZH}哦 过来 你这瘦弱的小崽子\N{\rEN}{\fs10}\N{\rEN}Oh, come here, you weedy little runt.
+Dialogue: 0,1:59:19.60,1:59:22.60,ZH,,0000,0000,0000,,{\rZH}谢谢你 柯蒂斯 陪我来\N{\rEN}{\fs10}\N{\rEN}Thanks, Curtis, for coming with me.
+Dialogue: 0,1:59:23.03,1:59:24.70,ZH,,0000,0000,0000,,{\rZH}要不是你\N{\rEN}{\fs10}\N{\rEN}If it wasn't for you,
+Dialogue: 0,1:59:24.78,1:59:27.41,ZH,,0000,0000,0000,,{\rZH}我都不敢想会发生什么\N{\rEN}{\fs10}\N{\rEN}I don't even want to think what would have happened.
+Dialogue: 0,1:59:28.03,1:59:29.57,ZH,,0000,0000,0000,,{\rZH}你是英雄\N{\rEN}{\fs10}\N{\rEN}You're a hero.
+Dialogue: 0,1:59:31.58,1:59:33.12,ZH,,0000,0000,0000,,{\rZH}真的是\N{\rEN}{\fs10}\N{\rEN}You really are.
+Dialogue: 0,1:59:33.21,1:59:35.46,ZH,,0000,0000,0000,,{\rZH}就像你游戏里那样\N{\rEN}{\fs10}\N{\rEN}Like in your game.
+Dialogue: 0,1:59:35.96,1:59:37.58,ZH,,0000,0000,0000,,{\rZH}不过比那还厉害\N{\rEN}{\fs10}\N{\rEN}Only better than that.
+Dialogue: 0,1:59:37.67,1:59:39.37,ZH,,0000,0000,0000,,{\rZH}哇 谢谢\N{\rEN}{\fs10}\N{\rEN}Wow. Thanks.
+Dialogue: 0,1:59:39.46,1:59:42.37,ZH,,0000,0000,0000,,{\rZH}我是说 我其实没做什么\N{\rEN}{\fs10}\N{\rEN}I mean, I didn't really do anything.
+Dialogue: 0,1:59:42.47,1:59:43.80,ZH,,0000,0000,0000,,{\rZH}嘘\N{\rEN}{\fs10}\N{\rEN}Shush.
+Dialogue: 0,1:59:45.43,1:59:46.43,ZH,,0000,0000,0000,,{\rZH}好\N{\rEN}{\fs10}\N{\rEN}Okay.
+Dialogue: 0,1:59:47.34,1:59:48.47,ZH,,0000,0000,0000,,{\rZH}不说了\N{\rEN}{\fs10}\N{\rEN}Shushed.
+Dialogue: 0,1:59:59.89,2:00:01.64,ZH,,0000,0000,0000,,{\rZH}起来 起来\N{\rEN}{\fs10}\N{\rEN}Up. Up.
+Dialogue: 0,2:00:08.90,2:00:11.40,ZH,,0000,0000,0000,,{\rZH}走吧 我们回家\N{\rEN}{\fs10}\N{\rEN}Come on. Let's go home.
+Dialogue: 0,2:00:18.75,2:00:20.62,ZH,,0000,0000,0000,,{\rZH}布伦丹跟我讲了\N{\rEN}{\fs10}\N{\rEN}And Brendan was telling me all about
+Dialogue: 0,2:00:20.72,2:00:22.22,ZH,,0000,0000,0000,,{\rZH}他们周围那些美丽的东西\N{\rEN}{\fs10}\N{\rEN}the beautiful things that surrounded them.
+Dialogue: 0,2:00:22.30,2:00:25.01,ZH,,0000,0000,0000,,{\rZH}比如乳头草 蓝鸡鸡草 我就问「什么？」\N{\rEN}{\fs10}\N{\rEN}Like Nipplewort, Blue Dicks, and I said, "What?"
+Dialogue: 0,2:00:25.09,2:00:27.59,ZH,,0000,0000,0000,,{\rZH}他说「哦 那些只是植物」\N{\rEN}{\fs10}\N{\rEN}And he was like, "Oh, those are just plants."
+Dialogue: 0,2:00:27.67,2:00:28.84,ZH,,0000,0000,0000,,{\rZH}我说「哦」\N{\rEN}{\fs10}\N{\rEN}I said, "Oh."
+Dialogue: 0,2:00:47.57,2:00:49.32,ZH,,0000,0000,0000,,{\rZH}哇！\N{\rEN}{\fs10}\N{\rEN}Whoo!
+Dialogue: 0,2:00:52.16,2:00:53.66,ZH,,0000,0000,0000,,{\rZH}什么？\N{\rEN}{\fs10}\N{\rEN}What?
+Dialogue: 0,2:00:58.25,2:00:59.25,ZH,,0000,0000,0000,,{\rZH}妈妈\N{\rEN}{\fs10}\N{\rEN}Mama.
+Dialogue: 0,2:01:00.59,2:01:01.76,ZH,,0000,0000,0000,,{\rZH}这就对了\N{\rEN}{\fs10}\N{\rEN}There you go.
+Dialogue: 0,2:01:02.92,2:01:04.42,ZH,,0000,0000,0000,,{\rZH}你感觉还好吗？\N{\rEN}{\fs10}\N{\rEN}You feeling okay?
+Dialogue: 0,2:01:04.51,2:01:06.46,ZH,,0000,0000,0000,,{\rZH}嗯 我觉得还好\N{\rEN}{\fs10}\N{\rEN}Yeah, I think so.
+Dialogue: 0,2:01:07.21,2:01:08.21,ZH,,0000,0000,0000,,{\rZH}大部分时候\N{\rEN}{\fs10}\N{\rEN}Mostly.
+Dialogue: 0,2:01:08.67,2:01:11.17,ZH,,0000,0000,0000,,{\rZH}挺……复杂的\N{\rEN}{\fs10}\N{\rEN}It's... complicated.
+Dialogue: 0,2:01:11.27,2:01:12.68,ZH,,0000,0000,0000,,{\rZH}大多数事都复杂\N{\rEN}{\fs10}\N{\rEN}Most things are.
+Dialogue: 0,2:01:13.97,2:01:15.14,ZH,,0000,0000,0000,,{\rZH}我以为长大\N{\rEN}{\fs10}\N{\rEN}I thought growing up
+Dialogue: 0,2:01:15.22,2:01:17.81,ZH,,0000,0000,0000,,{\rZH}会给你答案\N{\rEN}{\fs10}\N{\rEN}was supposed to give you the answers,
+Dialogue: 0,2:01:18.43,2:01:20.93,ZH,,0000,0000,0000,,{\rZH}可它只给你更多问题\N{\rEN}{\fs10}\N{\rEN}but it just gives you more questions.
+Dialogue: 0,2:01:21.48,2:01:23.48,ZH,,0000,0000,0000,,{\rZH}没有什么幸福结局\N{\rEN}{\fs10}\N{\rEN}There's no happy ever after.
+Dialogue: 0,2:01:24.36,2:01:25.78,ZH,,0000,0000,0000,,{\rZH}其实没有\N{\rEN}{\fs10}\N{\rEN}Not really.
+Dialogue: 0,2:01:26.94,2:01:31.61,ZH,,0000,0000,0000,,{\rZH}可现在有幸福 那也算数\N{\rEN}{\fs10}\N{\rEN}Well, there's happy right now, and that counts.
+Dialogue: 0,2:01:31.70,2:01:33.08,ZH,,0000,0000,0000,,{\rZH}不是对所有人\N{\rEN}{\fs10}\N{\rEN}Not for everyone.
+Dialogue: 0,2:01:33.79,2:01:37.74,ZH,,0000,0000,0000,,{\rZH}她为了找回儿子 什么都愿意做\N{\rEN}{\fs10}\N{\rEN}She would have done anything to get her son back.
+Dialogue: 0,2:01:39.08,2:01:40.20,ZH,,0000,0000,0000,,{\rZH}什么都愿意\N{\rEN}{\fs10}\N{\rEN}Anything.
+Dialogue: 0,2:01:42.75,2:01:43.84,ZH,,0000,0000,0000,,{\rZH}也许 呃……\N{\rEN}{\fs10}\N{\rEN}Maybe, uh...
+Dialogue: 0,2:01:45.25,2:01:48.84,ZH,,0000,0000,0000,,{\rZH}也许有时候 你得知道什么时候放手\N{\rEN}{\fs10}\N{\rEN}Maybe sometimes you have to know when to let go.
+Dialogue: 0,2:01:58.68,2:02:00.68,ZH,,0000,0000,0000,,{\rZH}幸好我没有\N{\rEN}{\fs10}\N{\rEN}I'm glad I didn't.
+Dialogue: 0,2:02:05.52,2:02:06.94,ZH,,0000,0000,0000,,{\rZH}我也是\N{\rEN}{\fs10}\N{\rEN}So am I.
+Dialogue: 0,2:02:23.54,2:02:27.21,ZH,,0000,0000,0000,,{\rZH}♪ 年轻时有一次 ♪\N{\rEN}{\fs10}\N{\rEN}♪ Once when I was younger ♪
+Dialogue: 0,2:02:27.29,2:02:32.00,ZH,,0000,0000,0000,,{\rZH}♪ 我以为看见什么在流连 ♪\N{\rEN}{\fs10}\N{\rEN}♪ I thought I saw Something linger ♪
+Dialogue: 0,2:02:32.72,2:02:38.64,ZH,,0000,0000,0000,,{\rZH}♪ 一道大胆的白光 某个明亮会踢动的小东西 ♪\N{\rEN}{\fs10}\N{\rEN}♪ A bold white spark, Some bright kicking thing ♪
+Dialogue: 0,2:02:41.98,2:02:46.86,ZH,,0000,0000,0000,,{\rZH}♪ 那幻象带来了什么黑暗的报偿 ♪\N{\rEN}{\fs10}\N{\rEN}♪ Oh what dark reward Did that vision bring ♪
+Dialogue: 0,2:02:50.62,2:02:52.53,ZH,,0000,0000,0000,,{\rZH}♪ 可我那时年轻 ♪\N{\rEN}{\fs10}\N{\rEN}♪ But I was young ♪
+Dialogue: 0,2:02:52.99,2:02:55.07,ZH,,0000,0000,0000,,{\rZH}♪ 一意孤行 ♪\N{\rEN}{\fs10}\N{\rEN}♪ And I was headstrong ♪
+Dialogue: 0,2:02:55.16,2:02:56.78,ZH,,0000,0000,0000,,{\rZH}♪ 我以为生命 ♪\N{\rEN}{\fs10}\N{\rEN}♪ I thought of life ♪
+Dialogue: 0,2:02:57.37,2:02:59.87,ZH,,0000,0000,0000,,{\rZH}♪ 不过是一次漫长的 ♪\N{\rEN}{\fs10}\N{\rEN}♪ As just an overlong ♪
+Dialogue: 0,2:03:00.46,2:03:02.63,ZH,,0000,0000,0000,,{\rZH}♪ 呼吸起伏 ♪\N{\rEN}{\fs10}\N{\rEN}♪ Heave of breath ♪
+Dialogue: 0,2:03:02.71,2:03:06.21,ZH,,0000,0000,0000,,{\rZH}♪ 深陷在我的肺里 ♪\N{\rEN}{\fs10}\N{\rEN}♪ Caught deep in my lung ♪
+Dialogue: 0,2:03:09.75,2:03:14.50,ZH,,0000,0000,0000,,{\rZH}♪ 我曾在怎样的白日梦里度过时光 ♪\N{\rEN}{\fs10}\N{\rEN}♪ Oh what daydream hours Did I live among ♪
+Dialogue: 0,2:03:18.68,2:03:22.22,ZH,,0000,0000,0000,,{\rZH}♪ 在暮色微光中 ♪\N{\rEN}{\fs10}\N{\rEN}♪ And in the twilit light ♪
+Dialogue: 0,2:03:23.02,2:03:27.02,ZH,,0000,0000,0000,,{\rZH}♪ 当星星是唯一的光 ♪\N{\rEN}{\fs10}\N{\rEN}♪ When the stars Were the only light ♪
+Dialogue: 0,2:03:28.06,2:03:31.23,ZH,,0000,0000,0000,,{\rZH}♪ 我再看时 它已不见 ♪\N{\rEN}{\fs10}\N{\rEN}♪ I turned to look again And it had gone ♪
+Dialogue: 0,2:03:32.86,2:03:35.82,ZH,,0000,0000,0000,,{\rZH}♪ 留我独自思量 ♪\N{\rEN}{\fs10}\N{\rEN}♪ Leaving me to ponder on ♪
+Dialogue: 0,2:03:36.32,2:03:38.86,ZH,,0000,0000,0000,,{\rZH}♪ 勇气中最美好的部分 ♪\N{\rEN}{\fs10}\N{\rEN}♪ The better part of bravery ♪
+Dialogue: 0,2:03:40.83,2:03:43.25,ZH,,0000,0000,0000,,{\rZH}♪ 在于放手 ♪\N{\rEN}{\fs10}\N{\rEN}♪ Is in the letting go ♪
+Dialogue: 0,2:03:45.29,2:03:47.04,ZH,,0000,0000,0000,,{\rZH}♪ 在于放手 ♪\N{\rEN}{\fs10}\N{\rEN}♪ Is in the letting go ♪
+Dialogue: 0,2:03:50.68,2:03:52.47,ZH,,0000,0000,0000,,{\rZH}♪ 于是我继续前行 ♪\N{\rEN}{\fs10}\N{\rEN}♪ So I went on ♪
+Dialogue: 0,2:03:53.01,2:03:55.30,ZH,,0000,0000,0000,,{\rZH}♪ 我一路漫游 ♪\N{\rEN}{\fs10}\N{\rEN}♪ So I rambled ♪
+Dialogue: 0,2:03:55.38,2:03:56.84,ZH,,0000,0000,0000,,{\rZH}♪ 穿过日子 ♪\N{\rEN}{\fs10}\N{\rEN}♪ Through the days ♪
+Dialogue: 0,2:03:57.63,2:03:59.80,ZH,,0000,0000,0000,,{\rZH}♪ 穿过每片荆棘 ♪\N{\rEN}{\fs10}\N{\rEN}♪ Through each bramble ♪
+Dialogue: 0,2:04:00.48,2:04:02.73,ZH,,0000,0000,0000,,{\rZH}♪ 直到它变成 ♪\N{\rEN}{\fs10}\N{\rEN}♪ Till it became ♪
+Dialogue: 0,2:04:02.81,2:04:06.19,ZH,,0000,0000,0000,,{\rZH}♪ 我讲给自己的故事 ♪\N{\rEN}{\fs10}\N{\rEN}♪ The tale I told myself ♪
+Dialogue: 0,2:04:09.69,2:04:12.19,ZH,,0000,0000,0000,,{\rZH}♪ 在每个醒着的时刻 ♪\N{\rEN}{\fs10}\N{\rEN}♪ Within each waking hour ♪
+Dialogue: 0,2:04:12.28,2:04:14.53,ZH,,0000,0000,0000,,{\rZH}♪ 我可有好好守护它 ♪\N{\rEN}{\fs10}\N{\rEN}♪ Did I guard it well ♪
+Dialogue: 0,2:04:18.45,2:04:22.36,ZH,,0000,0000,0000,,{\rZH}♪ 可我所有的执着 ♪\N{\rEN}{\fs10}\N{\rEN}♪ And for all my holding on ♪
+Dialogue: 0,2:04:23.37,2:04:27.04,ZH,,0000,0000,0000,,{\rZH}♪ 都没能握住太久 ♪\N{\rEN}{\fs10}\N{\rEN}♪ I could not hold for long ♪
+Dialogue: 0,2:04:28.21,2:04:31.91,ZH,,0000,0000,0000,,{\rZH}♪ 我再看时 它已飞走 ♪\N{\rEN}{\fs10}\N{\rEN}♪ When I looked again It had flown ♪
+Dialogue: 0,2:04:32.80,2:04:35.92,ZH,,0000,0000,0000,,{\rZH}♪ 要是我早点明白 ♪\N{\rEN}{\fs10}\N{\rEN}♪ If only I had sooner known ♪
+Dialogue: 0,2:04:36.38,2:04:39.01,ZH,,0000,0000,0000,,{\rZH}♪ 勇气中最美好的部分 ♪\N{\rEN}{\fs10}\N{\rEN}♪ The better part of bravery ♪
+Dialogue: 0,2:04:40.81,2:04:42.81,ZH,,0000,0000,0000,,{\rZH}♪ 在于放手 ♪\N{\rEN}{\fs10}\N{\rEN}♪ Is in the letting go ♪
+Dialogue: 0,2:04:45.48,2:04:47.68,ZH,,0000,0000,0000,,{\rZH}♪ 在于放手 ♪\N{\rEN}{\fs10}\N{\rEN}♪ Is in the letting go ♪
+Dialogue: 0,2:05:09.20,2:05:11.04,ZH,,0000,0000,0000,,{\rZH}♪ 如今我老了 ♪\N{\rEN}{\fs10}\N{\rEN}♪ Now I am old ♪
+Dialogue: 0,2:05:11.46,2:05:13.59,ZH,,0000,0000,0000,,{\rZH}♪ 满怀漂泊的记忆 ♪\N{\rEN}{\fs10}\N{\rEN}♪ And full of wanderings ♪
+Dialogue: 0,2:05:13.67,2:05:15.38,ZH,,0000,0000,0000,,{\rZH}♪ 我不会满足 ♪\N{\rEN}{\fs10}\N{\rEN}♪ I will not sate ♪
+Dialogue: 0,2:05:15.96,2:05:18.63,ZH,,0000,0000,0000,,{\rZH}♪ 这份安静的渴望 ♪\N{\rEN}{\fs10}\N{\rEN}♪ This quiet hungering ♪
+Dialogue: 0,2:05:19.05,2:05:21.21,ZH,,0000,0000,0000,,{\rZH}♪ 对那些我们抓住的东西 ♪\N{\rEN}{\fs10}\N{\rEN}♪ For the things we catch ♪
+Dialogue: 0,2:05:21.31,2:05:24.77,ZH,,0000,0000,0000,,{\rZH}♪ 和那些最好别碰的东西 ♪\N{\rEN}{\fs10}\N{\rEN}♪ And the things Best left alone ♪
+Dialogue: 0,2:05:28.27,2:05:33.18,ZH,,0000,0000,0000,,{\rZH}♪ 在那暮色时分 我会踏上归途 ♪\N{\rEN}{\fs10}\N{\rEN}♪ And in that gloaming hour I will homeward go ♪
+Dialogue: 0,2:05:37.07,2:05:41.03,ZH,,0000,0000,0000,,{\rZH}♪ 可我所有的执着 ♪\N{\rEN}{\fs10}\N{\rEN}♪ And for all my holding on ♪
+Dialogue: 0,2:05:41.91,2:05:45.54,ZH,,0000,0000,0000,,{\rZH}♪ 都没能握住太久 ♪\N{\rEN}{\fs10}\N{\rEN}♪ I could not hold for long ♪
+Dialogue: 0,2:05:46.16,2:05:48.33,ZH,,0000,0000,0000,,{\rZH}♪ 征兆从指缝间溜走 ♪\N{\rEN}{\fs10}\N{\rEN}♪ Signs slipping through My fingers ♪
+Dialogue: 0,2:05:48.41,2:05:49.79,ZH,,0000,0000,0000,,{\rZH}♪ 像一簇火焰 ♪\N{\rEN}{\fs10}\N{\rEN}♪ Like a flame ♪
+Dialogue: 0,2:05:51.34,2:05:54.34,ZH,,0000,0000,0000,,{\rZH}♪ 唯一能留下的真相 ♪\N{\rEN}{\fs10}\N{\rEN}♪ The only truth That can remain ♪
+Dialogue: 0,2:05:55.09,2:05:57.55,ZH,,0000,0000,0000,,{\rZH}♪ 勇气中最美好的部分 ♪\N{\rEN}{\fs10}\N{\rEN}♪ The better part of bravery ♪
+Dialogue: 0,2:05:59.17,2:06:01.30,ZH,,0000,0000,0000,,{\rZH}♪ 在于放手 ♪\N{\rEN}{\fs10}\N{\rEN}♪ Is in the letting go ♪
+Dialogue: 0,2:06:04.14,2:06:06.64,ZH,,0000,0000,0000,,{\rZH}♪ 勇气中最美好的部分 ♪\N{\rEN}{\fs10}\N{\rEN}♪ The better part of bravery ♪
+Dialogue: 0,2:06:08.60,2:06:10.31,ZH,,0000,0000,0000,,{\rZH}♪ 在于放手 ♪\N{\rEN}{\fs10}\N{\rEN}♪ Is in the letting go ♪
+Dialogue: 0,2:06:13.27,2:06:15.32,ZH,,0000,0000,0000,,{\rZH}♪ 在于放手 ♪\N{\rEN}{\fs10}\N{\rEN}♪ Is in the letting go ♪
+Dialogue: 0,2:06:17.73,2:06:19.73,ZH,,0000,0000,0000,,{\rZH}♪ 在于放手 ♪\N{\rEN}{\fs10}\N{\rEN}♪ Is in the letting go ♪
+Dialogue: 0,2:06:22.41,2:06:26.03,ZH,,0000,0000,0000,,{\rZH}♪ 在于放手 ♪\N{\rEN}{\fs10}\N{\rEN}♪ Is in the letting go ♪

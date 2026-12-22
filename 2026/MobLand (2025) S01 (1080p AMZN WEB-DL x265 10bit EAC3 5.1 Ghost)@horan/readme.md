@@ -5,9 +5,9 @@
 
 *<horans@gmail.com>*
 
-- lang: chs / eng / cht
-- format: ass / srt
-- date: 261203
+- lang: chs / eng
+- format: ass
+- date: 261222
 - files:
   - MobLand (2025) - S01E01 - Stick or Twist (1080p AMZN WEB-DL x265 Ghost).ass
   - MobLand (2025) - S01E02 - Jigsaw Puzzle (1080p AMZN WEB-DL x265 Ghost).ass
