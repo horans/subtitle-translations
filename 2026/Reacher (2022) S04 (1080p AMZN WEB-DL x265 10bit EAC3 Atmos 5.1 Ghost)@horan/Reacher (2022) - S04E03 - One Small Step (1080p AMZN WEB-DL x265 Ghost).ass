@@ -1,0 +1,627 @@
+﻿[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0000
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: 英文,文泉驿微米黑,45,&H000e95ce,&H000000ff,&H00000000,&H00000000,-1,0,0,0,100.00,100.00,0.00,0.00,1,1.00,1.00,2,10,10,12,134
+Style: Default,文泉驿微米黑,65,&H00d3d3d3,&H00000000,&H00000000,&H00000000,-1,0,0,0,100.00,110.00,0.00,0.00,1,1.00,1.00,2,5,5,8,134
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:07.04,0:00:08.25,Default,,0000,0000,0000,,《侠探杰克》前情提要…\N{\r英文\fsvp7}Previously on Reacher...
+Dialogue: 0,0:00:08.25,0:00:10.08,Default,,0000,0000,0000,,没人知道你们三个在这里\N{\r英文\fsvp7}No one knows the three of you are here.
+Dialogue: 0,0:00:10.08,0:00:12.38,Default,,0000,0000,0000,,我们把你们当美国国土上的 敌方战斗人员对待\N{\r英文\fsvp7}We are treating you like enemy combatants on U.S. soil.
+Dialogue: 0,0:00:12.38,0:00:13.79,Default,,0000,0000,0000,,我们想干什么都行\N{\r英文\fsvp7}We can do whatever we want.
+Dialogue: 0,0:00:13.79,0:00:16.88,Default,,0000,0000,0000,,安娜梅里克在地铁上 给你的那个U盘在哪儿\N{\r英文\fsvp7}Where is the drive that Anna Merrick gave to you on the train?
+Dialogue: 0,0:00:22.64,0:00:23.55,Default,,0000,0000,0000,,上车\N{\r英文\fsvp7}Get in!
+Dialogue: 0,0:00:23.55,0:00:27.56,Default,,0000,0000,0000,,- 你是谁  - 拉塞尔普拉姆 自由记者\N{\r英文\fsvp7}- Who are you? - Russell Plum, freelance journalist.
+Dialogue: 0,0:00:27.56,0:00:28.52,Default,,0000,0000,0000,,这些都是什么\N{\r英文\fsvp7}What is all this?
+Dialogue: 0,0:00:28.52,0:00:31.31,Default,,0000,0000,0000,,我的研究资料 多年来 我一直在调查中情局\N{\r英文\fsvp7}My research. I've been investigating the CIA for years.
+Dialogue: 0,0:00:31.31,0:00:34.19,Default,,0000,0000,0000,,1990年代 我母亲遇到了 一位美国士兵 他叫约翰\N{\r英文\fsvp7}In the '90s, my mother met a U.S. soldier named John.
+Dialogue: 0,0:00:34.19,0:00:36.57,Default,,0000,0000,0000,,约翰桑普森众议员\N{\r英文\fsvp7}Congressman John Sampson.
+Dialogue: 0,0:00:36.57,0:00:39.44,Default,,0000,0000,0000,,他们有过一段恋情 你现在 正在跟那段感情的结晶一起散步\N{\r英文\fsvp7}They had an affair, and you're basically walking with the result of that union.
+Dialogue: 0,0:00:39.45,0:00:41.61,Default,,0000,0000,0000,,医生说我需要做骨髓移植\N{\r英文\fsvp7}My doctors say I need a bone marrow transplant,
+Dialogue: 0,0:00:41.61,0:00:43.16,Default,,0000,0000,0000,,但匹配的供体很难找到\N{\r英文\fsvp7}but matches are hard to come by.
+Dialogue: 0,0:00:43.16,0:00:45.37,Default,,0000,0000,0000,,我的线人被怀上的时候 你就在那个国家\N{\r英文\fsvp7}You were in country when my source was conceived.
+Dialogue: 0,0:00:45.37,0:00:46.58,Default,,0000,0000,0000,,你觉得我搞婚外情\N{\r英文\fsvp7}You think I had an affair?
+Dialogue: 0,0:00:46.58,0:00:49.71,Default,,0000,0000,0000,,如果交出我的DNA就能让你不再打扰我们\N{\r英文\fsvp7}If my DNA's all it's gonna take to get you to leave us alone...
+Dialogue: 0,0:00:50.91,0:00:51.75,Default,,0000,0000,0000,,拿去吧\N{\r英文\fsvp7}...here you go.
+Dialogue: 0,0:00:52.25,0:00:54.21,Default,,0000,0000,0000,,有人在找那个U盘\N{\r英文\fsvp7}Someone was looking for the drive.
+Dialogue: 0,0:00:54.84,0:00:56.13,Default,,0000,0000,0000,,你外甥\N{\r英文\fsvp7}Your nephew?
+Dialogue: 0,0:00:56.13,0:00:57.84,Default,,0000,0000,0000,,我真希望他能给我回个电话\N{\r英文\fsvp7}Yeah, I wish he'd call me back.
+Dialogue: 0,0:00:57.84,0:00:59.42,Default,,0000,0000,0000,,跟桑普森说话的那个人是谁\N{\r英文\fsvp7}Hey, who's that guy talking to Sampson?
+Dialogue: 0,0:00:59.42,0:01:01.59,Default,,0000,0000,0000,,那是诺兰卡希尔 桑普森的幕僚长\N{\r英文\fsvp7}That's Nolan Cahill, Sampson's chief of staff.
+Dialogue: 0,0:01:02.09,0:01:04.09,Default,,0000,0000,0000,,还记得我说过 安娜自杀时\N{\r英文\fsvp7}Remember when I said there was a fourth witness
+Dialogue: 0,0:01:04.09,0:01:06.01,Default,,0000,0000,0000,,现场有第四个目击者吗 就是他\N{\r英文\fsvp7}on the train when Anna killed herself? That's him.
+Dialogue: 0,0:01:24.70,0:01:25.62,Default,,0000,0000,0000,,你们回来了\N{\r英文\fsvp7}You're back.
+Dialogue: 0,0:01:25.62,0:01:26.66,Default,,0000,0000,0000,,货车在楼下\N{\r英文\fsvp7}Van's downstairs.
+Dialogue: 0,0:01:27.70,0:01:28.62,Default,,0000,0000,0000,,给\N{\r英文\fsvp7}Here.
+Dialogue: 0,0:01:28.62,0:01:29.99,Default,,0000,0000,0000,,这是什么\N{\r英文\fsvp7}What's this?
+Dialogue: 0,0:01:30.00,0:01:30.87,Default,,0000,0000,0000,,猫\N{\r英文\fsvp7}A cat.
+Dialogue: 0,0:01:31.50,0:01:34.17,Default,,0000,0000,0000,,把你能查到的诺兰卡希尔的所有资料 都整理给我们\N{\r英文\fsvp7}We need all the information you can get on Nolan Cahill.
+Dialogue: 0,0:01:34.17,0:01:35.79,Default,,0000,0000,0000,,他是桑普森的幕僚长\N{\r英文\fsvp7}He's John Sampson's chief of staff.
+Dialogue: 0,0:01:35.79,0:01:37.21,Default,,0000,0000,0000,,为什么 发生什么事了\N{\r英文\fsvp7}Why? What's going on?
+Dialogue: 0,0:01:37.21,0:01:38.25,Default,,0000,0000,0000,,我妹妹…\N{\r英文\fsvp7}My sister, uh...
+Dialogue: 0,0:01:40.63,0:01:41.84,Default,,0000,0000,0000,,安娜 她…\N{\r英文\fsvp7}...Anna, she, um...
+Dialogue: 0,0:01:42.63,0:01:45.05,Default,,0000,0000,0000,,你在车上说的那个妹妹\N{\r英文\fsvp7}The one you were talking about in the van?
+Dialogue: 0,0:01:45.05,0:01:47.22,Default,,0000,0000,0000,,在五角大楼工作 有个U盘的那个\N{\r英文\fsvp7}Works for the Pentagon, had some kind of jump drive?
+Dialogue: 0,0:01:47.22,0:01:50.93,Default,,0000,0000,0000,,她两天前在宽街地铁线上 朝自己脑袋开了一枪\N{\r英文\fsvp7}She shot herself in the head in front of me two nights ago on the Broad Street Line.
+Dialogue: 0,0:01:59.48,0:02:00.44,Default,,0000,0000,0000,,委婉一点\N{\r英文\fsvp7}A little tact?
+Dialogue: 0,0:02:02.99,0:02:06.03,Default,,0000,0000,0000,,卡希尔那晚也在那趟地铁上 我们需要知道原因\N{\r英文\fsvp7}Cahill was on the train the night she died. We need to know why.
+Dialogue: 0,0:02:06.03,0:02:08.78,Default,,0000,0000,0000,,一个女人和一位潜在总统候选人的 幕僚长坐同一趟地铁\N{\r英文\fsvp7}A woman kills herself on the same train as the chief of staff
+Dialogue: 0,0:02:08.78,0:02:10.83,Default,,0000,0000,0000,,然后自杀了\N{\r英文\fsvp7}of a potential presidential candidate.
+Dialogue: 0,0:02:10.83,0:02:13.45,Default,,0000,0000,0000,,中情局为此开始绑架别人\N{\r英文\fsvp7}The CIA starts kidnapping people over it.
+Dialogue: 0,0:02:13.46,0:02:17.84,Default,,0000,0000,0000,,这显然是一场悲剧 当然 这也是个重磅新闻\N{\r英文\fsvp7}It-It's a tragedy, clearly, of course, but that's a story.
+Dialogue: 0,0:02:18.79,0:02:20.67,Default,,0000,0000,0000,,给我点时间 我去查一些档案\N{\r英文\fsvp7}Give me a beat, I'll get into some records.
+Dialogue: 0,0:02:20.67,0:02:22.46,Default,,0000,0000,0000,,我是本 要么留言\N{\r英文\fsvp7}You got Ben. Leave a message,
+Dialogue: 0,0:02:22.46,0:02:25.34,Default,,0000,0000,0000,,要么跟上21世纪的节奏 直接给我发短信\N{\r英文\fsvp7}or live like you're in the 21st century and text me.
+Dialogue: 0,0:02:25.34,0:02:28.30,Default,,0000,0000,0000,,邮箱已满 无法…\N{\r英文\fsvp7}The mailbox is full and cannot--
+Dialogue: 0,0:02:28.30,0:02:29.30,Default,,0000,0000,0000,,该死的\N{\r英文\fsvp7}Fuck!
+Dialogue: 0,0:02:36.10,0:02:39.27,Default,,0000,0000,0000,,我知道了 抱歉\N{\r英文\fsvp7}I got it. I got it. Sorry.
+Dialogue: 0,0:02:40.27,0:02:43.73,Default,,0000,0000,0000,,他是个累赘 缺乏经验 感情用事\N{\r英文\fsvp7}He's a liability. Inexperienced, all emotion.
+Dialogue: 0,0:02:43.74,0:02:45.49,Default,,0000,0000,0000,,- 他是警察 - 从梅伯里那种小地方来的\N{\r英文\fsvp7}- He's a cop. - From Mayberry.
+Dialogue: 0,0:02:45.49,0:02:47.15,Default,,0000,0000,0000,,- 梅菲尔德 - 都一样\N{\r英文\fsvp7}- Mayfield. - Same thing.
+Dialogue: 0,0:02:47.16,0:02:50.12,Default,,0000,0000,0000,,我们还不清楚对手的底细 我们需要尽可能争取一切援手\N{\r英文\fsvp7}We don't know what we're up against. We need all the help we can find.
+Dialogue: 0,0:02:50.12,0:02:51.78,Default,,0000,0000,0000,,- 他帮不了我们 - 你怎么知道\N{\r英文\fsvp7}- He can't help us. - How do you know?
+Dialogue: 0,0:02:51.79,0:02:55.33,Default,,0000,0000,0000,,你有兄弟姐妹 因为乱七八糟的非法勾当送了命吗\N{\r英文\fsvp7}You ever have a sibling get killed over some fucked-up illegal shit?
+Dialogue: 0,0:02:55.33,0:02:56.91,Default,,0000,0000,0000,,- 有 - 什么\N{\r英文\fsvp7}- Yes. - What?
+Dialogue: 0,0:02:56.92,0:03:00.92,Default,,0000,0000,0000,,说白了 他要是不振作起来 我就把他扔在路边\N{\r英文\fsvp7}Bottom line? He doesn't pull it together, I'll leave him on the side of the road.
+Dialogue: 0,0:03:02.00,0:03:03.21,Default,,0000,0000,0000,,你要打给谁\N{\r英文\fsvp7}Who are you calling?
+Dialogue: 0,0:03:03.21,0:03:06.63,Default,,0000,0000,0000,,莱拉 桑普森坦承自己并不是她的生父\N{\r英文\fsvp7}Lila. Sampson's being straight about not being her father.
+Dialogue: 0,0:03:06.63,0:03:08.63,Default,,0000,0000,0000,,他很爽快地就答应提供DNA\N{\r英文\fsvp7}Jumped at the chance to provide DNA.
+Dialogue: 0,0:03:08.64,0:03:11.14,Default,,0000,0000,0000,,我想知道她为什么对我撒谎 以及她到底知道些什么\N{\r英文\fsvp7}I want to know why she lied to me and what she really knows.
+Dialogue: 0,0:03:11.14,0:03:13.22,Default,,0000,0000,0000,,好了 查到了不少\N{\r英文\fsvp7}Okay, found a lot.
+Dialogue: 0,0:03:14.93,0:03:17.44,Default,,0000,0000,0000,,卡希尔和桑普森 曾在同一支三角洲部队服役\N{\r英文\fsvp7}Cahill served on the same Delta Team as Sampson.
+Dialogue: 0,0:03:17.44,0:03:19.52,Default,,0000,0000,0000,,他是桑普森的指挥官\N{\r英文\fsvp7}He was Sampson's commanding officer.
+Dialogue: 0,0:03:19.52,0:03:22.61,Default,,0000,0000,0000,,他获得的勋章比奥运会金牌还多 他知道很多内情\N{\r英文\fsvp7}He's got more medals than the Olympics. Man like that knows a lot.
+Dialogue: 0,0:03:22.61,0:03:25.53,Default,,0000,0000,0000,,太好了 那我们还在这儿干什么  去找他对质啊\N{\r英文\fsvp7}Great. Now what are we doing here? Let's go and confront him.
+Dialogue: 0,0:03:25.53,0:03:27.57,Default,,0000,0000,0000,,- 他不会说的 - 那我们就逼他说\N{\r英文\fsvp7}- He won't talk. - Then we make him talk.
+Dialogue: 0,0:03:27.57,0:03:30.70,Default,,0000,0000,0000,,我们不能把国会议员的幕僚长抓来揍一顿\N{\r英文\fsvp7}We can't pull a congressman's chief of staff off the street and rough him up.
+Dialogue: 0,0:03:30.70,0:03:34.87,Default,,0000,0000,0000,,那个女孩被切成了碎片 我要把我那该死的外甥找回来\N{\r英文\fsvp7}That girl was sliced to pieces. I want my fuckin' nephew back!
+Dialogue: 0,0:03:34.87,0:03:37.25,Default,,0000,0000,0000,,雅各布 我们不是在跟你对着干 只是…\N{\r英文\fsvp7}Jacob, we're not fighting you. It's just--
+Dialogue: 0,0:03:38.21,0:03:39.12,Default,,0000,0000,0000,,外面有人\N{\r英文\fsvp7}Someone's outside.
+Dialogue: 0,0:03:44.46,0:03:46.46,Default,,0000,0000,0000,,是黑狱调来的中情局后援小队\N{\r英文\fsvp7}It's the CIA backup squad from the black site.
+Dialogue: 0,0:03:46.47,0:03:47.55,Default,,0000,0000,0000,,他们怎么找到我们的\N{\r英文\fsvp7}How'd they find us?
+Dialogue: 0,0:03:48.43,0:03:50.13,Default,,0000,0000,0000,,该死的\N{\r英文\fsvp7}Oh, shit.
+Dialogue: 0,0:03:50.14,0:03:51.05,Default,,0000,0000,0000,,你做了什么\N{\r英文\fsvp7}What'd you do?
+Dialogue: 0,0:03:51.76,0:03:54.51,Default,,0000,0000,0000,,你们抛下我之后 我在4Chan上发了个帖子\N{\r英文\fsvp7}After you guys ditched me, I may have posted something on 4Chan
+Dialogue: 0,0:03:54.51,0:03:57.18,Default,,0000,0000,0000,,说我在费城地铁上捡到一个U盘\N{\r英文\fsvp7}saying I found a thumb drive on the Philly subway.
+Dialogue: 0,0:03:57.18,0:04:01.19,Default,,0000,0000,0000,,侧面有安娜梅里克的名字 里面还有军事档案\N{\r英文\fsvp7}It had Anna Merrick's name on the side and military records on it.
+Dialogue: 0,0:04:01.19,0:04:03.77,Default,,0000,0000,0000,,我问有没有人有相关情报 也许可以联系我\N{\r英文\fsvp7}I asked if anyone had any intel, maybe they should just reach out.
+Dialogue: 0,0:04:03.77,0:04:04.69,Default,,0000,0000,0000,,你搞什么\N{\r英文\fsvp7}What the fuck?
+Dialogue: 0,0:04:04.69,0:04:06.73,Default,,0000,0000,0000,,你们什么都不肯告诉我 还偷了我的车\N{\r英文\fsvp7}You guys wouldn't tell me anything, and you stole my van.
+Dialogue: 0,0:04:06.74,0:04:08.61,Default,,0000,0000,0000,,这个报道能让我重拾事业\N{\r英文\fsvp7}All right? This story could give me my career back.
+Dialogue: 0,0:04:08.61,0:04:10.99,Default,,0000,0000,0000,,我想着也许能引出某个知情人\N{\r英文\fsvp7}I figured I could flush out someone who might know something.
+Dialogue: 0,0:04:10.99,0:04:13.66,Default,,0000,0000,0000,,我用了VPN 还做了加密处理 所以他们追踪不到的\N{\r英文\fsvp7}I used a VPN, I used an encryption so they couldn't trace it.
+Dialogue: 0,0:04:13.66,0:04:15.12,Default,,0000,0000,0000,,看来有人能追踪到\N{\r英文\fsvp7}Looks like someone could.
+Dialogue: 0,0:04:15.74,0:04:16.83,Default,,0000,0000,0000,,看来有两拨人可以\N{\r英文\fsvp7}Maybe two someones.
+Dialogue: 0,0:04:18.00,0:04:20.58,Default,,0000,0000,0000,,对 看来又来了一车暴徒\N{\r英文\fsvp7}Yeah, looks like we got another car full of thugs.
+Dialogue: 0,0:04:21.33,0:04:23.92,Default,,0000,0000,0000,,那个脸上有淤青的 昨天在莱拉的酒店出现过\N{\r英文\fsvp7}That one with the bruise was at Lila's hotel yesterday.
+Dialogue: 0,0:04:23.92,0:04:25.09,Default,,0000,0000,0000,,这些家伙是谁\N{\r英文\fsvp7}Who the hell are these guys?
+Dialogue: 0,0:04:25.09,0:04:27.21,Default,,0000,0000,0000,,不管他们是私人军事承包商\N{\r英文\fsvp7}Doesn't matter if they're private contractors,
+Dialogue: 0,0:04:27.21,0:04:29.97,Default,,0000,0000,0000,,还是辛辛那提红人队那帮人 出现在这儿 就不是什么好事\N{\r英文\fsvp7}federal boys or the '75 Cincinnati Reds. If they're here, it's not good.
+Dialogue: 0,0:04:29.97,0:04:32.34,Default,,0000,0000,0000,,你觉得大红机器在当幽灵特工\N{\r英文\fsvp7}Think the Big Red Machine's working with the CIA as ghost ops?
+Dialogue: 0,0:04:32.34,0:04:33.51,Default,,0000,0000,0000,,也许吧\N{\r英文\fsvp7}Maybe.
+Dialogue: 0,0:04:37.02,0:04:39.48,Default,,0000,0000,0000,,- 我觉得他们不是一伙的 - 他们要进来了\N{\r英文\fsvp7}- I don't think they're working together. - They're coming in.
+Dialogue: 0,0:04:40.94,0:04:42.90,Default,,0000,0000,0000,,该死 他们切断了电源\N{\r英文\fsvp7}Oh, shit. They cut the power.
+Dialogue: 0,0:04:42.90,0:04:46.48,Default,,0000,0000,0000,,他们会用标准的搜查程序 一路往上搜 直到找到我们\N{\r英文\fsvp7}They'll use a standard protocol search, work their way up floor by floor until they find us.
+Dialogue: 0,0:04:46.48,0:04:48.40,Default,,0000,0000,0000,,只有一处楼梯 我们会跟他们撞上的\N{\r英文\fsvp7}There's only one set of stairs. We'll run straight into 'em.
+Dialogue: 0,0:04:48.40,0:04:50.32,Default,,0000,0000,0000,,屋顶有办法下去吗 消防梯\N{\r英文\fsvp7}Is there any way off the roof? Or a fire escape?
+Dialogue: 0,0:04:50.32,0:04:51.82,Default,,0000,0000,0000,,- 没有  - 你的刀呢\N{\r英文\fsvp7}- No. - Where are your knives?
+Dialogue: 0,0:04:51.82,0:04:54.32,Default,,0000,0000,0000,,- 我没有刀 我只吃外卖 - 那有什么武器吗\N{\r英文\fsvp7}- I don't have any knives. I eat take-out. - You got any weapons?
+Dialogue: 0,0:04:54.32,0:04:56.08,Default,,0000,0000,0000,,我有五罐杀黄蜂的喷雾剂\N{\r英文\fsvp7}I have five cans of wasp spray.
+Dialogue: 0,0:04:56.08,0:04:57.62,Default,,0000,0000,0000,,- 干吗用的  - 我这儿有黄蜂啊\N{\r英文\fsvp7}- Why? - I have wasps.
+Dialogue: 0,0:04:57.62,0:04:59.79,Default,,0000,0000,0000,,拿来 雅各布 拿上灭火器\N{\r英文\fsvp7}Get 'em. Jacob, grab the fire extinguisher.
+Dialogue: 0,0:05:04.00,0:05:04.84,Default,,0000,0000,0000,,待在这儿\N{\r英文\fsvp7}Stay here.
+Dialogue: 0,0:05:05.84,0:05:09.21,Default,,0000,0000,0000,,用它来掩护 这样塔玛拉听到信号后就能开始射击\N{\r英文\fsvp7}Use that to create cover so Tamara can start shooting when she hears the signal.
+Dialogue: 0,0:05:10.72,0:05:12.01,Default,,0000,0000,0000,,什么信号\N{\r英文\fsvp7}What's the signal?
+Dialogue: 0,0:05:13.22,0:05:14.09,Default,,0000,0000,0000,,尖叫声\N{\r英文\fsvp7}Screaming.
+Dialogue: 0,0:05:15.14,0:05:20.06,Default,,0000,0000,0000,,{\an8\bord0\fs67.5\b1}《侠探杰克》\N第四季第三集
+Dialogue: 0,0:05:37.99,0:05:39.66,Default,,0000,0000,0000,,快啊 快点 他们上来了\N{\r英文\fsvp7}Come on, hurry. They're coming.
+Dialogue: 0,0:06:13.86,0:06:14.70,Default,,0000,0000,0000,,安全\N{\r英文\fsvp7}Clear!
+Dialogue: 0,0:06:22.04,0:06:22.87,Default,,0000,0000,0000,,安全\N{\r英文\fsvp7}Clear.
+Dialogue: 0,0:06:29.63,0:06:30.59,Default,,0000,0000,0000,,小声点\N{\r英文\fsvp7}Keep it down.
+Dialogue: 0,0:06:30.59,0:06:32.42,Default,,0000,0000,0000,,我找不到该死的杀黄蜂喷雾了\N{\r英文\fsvp7}I can't find the fucking wasp spray.
+Dialogue: 0,0:07:33.19,0:07:34.03,Default,,0000,0000,0000,,就是现在\N{\r英文\fsvp7}Now!
+Dialogue: 0,0:08:08.19,0:08:10.19,Default,,0000,0000,0000,,还活着 很好\N{\r英文\fsvp7}Still alive? Good.
+Dialogue: 0,0:08:21.78,0:08:23.24,Default,,0000,0000,0000,,你为谁卖命\N{\r英文\fsvp7}Who do you work for?
+Dialogue: 0,0:08:23.24,0:08:24.28,Default,,0000,0000,0000,,我需要医生\N{\r英文\fsvp7}I need a doctor.
+Dialogue: 0,0:08:24.28,0:08:26.41,Default,,0000,0000,0000,,你想要医生 我想知道谁雇的你\N{\r英文\fsvp7}You want a doctor? I want to know who hired you.
+Dialogue: 0,0:08:26.41,0:08:27.91,Default,,0000,0000,0000,,- 求你了 - 告诉我本在哪儿…\N{\r英文\fsvp7}- Please. - Hey, tell me where Ben is right now!
+Dialogue: 0,0:08:27.91,0:08:29.46,Default,,0000,0000,0000,,嘿 把他弄走\N{\r英文\fsvp7}Hey. Get him out of here!
+Dialogue: 0,0:08:30.46,0:08:32.08,Default,,0000,0000,0000,,你得保持冷静\N{\r英文\fsvp7}You have to stay calm.
+Dialogue: 0,0:08:32.08,0:08:33.96,Default,,0000,0000,0000,,保持冷静 他知道本在哪里\N{\r英文\fsvp7}Stay calm. He knows where Ben is.
+Dialogue: 0,0:08:33.96,0:08:36.30,Default,,0000,0000,0000,,但你要是把他杀了 他就什么也说不出来了\N{\r英文\fsvp7}But he can't say shit if you kill him.
+Dialogue: 0,0:08:36.30,0:08:38.67,Default,,0000,0000,0000,,我们想要情报 就得让他活着\N{\r英文\fsvp7}We need that man alive if we're gonna get intel.
+Dialogue: 0,0:08:43.30,0:08:44.51,Default,,0000,0000,0000,,那不可能\N{\r英文\fsvp7}Uh... that's not gonna happen.
+Dialogue: 0,0:08:46.47,0:08:49.64,Default,,0000,0000,0000,,- 你在洗劫他  - 我们得弄清楚这些人是谁\N{\r英文\fsvp7}- You're robbing him? - We need to figure out who these guys are.
+Dialogue: 0,0:08:51.02,0:08:53.35,Default,,0000,0000,0000,,他们的枪可以追查到 被谋杀的中情局特工身上\N{\r英文\fsvp7}Their guns could be traced back to murdered CIA.
+Dialogue: 0,0:08:53.36,0:08:54.44,Default,,0000,0000,0000,,该死\N{\r英文\fsvp7}Oh, shit.
+Dialogue: 0,0:08:54.44,0:08:55.81,Default,,0000,0000,0000,,怎么了\N{\r英文\fsvp7}What is it?
+Dialogue: 0,0:08:55.82,0:08:59.94,Default,,0000,0000,0000,,两个地址 一个是这里 另一个 但愿不是我想的那样\N{\r英文\fsvp7}Two addresses. One's this place, one's hopefully not what I think it is.
+Dialogue: 0,0:08:59.95,0:09:01.57,Default,,0000,0000,0000,,好了 我们得走了 各位\N{\r英文\fsvp7}All right, we got to move, guys.
+Dialogue: 0,0:09:03.37,0:09:04.78,Default,,0000,0000,0000,,莱拉 我是雷彻\N{\r英文\fsvp7}Lila, it's Reacher.
+Dialogue: 0,0:09:04.78,0:09:07.12,Default,,0000,0000,0000,,昨天酒店里那位朋友又来了\N{\r英文\fsvp7}Your pal from the hotel yesterday paid another visit.
+Dialogue: 0,0:09:07.12,0:09:08.41,Default,,0000,0000,0000,,他已经不是问题了\N{\r英文\fsvp7}He's not a problem anymore,
+Dialogue: 0,0:09:08.41,0:09:10.96,Default,,0000,0000,0000,,但他身上有里滕豪斯酒店的地址\N{\r英文\fsvp7}but he had the address to the Rittenhouse Hotel on him.
+Dialogue: 0,0:09:10.96,0:09:14.17,Default,,0000,0000,0000,,你要是住在那里 立刻离开 我会找到你的\N{\r英文\fsvp7}If that's where you are, leave now. I'll find you.
+Dialogue: 0,0:09:23.84,0:09:24.76,Default,,0000,0000,0000,,- 嘿 - 怎么了\N{\r英文\fsvp7}- Hey? - What?
+Dialogue: 0,0:09:24.76,0:09:26.47,Default,,0000,0000,0000,,- 你还好吗  - 没事 兄弟 我…\N{\r英文\fsvp7}- You good? - Yeah, man. I...
+Dialogue: 0,0:09:27.22,0:09:28.51,Default,,0000,0000,0000,,我只是必须离开华盛顿特区\N{\r英文\fsvp7}I just got to get out of D.C.
+Dialogue: 0,0:09:28.52,0:09:31.64,Default,,0000,0000,0000,,你根本不知道 当你成为他们靶心时 这座城市会是什么样子\N{\r英文\fsvp7}I mean, you have no idea what this city can be like when they have you in their crosshairs.
+Dialogue: 0,0:09:31.64,0:09:34.14,Default,,0000,0000,0000,,他们毁了我的事业 现在又要杀了我\N{\r英文\fsvp7}They killed my career. Now they're gonna kill me.
+Dialogue: 0,0:09:34.15,0:09:36.36,Default,,0000,0000,0000,,我们能不能开快点\N{\r英文\fsvp7}Can we please just go any faster?
+Dialogue: 0,0:09:37.32,0:09:39.36,Default,,0000,0000,0000,,我们得先在城里停一下\N{\r英文\fsvp7}We need to make a stop in town first.
+Dialogue: 0,0:09:39.36,0:09:42.36,Default,,0000,0000,0000,,- 什么 你开什么玩笑  - 我们在逃亡 需要现金\N{\r英文\fsvp7}- What? Are you kidding me? - We're on the run, and we need cash.
+Dialogue: 0,0:09:42.36,0:09:44.45,Default,,0000,0000,0000,,趁还在城里 得取点现金\N{\r英文\fsvp7}Got to hit an ATM while we're in the city.
+Dialogue: 0,0:09:44.45,0:09:45.82,Default,,0000,0000,0000,,这些人知道我们在华盛顿特区\N{\r英文\fsvp7}The people that want us dead know we're in D.C.
+Dialogue: 0,0:09:45.82,0:09:48.41,Default,,0000,0000,0000,,等他们锁定自动取款机的位置 我们早就跑远了\N{\r英文\fsvp7}By the time they get a bead on the ATM, we're long gone.
+Dialogue: 0,0:09:48.41,0:09:49.95,Default,,0000,0000,0000,,他们可能已经在跟踪我们了\N{\r英文\fsvp7}Yeah, man. Might be following us already.
+Dialogue: 0,0:09:49.95,0:09:53.08,Default,,0000,0000,0000,,他们上去我顶楼公寓之前 看到了这辆面包车\N{\r英文\fsvp7}Before they came up to my loft, they saw the van in the garage,
+Dialogue: 0,0:09:53.08,0:09:55.96,Default,,0000,0000,0000,,很可能已经通知了他们的老板 我们的车已经暴露了\N{\r英文\fsvp7}they probably called it in to their bosses. Our vehicle's been compromised.
+Dialogue: 0,0:09:55.96,0:09:57.50,Default,,0000,0000,0000,,你还有别的车身贴纸吗\N{\r英文\fsvp7}You got another skin under the Plumber sign?
+Dialogue: 0,0:09:57.50,0:09:59.80,Default,,0000,0000,0000,,他们知道车型和牌子了 我们得换辆车\N{\r英文\fsvp7}Yeah, but they have the make and model. We got to get a new ride.
+Dialogue: 0,0:09:59.80,0:10:01.13,Default,,0000,0000,0000,,我们正被中情局通缉\N{\r英文\fsvp7}We're wanted by the CIA.
+Dialogue: 0,0:10:01.13,0:10:03.72,Default,,0000,0000,0000,,总不能跑去赫兹租车 还给他们看驾照吧\N{\r英文\fsvp7}We can't exactly go to Hertz and give 'em our licenses.
+Dialogue: 0,0:10:05.05,0:10:08.14,Default,,0000,0000,0000,,我知道一个地方 不到两小时就能到\N{\r英文\fsvp7}I know a place. We can be there in less than two hours.
+Dialogue: 0,0:10:14.56,0:10:17.61,Default,,0000,0000,0000,,（费城）
+Dialogue: 0,0:10:20.19,0:10:21.36,Default,,0000,0000,0000,,嘿 喂 赛勒斯\N{\r英文\fsvp7}Yo, Cyrus.
+Dialogue: 0,0:10:26.36,0:10:28.99,Default,,0000,0000,0000,,见鬼 不\N{\r英文\fsvp7}Ah, fuck this. Nah, nah, nah, nah.
+Dialogue: 0,0:10:28.99,0:10:30.91,Default,,0000,0000,0000,,我和多尔蒂达成了协议\N{\r英文\fsvp7}Me and Docherty cut a deal.
+Dialogue: 0,0:10:30.91,0:10:34.46,Default,,0000,0000,0000,,我帮你们搞到诺里斯顿那帮人的黑料 你们就不再找我的麻烦\N{\r英文\fsvp7}I get you dirt on those boys from Norristown, you leave me alone.
+Dialogue: 0,0:10:34.46,0:10:37.33,Default,,0000,0000,0000,,那是多尔蒂做的交易 不是我 我不跟混混做交易\N{\r英文\fsvp7}Docherty made that deal, not me. I don't make deals with punks.
+Dialogue: 0,0:10:37.33,0:10:39.88,Default,,0000,0000,0000,,- 那你来这儿干什么  - 跟几个混混做交易啊\N{\r英文\fsvp7}- Then what you doing here? - I need to make a deal with some punks.
+Dialogue: 0,0:10:39.88,0:10:41.05,Default,,0000,0000,0000,,那几个白人是谁\N{\r英文\fsvp7}And who are your white boys?
+Dialogue: 0,0:10:41.76,0:10:44.67,Default,,0000,0000,0000,,我的伴舞 想用我的温斯塔换你的海兰德吗\N{\r英文\fsvp7}My backup dancers. Want to trade my Windstar for your Highlander?
+Dialogue: 0,0:10:46.68,0:10:48.93,Default,,0000,0000,0000,,那是辆好车 你的可是破车\N{\r英文\fsvp7}That's money. That's bullshit.
+Dialogue: 0,0:10:48.93,0:10:50.64,Default,,0000,0000,0000,,我们都清楚那辆SUV是偷来的\N{\r英文\fsvp7}We both know that SUV's stolen.
+Dialogue: 0,0:10:51.43,0:10:54.64,Default,,0000,0000,0000,,所以 如果你愿意 我们可以回警局继续谈\N{\r英文\fsvp7}So, if you want, we can continue this conversation at the District
+Dialogue: 0,0:10:54.64,0:10:58.27,Default,,0000,0000,0000,,我去查一下车辆识别码 当然 前提是那码还没被磨掉\N{\r英文\fsvp7}while I run the VIN. That is, if it isn't already filed off.
+Dialogue: 0,0:10:58.27,0:11:01.07,Default,,0000,0000,0000,,你要是想抓我们 早就动手了\N{\r英文\fsvp7}If you were gonna bust us, you'd have done it by now.
+Dialogue: 0,0:11:02.03,0:11:06.53,Default,,0000,0000,0000,,你说得完全正确 看来我们得另想办法谈判了\N{\r英文\fsvp7}You are absolutely right. Guess we'll have to figure out another way to negotiate.
+Dialogue: 0,0:11:12.95,0:11:14.12,Default,,0000,0000,0000,,你这是干什么\N{\r英文\fsvp7}What are you doing?
+Dialogue: 0,0:11:17.00,0:11:19.38,Default,,0000,0000,0000,,喂 那可是五万美元啊 你干什么\N{\r英文\fsvp7}Yo, that's 50 racks right there! What you doing?
+Dialogue: 0,0:11:20.13,0:11:21.13,Default,,0000,0000,0000,,她在干什么\N{\r英文\fsvp7}What is she doing?
+Dialogue: 0,0:11:21.92,0:11:23.13,Default,,0000,0000,0000,,引起他的注意\N{\r英文\fsvp7}Getting his attention.
+Dialogue: 0,0:11:23.13,0:11:24.05,Default,,0000,0000,0000,,嘿…\N{\r英文\fsvp7}Hey, yo--
+Dialogue: 0,0:11:24.05,0:11:26.80,Default,,0000,0000,0000,,我们再来一次 用我的温斯塔换你的海兰德\N{\r英文\fsvp7}Let's try this again. My Windstar for your Highlander.
+Dialogue: 0,0:11:26.80,0:11:30.47,Default,,0000,0000,0000,,因为再过几秒钟 我们唯一的出路就是撒丫子跑路了\N{\r英文\fsvp7}'Cause in a few seconds, our only option is to run our asses out of here.
+Dialogue: 0,0:11:30.47,0:11:33.72,Default,,0000,0000,0000,,该死 行 灭了 快灭了\N{\r英文\fsvp7}Shit. All right. All right. All right, just put it out. Put it out.
+Dialogue: 0,0:11:33.72,0:11:37.69,Default,,0000,0000,0000,,再给几块正规注册车辆的车牌 那辆捷达的怎么样\N{\r英文\fsvp7}And throw in some plates from a car that's properly registered. That Jetta?
+Dialogue: 0,0:11:38.81,0:11:40.94,Default,,0000,0000,0000,,不行 那是我姐的车\N{\r英文\fsvp7}Nah, nah, nah. That's my sister's car right there.
+Dialogue: 0,0:11:40.94,0:11:43.86,Default,,0000,0000,0000,,雷奥娜会杀了我的 你知道她疯起来什么样吧\N{\r英文\fsvp7}Rayona'll kill me. You know she's crazy, right?
+Dialogue: 0,0:11:43.86,0:11:46.03,Default,,0000,0000,0000,,这块破布烧得挺快啊\N{\r英文\fsvp7}This rag is burning up pretty quickly.
+Dialogue: 0,0:11:49.70,0:11:53.58,Default,,0000,0000,0000,,行 你知道吗 我能搞定雷雷\N{\r英文\fsvp7}Okay. Okay. You know what? I think I can make it work with Ray Ray.
+Dialogue: 0,0:11:53.58,0:11:56.08,Default,,0000,0000,0000,,我能搞定 求你 快灭了\N{\r英文\fsvp7}I can figure it out. Just please put it out. Put it out!
+Dialogue: 0,0:12:06.26,0:12:07.42,Default,,0000,0000,0000,,我就叫你“煎饼”了\N{\r英文\fsvp7}I'm-a call you Pancake.
+Dialogue: 0,0:12:19.10,0:12:20.35,Default,,0000,0000,0000,,我挺喜欢那只猫的\N{\r英文\fsvp7}I liked that cat.
+Dialogue: 0,0:12:20.35,0:12:22.77,Default,,0000,0000,0000,,雷雷人还不错 猫咪现在有了个好人家\N{\r英文\fsvp7}Ray Ray's all right. Kitty's got a good home.
+Dialogue: 0,0:12:29.65,0:12:30.57,Default,,0000,0000,0000,,莱拉\N{\r英文\fsvp7}Lila.
+Dialogue: 0,0:12:30.57,0:12:32.36,Default,,0000,0000,0000,,嘿 我收到你的消息了\N{\r英文\fsvp7}Hey, I got your message.
+Dialogue: 0,0:12:32.37,0:12:35.24,Default,,0000,0000,0000,,我马上把家人转移到了另一家酒店\N{\r英文\fsvp7}Moved my family to a new hotel immediately.
+Dialogue: 0,0:12:35.24,0:12:37.79,Default,,0000,0000,0000,,我们正在安顿 就是有点吓到了\N{\r英文\fsvp7}We're settling in, we're just a little freaked out.
+Dialogue: 0,0:12:37.79,0:12:40.12,Default,,0000,0000,0000,,我们得谈谈 你在哪儿能碰面\N{\r英文\fsvp7}We need to talk. Where can you meet?
+Dialogue: 0,0:12:40.79,0:12:41.71,Default,,0000,0000,0000,,还去那个公园\N{\r英文\fsvp7}The park again?
+Dialogue: 0,0:12:41.71,0:12:44.13,Default,,0000,0000,0000,,我们得找个室内的地方 让找我们的人没法开车路过时\N{\r英文\fsvp7}We need someplace inside where the people looking for us can't
+Dialogue: 0,0:12:44.13,0:12:46.17,Default,,0000,0000,0000,,一眼就看到我们\N{\r英文\fsvp7}just see us driving by.
+Dialogue: 0,0:12:46.17,0:12:48.55,Default,,0000,0000,0000,,要人多 但又够安静 能让我们说话\N{\r英文\fsvp7}A place that's crowded, but quiet enough we can talk.
+Dialogue: 0,0:12:48.55,0:12:49.97,Default,,0000,0000,0000,,别找闹哄哄的酒吧\N{\r英文\fsvp7}No loud bars.
+Dialogue: 0,0:12:49.97,0:12:52.93,Default,,0000,0000,0000,,我来这儿的路上经过一家保龄球馆\N{\r英文\fsvp7}I passed a bowling alley on the way here.
+Dialogue: 0,0:12:52.93,0:12:54.64,Default,,0000,0000,0000,,欢乐时光保龄球馆 在第二大道上\N{\r英文\fsvp7}Playtime Bowl on 2nd.
+Dialogue: 0,0:12:54.64,0:12:57.22,Default,,0000,0000,0000,,完美 我现在就过去 待会儿见\N{\r英文\fsvp7}Perfect. Head there now. I'll see you soon.
+Dialogue: 0,0:12:57.22,0:12:58.06,Default,,0000,0000,0000,,雷彻\N{\r英文\fsvp7}Reacher?
+Dialogue: 0,0:13:00.81,0:13:01.64,Default,,0000,0000,0000,,谢谢你\N{\r英文\fsvp7}Thank you.
+Dialogue: 0,0:13:05.02,0:13:07.52,Default,,0000,0000,0000,,我需要从莱拉那里得到一些信息 才能去跟卡希尔对质\N{\r英文\fsvp7}I need to get some info from Lila to confront Cahill with.
+Dialogue: 0,0:13:07.53,0:13:10.11,Default,,0000,0000,0000,,他在华盛顿人脉很广 是个有权势的人\N{\r英文\fsvp7}He's a powerful guy with D.C. connections.
+Dialogue: 0,0:13:10.11,0:13:12.65,Default,,0000,0000,0000,,我不能直接出现在他面前 试图恐吓他\N{\r英文\fsvp7}I can't just show up and try to intimidate him.
+Dialogue: 0,0:13:12.66,0:13:14.78,Default,,0000,0000,0000,,我把你们三个放在哪里好\N{\r英文\fsvp7}Where do you want me to drop you three off?
+Dialogue: 0,0:13:15.28,0:13:19.41,Default,,0000,0000,0000,,你一个人去 万一有更多雇佣兵 在跟踪莱拉呢 你需要后援\N{\r英文\fsvp7}You're going alone? What if more mercs are following Lila? You'll need backup.
+Dialogue: 0,0:13:19.41,0:13:21.33,Default,,0000,0000,0000,,在酒店的时候我就没需要后援\N{\r英文\fsvp7}Didn't need backup at the hotel.
+Dialogue: 0,0:13:21.33,0:13:23.67,Default,,0000,0000,0000,,- 我当时可跟你在一起 - 对 在走廊里昏过去了\N{\r英文\fsvp7}- I was with you. - Yeah, out cold in the hall.
+Dialogue: 0,0:13:23.67,0:13:26.96,Default,,0000,0000,0000,,他们在这座城市里 这么快就找到一个女人的可能性很小\N{\r英文\fsvp7}Odds are slim they'll find one woman in this city that fast.
+Dialogue: 0,0:13:26.96,0:13:28.88,Default,,0000,0000,0000,,嗯 但愿如此 莱拉很显眼\N{\r英文\fsvp7}Hopefully. Lila stands out.
+Dialogue: 0,0:13:29.92,0:13:30.84,Default,,0000,0000,0000,,怎么个显眼法\N{\r英文\fsvp7}How so?
+Dialogue: 0,0:13:30.84,0:13:33.55,Default,,0000,0000,0000,,用现在年轻人的话来说 她是个“辣妹”\N{\r英文\fsvp7}She's what the kids today call a smoke show.
+Dialogue: 0,0:13:34.68,0:13:36.72,Default,,0000,0000,0000,,所以你想单独见她\N{\r英文\fsvp7}That why you want to meet her alone?
+Dialogue: 0,0:13:36.72,0:13:37.93,Default,,0000,0000,0000,,我发现她撒了谎\N{\r英文\fsvp7}I caught her in a lie.
+Dialogue: 0,0:13:38.52,0:13:41.18,Default,,0000,0000,0000,,我要是带着两个警察一起去 她肯定不会开口\N{\r英文\fsvp7}Can't just show up with two cops. She's not gonna open her mouth.
+Dialogue: 0,0:13:41.18,0:13:42.39,Default,,0000,0000,0000,,我必须一个人去\N{\r英文\fsvp7}I have to go alone.
+Dialogue: 0,0:13:46.61,0:13:50.15,Default,,0000,0000,0000,,把我们放在警局门口吧 我要去值班了 我去找多尔蒂\N{\r英文\fsvp7}Drop us off at the District for my shift. I'll check in with Docherty,
+Dialogue: 0,0:13:50.15,0:13:53.66,Default,,0000,0000,0000,,看看他查到了什么 而你则去审问莱拉\N{\r英文\fsvp7}see what he found while you... probe Lila.
+Dialogue: 0,0:14:13.05,0:14:18.10,Default,,0000,0000,0000,,天啊 每一百年才出现一次的 哈雷彗星来了\N{\r英文\fsvp7}Holy shit. It's Halley's comet, coming by once every hundred years.
+Dialogue: 0,0:14:18.10,0:14:20.39,Default,,0000,0000,0000,,现在是75年一次了 傻帽 梅里克的案子进展如何\N{\r英文\fsvp7}It's 75, dickhead. Where are we on the Merrick case?
+Dialogue: 0,0:14:20.39,0:14:22.18,Default,,0000,0000,0000,,听着 去你的 你又失联了\N{\r英文\fsvp7}Look, fuck you. You were MIA again.
+Dialogue: 0,0:14:22.18,0:14:24.06,Default,,0000,0000,0000,,这都快成习惯了 我不想再帮你了\N{\r英文\fsvp7}It's becoming a habit. I'm done helping you.
+Dialogue: 0,0:14:24.06,0:14:26.44,Default,,0000,0000,0000,,没时间扯这些没用的 我们正在查一件事\N{\r英文\fsvp7}I don't have time for this shit, man. We're working something here.
+Dialogue: 0,0:14:26.44,0:14:28.52,Default,,0000,0000,0000,,“我们” 谁  你和那帮成事不足的家伙\N{\r英文\fsvp7}We? Who? You and the Fuck-It-Up Gang?
+Dialogue: 0,0:14:28.52,0:14:31.98,Default,,0000,0000,0000,,这个案子联邦已经接手了 不关我们的事了 大聪明\N{\r英文\fsvp7}The Feds took the case. It's not our hot dog cart any more, Slick.
+Dialogue: 0,0:14:31.99,0:14:34.44,Default,,0000,0000,0000,,那个遇害的OnlyFans女孩 是在费城被发现的\N{\r英文\fsvp7}That dead OnlyFans girl was found in Philadelphia.
+Dialogue: 0,0:14:34.45,0:14:36.70,Default,,0000,0000,0000,,那是我们的辖区 说吧 目前有什么线索\N{\r英文\fsvp7}That's our jurisdiction. So what do we got?
+Dialogue: 0,0:14:36.70,0:14:39.58,Default,,0000,0000,0000,,还是说我连本市的凶杀案都不用管了\N{\r英文\fsvp7}Or should I not give a shit about homicides that happen in my own city anymore?
+Dialogue: 0,0:14:39.58,0:14:42.16,Default,,0000,0000,0000,,- 你又不是凶杀组警探 - 你也不是\N{\r英文\fsvp7}- You're not a homicide detective. - Neither are you.
+Dialogue: 0,0:14:43.12,0:14:45.00,Default,,0000,0000,0000,,你笑什么 小矮子\N{\r英文\fsvp7}What are you smiling at, Pee Wee?
+Dialogue: 0,0:14:45.58,0:14:48.08,Default,,0000,0000,0000,,不管是谁雇了那个女孩 应召女郎也好 别的身份也罢\N{\r英文\fsvp7}Look, whoever hired that girl, that escort or whatever,
+Dialogue: 0,0:14:48.08,0:14:51.80,Default,,0000,0000,0000,,对方把痕迹抹得一干二净 用了 虚拟专用网络 离岸账户 完全无从追查\N{\r英文\fsvp7}they covered their tracks. VPN, offshore accounts. Untraceable.
+Dialogue: 0,0:14:51.80,0:14:54.26,Default,,0000,0000,0000,,- 法医那边呢  - 还得等几天\N{\r英文\fsvp7}- What about the ME? - It's gonna be a few days on the report.
+Dialogue: 0,0:14:54.26,0:14:55.34,Default,,0000,0000,0000,,你加急了吗\N{\r英文\fsvp7}Did you expedite it?
+Dialogue: 0,0:14:56.05,0:14:56.97,Default,,0000,0000,0000,,嗯\N{\r英文\fsvp7}Yeah.
+Dialogue: 0,0:14:56.97,0:15:00.47,Default,,0000,0000,0000,,- 图书馆那个人呢  - 那个该死的举报热线 你打的\N{\r英文\fsvp7}- And the guy in the library? - The fucking tip line? Was that you?
+Dialogue: 0,0:15:00.47,0:15:03.35,Default,,0000,0000,0000,,谁打的电话不重要 有什么线索吗\N{\r英文\fsvp7}It doesn't matter who called it in. What do we got on him?
+Dialogue: 0,0:15:04.18,0:15:07.06,Default,,0000,0000,0000,,他的指纹和那女孩房间里的 任何痕迹都对不上\N{\r英文\fsvp7}His prints didn't match anything in the girl's room.
+Dialogue: 0,0:15:07.06,0:15:08.65,Default,,0000,0000,0000,,然后呢\N{\r英文\fsvp7}And?
+Dialogue: 0,0:15:08.65,0:15:11.27,Default,,0000,0000,0000,,行了 各位 厨房里有塔斯蒂蛋糕\N{\r英文\fsvp7}You know what, guys? There's Tastykakes in the kitchen.
+Dialogue: 0,0:15:11.27,0:15:12.44,Default,,0000,0000,0000,,好啊 我可以吃点\N{\r英文\fsvp7}Cool. I could eat.
+Dialogue: 0,0:15:12.44,0:15:13.57,Default,,0000,0000,0000,,我不饿\N{\r英文\fsvp7}I'm not hungry.
+Dialogue: 0,0:15:15.07,0:15:17.45,Default,,0000,0000,0000,,那就去喝杯咖啡吧 这儿有我盯着\N{\r英文\fsvp7}Then grab some coffee. I got this.
+Dialogue: 0,0:15:22.20,0:15:23.87,Default,,0000,0000,0000,,你现在到底在干什么\N{\r英文\fsvp7}Ah, now what the hell are you doing?
+Dialogue: 0,0:15:24.54,0:15:27.29,Default,,0000,0000,0000,,你已经把自己事业毁了 现在还想把我的也毁了\N{\r英文\fsvp7}You already rat-fucked your career, now you want to do it to mine?
+Dialogue: 0,0:15:27.29,0:15:29.54,Default,,0000,0000,0000,,- 跟你没关系 - 你心里清清楚楚\N{\r英文\fsvp7}- Got nothing to do with you. - You know damn
+Dialogue: 0,0:15:29.54,0:15:32.63,Default,,0000,0000,0000,,你的烂事总会连累到我 我马上就满40年工龄 能拿全额退休福利\N{\r英文\fsvp7}well your shit splatters on me. I got a 40-year vest coming.
+Dialogue: 0,0:15:32.63,0:15:34.42,Default,,0000,0000,0000,,- 我绝不能让你搞砸这一切 - 蒂老大\N{\r英文\fsvp7}- I ain't gonna let you shit it up. - Big D,
+Dialogue: 0,0:15:34.42,0:15:36.38,Default,,0000,0000,0000,,查到自助结账监控里那辆车了\N{\r英文\fsvp7}we found the Self Check-Out's car.
+Dialogue: 0,0:15:36.38,0:15:37.88,Default,,0000,0000,0000,,在地铁站附近\N{\r英文\fsvp7}Near the subway stop?
+Dialogue: 0,0:15:37.88,0:15:40.22,Default,,0000,0000,0000,,不是 梅里克是在塔斯克-莫里斯站上的车\N{\r英文\fsvp7}No. Merrick got on at Tasker-Morris.
+Dialogue: 0,0:15:40.22,0:15:42.43,Default,,0000,0000,0000,,车是在第六大道和卡彭特街路口被开走的\N{\r英文\fsvp7}Car was picked up at 6th and Carpenter.
+Dialogue: 0,0:15:42.43,0:15:46.10,Default,,0000,0000,0000,,巡逻车正在那儿守着 你想把功劳喂给联邦 这案子可是你的\N{\r英文\fsvp7}RPC's babysitting it. You want to feed the Feds? It was your case.
+Dialogue: 0,0:15:46.10,0:15:47.77,Default,,0000,0000,0000,,你去告诉他们 我不在乎\N{\r英文\fsvp7}You tell 'em. I don't care.
+Dialogue: 0,0:15:50.73,0:15:51.56,Default,,0000,0000,0000,,收到\N{\r英文\fsvp7}Copy that.
+Dialogue: 0,0:15:57.86,0:15:59.28,Default,,0000,0000,0000,,这案子已经不归我们管了\N{\r英文\fsvp7}It's not our case anymore.
+Dialogue: 0,0:15:59.28,0:16:00.57,Default,,0000,0000,0000,,安娜梅里克是不归我们管了\N{\r英文\fsvp7}Anna Merrick isn't.
+Dialogue: 0,0:16:00.57,0:16:02.62,Default,,0000,0000,0000,,但没人说我不能调查一辆失窃的车吧\N{\r英文\fsvp7}No one said I couldn't look into a stolen car.
+Dialogue: 0,0:16:02.62,0:16:04.91,Default,,0000,0000,0000,,费城也许有个盗车团伙呢\N{\r英文\fsvp7}Could be a stolen car ring here in Philly.
+Dialogue: 0,0:16:04.91,0:16:06.50,Default,,0000,0000,0000,,你这几年一直在混日子\N{\r英文\fsvp7}You've been phoning it in for years.
+Dialogue: 0,0:16:06.50,0:16:09.16,Default,,0000,0000,0000,,现在怎么突然又想当警察了\N{\r英文\fsvp7}Now, all of a sudden, you want to be a cop again?
+Dialogue: 0,0:16:09.17,0:16:13.09,Default,,0000,0000,0000,,你是不是忘了上次不肯放手一个案子 最后是什么下场了\N{\r英文\fsvp7}Have you forgotten what happened the last time you couldn't let a case go?
+Dialogue: 0,0:16:17.01,0:16:18.22,Default,,0000,0000,0000,,我去拿塔斯蒂蛋糕\N{\r英文\fsvp7}I'm getting Tastykakes.
+Dialogue: 0,0:16:21.14,0:16:22.89,Default,,0000,0000,0000,,真是麻烦精\N{\r英文\fsvp7}A pain in my ass.
+Dialogue: 0,0:16:24.35,0:16:25.31,Default,,0000,0000,0000,,车找到了\N{\r英文\fsvp7}We got the car.
+Dialogue: 0,0:16:26.68,0:16:29.27,Default,,0000,0000,0000,,（保龄球）
+Dialogue: 0,0:16:41.11,0:16:43.28,Default,,0000,0000,0000,,雷彻 再次感谢你提醒我们\N{\r英文\fsvp7}Reacher, thank you again for warning us.
+Dialogue: 0,0:16:43.28,0:16:46.24,Default,,0000,0000,0000,,如果你还不肯跟我说实话 这会是我最后一次帮你\N{\r英文\fsvp7}It's the last thing I'll do for you if you don't tell me the truth.
+Dialogue: 0,0:16:47.37,0:16:48.70,Default,,0000,0000,0000,,你在桑普森的事上撒了谎\N{\r英文\fsvp7}You lied about Sampson.
+Dialogue: 0,0:16:48.71,0:16:51.33,Default,,0000,0000,0000,,我不信他是你父亲 你自己也不信\N{\r英文\fsvp7}I don't believe he's your father, and neither do you.
+Dialogue: 0,0:16:57.76,0:16:59.38,Default,,0000,0000,0000,,看在我因为你那套鬼话\N{\r英文\fsvp7}Being honest is the least you can do,
+Dialogue: 0,0:16:59.38,0:17:02.68,Default,,0000,0000,0000,,当面去质问一位美国国会议员的份上 你至少该诚实点吧\N{\r英文\fsvp7}considering I confronted a U.S. congressman with your bullshit.
+Dialogue: 0,0:17:09.06,0:17:09.93,Default,,0000,0000,0000,,你说得对\N{\r英文\fsvp7}You're right.
+Dialogue: 0,0:17:11.14,0:17:12.52,Default,,0000,0000,0000,,我确实没完全说实话\N{\r英文\fsvp7}I wasn't entirely truthful.
+Dialogue: 0,0:17:13.40,0:17:17.90,Default,,0000,0000,0000,,我是个记者 阿米莎不是我的母亲 这两个是雇来的保镖\N{\r英文\fsvp7}I'm a journalist. Amisha is not my mother, and these two are hired protection.
+Dialogue: 0,0:17:18.82,0:17:20.19,Default,,0000,0000,0000,,保护你躲避什么人\N{\r英文\fsvp7}Protecting you from what?
+Dialogue: 0,0:17:20.19,0:17:23.28,Default,,0000,0000,0000,,我来这里 是要揭露 世界上最强大的政府背后的秘密\N{\r英文\fsvp7}I'm here to expose the secrets of the most powerful government on earth.
+Dialogue: 0,0:17:23.28,0:17:24.53,Default,,0000,0000,0000,,那癌症呢\N{\r英文\fsvp7}And the cancer?
+Dialogue: 0,0:17:24.53,0:17:27.20,Default,,0000,0000,0000,,那些淤青是我自己弄出来的 这样我才能接近桑普森\N{\r英文\fsvp7}Made the bruises myself so I could get to Sampson.
+Dialogue: 0,0:17:27.20,0:17:28.79,Default,,0000,0000,0000,,所以你连他也一并骗了\N{\r英文\fsvp7}So you could lie to him, too?
+Dialogue: 0,0:17:28.79,0:17:32.33,Default,,0000,0000,0000,,听着 我真的很抱歉 好吗\N{\r英文\fsvp7}Look, I'm truly sorry, okay?
+Dialogue: 0,0:17:32.33,0:17:34.46,Default,,0000,0000,0000,,但你手里可能有我们需要的信息\N{\r英文\fsvp7}But you could've had information we needed.
+Dialogue: 0,0:17:35.79,0:17:39.92,Default,,0000,0000,0000,,而且我很害怕 一个女人死了 我还被追杀\N{\r英文\fsvp7}And I was scared. A woman died. Men came after me.
+Dialogue: 0,0:17:40.59,0:17:42.09,Default,,0000,0000,0000,,告诉我真实情况\N{\r英文\fsvp7}Tell me the real story.
+Dialogue: 0,0:17:47.14,0:17:49.64,Default,,0000,0000,0000,,薯条是大家一起吃的 说吧\N{\r英文\fsvp7}Fries are communal. Go on.
+Dialogue: 0,0:17:50.27,0:17:53.60,Default,,0000,0000,0000,,阿米莎和桑普森没有婚外情 但他们之间另有渊源\N{\r英文\fsvp7}Amisha and Sampson didn't have an affair, but they are connected in another way.
+Dialogue: 0,0:17:53.60,0:17:56.86,Default,,0000,0000,0000,,当年阿米莎和丈夫还在印度尼西亚求学时\N{\r英文\fsvp7}When Amisha and her husband were still students in Indonesia,
+Dialogue: 0,0:17:56.86,0:17:59.48,Default,,0000,0000,0000,,一位名叫普特拉将军领导下的军方势力\N{\r英文\fsvp7}they were concerned with the growing influence of the military
+Dialogue: 0,0:17:59.48,0:18:01.86,Default,,0000,0000,0000,,日渐壮大 他们对此深感担忧\N{\r英文\fsvp7}under a man named General Putra.
+Dialogue: 0,0:18:01.86,0:18:03.03,Default,,0000,0000,0000,,于是他们组织了集会抗议\N{\r英文\fsvp7}So, they had rallies.
+Dialogue: 0,0:18:04.03,0:18:06.91,Default,,0000,0000,0000,,不久之后 整个团体都遭到了非法监禁\N{\r英文\fsvp7}And soon after that, the whole entire group was illegally incarcerated.
+Dialogue: 0,0:18:06.91,0:18:09.12,Default,,0000,0000,0000,,普特拉犯下了累累暴行\N{\r英文\fsvp7}Putra committed atrocities.
+Dialogue: 0,0:18:09.12,0:18:12.25,Default,,0000,0000,0000,,阿米莎隔着牢房 亲耳听着自己的丈夫 在隔壁囚室遭受毒打\N{\r英文\fsvp7}Amisha listened as her husband was brutally beaten
+Dialogue: 0,0:18:12.25,0:18:13.37,Default,,0000,0000,0000,,直至遇害\N{\r英文\fsvp7}and killed in a cell next to hers.
+Dialogue: 0,0:18:13.37,0:18:15.83,Default,,0000,0000,0000,,而她自己也被打得奄奄一息\N{\r英文\fsvp7}And then she was beaten within an inch of her own life.
+Dialogue: 0,0:18:15.83,0:18:20.25,Default,,0000,0000,0000,,普特拉及其手下士兵 全都受过 美国三角洲部队一名专业教官的训练\N{\r英文\fsvp7}Putra and his soldiers were trained by an American Delta Force specialist.
+Dialogue: 0,0:18:20.25,0:18:21.25,Default,,0000,0000,0000,,约翰桑普森\N{\r英文\fsvp7}John Sampson.
+Dialogue: 0,0:18:21.26,0:18:23.67,Default,,0000,0000,0000,,没错 他当初会去印尼 原因就在这儿\N{\r英文\fsvp7}Yeah, and that's why he was in Indonesia in the first place.
+Dialogue: 0,0:18:23.67,0:18:26.34,Default,,0000,0000,0000,,给普特拉手下的士兵教授高阶军事战术\N{\r英文\fsvp7}To teach Putra's soldiers advanced military tactics.
+Dialogue: 0,0:18:26.34,0:18:30.47,Default,,0000,0000,0000,,而这些战术 最后全都被用来对付平民 沦为普特拉残害 杀戮百姓的工具\N{\r英文\fsvp7}The very tactics that were used against the civilians Putra tortured and killed.
+Dialogue: 0,0:18:30.47,0:18:31.81,Default,,0000,0000,0000,,那诺兰卡希尔呢\N{\r英文\fsvp7}What about Nolan Cahill?
+Dialogue: 0,0:18:31.81,0:18:35.27,Default,,0000,0000,0000,,他在印尼的时候 是桑普森的指挥官 怎么了\N{\r英文\fsvp7}He was... he was Sampson's commanding officer in Indonesia. Why?
+Dialogue: 0,0:18:35.27,0:18:37.52,Default,,0000,0000,0000,,安娜死的那天晚上 他就在那趟地铁上\N{\r英文\fsvp7}He was on the train the night Anna died.
+Dialogue: 0,0:18:42.86,0:18:46.07,Default,,0000,0000,0000,,他一定是去阻止安娜把U盘交给我的\N{\r英文\fsvp7}He must've been there to stop Anna from delivering the drive to me,
+Dialogue: 0,0:18:46.07,0:18:47.66,Default,,0000,0000,0000,,阻止她把真相告诉我\N{\r英文\fsvp7}getting the story to me.
+Dialogue: 0,0:18:47.66,0:18:49.95,Default,,0000,0000,0000,,美国想把自己的种种罪行洗刷干净\N{\r英文\fsvp7}America wants to scrub its involvement clean,
+Dialogue: 0,0:18:49.95,0:18:51.58,Default,,0000,0000,0000,,但公众有权知道真相\N{\r英文\fsvp7}but the public deserves to know.
+Dialogue: 0,0:18:52.58,0:18:55.16,Default,,0000,0000,0000,,在和阿米莎相处 听完她的遭遇\N{\r英文\fsvp7}After sitting with Amisha, listening to her story,
+Dialogue: 0,0:18:55.16,0:18:58.58,Default,,0000,0000,0000,,亲眼看着她的神情 看着普特拉对她造成的伤害之后\N{\r英文\fsvp7}looking in her eyes, at her face, seeing what Putra did to her,
+Dialogue: 0,0:18:58.58,0:19:00.42,Default,,0000,0000,0000,,安娜梅里克才同意帮忙\N{\r英文\fsvp7}Anna Merrick agreed to help.
+Dialogue: 0,0:19:00.42,0:19:03.80,Default,,0000,0000,0000,,所以她才要把那个U盘带给我 她明白其中的利害关系\N{\r英文\fsvp7}And that's why she was bringing me that drive, 'cause she appreciated what's at stake.
+Dialogue: 0,0:19:03.80,0:19:07.05,Default,,0000,0000,0000,,她肯定也很明白 偷政府档案是联邦重罪\N{\r英文\fsvp7}Bet she appreciated stealing government records is a federal crime.
+Dialogue: 0,0:19:08.14,0:19:11.60,Default,,0000,0000,0000,,安娜选择去五角大楼工作 是因为她是个爱国者\N{\r英文\fsvp7}Anna chose to work for the Pentagon 'cause she's a patriot.
+Dialogue: 0,0:19:11.60,0:19:15.31,Default,,0000,0000,0000,,而且她和我一样坚信 像桑普森这样的人\N{\r英文\fsvp7}And she, like I, believed a man like Sampson,
+Dialogue: 0,0:19:15.31,0:19:18.40,Default,,0000,0000,0000,,有着他那种道德观念的人 不能入主白宫\N{\r英文\fsvp7}a man with his morals, cannot take the White House.
+Dialogue: 0,0:19:19.65,0:19:21.27,Default,,0000,0000,0000,,我必须把这件事公之于众\N{\r英文\fsvp7}I have to get this story out.
+Dialogue: 0,0:19:27.07,0:19:30.20,Default,,0000,0000,0000,,求你了 我需要你的帮助\N{\r英文\fsvp7}Please. I need your help.
+Dialogue: 0,0:19:33.04,0:19:35.66,Default,,0000,0000,0000,,就算不为我 也为了阿米莎\N{\r英文\fsvp7}If it's not for me, for Amisha,
+Dialogue: 0,0:19:35.66,0:19:38.04,Default,,0000,0000,0000,,她逝去的丈夫 还有所有无辜遇害的人\N{\r英文\fsvp7}her husband and all the people killed.
+Dialogue: 0,0:19:38.04,0:19:38.96,Default,,0000,0000,0000,,为了安娜\N{\r英文\fsvp7}For Anna.
+Dialogue: 0,0:19:40.00,0:19:42.92,Default,,0000,0000,0000,,那个U盘里有证据 能把桑普森和这一切联系起来\N{\r英文\fsvp7}That drive has the proof connecting Sampson to all of this.
+Dialogue: 0,0:19:45.55,0:19:46.67,Default,,0000,0000,0000,,我会找到那个U盘\N{\r英文\fsvp7}I'll find the drive.
+Dialogue: 0,0:19:47.59,0:19:48.93,Default,,0000,0000,0000,,等我看到里面的东西之后…\N{\r英文\fsvp7}When I see what's on it,
+Dialogue: 0,0:19:50.01,0:19:51.60,Default,,0000,0000,0000,,我再决定怎么处理它\N{\r英文\fsvp7}I'll decide what to do with it.
+Dialogue: 0,0:19:52.97,0:19:54.72,Default,,0000,0000,0000,,我只能求你这么多了 谢谢\N{\r英文\fsvp7}That's all I can ask. Thank you.
+Dialogue: 0,0:20:02.73,0:20:05.78,Default,,0000,0000,0000,,先别谢我 看来那支“大红机器”找到我们了\N{\r英文\fsvp7}Don't thank me yet. Looks like the Big Red Machine found us.
+Dialogue: 0,0:20:05.78,0:20:06.78,Default,,0000,0000,0000,,怎么会\N{\r英文\fsvp7}How?
+Dialogue: 0,0:20:06.78,0:20:09.82,Default,,0000,0000,0000,,你被跟踪了 也许你该换新保镖了\N{\r英文\fsvp7}You were followed. Might want to hire some new security.
+Dialogue: 0,0:20:10.53,0:20:11.74,Default,,0000,0000,0000,,你打算怎么办\N{\r英文\fsvp7}What are you gonna do?
+Dialogue: 0,0:20:14.49,0:20:16.12,Default,,0000,0000,0000,,让他们后悔走进这里\N{\r英文\fsvp7}Make 'em regret walking in here.
+Dialogue: 0,0:20:17.46,0:20:18.29,Default,,0000,0000,0000,,也许不必\N{\r英文\fsvp7}Perhaps not.
+Dialogue: 0,0:20:21.71,0:20:23.46,Default,,0000,0000,0000,,把枪放桌上 否则这女孩就没命了\N{\r英文\fsvp7}Guns on the table, or the girl dies.
+Dialogue: 0,0:20:25.55,0:20:26.67,Default,,0000,0000,0000,,快点\N{\r英文\fsvp7}Now.
+Dialogue: 0,0:20:30.43,0:20:31.89,Default,,0000,0000,0000,,起来 我们要出去走走\N{\r英文\fsvp7}Get up. We're taking a walk.
+Dialogue: 0,0:20:32.60,0:20:35.47,Default,,0000,0000,0000,,走吧 坐下 你 坐下\N{\r英文\fsvp7}Let's go. Sit down. You, sit down.
+Dialogue: 0,0:20:39.44,0:20:43.69,Default,,0000,0000,0000,,午夜星际保龄球专场开始啦\N{\r英文\fsvp7}It's time for Midnight Cosmic Bowl!
+Dialogue: 0,0:20:43.69,0:20:46.11,Default,,0000,0000,0000,,打出全中即可获赠一整壶滚石啤酒\N{\r英文\fsvp7}All strikes get a free pitcher of Rolling Rock,
+Dialogue: 0,0:20:46.11,0:20:50.40,Default,,0000,0000,0000,,我们还有小食买一送一活动\N{\r英文\fsvp7}and we got buy-one-get-one apps!
+Dialogue: 0,0:20:59.91,0:21:01.08,Default,,0000,0000,0000,,带他们离开这里\N{\r英文\fsvp7}Get them out of here.
+Dialogue: 0,0:21:01.08,0:21:02.96,Default,,0000,0000,0000,,走 快走 我们走\N{\r英文\fsvp7}
+Dialogue: 0,0:21:46.38,0:21:47.25,Default,,0000,0000,0000,,该死
+Dialogue: 0,0:22:16.20,0:22:17.53,Default,,0000,0000,0000,,我让你离开的\N{\r英文\fsvp7}I told you to get out of here.
+Dialogue: 0,0:22:17.53,0:22:21.04,Default,,0000,0000,0000,,保镖们带阿米莎回酒店了 我不能就这么丢下你不管\N{\r英文\fsvp7}The guards took Amisha to the hotel. I couldn't just leave you behind.
+Dialogue: 0,0:22:23.04,0:22:24.04,Default,,0000,0000,0000,,谢谢\N{\r英文\fsvp7}Thank you.
+Dialogue: 0,0:22:29.92,0:22:33.42,Default,,0000,0000,0000,,我们得走了 如果监控系统拍到我 中情局会找到我的\N{\r英文\fsvp7}Ah, we got to go. If I get caught in the system, the CIA will find me.
+Dialogue: 0,0:22:34.22,0:22:35.26,Default,,0000,0000,0000,,中情局\N{\r英文\fsvp7}CIA?
+Dialogue: 0,0:22:41.85,0:22:42.73,Default,,0000,0000,0000,,让他们过去\N{\r英文\fsvp7}Let 'em through.
+Dialogue: 0,0:23:04.33,0:23:06.58,Default,,0000,0000,0000,,- 就是这辆  - 是的\N{\r英文\fsvp7}- This is it? - Yeah.
+Dialogue: 0,0:23:06.58,0:23:09.84,Default,,0000,0000,0000,,知道她为什么放着好好的车不开 改坐地铁吗\N{\r英文\fsvp7}Any idea why she'd ditch a perfectly good car, take the subway?
+Dialogue: 0,0:23:10.88,0:23:11.80,Default,,0000,0000,0000,,完全不知道\N{\r英文\fsvp7}None.
+Dialogue: 0,0:23:11.80,0:23:14.92,Default,,0000,0000,0000,,偷车的人很清楚自己在干什么\N{\r英文\fsvp7}Whoever took it knew exactly what they were doing.
+Dialogue: 0,0:23:14.92,0:23:18.43,Default,,0000,0000,0000,,把车开到一个隐蔽的地方 然后翻个底朝天\N{\r英文\fsvp7}Take it to a secluded spot, toss the hell out of it.
+Dialogue: 0,0:23:18.43,0:23:21.26,Default,,0000,0000,0000,,就像安娜家一样 又是中情局干的\N{\r英文\fsvp7}Like Anna's house. CIA again?
+Dialogue: 0,0:23:21.93,0:23:22.81,Default,,0000,0000,0000,,也许吧\N{\r英文\fsvp7}Maybe.
+Dialogue: 0,0:23:24.39,0:23:27.10,Default,,0000,0000,0000,,他们肯定知道当地警方在找这辆车\N{\r英文\fsvp7}Had to know local cops were looking for this car.
+Dialogue: 0,0:23:27.10,0:23:29.73,Default,,0000,0000,0000,,不想在地铁边上被人赃并获\N{\r英文\fsvp7}Didn't want to get caught with it next to the subway.
+Dialogue: 0,0:23:30.40,0:23:32.15,Default,,0000,0000,0000,,该死 看看这副惨样\N{\r英文\fsvp7}Damn. Look at this shit.
+Dialogue: 0,0:23:33.90,0:23:37.95,Default,,0000,0000,0000,,手套箱被强行撬开 座椅也被撕扯得破烂不堪 你看这些信件\N{\r英文\fsvp7}Glove box forced open, seats shredded. Look at this mail.
+Dialogue: 0,0:23:41.03,0:23:42.20,Default,,0000,0000,0000,,信用卡办卡邀约\N{\r英文\fsvp7}Credit card offer.
+Dialogue: 0,0:23:42.20,0:23:44.70,Default,,0000,0000,0000,,“即刻申办 额外赠送五千积分”\N{\r英文\fsvp7}"Act fast, get 5,000 extra points."
+Dialogue: 0,0:23:44.70,0:23:47.46,Default,,0000,0000,0000,,如果是街头小混混 这种东西早就顺手拿走了\N{\r英文\fsvp7}If this was street hoods, they would have taken this,
+Dialogue: 0,0:23:47.46,0:23:48.62,Default,,0000,0000,0000,,拿去套现刷盗\N{\r英文\fsvp7}run a little fraud.
+Dialogue: 0,0:23:48.62,0:23:50.71,Default,,0000,0000,0000,,这些人肯定是在找什么东西\N{\r英文\fsvp7}This was definitely people looking for something.
+Dialogue: 0,0:23:50.71,0:23:52.46,Default,,0000,0000,0000,,- U盘 - 是的\N{\r英文\fsvp7}- The drive. - Yeah.
+Dialogue: 0,0:24:01.14,0:24:02.51,Default,,0000,0000,0000,,熊溪山度假村出入证\N{\r英文\fsvp7}Bear Creek pass.
+Dialogue: 0,0:24:04.14,0:24:06.43,Default,,0000,0000,0000,,她这车的后备箱 从去年冬天起就一直没清理过\N{\r英文\fsvp7}Never cleaned out her trunk from last winter.
+Dialogue: 0,0:24:08.14,0:24:10.19,Default,,0000,0000,0000,,所以后备箱里才会有冬衣\N{\r英文\fsvp7}So her winter jacket would have been here, too.
+Dialogue: 0,0:24:10.19,0:24:12.56,Default,,0000,0000,0000,,那你能猜出她穿上冬衣\N{\r英文\fsvp7}And you can't make a guess as to why she would put it on
+Dialogue: 0,0:24:12.57,0:24:13.90,Default,,0000,0000,0000,,去挤闷热地铁的原因吗\N{\r英文\fsvp7}and get on a hot subway?
+Dialogue: 0,0:24:15.57,0:24:16.40,Default,,0000,0000,0000,,不知道\N{\r英文\fsvp7}No idea.
+Dialogue: 0,0:24:18.74,0:24:22.12,Default,,0000,0000,0000,,看样子这些东西 只是碰巧一直留在后备箱里\N{\r英文\fsvp7}Well, looks like she just happened to still have this stuff in the back.
+Dialogue: 0,0:24:22.12,0:24:26.12,Default,,0000,0000,0000,,所以 如果安娜出门时根本没带外套 那穿外套原本就不在她的计划之内\N{\r英文\fsvp7}So if Anna left the house without a coat, wearing one wasn't part of her plan.
+Dialogue: 0,0:24:26.12,0:24:29.67,Default,,0000,0000,0000,,她是上车之后才临时决定穿上的\N{\r英文\fsvp7}It became part of the plan after she got in the car.
+Dialogue: 0,0:24:30.29,0:24:31.63,Default,,0000,0000,0000,,这一切都不合逻辑\N{\r英文\fsvp7}None of this is logical.
+Dialogue: 0,0:24:40.72,0:24:41.59,Default,,0000,0000,0000,,你没事吧\N{\r英文\fsvp7}You okay?
+Dialogue: 0,0:24:45.81,0:24:47.93,Default,,0000,0000,0000,,我本来打算跟她还有本一起去…\N{\r英文\fsvp7}I was supposed to go with her and Ben...
+Dialogue: 0,0:24:49.02,0:24:49.85,Default,,0000,0000,0000,,熊溪山的\N{\r英文\fsvp7}...to Bear Creek...
+Dialogue: 0,0:24:51.23,0:24:54.73,Default,,0000,0000,0000,,但我临时反悔推掉了 就为了…\N{\r英文\fsvp7}...but I canceled last minute so I could...
+Dialogue: 0,0:24:56.82,0:24:59.45,Default,,0000,0000,0000,,给我那破车库重新做保温隔热\N{\r英文\fsvp7}...reinsulate my fucking garage.
+Dialogue: 0,0:25:02.66,0:25:05.16,Default,,0000,0000,0000,,我再也没机会跟他们一起做任何事了\N{\r英文\fsvp7}I am never gonna get to do anything with them again.
+Dialogue: 0,0:25:08.04,0:25:11.25,Default,,0000,0000,0000,,好歹我的车库暖和了 是吧\N{\r英文\fsvp7}At least my garage is... warm, right?
+Dialogue: 0,0:25:11.25,0:25:15.67,Default,,0000,0000,0000,,嘿 你知道什么样的人会在至亲离世后\N{\r英文\fsvp7}Hey. You know what kind of people put themself through hell
+Dialogue: 0,0:25:15.67,0:25:17.13,Default,,0000,0000,0000,,一直自我煎熬吗\N{\r英文\fsvp7}after a loved one dies?
+Dialogue: 0,0:25:18.13,0:25:20.63,Default,,0000,0000,0000,,总活在“我本该 我本可以 我当初要是”的自责里\N{\r英文\fsvp7}Like, shoulda, I-I coulda, I wish I had?
+Dialogue: 0,0:25:24.47,0:25:25.60,Default,,0000,0000,0000,,是好人\N{\r英文\fsvp7}Good people.
+Dialogue: 0,0:25:27.47,0:25:28.93,Default,,0000,0000,0000,,但沉溺后悔于事无补\N{\r英文\fsvp7}But it doesn't help you...
+Dialogue: 0,0:25:31.31,0:25:33.77,Default,,0000,0000,0000,,也对我们找出幕后真凶没有帮助\N{\r英文\fsvp7}...and it's not gonna help finding who did all this.
+Dialogue: 0,0:25:37.65,0:25:38.94,Default,,0000,0000,0000,,所以你还要跟我一起查吗\N{\r英文\fsvp7}So, you still with me?
+Dialogue: 0,0:25:40.40,0:25:41.28,Default,,0000,0000,0000,,集中精神办案\N{\r英文\fsvp7}Head in the game?
+Dialogue: 0,0:25:49.16,0:25:50.00,Default,,0000,0000,0000,,好吧\N{\r英文\fsvp7}All right.
+Dialogue: 0,0:25:50.62,0:25:55.29,Default,,0000,0000,0000,,车上没有导航 仪表盘上只有手机支架 她很可能是用自己手机导航的\N{\r英文\fsvp7}No GPS. Phone mount on dash. Probably used her cell to navigate.
+Dialogue: 0,0:25:56.92,0:25:59.71,Default,,0000,0000,0000,,可在地铁站里根本没找到安娜的手机\N{\r英文\fsvp7}There was no phone found on Anna at the subway station,
+Dialogue: 0,0:25:59.71,0:26:01.17,Default,,0000,0000,0000,,地铁上也没有\N{\r英文\fsvp7}and nothing on the train.
+Dialogue: 0,0:26:01.17,0:26:03.47,Default,,0000,0000,0000,,- 搜查这辆车的人肯定把手机拿走了 - 让开\N{\r英文\fsvp7}- Well, whoever searched must have taken it. - Move.
+Dialogue: 0,0:26:08.72,0:26:09.93,Default,,0000,0000,0000,,这是工作胸牌\N{\r英文\fsvp7}It's a work badge.
+Dialogue: 0,0:26:10.89,0:26:13.10,Default,,0000,0000,0000,,可我们在安娜家里找到了她的工作胸牌啊\N{\r英文\fsvp7}We found Anna's work badge at her house.
+Dialogue: 0,0:26:13.10,0:26:16.23,Default,,0000,0000,0000,,这种证件本来就是用来 进出联邦政府大楼 过安保核验的\N{\r英文\fsvp7}Whole point of those things is security, getting onto federal property.
+Dialogue: 0,0:26:16.23,0:26:17.61,Default,,0000,0000,0000,,他们不会多发\N{\r英文\fsvp7}They don't give out extras.
+Dialogue: 0,0:26:19.11,0:26:22.11,Default,,0000,0000,0000,,安娜有没有提过兼职或是换工作\N{\r英文\fsvp7}Anna ever mention a second job or working someplace new?
+Dialogue: 0,0:26:22.11,0:26:23.57,Default,,0000,0000,0000,,没有 从来没提过\N{\r英文\fsvp7}No. Never.
+Dialogue: 0,0:26:29.03,0:26:30.91,Default,,0000,0000,0000,,该死 联邦的人 我们得走了\N{\r英文\fsvp7}Shit. Feds. We got to go.
+Dialogue: 0,0:26:33.66,0:26:34.71,Default,,0000,0000,0000,,你这是干什么\N{\r英文\fsvp7}What are you doing? What?
+Dialogue: 0,0:26:36.04,0:26:38.75,Default,,0000,0000,0000,,听着 一旦你把那东西塞进口袋\N{\r英文\fsvp7}Listen, once you shoved that thing in your pocket,
+Dialogue: 0,0:26:38.75,0:26:40.30,Default,,0000,0000,0000,,证据保管链就已经被污染了\N{\r英文\fsvp7}you tainted chain of custody.
+Dialogue: 0,0:26:40.30,0:26:43.01,Default,,0000,0000,0000,,就算这个胸牌能查出线索 最后也根本没法定罪\N{\r英文\fsvp7}If that badge leads to anything, you'll never get a conviction.
+Dialogue: 0,0:26:43.01,0:26:46.80,Default,,0000,0000,0000,,联邦政府强行接管一起自杀案 中情局绑架我们\N{\r英文\fsvp7}Federal government takes over a suicide. CIA kidnaps us.
+Dialogue: 0,0:26:46.80,0:26:49.10,Default,,0000,0000,0000,,大红机器那帮人更是一心想灭口\N{\r英文\fsvp7}The Reds try to kill us.
+Dialogue: 0,0:26:49.10,0:26:51.22,Default,,0000,0000,0000,,还管什么证据保管链\N{\r英文\fsvp7}Fuck the chain of custody.
+Dialogue: 0,0:26:52.06,0:26:54.18,Default,,0000,0000,0000,,我只想查清我妹妹到底是因何而死\N{\r英文\fsvp7}I want to find out what my sister died over.
+Dialogue: 0,0:26:57.35,0:27:01.78,Default,,0000,0000,0000,,（自由花园酒店）
+Dialogue: 0,0:27:31.97,0:27:35.89,Default,,0000,0000,0000,,新衣服 街对面威威便利店外面 有个小贩在卖 我就买了\N{\r英文\fsvp7}Guy was selling 'em outside the Way-Way across the street.
+Dialogue: 0,0:27:37.64,0:27:38.48,Default,,0000,0000,0000,,是瓦瓦超市\N{\r英文\fsvp7}Wawa.
+Dialogue: 0,0:27:40.27,0:27:41.86,Default,,0000,0000,0000,,阿米莎怎么样了\N{\r英文\fsvp7}How's Amisha holding up?
+Dialogue: 0,0:27:42.78,0:27:46.86,Default,,0000,0000,0000,,她和保镖们已经找到地方过夜了 没人受伤 他们顺利逃脱了\N{\r英文\fsvp7}She and the guards are in for the night. No injuries. They got away clean.
+Dialogue: 0,0:27:47.82,0:27:50.53,Default,,0000,0000,0000,,但她吓坏了\N{\r英文\fsvp7}Um, she's scared.
+Dialogue: 0,0:27:51.20,0:27:55.08,Default,,0000,0000,0000,,又有人想伤害她 这勾起她很多不好的回忆\N{\r英文\fsvp7}People are trying to hurt her again. It's bringing back a lot of bad memories.
+Dialogue: 0,0:28:00.96,0:28:01.88,Default,,0000,0000,0000,,我向来轻装简行\N{\r英文\fsvp7}I travel light.
+Dialogue: 0,0:28:06.05,0:28:07.22,Default,,0000,0000,0000,,你伤得不轻\N{\r英文\fsvp7}You're hurt pretty bad.
+Dialogue: 0,0:28:09.09,0:28:10.09,Default,,0000,0000,0000,,好过的时候也有…\N{\r英文\fsvp7}Been better.
+Dialogue: 0,0:28:11.51,0:28:12.39,Default,,0000,0000,0000,,更糟的时候也有\N{\r英文\fsvp7}Been worse.
+Dialogue: 0,0:28:13.18,0:28:16.18,Default,,0000,0000,0000,,谢谢你给了我第二次机会\N{\r英文\fsvp7}Thank you. For giving me a second chance.
+Dialogue: 0,0:28:18.60,0:28:20.56,Default,,0000,0000,0000,,对不起 我对你撒了谎 我也不想的\N{\r英文\fsvp7}Sorry I lied to you. I didn't want to.
+Dialogue: 0,0:28:21.69,0:28:22.61,Default,,0000,0000,0000,,不 你想了\N{\r英文\fsvp7}Yes, you did.
+Dialogue: 0,0:28:24.19,0:28:26.07,Default,,0000,0000,0000,,所以你才会在特定的时间\N{\r英文\fsvp7}That's why you said a specific set of words
+Dialogue: 0,0:28:26.07,0:28:28.03,Default,,0000,0000,0000,,用特定的方式说出一套特定的话\N{\r英文\fsvp7}in a specific way at a specific time.
+Dialogue: 0,0:28:28.95,0:28:30.11,Default,,0000,0000,0000,,就是为了撒谎\N{\r英文\fsvp7}To tell a lie.
+Dialogue: 0,0:28:31.12,0:28:32.95,Default,,0000,0000,0000,,但我有一条坚定的原则 会原谅那些\N{\r英文\fsvp7}But I've got a firm policy to forgive liars
+Dialogue: 0,0:28:32.95,0:28:35.20,Default,,0000,0000,0000,,在小巷里救了我 没让我脑袋开花的撒谎者\N{\r英文\fsvp7}who save me from getting brained in an alley.
+Dialogue: 0,0:28:38.25,0:28:39.21,Default,,0000,0000,0000,,谢谢你\N{\r英文\fsvp7}Thank you.
+Dialogue: 0,0:28:41.08,0:28:44.21,Default,,0000,0000,0000,,但我还是希望自己不用刻意隐瞒撒谎\N{\r英文\fsvp7}But I still wish I didn't have to be deceptive.
+Dialogue: 0,0:28:44.21,0:28:47.05,Default,,0000,0000,0000,,想要查明真相 把整件事公之于众\N{\r英文\fsvp7}Getting to the truth, getting the story out,
+Dialogue: 0,0:28:47.05,0:28:49.38,Default,,0000,0000,0000,,就不得不言不由衷\N{\r英文\fsvp7}it just required I not tell the truth.
+Dialogue: 0,0:28:51.18,0:28:52.51,Default,,0000,0000,0000,,这就是要付出的代价\N{\r英文\fsvp7}That was the cost.
+Dialogue: 0,0:28:52.51,0:28:54.01,Default,,0000,0000,0000,,可这代价真的值得吗\N{\r英文\fsvp7}But is the cost worth it?
+Dialogue: 0,0:28:54.01,0:28:58.43,Default,,0000,0000,0000,,我们差点就没命了 不管是在保龄球馆 还是在酒店\N{\r英文\fsvp7}We could've been killed back there at that bowling alley or at the hotel.
+Dialogue: 0,0:28:58.43,0:29:00.19,Default,,0000,0000,0000,,我从不逃避危险\N{\r英文\fsvp7}I don't run away from danger.
+Dialogue: 0,0:29:02.40,0:29:03.81,Default,,0000,0000,0000,,你看起来也一样\N{\r英文\fsvp7}You don't seem to, either.
+Dialogue: 0,0:29:03.81,0:29:06.48,Default,,0000,0000,0000,,我113公斤 当过兵\N{\r英文\fsvp7}I'm a 250-pound former soldier.
+Dialogue: 0,0:29:06.48,0:29:09.78,Default,,0000,0000,0000,,你才50公斤 只是个记者 自保能力顶多也就一般\N{\r英文\fsvp7}You're a 110-pound reporter, and your security's average at best.
+Dialogue: 0,0:29:09.78,0:29:12.03,Default,,0000,0000,0000,,或许你应该带着阿米莎回家算了\N{\r英文\fsvp7}Maybe you should take Amisha and go back home.
+Dialogue: 0,0:29:12.03,0:29:12.91,Default,,0000,0000,0000,,绝不\N{\r英文\fsvp7}Never.
+Dialogue: 0,0:29:13.62,0:29:17.24,Default,,0000,0000,0000,,我们现在要做的事 早已不只关乎我和阿米莎两个人\N{\r英文\fsvp7}What we're trying to do here, it's bigger than just me and Amisha.
+Dialogue: 0,0:29:17.24,0:29:19.70,Default,,0000,0000,0000,,她也认同这一点 我们来这里是为了查清真相\N{\r英文\fsvp7}And she agrees. We came here for information,
+Dialogue: 0,0:29:19.71,0:29:22.79,Default,,0000,0000,0000,,而最后一个掌握情报的人就在这座城市\N{\r英文\fsvp7}and the last person to have that information was in this city.
+Dialogue: 0,0:29:23.75,0:29:26.59,Default,,0000,0000,0000,,所以 我们绝不会离开\N{\r英文\fsvp7}So, no. We're not leaving.
+Dialogue: 0,0:29:26.59,0:29:28.26,Default,,0000,0000,0000,,哪怕为此送命也在所不惜\N{\r英文\fsvp7}Even if you die as a result?
+Dialogue: 0,0:29:28.76,0:29:31.72,Default,,0000,0000,0000,,我说过了 我从来不是会退缩逃跑的人\N{\r英文\fsvp7}I told you, I'm not a person who runs.
+Dialogue: 0,0:29:33.39,0:29:34.43,Default,,0000,0000,0000,,那是怎么弄的\N{\r英文\fsvp7}What happened there?
+Dialogue: 0,0:29:37.68,0:29:39.81,Default,,0000,0000,0000,,看来我也不是会临阵退缩的人\N{\r英文\fsvp7}Guess I'm not a person who runs, either.
+Dialogue: 0,0:29:44.69,0:29:46.23,Default,,0000,0000,0000,,所以你才没有走\N{\r英文\fsvp7}Is that why you're still here?
+Dialogue: 0,0:29:51.82,0:29:54.41,Default,,0000,0000,0000,,你因为没能救下安娜而心怀愧疚 对吧\N{\r英文\fsvp7}You feel bad you couldn't help Anna, don't you?
+Dialogue: 0,0:29:55.45,0:29:57.41,Default,,0000,0000,0000,,那个可怜的女人当时就那样看着你…\N{\r英文\fsvp7}That poor woman looked you in the eyes,
+Dialogue: 0,0:29:58.20,0:30:00.33,Default,,0000,0000,0000,,满心迷茫 惊恐无助\N{\r英文\fsvp7}confused, petrified,
+Dialogue: 0,0:30:01.58,0:30:03.46,Default,,0000,0000,0000,,几近崩溃 而你却无能为力\N{\r英文\fsvp7}broken, and you couldn't do anything.
+Dialogue: 0,0:30:06.42,0:30:07.38,Default,,0000,0000,0000,,不过你想想\N{\r英文\fsvp7}But hey,
+Dialogue: 0,0:30:08.71,0:30:10.55,Default,,0000,0000,0000,,你觉得谁的责任更大\N{\r英文\fsvp7}who do you think's more responsible?
+Dialogue: 0,0:30:12.13,0:30:15.22,Default,,0000,0000,0000,,是那个在地铁上和安娜说了几句话的人…\N{\r英文\fsvp7}The man who said a few words to Anna on a subway...
+Dialogue: 0,0:30:17.18,0:30:18.93,Default,,0000,0000,0000,,还是把她推入这一切漩涡的记者\N{\r英文\fsvp7}...or the reporter who put her there?
+Dialogue: 0,0:30:25.02,0:30:26.02,Default,,0000,0000,0000,,我帮你擦后背\N{\r英文\fsvp7}I'll get your back.
+Dialogue: 0,0:30:34.66,0:30:38.33,Default,,0000,0000,0000,,我16岁那年 母亲给了我这条手链\N{\r英文\fsvp7}My mother gave me this bracelet when I was 16.
+Dialogue: 0,0:30:41.70,0:30:44.58,Default,,0000,0000,0000,,她曾是一名真正的记者\N{\r英文\fsvp7}She was a real journalist.
+Dialogue: 0,0:30:47.33,0:30:49.04,Default,,0000,0000,0000,,在印尼执行报道任务时殉职\N{\r英文\fsvp7}Died in action in Indonesia.
+Dialogue: 0,0:30:53.55,0:30:55.05,Default,,0000,0000,0000,,我成为记者都是受她影响\N{\r英文\fsvp7}She's why I'm a reporter.
+Dialogue: 0,0:31:00.01,0:31:01.56,Default,,0000,0000,0000,,这条手链…\N{\r英文\fsvp7}This bracelet...
+Dialogue: 0,0:31:03.23,0:31:04.69,Default,,0000,0000,0000,,是她留给我仅有的念想\N{\r英文\fsvp7}...is all I have of her.
+Dialogue: 0,0:31:08.06,0:31:11.36,Default,,0000,0000,0000,,每个小格子里有两颗种子\N{\r英文\fsvp7}Two seeds in each box,
+Dialogue: 0,0:31:12.61,0:31:15.90,Default,,0000,0000,0000,,本寓意着我和她…\N{\r英文\fsvp7}supposed to be... me and her...
+Dialogue: 0,0:31:19.28,0:31:20.24,Default,,0000,0000,0000,,永远相伴不离\N{\r英文\fsvp7}...always together.
+Dialogue: 0,0:31:24.00,0:31:26.12,Default,,0000,0000,0000,,每个小格子代表 我们人生中的一个不同阶段\N{\r英文\fsvp7}Each box a different stage of our lives.
+Dialogue: 0,0:31:32.25,0:31:35.09,Default,,0000,0000,0000,,我向来对外只说这是条普通的装饰手链\N{\r英文\fsvp7}And I tell people it's just a regular charm bracelet.
+Dialogue: 0,0:31:38.80,0:31:39.93,Default,,0000,0000,0000,,可不知为什么…\N{\r英文\fsvp7}For some reason...
+Dialogue: 0,0:31:42.72,0:31:44.68,Default,,0000,0000,0000,,我实在不想再对你撒谎了\N{\r英文\fsvp7}...it doesn't feel right to lie to you again.
+Dialogue: 0,0:32:20.30,0:32:22.76,Default,,0000,0000,0000,,说实话 用我的笔记本电脑干这事 我心里有点不踏实\N{\r英文\fsvp7}Can't say I'm comfortable doing this on my laptop.
+Dialogue: 0,0:32:23.64,0:32:25.10,Default,,0000,0000,0000,,我才不在乎呢\N{\r英文\fsvp7}I don't give a fuck.
+Dialogue: 0,0:32:25.10,0:32:26.43,Default,,0000,0000,0000,,是吗 可我在乎\N{\r英文\fsvp7}Yeah? Well, I do.
+Dialogue: 0,0:32:27.27,0:32:30.90,Default,,0000,0000,0000,,听着 老兄 我会潜入中情局网站 用一次性匿名手机 过着隐姓埋名的生活\N{\r英文\fsvp7}Look, man, I may record CIA sites, use burners, live off the grid,
+Dialogue: 0,0:32:30.90,0:32:31.98,Default,,0000,0000,0000,,但这些都是合法的\N{\r英文\fsvp7}but all that's legal.
+Dialogue: 0,0:32:32.52,0:32:34.48,Default,,0000,0000,0000,,可你从犯罪现场拿走你妹妹的胸牌\N{\r英文\fsvp7}Taking your sister's badge from a crime scene?
+Dialogue: 0,0:32:34.48,0:32:36.19,Default,,0000,0000,0000,,这已经涉嫌篡改联邦证据了\N{\r英文\fsvp7}That's federal evidence tampering.
+Dialogue: 0,0:32:37.69,0:32:40.32,Default,,0000,0000,0000,,那就走啊 你又没必要待在这儿\N{\r英文\fsvp7}Then leave. You don't have to be here.
+Dialogue: 0,0:32:41.49,0:32:43.83,Default,,0000,0000,0000,,行 你说得倒是轻巧\N{\r英文\fsvp7}Okay, yeah. That's easy for you to say.
+Dialogue: 0,0:32:46.37,0:32:49.58,Default,,0000,0000,0000,,你想知道我现在为什么 只给网络媒体撰稿吗\N{\r英文\fsvp7}You want to know why I only write for online publications now?
+Dialogue: 0,0:32:50.58,0:32:53.75,Default,,0000,0000,0000,,因为一年前 我在调查一起银行丑闻 牵扯到美联储\N{\r英文\fsvp7}Because, a year ago, I was working a banking scandal that implicated the Fed
+Dialogue: 0,0:32:53.75,0:32:56.30,Default,,0000,0000,0000,,和一众权势人物 就连我供职的报社也牵涉其中\N{\r英文\fsvp7}and a lot of the powers that be, including my own newspaper,
+Dialogue: 0,0:32:56.30,0:32:59.47,Default,,0000,0000,0000,,我发现这家报社多年来 一直刻意压下这条新闻\N{\r英文\fsvp7}who I discovered had been sitting on the story for years.
+Dialogue: 0,0:33:00.76,0:33:03.18,Default,,0000,0000,0000,,当本该监督权力的人 反倒成了权力的附庸时\N{\r英文\fsvp7}When the watchers essentially work for the watched,
+Dialogue: 0,0:33:03.18,0:33:04.93,Default,,0000,0000,0000,,个人根本毫无胜算\N{\r英文\fsvp7}yeah, you don't stand a chance.
+Dialogue: 0,0:33:05.81,0:33:08.39,Default,,0000,0000,0000,,他们不光把我开除 还刻意败坏我的名声\N{\r英文\fsvp7}They not only fired me, they discredited me,
+Dialogue: 0,0:33:08.39,0:33:10.60,Default,,0000,0000,0000,,当众羞辱我 说我是个疯子\N{\r英文\fsvp7}humiliated me, called me a crackpot,
+Dialogue: 0,0:33:11.65,0:33:14.48,Default,,0000,0000,0000,,在我电脑里植入荒诞的阴谋论文件\N{\r英文\fsvp7}planted insane conspiracy theory documents on my laptop,
+Dialogue: 0,0:33:14.48,0:33:18.15,Default,,0000,0000,0000,,篡改我的报销记录 栽赃我挪用公款\N{\r英文\fsvp7}manipulated my expense reports, make it look like that I was stealing.
+Dialogue: 0,0:33:18.15,0:33:19.95,Default,,0000,0000,0000,,连我亲生父亲都开始怀疑我\N{\r英文\fsvp7}Made my own father doubt me.
+Dialogue: 0,0:33:22.41,0:33:23.41,Default,,0000,0000,0000,,所以你懂了吧\N{\r英文\fsvp7}So, yeah...
+Dialogue: 0,0:33:25.12,0:33:26.08,Default,,0000,0000,0000,,我必须留在这里\N{\r英文\fsvp7}...I need to be here.
+Dialogue: 0,0:33:29.12,0:33:30.96,Default,,0000,0000,0000,,给你 我就知道证物里有一个\N{\r英文\fsvp7}Here. Knew we had one in evidence.
+Dialogue: 0,0:33:31.54,0:33:35.04,Default,,0000,0000,0000,,几周前 反诈部门端掉了 一个伪造证件的团伙 这张应该能用\N{\r英文\fsvp7}Fraud raided a fake ID ring a few weeks ago. It should work.
+Dialogue: 0,0:33:35.04,0:33:35.96,Default,,0000,0000,0000,,好了\N{\r英文\fsvp7}Okay.
+Dialogue: 0,0:33:37.84,0:33:38.71,Default,,0000,0000,0000,,准备就绪\N{\r英文\fsvp7}Ready to go.
+Dialogue: 0,0:33:46.76,0:33:48.85,Default,,0000,0000,0000,,先看看这上面都有什么信息\N{\r英文\fsvp7}Let's see what we got here.
+Dialogue: 0,0:33:50.56,0:33:53.85,Default,,0000,0000,0000,,好的 姓名：安娜梅里克\N{\r英文\fsvp7}All right. Anna Merrick.
+Dialogue: 0,0:33:53.85,0:33:58.48,Default,,0000,0000,0000,,工作地址和通行权限：28号楼 J12工作站\N{\r英文\fsvp7}Work address and access allowance to Building 28, station J12.
+Dialogue: 0,0:34:01.03,0:34:05.20,Default,,0000,0000,0000,,八级安全权限  我记得你说你妹妹只是个人事文员\N{\r英文\fsvp7}Level Eight clearance? Thought you said your sister was an HR clerk?
+Dialogue: 0,0:34:05.20,0:34:07.37,Default,,0000,0000,0000,,她怎么会有八级权限\N{\r英文\fsvp7}What the hell's she doing with Level Eight clearance?
+Dialogue: 0,0:34:09.24,0:34:11.00,Default,,0000,0000,0000,,我不知道\N{\r英文\fsvp7}I-I have no idea.
+Dialogue: 0,0:34:11.66,0:34:14.37,Default,,0000,0000,0000,,至少我们知道接下来要去哪儿了\N{\r英文\fsvp7}Well, at least we know where we're going to next.
+Dialogue: 0,0:34:14.37,0:34:17.13,Default,,0000,0000,0000,,别告诉我那个胸牌是从车里拿的\N{\r英文\fsvp7}Tell me that badge isn't from the car.
+Dialogue: 0,0:34:17.13,0:34:19.21,Default,,0000,0000,0000,,别管你看到了什么 赶紧离开\N{\r英文\fsvp7}Forget what you think you see and leave.
+Dialogue: 0,0:34:19.21,0:34:21.21,Default,,0000,0000,0000,,在我眼里 这就是窃取证物\N{\r英文\fsvp7}Well, I see stolen evidence.
+Dialogue: 0,0:34:23.72,0:34:25.14,Default,,0000,0000,0000,,不 你看错了\N{\r英文\fsvp7}No. You don't.
+Dialogue: 0,0:34:26.80,0:34:28.39,Default,,0000,0000,0000,,你这是想吓唬我\N{\r英文\fsvp7}You're gonna intimidate me?
+Dialogue: 0,0:34:29.31,0:34:31.22,Default,,0000,0000,0000,,格林 我不是什么告密小人\N{\r英文\fsvp7}I'm no fuckin' rat, Green.
+Dialogue: 0,0:34:32.23,0:34:33.52,Default,,0000,0000,0000,,也不是傻子\N{\r英文\fsvp7}I'm no idiot.
+Dialogue: 0,0:34:33.52,0:34:35.19,Default,,0000,0000,0000,,这可是联邦大案\N{\r英文\fsvp7}This is a federal case.
+Dialogue: 0,0:34:35.98,0:34:40.03,Default,,0000,0000,0000,,我跟你不一样 我可不会为了 无关紧要的事毁了自己的前程\N{\r英文\fsvp7}I'm not you. I'm not content to blow up my career over bullshit.
+Dialogue: 0,0:34:40.73,0:34:42.69,Default,,0000,0000,0000,,所以要是他们来找我问话 盘问我…\N{\r英文\fsvp7}So if they come to me, if they ask me...
+Dialogue: 0,0:34:44.53,0:34:46.24,Default,,0000,0000,0000,,我会如实说出我看到的一切\N{\r英文\fsvp7}...I'm gonna tell 'em what I've seen.
+Dialogue: 0,0:34:49.33,0:34:50.74,Default,,0000,0000,0000,,回你的办公桌去 肖恩\N{\r英文\fsvp7}Go back to your desk, Shaun.
+Dialogue: 0,0:34:57.38,0:34:59.46,Default,,0000,0000,0000,,行了 收拾东西 我们得走了\N{\r英文\fsvp7}All right, grab your shit. We got to move.
+Dialogue: 0,0:35:03.05,0:35:06.01,Default,,0000,0000,0000,,你知道你块头太大了 不可能悄悄溜走的 对吧\N{\r英文\fsvp7}You know you're way too big to make a quiet getaway, right?
+Dialogue: 0,0:35:06.68,0:35:07.97,Default,,0000,0000,0000,,不想吵醒你\N{\r英文\fsvp7}Didn't want to wake you.
+Dialogue: 0,0:35:07.97,0:35:10.64,Default,,0000,0000,0000,,我一般不会半夜偷偷溜走\N{\r英文\fsvp7}Don't always sneak out in the middle of the night,
+Dialogue: 0,0:35:10.64,0:35:12.31,Default,,0000,0000,0000,,但我还有一段路要赶\N{\r英文\fsvp7}but I have a drive ahead of me.
+Dialogue: 0,0:35:12.31,0:35:13.23,Default,,0000,0000,0000,,去哪儿\N{\r英文\fsvp7}Where to?
+Dialogue: 0,0:35:13.73,0:35:14.77,Default,,0000,0000,0000,,巴尔的摩\N{\r英文\fsvp7}Baltimore.
+Dialogue: 0,0:35:15.39,0:35:17.60,Default,,0000,0000,0000,,想在明早第一时间赶到\N{\r英文\fsvp7}Want to get there first thing in the morning.
+Dialogue: 0,0:35:17.60,0:35:19.44,Default,,0000,0000,0000,,我最多也就只有两个半小时的时间\N{\r英文\fsvp7}Gives me two and a half hours tops.
+Dialogue: 0,0:35:20.11,0:35:21.02,Default,,0000,0000,0000,,那里有什么\N{\r英文\fsvp7}What's there?
+Dialogue: 0,0:35:21.02,0:35:25.20,Default,,0000,0000,0000,,桑普森 听完你跟我说的那些事后 我们还有更多事要好好聊聊\N{\r英文\fsvp7}Sampson. After what you told me, there's more we need to discuss.
+Dialogue: 0,0:35:27.07,0:35:28.82,Default,,0000,0000,0000,,一定要安全回来 好吗\N{\r英文\fsvp7}Just come back safe, okay?
+Dialogue: 0,0:35:32.20,0:35:35.08,Default,,0000,0000,0000,,我不想再连累任何 被我卷入这件事的人受到伤害\N{\r英文\fsvp7}I don't want anyone else I dragged into this getting hurt.
+Dialogue: 0,0:35:46.30,0:35:48.64,Default,,0000,0000,0000,,（工业路23号 28号楼 J12站）
+Dialogue: 0,0:35:53.06,0:35:54.97,Default,,0000,0000,0000,,安娜到底来这儿干什么\N{\r英文\fsvp7}What the hell was Anna doing here?
+Dialogue: 0,0:35:54.98,0:35:59.06,Default,,0000,0000,0000,,（美国政府财产）
+Dialogue: 0,0:36:04.69,0:36:07.78,Default,,0000,0000,0000,,（巴尔的摩）
+Dialogue: 0,0:36:09.07,0:36:11.03,Default,,0000,0000,0000,,他的房间在走廊尽头 锁着呢
+Dialogue: 0,0:36:11.03,0:36:13.20,Default,,0000,0000,0000,,我们还没机会搜查
+Dialogue: 0,0:36:13.20,0:36:15.25,Default,,0000,0000,0000,,- 你要是不介意去看看… - 斯普林菲尔德\N{\r英文\fsvp7}Springfield.
+Dialogue: 0,0:36:16.20,0:36:17.46,Default,,0000,0000,0000,,来了\N{\r英文\fsvp7}Here we go.
+Dialogue: 0,0:36:22.17,0:36:26.01,Default,,0000,0000,0000,,雷彻 桑普森议员还在念叨 什么时候能再见到你呢\N{\r英文\fsvp7}Reacher. Congressman Sampson was wondering when he'd see you again.
+Dialogue: 0,0:36:27.05,0:36:27.88,Default,,0000,0000,0000,,跟我来\N{\r英文\fsvp7}Follow me.
+Dialogue: 0,0:36:40.81,0:36:41.73,Default,,0000,0000,0000,,你要来吗\N{\r英文\fsvp7}You coming?
+Dialogue: 0,0:36:41.73,0:36:45.90,Default,,0000,0000,0000,,上次你说带我去见桑普森 结果我反倒碰上了联邦的爪牙\N{\r英文\fsvp7}Last time you said I was going to meet Sampson, I wound up talking to federal flunkies.
+Dialogue: 0,0:36:45.90,0:36:48.78,Default,,0000,0000,0000,,我怎么知道你不会再坑我一次\N{\r英文\fsvp7}How do I know you're not gonna screw me again?
+Dialogue: 0,0:36:48.78,0:36:50.49,Default,,0000,0000,0000,,上电梯去一探究竟就知道了\N{\r英文\fsvp7}Get on the elevator and find out.
+Dialogue: 0,0:37:01.83,0:37:04.67,Default,,0000,0000,0000,,要是你不想之后焦躁不安 心神不宁 那就只倒半杯\N{\r英文\fsvp7}Oh. Unless you want to be bouncing off the walls, stop at half.
+Dialogue: 0,0:37:05.75,0:37:06.84,Default,,0000,0000,0000,,那就半杯\N{\r英文\fsvp7}Half it is.
+Dialogue: 0,0:37:09.97,0:37:11.13,Default,,0000,0000,0000,,进来 斯普林菲尔德\N{\r英文\fsvp7}Come in, Springfield.
+Dialogue: 0,0:37:12.14,0:37:13.89,Default,,0000,0000,0000,,不该把门开着的\N{\r英文\fsvp7}Shouldn't leave the door open.
+Dialogue: 0,0:37:13.89,0:37:16.31,Default,,0000,0000,0000,,你20秒前才从电梯里给我打的电话\N{\r英文\fsvp7}You called me from the elevator 20 seconds ago.
+Dialogue: 0,0:37:17.35,0:37:19.85,Default,,0000,0000,0000,,雷彻 很高兴再次见到你\N{\r英文\fsvp7}Reacher. Good to see you again.
+Dialogue: 0,0:37:20.94,0:37:22.19,Default,,0000,0000,0000,,要来点早餐吗\N{\r英文\fsvp7}Would you like breakfast?
+Dialogue: 0,0:37:22.81,0:37:24.06,Default,,0000,0000,0000,,我向来不会拒绝一顿饭\N{\r英文\fsvp7}I never turn down a meal.
+Dialogue: 0,0:37:24.94,0:37:25.82,Default,,0000,0000,0000,,那就坐吧\N{\r英文\fsvp7}Then sit.
+Dialogue: 0,0:37:27.78,0:37:30.90,Default,,0000,0000,0000,,有一份水波蛋 还有一杯水果 我还没动过\N{\r英文\fsvp7}There's a poached egg and a cup of fruit. I haven't touched it.
+Dialogue: 0,0:37:32.49,0:37:33.41,Default,,0000,0000,0000,,谢谢\N{\r英文\fsvp7}Thank you.
+Dialogue: 0,0:37:35.37,0:37:39.95,Default,,0000,0000,0000,,我只能断定 你专程过来 要么是想从我这儿打探消息\N{\r英文\fsvp7}I can only assume that you came down here because you feel there's information you want,
+Dialogue: 0,0:37:39.96,0:37:44.00,Default,,0000,0000,0000,,要么是有内情要跟我透露 到底是哪一种\N{\r英文\fsvp7}or you have information to share. Which one is it?
+Dialogue: 0,0:37:45.13,0:37:45.96,Default,,0000,0000,0000,,都有\N{\r英文\fsvp7}Both.
+Dialogue: 0,0:37:46.84,0:37:47.67,Default,,0000,0000,0000,,说吧\N{\r英文\fsvp7}Then go ahead.
+Dialogue: 0,0:37:51.55,0:37:54.30,Default,,0000,0000,0000,,我跟你说过了 我们之间没有秘密\N{\r英文\fsvp7}I already told you. We have no secrets between us.
+Dialogue: 0,0:37:57.35,0:37:58.22,Default,,0000,0000,0000,,好吧\N{\r英文\fsvp7}All right.
+Dialogue: 0,0:37:59.93,0:38:02.98,Default,,0000,0000,0000,,我想知道你跟普特拉将军之间的关联\N{\r英文\fsvp7}I want to know about your involvement with General Putra.
+Dialogue: 0,0:38:02.98,0:38:06.73,Default,,0000,0000,0000,,他在印度尼西亚折磨 并屠杀了多名政治异见人士\N{\r英文\fsvp7}He tortured and slaughtered a number of political dissidents in Indonesia.
+Dialogue: 0,0:38:08.23,0:38:09.15,Default,,0000,0000,0000,,然后呢\N{\r英文\fsvp7}And?
+Dialogue: 0,0:38:09.15,0:38:12.57,Default,,0000,0000,0000,,我的线人告诉我 普特拉受训于你领导的三角洲部队\N{\r英文\fsvp7}And my source tells me that he was trained by Delta Force, led by you.
+Dialogue: 0,0:38:13.95,0:38:16.66,Default,,0000,0000,0000,,看你那坐立不安的样子 我敢说你知道那位将军的名字\N{\r英文\fsvp7}And by the way you're squirming, I'd say you know the general's name,
+Dialogue: 0,0:38:16.66,0:38:19.12,Default,,0000,0000,0000,,- 而且你参与了他的暴行 - 约翰\N{\r英文\fsvp7}- and you were involved in his atrocities. - John...
+Dialogue: 0,0:38:19.79,0:38:22.58,Default,,0000,0000,0000,,一个被指控可能犯下战争罪的人 居然还这么镇定\N{\r英文\fsvp7}You're awfully calm for a man being accused of what could be war crimes.
+Dialogue: 0,0:38:22.58,0:38:24.87,Default,,0000,0000,0000,,你的线人只说对了一部分\N{\r英文\fsvp7}Your source only got part of the story right.
+Dialogue: 0,0:38:24.87,0:38:28.50,Default,,0000,0000,0000,,没错 1998年 我确实随三角洲部队在印度尼西亚\N{\r英文\fsvp7}Yes, I was in Indonesia with Delta Force in 1998,
+Dialogue: 0,0:38:28.50,0:38:30.21,Default,,0000,0000,0000,,我也见过普特拉\N{\r英文\fsvp7}and I met Putra.
+Dialogue: 0,0:38:30.21,0:38:31.55,Default,,0000,0000,0000,,我不太喜欢他\N{\r英文\fsvp7}I didn't much like him.
+Dialogue: 0,0:38:31.55,0:38:33.97,Default,,0000,0000,0000,,我们的任务是绝密的 现在依然是\N{\r英文\fsvp7}Our mission was top secret, and it remains so.
+Dialogue: 0,0:38:33.97,0:38:38.72,Default,,0000,0000,0000,,但我可以透露的是 我从未折磨或杀害过平民\N{\r英文\fsvp7}But what I can disclose is that I have never tortured or killed civilians.
+Dialogue: 0,0:38:39.89,0:38:43.39,Default,,0000,0000,0000,,也从未协助过折磨或杀害平民\N{\r英文\fsvp7}And I've never assisted in torturing or killing civilians.
+Dialogue: 0,0:38:44.64,0:38:47.73,Default,,0000,0000,0000,,如果你想激怒我 那是没用的\N{\r英文\fsvp7}If you're trying to get a rise out of me, it won't work.
+Dialogue: 0,0:38:47.73,0:38:49.69,Default,,0000,0000,0000,,因为我说的就是实话\N{\r英文\fsvp7}Simply because I'm telling the truth.
+Dialogue: 0,0:38:49.69,0:38:51.94,Default,,0000,0000,0000,,我们第一次见面时 你为什么没告诉我这些\N{\r英文\fsvp7}Why didn't you tell me all this the first time we met?
+Dialogue: 0,0:38:51.94,0:38:56.03,Default,,0000,0000,0000,,当陌生人问起时 你通常会主动交代\N{\r英文\fsvp7}Do you typically offer up details of your top secret military operations
+Dialogue: 0,0:38:56.03,0:38:57.12,Default,,0000,0000,0000,,绝密军事行动细节吗\N{\r英文\fsvp7}when a stranger asks?
+Dialogue: 0,0:38:57.62,0:38:58.45,Default,,0000,0000,0000,,有道理\N{\r英文\fsvp7}Point taken.
+Dialogue: 0,0:39:00.16,0:39:02.29,Default,,0000,0000,0000,,那你有什么能告诉我的吗  不能说的除外\N{\r英文\fsvp7}Is there anything you can tell me that you're not?
+Dialogue: 0,0:39:02.29,0:39:03.41,Default,,0000,0000,0000,,没有了\N{\r英文\fsvp7}Nothing.
+Dialogue: 0,0:39:03.41,0:39:05.83,Default,,0000,0000,0000,,- 那你的幕僚长呢  - 卡希尔\N{\r英文\fsvp7}- What about your chief of staff? - Cahill?
+Dialogue: 0,0:39:05.83,0:39:06.75,Default,,0000,0000,0000,,他怎么了\N{\r英文\fsvp7}What about him?
+Dialogue: 0,0:39:06.75,0:39:09.25,Default,,0000,0000,0000,,安娜自杀那晚 现场有四个目击者\N{\r英文\fsvp7}The night Anna Merrick killed herself, there were four witnesses on the train,
+Dialogue: 0,0:39:09.25,0:39:11.71,Default,,0000,0000,0000,,但警方只询问了三个\N{\r英文\fsvp7}but only three were interviewed by police.
+Dialogue: 0,0:39:11.71,0:39:14.05,Default,,0000,0000,0000,,有一个人跑了 那个人就是卡希尔\N{\r英文\fsvp7}One ran away. It was Cahill.
+Dialogue: 0,0:39:16.93,0:39:19.68,Default,,0000,0000,0000,,- 请原谅我的用词 但那纯属放屁 - 我亲眼看见他了\N{\r英文\fsvp7}- Excuse my language, but that's bullshit. - I saw him.
+Dialogue: 0,0:39:19.68,0:39:21.89,Default,,0000,0000,0000,,卡希尔不在那趟地铁上 他在的话会告诉我的\N{\r英文\fsvp7}Cahill wasn't on that train. He would've told me.
+Dialogue: 0,0:39:21.89,0:39:24.77,Default,,0000,0000,0000,,他会吗 看来这里的人 在讨论时都习惯遗漏\N{\r英文\fsvp7}Would he? Seems people have a habit of leaving out important details
+Dialogue: 0,0:39:24.77,0:39:26.19,Default,,0000,0000,0000,,重要的细节啊\N{\r英文\fsvp7}from the discussion around here.
+Dialogue: 0,0:39:26.19,0:39:27.52,Default,,0000,0000,0000,,诺兰卡希尔不会\N{\r英文\fsvp7}Not Nolan Cahill.
+Dialogue: 0,0:39:27.52,0:39:30.82,Default,,0000,0000,0000,,是吗 他在哪儿 我们可以一起去问他\N{\r英文\fsvp7}Really? Where is he? We could go ask him together.
+Dialogue: 0,0:39:31.57,0:39:33.90,Default,,0000,0000,0000,,好 走吧\N{\r英文\fsvp7}Fine. Let's go.
+Dialogue: 0,0:39:39.20,0:39:40.16,Default,,0000,0000,0000,,诺兰…\N{\r英文\fsvp7}Nolan.
+Dialogue: 0,0:39:41.91,0:39:42.83,Default,,0000,0000,0000,,我们需要谈谈\N{\r英文\fsvp7}We need to speak.
+Dialogue: 0,0:39:48.92,0:39:50.75,Default,,0000,0000,0000,,真相是藏不住的 对吧\N{\r英文\fsvp7}Things never stay hidden, do they?
+Dialogue: 0,0:39:51.50,0:39:52.59,Default,,0000,0000,0000,,那是什么意思\N{\r英文\fsvp7}What does that mean?
+Dialogue: 0,0:39:53.34,0:39:57.13,Default,,0000,0000,0000,,水门事件 伊朗门事件 亨特那该死的笔记本电脑\N{\r英文\fsvp7}Watergate, Iran-Contra, Hunter's fucking laptop.
+Dialogue: 0,0:39:57.97,0:40:00.55,Default,,0000,0000,0000,,不管人们试图隐藏什么 迟早都会曝光的\N{\r英文\fsvp7}Whatever people try to hide, it always comes out.
+Dialogue: 0,0:40:00.55,0:40:03.85,Default,,0000,0000,0000,,安娜梅里克死的那晚 你为什么跟她一起在地铁上\N{\r英文\fsvp7}Why were you on the subway with Anna Merrick the night she died?
+Dialogue: 0,0:40:05.77,0:40:07.56,Default,,0000,0000,0000,,是你拿走了她的U盘吗\N{\r英文\fsvp7}Did you take her jump drive?
+Dialogue: 0,0:40:10.19,0:40:11.86,Default,,0000,0000,0000,,你本可以成为一位好总统的\N{\r英文\fsvp7}You would've made a good president.
+Dialogue: 0,0:40:14.86,0:40:15.86,Default,,0000,0000,0000,,对不起 约翰\N{\r英文\fsvp7}I'm sorry, John.
+Dialogue: 0,0:40:16.86,0:40:17.86,Default,,0000,0000,0000,,诺兰\N{\r英文\fsvp7}Nolan.
+Dialogue: 0,0:40:18.86,0:40:19.82,Default,,0000,0000,0000,,- 诺兰  - 不要\N{\r英文\fsvp7}- Nolan. Nolan! - No!
+Dialogue: 0,0:40:23.54,0:40:24.99,Default,,0000,0000,0000,,我的天啊\N{\r英文\fsvp7}Oh, my God.
+Dialogue: 0,0:40:26.08,0:40:28.75,Default,,0000,0000,0000,,我是斯普林菲尔德 立刻封锁周边区域 派遣医护人员过来\N{\r英文\fsvp7}This is Springfield. I need a perimeter and paramedic.
+Dialogue: 0,0:42:25.37,0:42:27.45,Default,,0000,0000,0000,,字幕翻译：宋宛娇
+Dialogue: 0,0:42:27.45,0:42:29.45,Default,,0000,0000,0000,,创意监督 朝思
