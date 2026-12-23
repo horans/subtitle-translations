@@ -1,0 +1,677 @@
+﻿[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+ScaledBorderAndShadow: No
+PlayResX: 384
+PlayResY: 288
+Timer: 100.0000
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,STKaiti,20,&H00e0e0e0,&Hf0000000,&H000d0500,&H00000000,0,0,0,0,100.00,100.00,0.00,0.00,1,2.00,1.00,2,0,0,16,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:02.00,0:00:03.71,Default,,0000,0000,0000,,《侠探杰克》前情提要\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Previously on Reacher...
+Dialogue: 0,0:00:03.71,0:00:05.34,Default,,0000,0000,0000,,弗朗西斯泽维尔奎因中校\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Lieutenant Colonel Francis Xavier Quinn.
+Dialogue: 0,0:00:05.34,0:00:08.22,Default,,0000,0000,0000,,他通过向敌对国家出售军事机密 赚取额外收入\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Picked up extra cash selling military secrets to hostile nations.
+Dialogue: 0,0:00:08.22,0:00:09.93,Default,,0000,0000,0000,,- 现在你想找到他 - 是的\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}- And now you want to find him. - Yeah.
+Dialogue: 0,0:00:09.93,0:00:11.51,Default,,0000,0000,0000,,所以我们可以互帮互助\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}So maybe we can help each other out.
+Dialogue: 0,0:00:11.51,0:00:13.26,Default,,0000,0000,0000,,我的线人 特蕾莎丹尼尔\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}CI. Teresa Daniel.
+Dialogue: 0,0:00:13.26,0:00:16.60,Default,,0000,0000,0000,,我觉得贝克发现了她在调查他 然后她出事了\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}I think she got caught snooping on Beck and something happened to her.
+Dialogue: 0,0:00:16.60,0:00:17.85,Default,,0000,0000,0000,,你需要找到奎因\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}You need to find Quinn.
+Dialogue: 0,0:00:17.85,0:00:20.06,Default,,0000,0000,0000,,与此同时 你可以帮我找特蕾莎\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}While you're doing that, you can help me find Teresa.
+Dialogue: 0,0:00:20.06,0:00:22.19,Default,,0000,0000,0000,,钥匙在卡车里 里面有个GPS\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Keys are in the truck and there's a GPS in there.
+Dialogue: 0,0:00:22.19,0:00:23.90,Default,,0000,0000,0000,,希望你六个小时内到达\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}They're expecting you there in six hours.
+Dialogue: 0,0:00:23.90,0:00:24.82,Default,,0000,0000,0000,,没问题\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Not a problem.
+Dialogue: 0,0:00:27.74,0:00:29.70,Default,,0000,0000,0000,,干净得很\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Dry as Utah on Sunday.
+Dialogue: 0,0:00:29.70,0:00:30.78,Default,,0000,0000,0000,,没有毒品\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}No drugs.
+Dialogue: 0,0:00:30.78,0:00:32.16,Default,,0000,0000,0000,,没有要抛弃的尸体\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}No body to get rid of.
+Dialogue: 0,0:00:32.16,0:00:33.24,Default,,0000,0000,0000,,这是个忠诚测试\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}It's a loyalty test.
+Dialogue: 0,0:00:33.24,0:00:35.54,Default,,0000,0000,0000,,送货证明我值得信任\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Making the delivery proves I can be trusted.
+Dialogue: 0,0:00:36.75,0:00:37.70,Default,,0000,0000,0000,,我是内格利\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}You've got Neagley.
+Dialogue: 0,0:00:37.70,0:00:39.50,Default,,0000,0000,0000,,你能查几个人的信息吗\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Can you run down the jackets on a few names?
+Dialogue: 0,0:00:39.50,0:00:40.62,Default,,0000,0000,0000,,保罗范霍文...\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Paul Van Hoven...
+Dialogue: 0,0:00:42.71,0:00:43.88,Default,,0000,0000,0000,,查普曼杜克...\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}...Chapman Duke
+Dialogue: 0,0:00:45.17,0:00:46.17,Default,,0000,0000,0000,,和安赫尔多尔\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}and Angel Dole.
+Dialogue: 0,0:00:46.17,0:00:48.21,Default,,0000,0000,0000,,你没说实话 你是警察\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}You're dirty. You're a cop.
+Dialogue: 0,0:00:50.30,0:00:51.34,Default,,0000,0000,0000,,怎么耽搁了\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}What's the holdup?
+Dialogue: 0,0:00:51.34,0:00:52.76,Default,,0000,0000,0000,,天使话太多了\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Angel talks too much.
+Dialogue: 0,0:01:12.82,0:01:14.49,Default,,0000,0000,0000,,天使娃娃跟你说什么了吗\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Angel Doll say anything to you?
+Dialogue: 0,0:01:15.41,0:01:16.79,Default,,0000,0000,0000,,他说了很多\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Said lots of things.
+Dialogue: 0,0:01:18.24,0:01:20.08,Default,,0000,0000,0000,,那家伙就是学不会闭嘴\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Guy doesn't know when to shut up.
+Dialogue: 0,0:01:20.08,0:01:22.67,Default,,0000,0000,0000,,他提到他刚发现的事了吗\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}He mention anything he may have just found out?
+Dialogue: 0,0:01:23.54,0:01:25.04,Default,,0000,0000,0000,,一些重要的事\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Something important?
+Dialogue: 0,0:01:26.84,0:01:28.96,Default,,0000,0000,0000,,没有 怎么了\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}No. Why?
+Dialogue: 0,0:01:31.38,0:01:32.88,Default,,0000,0000,0000,,他跟我说他有消息了\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}He told me he had news...
+Dialogue: 0,0:01:35.05,0:01:36.14,Default,,0000,0000,0000,,但他不肯详说\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}but he wouldn't elaborate.
+Dialogue: 0,0:01:36.60,0:01:39.72,Default,,0000,0000,0000,,他直接打给贝克 好直接告诉他\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Called Beck direct so he could hear it straight from his mouth.
+Dialogue: 0,0:01:40.43,0:01:44.06,Default,,0000,0000,0000,,那个小混蛋总想着晋升\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Little bitch is always trying to jump up the ladder.
+Dialogue: 0,0:02:16.93,0:02:18.51,Default,,0000,0000,0000,,下车 你下班了\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Get out. You're off the clock.
+Dialogue: 0,0:02:19.31,0:02:20.47,Default,,0000,0000,0000,,你呢\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}What about you?
+Dialogue: 0,0:02:20.47,0:02:23.06,Default,,0000,0000,0000,,我有事要做 现在你滚吧\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}I got shit to do. Now kindly fuck off.
+Dialogue: 0,0:02:45.16,0:02:46.62,Default,,0000,0000,0000,,这么洗会把皮擦破的\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}You'll take your skin off.
+Dialogue: 0,0:02:47.63,0:02:49.63,Default,,0000,0000,0000,,拉斯蒂在水槽下面放了清洁剂\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Bouge. Rusty keeps cleaner under the sink.
+Dialogue: 0,0:02:50.04,0:02:51.55,Default,,0000,0000,0000,,能处理任何脏渍\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Takes care of any mess. Tiens.
+Dialogue: 0,0:03:00.76,0:03:02.31,Default,,0000,0000,0000,,有剩菜吗\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Leftovers up for grabs?
+Dialogue: 0,0:03:02.77,0:03:04.98,Default,,0000,0000,0000,,炖菜在小火炖着 咖啡在炉子上煮着\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Stew's on simmer, coffee's on the hob.
+Dialogue: 0,0:03:06.56,0:03:07.60,Default,,0000,0000,0000,,真香\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Smells good.
+Dialogue: 0,0:03:08.77,0:03:09.81,Default,,0000,0000,0000,,谢谢\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Appreciated.
+Dialogue: 0,0:03:11.73,0:03:12.73,Default,,0000,0000,0000,,那么...\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}So...
+Dialogue: 0,0:03:14.11,0:03:15.36,Default,,0000,0000,0000,,拉斯蒂是谁\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}...who's Rusty?
+Dialogue: 0,0:03:15.36,0:03:16.53,Default,,0000,0000,0000,,修理工\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}He's the mechanic.
+Dialogue: 0,0:03:16.53,0:03:19.28,Default,,0000,0000,0000,,非要在水槽里洗他那满是油污的手\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Insists on washing his greasy hands in the sink.
+Dialogue: 0,0:03:20.83,0:03:22.41,Default,,0000,0000,0000,,贝克车队的车挺新的\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Cars in Beck's fleet are pretty new,
+Dialogue: 0,0:03:22.41,0:03:25.62,Default,,0000,0000,0000,,车库里的全地形车 看起来也没怎么用过\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}and those ATVs in the garage don't look like they get much use.
+Dialogue: 0,0:03:26.25,0:03:29.04,Default,,0000,0000,0000,,竟然配备一名全职修理工 有点奇怪啊\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Kind of odd, having a full-time mechanic on staff.
+Dialogue: 0,0:03:29.04,0:03:31.63,Default,,0000,0000,0000,,我不问问题 我只...\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}I don't ask questions, I just, uh...
+Dialogue: 0,0:03:32.63,0:03:33.67,Default,,0000,0000,0000,,怎么说呢\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}How do you say?
+Dialogue: 0,0:03:34.88,0:03:36.34,Default,,0000,0000,0000,,擦地板\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}scrub the floors.
+Dialogue: 0,0:03:42.93,0:03:45.56,Default,,0000,0000,0000,,我妈是巴黎人 你呢\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}My mother was from Paris. You?
+Dialogue: 0,0:03:46.52,0:03:48.90,Default,,0000,0000,0000,,勒阿弗尔 不如巴黎那么好\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Le Havre. Not so nice as Paris.
+Dialogue: 0,0:03:50.40,0:03:51.90,Default,,0000,0000,0000,,那你怎么来缅因州了\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}So, what brings you to Maine?
+Dialogue: 0,0:03:51.90,0:03:55.40,Default,,0000,0000,0000,,我在海边长大 想研究海洋生物学\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}I grew up by the water and want to study marine biology.
+Dialogue: 0,0:03:55.40,0:03:57.69,Default,,0000,0000,0000,,新英格兰有几所该专业最好的学校\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Some of the best schools for it are in New England,
+Dialogue: 0,0:03:57.70,0:03:59.95,Default,,0000,0000,0000,,所以我存钱来这里学习\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}so I save to study here.
+Dialogue: 0,0:04:00.49,0:04:01.99,Default,,0000,0000,0000,,那花费挺大的\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}That's a lot of money.
+Dialogue: 0,0:04:01.99,0:04:03.45,Default,,0000,0000,0000,,贝克先生开的薪水很高\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Mr. Beck pays well.
+Dialogue: 0,0:04:03.45,0:04:05.87,Default,,0000,0000,0000,,因此我才在这里 熬夜加班\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}It's the only reason I'm here,
+Dialogue: 0,0:04:05.87,0:04:09.08,Default,,0000,0000,0000,,拼命筹备一个有钱人的50大寿派对\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}up late, working my cul off to prepare some big 50th birthday party
+Dialogue: 0,0:04:09.08,0:04:11.25,Default,,0000,0000,0000,,而他从来连句谢谢都不说\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}for a rich man who never says thank you.
+Dialogue: 0,0:04:14.00,0:04:14.96,Default,,0000,0000,0000,,我们走\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Let's go.
+Dialogue: 0,0:04:16.97,0:04:18.38,Default,,0000,0000,0000,,我以为我下班了\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Thought I was off the clock.
+Dialogue: 0,0:04:19.01,0:04:20.68,Default,,0000,0000,0000,,贝克有问题问你\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Beck has questions.
+Dialogue: 0,0:04:20.68,0:04:23.60,Default,,0000,0000,0000,,天使娃娃的语音信箱留言不对劲\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Something about Angel Doll's voicemail isn't adding up.
+Dialogue: 0,0:04:26.85,0:04:28.31,Default,,0000,0000,0000,,那就问天使娃娃啊\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Then ask Angel Doll.
+Dialogue: 0,0:04:28.31,0:04:29.56,Default,,0000,0000,0000,,他不接电话\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}He's not answering.
+Dialogue: 0,0:04:30.56,0:04:32.65,Default,,0000,0000,0000,,我已经跟你说了 他什么都没跟我说\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Already told you, he didn't say anything to me.
+Dialogue: 0,0:04:32.65,0:04:34.07,Default,,0000,0000,0000,,你自己跟贝克说\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Tell Beck yourself.
+Dialogue: 0,0:04:43.20,0:04:44.87,Default,,0000,0000,0000,,你他妈是铅做的吗\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}What are you, made of fucking lead?
+Dialogue: 0,0:04:44.87,0:04:46.49,Default,,0000,0000,0000,,快走\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Move your ass.
+Dialogue: 0,0:04:57.63,0:05:00.88,Default,,0000,0000,0000,,天使娃娃在调查想绑架理查德的人\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Angel Doll did some research on that guy that tried to kidnap Richard.
+Dialogue: 0,0:05:01.72,0:05:02.72,Default,,0000,0000,0000,,好的\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Okay.
+Dialogue: 0,0:05:03.47,0:05:06.26,Default,,0000,0000,0000,,他查了那个混蛋开的那辆皮卡的车牌\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}He ran the plates on that pickup that prick was driving.
+Dialogue: 0,0:05:06.89,0:05:10.02,Default,,0000,0000,0000,,结果发现车牌属于一个 我们曾经有过生意往来的团体\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}And it turns out, it belongs to a group that we did some business with.
+Dialogue: 0,0:05:11.31,0:05:12.69,Default,,0000,0000,0000,,地毯的客户\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Rug customers?
+Dialogue: 0,0:05:13.77,0:05:15.40,Default,,0000,0000,0000,,别管是什么生意\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Don't worry about the business.
+Dialogue: 0,0:05:15.77,0:05:18.36,Default,,0000,0000,0000,,担心一下你对绑匪的描述\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Worry about why the kidnapper that you described
+Dialogue: 0,0:05:18.36,0:05:22.24,Default,,0000,0000,0000,,与曾使用那辆皮卡的人不匹配 一个都不匹配\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}doesn't match anybody in the group of men that used that truck. Not one.
+Dialogue: 0,0:05:22.24,0:05:26.37,Default,,0000,0000,0000,,要么是他们的皮卡被偷了 要么是你这个证人撒谎了\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Either their truck was stolen, or you're a fucking unreliable witness.
+Dialogue: 0,0:05:26.37,0:05:29.49,Default,,0000,0000,0000,,你已经知道 我曾领导一个特案调查组多年\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}You already know I ran a special investigation unit for years.
+Dialogue: 0,0:05:29.50,0:05:31.71,Default,,0000,0000,0000,,我的观察力可谓是顶尖的\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}My observation skills are as good as they get.
+Dialogue: 0,0:05:31.71,0:05:33.79,Default,,0000,0000,0000,,所以你的意思是皮卡是被偷了\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}So, you saying the truck was stolen?
+Dialogue: 0,0:05:33.79,0:05:36.46,Default,,0000,0000,0000,,你不觉得这也太巧了吗\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Don't you think that'd be one hell of coincidence?
+Dialogue: 0,0:05:37.05,0:05:39.46,Default,,0000,0000,0000,,最有可能的是 跟你做过生意的这些人\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Most likely, these guys you've done business with
+Dialogue: 0,0:05:39.46,0:05:41.67,Default,,0000,0000,0000,,为了扩大业务 增加了人员\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}expanded their personnel trying to grow.
+Dialogue: 0,0:05:41.67,0:05:45.22,Default,,0000,0000,0000,,这也能解释为什么他们会做出这么 草率的示威行动 比如绑架理查德\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}It'd explain why they decided to make a sloppy power move like going after Richard.
+Dialogue: 0,0:05:45.22,0:05:47.47,Default,,0000,0000,0000,,他们想传达某种信息\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}They wanted to send some kind of message.
+Dialogue: 0,0:05:47.47,0:05:50.22,Default,,0000,0000,0000,,地毯生意信息\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}A rug business message.
+Dialogue: 0,0:05:52.94,0:05:54.77,Default,,0000,0000,0000,,你确定他使用的是乌兹冲锋枪\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Are you certain he was using an Uzi?
+Dialogue: 0,0:05:55.40,0:05:56.81,Default,,0000,0000,0000,,不是MP5K\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Not an MP5K?
+Dialogue: 0,0:05:56.81,0:05:59.44,Default,,0000,0000,0000,,再次重申 我是退伍军人 我认识枪\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Again, former military. I know my guns.
+Dialogue: 0,0:06:00.28,0:06:01.74,Default,,0000,0000,0000,,好吧 我收到他们传达的消息了\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}All right, message received.
+Dialogue: 0,0:06:02.15,0:06:05.03,Default,,0000,0000,0000,,但他们把回应的难度加大了 我联系不上他们\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}But they're sure as hell making it hard to reply. Can't get in touch with them.
+Dialogue: 0,0:06:05.03,0:06:07.37,Default,,0000,0000,0000,,他们像是人间蒸发了一样\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}It's like they fell off the face of the Earth.
+Dialogue: 0,0:06:07.37,0:06:08.53,Default,,0000,0000,0000,,这说不通\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}It makes no sense.
+Dialogue: 0,0:06:08.53,0:06:10.12,Default,,0000,0000,0000,,说得通\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Makes perfect sense.
+Dialogue: 0,0:06:10.66,0:06:12.12,Default,,0000,0000,0000,,他们试图绑架你的儿子\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}They made a play at your son,
+Dialogue: 0,0:06:12.12,0:06:13.58,Default,,0000,0000,0000,,现在在躲避风头\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}now they're laying low.
+Dialogue: 0,0:06:14.37,0:06:16.75,Default,,0000,0000,0000,,但他们不会一直躲着 会再次出击的\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}But they won't do it forever. They'll hit again.
+Dialogue: 0,0:06:16.75,0:06:20.13,Default,,0000,0000,0000,,所以在他们采取下一步行动之前 我们得找到并干掉他们\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}So we need to find them and take them out before they make their next move.
+Dialogue: 0,0:06:20.92,0:06:22.01,Default,,0000,0000,0000,,我能做到\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}I can do it,
+Dialogue: 0,0:06:22.01,0:06:24.80,Default,,0000,0000,0000,,但前提是你得告诉我关于他们的一切\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}but not unless you tell me everything you can about them.
+Dialogue: 0,0:06:24.80,0:06:26.80,Default,,0000,0000,0000,,你别多嘴 继续做你的工作\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}You need to stay quiet and keep doing your job.
+Dialogue: 0,0:06:26.80,0:06:28.89,Default,,0000,0000,0000,,我的工作是保护你和你的儿子\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}My job is to protect you and your son.
+Dialogue: 0,0:06:29.39,0:06:31.89,Default,,0000,0000,0000,,如果你一直让我蒙在鼓里 我怎么做事呢\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}How can I do that if you keep me in the dark?
+Dialogue: 0,0:06:31.89,0:06:33.43,Default,,0000,0000,0000,,疑人不用 用人不疑\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Trust me or fire me.
+Dialogue: 0,0:06:33.43,0:06:36.44,Default,,0000,0000,0000,,我想做什么就做什么 什么时候做都行\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}I'll do whatever the hell I want to, when I want to.
+Dialogue: 0,0:06:37.65,0:06:38.69,Default,,0000,0000,0000,,到此为止\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}We're done!
+Dialogue: 0,0:06:48.53,0:06:49.78,Default,,0000,0000,0000,,有发现了吗\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}You find anything?
+Dialogue: 0,0:06:49.78,0:06:51.03,Default,,0000,0000,0000,,发现的不少\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}And then some.
+Dialogue: 0,0:06:51.04,0:06:53.58,Default,,0000,0000,0000,,你碰上了一群真正的死变态\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}You've caught up with a real bunch of sick individuals.
+Dialogue: 0,0:06:53.58,0:06:54.79,Default,,0000,0000,0000,,说出来听听\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Lay it out for me.
+Dialogue: 0,0:06:55.58,0:06:57.21,Default,,0000,0000,0000,,保罗范霍文\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Paul Van Hoven.
+Dialogue: 0,0:06:57.21,0:07:00.79,Default,,0000,0000,0000,,因将其队长的眼球 打出眼窝而被开除军籍\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Dishonorable discharge for punching his captain's eye clean out of its socket.
+Dialogue: 0,0:07:00.80,0:07:02.55,Default,,0000,0000,0000,,曾在莱文沃斯监狱服刑18个月\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Eighteen months in Leavenworth.
+Dialogue: 0,0:07:02.55,0:07:04.05,Default,,0000,0000,0000,,后来又因赤手撕下狱警的手指\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Served an additional 18 when he used
+Dialogue: 0,0:07:04.05,0:07:07.59,Default,,0000,0000,0000,,被判再服刑18个月\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}his bare hands to tear off a CO's finger.
+Dialogue: 0,0:07:07.59,0:07:09.26,Default,,0000,0000,0000,,老大 你跟这个人打过吗\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}You throw down with this guy, boss?
+Dialogue: 0,0:07:09.26,0:07:12.51,Default,,0000,0000,0000,,希望我不必跟他打 这家伙的块头是我的两倍\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Hoping I don't have to. Guy's twice my size.
+Dialogue: 0,0:07:12.52,0:07:15.56,Default,,0000,0000,0000,,我上次见到身材是你两倍的家伙 是在拉什莫尔山上\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Last time I saw a guy twice your size was on Mount Rushmore.
+Dialogue: 0,0:07:15.56,0:07:17.06,Default,,0000,0000,0000,,那另外两个人呢\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}What about the other two?
+Dialogue: 0,0:07:17.06,0:07:20.11,Default,,0000,0000,0000,,安赫尔多尔是保利在监狱里的朋友\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Angel Dole was Paulie's buddy in the brig.
+Dialogue: 0,0:07:20.11,0:07:23.78,Default,,0000,0000,0000,,他因性侵犯一名女中尉服刑八年\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}He did eight years for sexually assaulting a female lieutenant.
+Dialogue: 0,0:07:23.78,0:07:25.15,Default,,0000,0000,0000,,是个大“好”人\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Real nice guy.
+Dialogue: 0,0:07:25.15,0:07:26.86,Default,,0000,0000,0000,,是个死人了\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Real dead guy.
+Dialogue: 0,0:07:26.86,0:07:27.99,Default,,0000,0000,0000,,给你点赞\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Kudos.
+Dialogue: 0,0:07:27.99,0:07:31.28,Default,,0000,0000,0000,,最后一位同样是重磅炸弹 查普曼杜克\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Last but not least, Chapman Duke.
+Dialogue: 0,0:07:31.28,0:07:34.91,Default,,0000,0000,0000,,曾是警察 后来变成犯罪分子的打手 犯罪记录比我的腿还长\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Former cop turned criminal lackey with a rap sheet longer than my leg.
+Dialogue: 0,0:07:34.91,0:07:36.29,Default,,0000,0000,0000,,想听具体情况吗\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Want to hear the specifics?
+Dialogue: 0,0:07:36.29,0:07:38.50,Default,,0000,0000,0000,,不用了 这些信息已经够了\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}No. I got what I need.
+Dialogue: 0,0:07:38.92,0:07:39.75,Default,,0000,0000,0000,,谢谢\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Thanks.
+Dialogue: 0,0:07:40.38,0:07:43.25,Default,,0000,0000,0000,,你要对付这些“乖乖仔” 你需要帮助\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}All these Boy Scouts? You need help on this one.
+Dialogue: 0,0:07:44.80,0:07:46.17,Default,,0000,0000,0000,,一切都在掌控之中\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}It's under control.
+Dialogue: 0,0:07:46.84,0:07:49.30,Default,,0000,0000,0000,,我不知道我的目标 在这其中扮演了什么角色\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}I don't know how my target's involved in all this, but...
+Dialogue: 0,0:07:50.09,0:07:52.68,Default,,0000,0000,0000,,但既然他牵涉其中 我就不希望你插手进来\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}the fact that he's involved at all means I don't want you coming in.
+Dialogue: 0,0:07:52.68,0:07:54.68,Default,,0000,0000,0000,,雷彻 这家伙是谁\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Reacher, who is this guy?
+Dialogue: 0,0:07:58.35,0:08:00.56,Default,,0000,0000,0000,,某个我以为多年前就被我干掉的家伙\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Someone I thought I dispatched years ago.
+Dialogue: 0,0:08:03.11,0:08:04.40,Default,,0000,0000,0000,,奎因\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Quinn?
+Dialogue: 0,0:08:06.19,0:08:07.61,Default,,0000,0000,0000,,立刻告诉我你的位置\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Tell me where you are, right now.
+Dialogue: 0,0:08:07.61,0:08:08.78,Default,,0000,0000,0000,,我把电话号码发给你了\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}I sent you my number.
+Dialogue: 0,0:08:08.78,0:08:11.03,Default,,0000,0000,0000,,追踪这部手机的位置没用\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Don't try tracking this phone's location. It won't work.
+Dialogue: 0,0:08:11.03,0:08:12.41,Default,,0000,0000,0000,,这是一个安全的联邦电话\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}This is a secure federal line.
+Dialogue: 0,0:08:12.41,0:08:13.95,Default,,0000,0000,0000,,- 雷彻 等等  - 再见 内格利\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}- Reacher, wait-- - Bye, Neagley.
+Dialogue: 0,0:08:20.67,0:08:21.50,Default,,0000,0000,0000,,怎么了\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}What's up?
+Dialogue: 0,0:08:21.50,0:08:24.34,Default,,0000,0000,0000,,我需要你在午夜把一辆车 停在庄园南侧近两公里的地方\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}I need you to drop a car for me a mile south of the house at midnight.
+Dialogue: 0,0:08:24.34,0:08:26.96,Default,,0000,0000,0000,,车门不要锁 车里放一条毛巾和换洗衣物\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Leave it unlocked with a towel and a change of clothes inside.
+Dialogue: 0,0:08:26.96,0:08:27.92,Default,,0000,0000,0000,,为什么\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Why?
+Dialogue: 0,0:08:28.38,0:08:30.34,Default,,0000,0000,0000,,得回奇葩集市一趟\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}I need to get back into Bizarre Bazaar.
+Dialogue: 0,0:08:30.76,0:08:32.26,Default,,0000,0000,0000,,收拾一下我惹的烂摊子\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Clean up a little mess I made.
+Dialogue: 0,0:08:32.64,0:08:34.30,Default,,0000,0000,0000,,这座庄园周围都是围墙\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Gate surrounds the property.
+Dialogue: 0,0:08:34.31,0:08:36.47,Default,,0000,0000,0000,,我得临时想个出去的办法\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}I'm gonna have to improvise a way out of here.
+Dialogue: 0,0:08:36.47,0:08:38.56,Default,,0000,0000,0000,,车会在天亮前回到你留下的地方\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Car will be back where you left it before daybreak.
+Dialogue: 0,0:08:38.56,0:08:41.19,Default,,0000,0000,0000,,好的 在这期间 你要做什么\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}All right. What are you gonna do in the meantime?
+Dialogue: 0,0:08:41.77,0:08:43.15,Default,,0000,0000,0000,,趁我还有时间 赶紧睡觉\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Sleep while I can.
+Dialogue: 0,0:10:56.61,0:10:57.86,Default,,0000,0000,0000,,见鬼\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Fuck me.
+Dialogue: 0,0:10:57.87,0:11:02.91,Default,,0000,0000,0000,,{\an8\bord0\fs18\b1}《侠探杰克》\N第三季第三集
+Dialogue: 0,0:11:11.96,0:11:14.92,Default,,0000,0000,0000,,我说的是把车子留下 你不必待在这里\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}I said to leave a car. You don't need to be here.
+Dialogue: 0,0:11:16.80,0:11:19.05,Default,,0000,0000,0000,,如果你要去奇葩集市\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}If you're going to Bizarre Bazaar,
+Dialogue: 0,0:11:19.05,0:11:20.97,Default,,0000,0000,0000,,我要去找特蕾莎\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}I'm coming to look for Teresa.
+Dialogue: 0,0:11:23.18,0:11:24.31,Default,,0000,0000,0000,,随便你\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Suit yourself.
+Dialogue: 0,0:11:38.99,0:11:40.83,Default,,0000,0000,0000,,跟我说说贝克的情况\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Give me the rundown on Beck.
+Dialogue: 0,0:11:42.12,0:11:43.29,Default,,0000,0000,0000,,他是个人渣\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}He's a scumbag.
+Dialogue: 0,0:11:44.04,0:11:46.08,Default,,0000,0000,0000,,不过他似乎很关心他的孩子\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Does seem to care about his kid, though.
+Dialogue: 0,0:11:46.08,0:11:48.25,Default,,0000,0000,0000,,一心想找出绑架他孩子的凶手\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Hell-bent on finding who went after him.
+Dialogue: 0,0:11:48.67,0:11:50.88,Default,,0000,0000,0000,,- 这个反应很合理 - 是的\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}- A reasonable reaction. - Yeah.
+Dialogue: 0,0:11:50.88,0:11:52.38,Default,,0000,0000,0000,,他调查得越深入\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}The more he looks into it,
+Dialogue: 0,0:11:52.38,0:11:55.05,Default,,0000,0000,0000,,就越可能发现这整件事都是个骗局\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}the more likely he is to find out the whole thing's bullshit.
+Dialogue: 0,0:11:55.67,0:11:58.13,Default,,0000,0000,0000,,我们需要让他觉得绑匪不再构成威胁\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}We need to make him think the kidnappers are no longer a threat.
+Dialogue: 0,0:11:58.13,0:12:01.80,Default,,0000,0000,0000,,所以 我们要说服贝克 让他相信那个从未威胁过他的人\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}So, we convince Beck someone who never came after him to begin with
+Dialogue: 0,0:12:01.80,0:12:03.60,Default,,0000,0000,0000,,不会再来找他\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}isn't coming after him again?
+Dialogue: 0,0:12:04.10,0:12:06.31,Default,,0000,0000,0000,,- 怎么做  - 还不知道\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}- How? - No idea yet.
+Dialogue: 0,0:12:06.98,0:12:09.31,Default,,0000,0000,0000,,你在找的那个奎因\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}And this man you're after, Quinn,
+Dialogue: 0,0:12:10.60,0:12:12.52,Default,,0000,0000,0000,,知道他在其中扮演的角色了吗\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}any clue on his role in all this?
+Dialogue: 0,0:12:16.15,0:12:17.32,Default,,0000,0000,0000,,正在调查\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Working on it.
+Dialogue: 0,0:12:19.24,0:12:22.58,Default,,0000,0000,0000,,我很担心特蕾莎 好吗  所以他到底对你做过什么\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Look, I'm worried about Teresa, okay? So, what did he do to you?
+Dialogue: 0,0:12:24.08,0:12:25.62,Default,,0000,0000,0000,,他没对我做什么\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}He didn't do anything to me.
+Dialogue: 0,0:12:34.30,0:12:35.63,Default,,0000,0000,0000,,是对我的一个朋友做的\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}It was a friend of mine.
+Dialogue: 0,0:12:36.88,0:12:38.84,Default,,0000,0000,0000,,一等中士多米尼克科尔\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Sergeant First Class Dominique Kohl.
+Dialogue: 0,0:12:43.30,0:12:44.39,Default,,0000,0000,0000,,前面就到了\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}There it is up ahead.
+Dialogue: 0,0:12:45.35,0:12:46.35,Default,,0000,0000,0000,,停在后方\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Park around back.
+Dialogue: 0,0:13:52.29,0:13:53.62,Default,,0000,0000,0000,,你在干什么\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}What are you doing?
+Dialogue: 0,0:13:53.62,0:13:54.75,Default,,0000,0000,0000,,撬锁\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Picking the lock.
+Dialogue: 0,0:13:56.17,0:13:57.84,Default,,0000,0000,0000,,天使娃娃从不锁门\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Angel Doll never closed up.
+Dialogue: 0,0:13:59.30,0:14:00.88,Default,,0000,0000,0000,,天使娃娃是谁啊\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Who the fuck's Angel Doll?
+Dialogue: 0,0:14:03.30,0:14:06.26,Default,,0000,0000,0000,,苏珊达菲 这是天使娃娃\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Susan Duffy, meet Angel Doll.
+Dialogue: 0,0:14:10.43,0:14:11.89,Default,,0000,0000,0000,,当时他要暴露我的身份\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}He was gonna blow my cover.
+Dialogue: 0,0:14:12.56,0:14:13.98,Default,,0000,0000,0000,,差点害死我\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Would've gotten me killed.
+Dialogue: 0,0:14:14.56,0:14:15.85,Default,,0000,0000,0000,,也许还会害死特蕾莎\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Teresa, too, maybe.
+Dialogue: 0,0:14:16.81,0:14:18.40,Default,,0000,0000,0000,,似乎合情合理\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Seems like a fair trade.
+Dialogue: 0,0:14:18.40,0:14:21.28,Default,,0000,0000,0000,,最好充分利用一下\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Might as well make the most out of it.
+Dialogue: 0,0:14:26.91,0:14:28.78,Default,,0000,0000,0000,,谢谢你“搭把手” 天使娃娃\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Thanks for the hand, Angel Doll.
+Dialogue: 0,0:14:30.49,0:14:33.83,Default,,0000,0000,0000,,好的 重置密码\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Okay. Reset password.
+Dialogue: 0,0:14:34.96,0:14:36.71,Default,,0000,0000,0000,,关闭数字指纹\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Digital print off.
+Dialogue: 0,0:14:37.71,0:14:39.30,Default,,0000,0000,0000,,新密码\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}New password.
+Dialogue: 0,0:14:40.05,0:14:42.46,Default,,0000,0000,0000,,“诺玛 4 永远”\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}"Nomar-4-Eva."
+Dialogue: 0,0:14:42.46,0:14:44.34,Default,,0000,0000,0000,,重新输入密码\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Retype password.
+Dialogue: 0,0:14:45.47,0:14:46.43,Default,,0000,0000,0000,,好了\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}There.
+Dialogue: 0,0:14:47.97,0:14:48.89,Default,,0000,0000,0000,,好的\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Okay.
+Dialogue: 0,0:14:49.93,0:14:51.56,Default,,0000,0000,0000,,有很多地方需要搜查\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}We got a lot of ground to cover.
+Dialogue: 0,0:14:52.10,0:14:53.14,Default,,0000,0000,0000,,他怎么办\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}What about him?
+Dialogue: 0,0:14:54.85,0:14:56.44,Default,,0000,0000,0000,,等我们回来再处理他\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}He'll be here when we get back.
+Dialogue: 0,0:14:57.10,0:14:58.77,Default,,0000,0000,0000,,检查所有后备箱 箱子 盒子\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Check every trunk, crate, box.
+Dialogue: 0,0:14:58.77,0:15:01.44,Default,,0000,0000,0000,,重点搜查松动的地板板条 墙上密封不均匀的地方\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Look for loose floorboards, uneven seals in the wall.
+Dialogue: 0,0:15:01.44,0:15:03.28,Default,,0000,0000,0000,,他们可能把她藏在任何地方\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}They could have her hidden anywhere.
+Dialogue: 0,0:15:03.78,0:15:06.11,Default,,0000,0000,0000,,但要把所有发现留在原地\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}But we leave everything exactly as we found it.
+Dialogue: 0,0:15:06.11,0:15:07.20,Default,,0000,0000,0000,,收到\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Copy that.
+Dialogue: 0,0:16:14.60,0:16:17.23,Default,,0000,0000,0000,,整整一晚 什么发现都没有\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Whole goddamn night with nothing to show for it.
+Dialogue: 0,0:16:17.23,0:16:18.60,Default,,0000,0000,0000,,还是不见她的踪影\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}She's lost as ever.
+Dialogue: 0,0:16:19.23,0:16:22.19,Default,,0000,0000,0000,,我们知道她不在这里 这也是进展\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}We know she's not here, and that's progress.
+Dialogue: 0,0:16:27.70,0:16:28.70,Default,,0000,0000,0000,,达菲\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Duffy...
+Dialogue: 0,0:16:30.11,0:16:31.20,Default,,0000,0000,0000,,怎么了\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}What?
+Dialogue: 0,0:16:32.28,0:16:34.16,Default,,0000,0000,0000,,我们需要打开13号集装箱\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}We need to open Container 13.
+Dialogue: 0,0:16:49.76,0:16:50.97,Default,,0000,0000,0000,,他现在也用不着这把枪了\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}He's not using it.
+Dialogue: 0,0:16:58.27,0:17:00.23,Default,,0000,0000,0000,,特蕾莎可能在其中一个集装箱里\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Teresa could be in one of these.
+Dialogue: 0,0:17:00.23,0:17:01.44,Default,,0000,0000,0000,,她没在\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}She's not.
+Dialogue: 0,0:17:01.44,0:17:03.81,Default,,0000,0000,0000,,集装箱没有通电 无法供氧\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}No electric running to any of 'em for air.
+Dialogue: 0,0:17:03.81,0:17:05.31,Default,,0000,0000,0000,,他们可不想让她窒息\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}They don't want her suffocating.
+Dialogue: 0,0:17:05.32,0:17:07.69,Default,,0000,0000,0000,,你觉得他多久会被发现\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}And how long, do you think, till someone finds him?
+Dialogue: 0,0:17:07.69,0:17:10.11,Default,,0000,0000,0000,,这些集装箱都已经废弃了\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}These containers are out to pasture.
+Dialogue: 0,0:17:10.11,0:17:11.95,Default,,0000,0000,0000,,短时间内不会有人打开\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}No one's gonna open 'em any time soon.
+Dialogue: 0,0:17:20.87,0:17:22.37,Default,,0000,0000,0000,,血迹总是很难清理\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Blood's always a pain to clean up.
+Dialogue: 0,0:17:22.83,0:17:24.54,Default,,0000,0000,0000,,你经常处理血迹吗\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}How often do you do this?
+Dialogue: 0,0:17:37.10,0:17:40.18,Default,,0000,0000,0000,,那两个是为贝克开卡车的家伙 他们要把昨天开走的那辆车送回来\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Two guys who run trucks for Beck, returning the one they took yesterday.
+Dialogue: 0,0:17:40.18,0:17:41.73,Default,,0000,0000,0000,,要是他们看见我们 会杀了我们\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}They see us, they'll kill us.
+Dialogue: 0,0:17:42.35,0:17:43.69,Default,,0000,0000,0000,,那我们就先开枪了结他们\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Then we shoot 'em first.
+Dialogue: 0,0:17:43.69,0:17:46.15,Default,,0000,0000,0000,,不行 几小时后 工人就要来上班了\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}We can't. Workers arrive in a few hours.
+Dialogue: 0,0:17:46.15,0:17:48.65,Default,,0000,0000,0000,,哪怕只有一个弹孔 或者一枚弹壳掉在地上\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}One stray bullet hole or shell on the ground,
+Dialogue: 0,0:17:48.65,0:17:52.15,Default,,0000,0000,0000,,贝克就会知道有人盯上他了 首先被怀疑的就是新来的\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Beck will know someone's onto him. First suspect will be the new guy.
+Dialogue: 0,0:17:54.49,0:17:55.53,Default,,0000,0000,0000,,搞什么\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}The hell?
+Dialogue: 0,0:17:55.99,0:17:57.28,Default,,0000,0000,0000,,天使说在这里汇合\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Angel said he'd meet us here.
+Dialogue: 0,0:17:57.28,0:18:00.33,Default,,0000,0000,0000,,车不见了 可能是你动作太慢 他等烦了\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Car's gone. Probably got tired of waiting for your slow ass.
+Dialogue: 0,0:18:00.33,0:18:02.29,Default,,0000,0000,0000,,我又没法控制交通状况 贝林格\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Can't control the traffic, Bellinger.
+Dialogue: 0,0:18:03.08,0:18:04.88,Default,,0000,0000,0000,,看 他在这里\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Look, he is here.
+Dialogue: 0,0:18:05.54,0:18:08.13,Default,,0000,0000,0000,,AD 你的车到底在哪儿\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}A.D.! Where the hell's your car?
+Dialogue: 0,0:18:08.55,0:18:10.71,Default,,0000,0000,0000,,你应该送我们回...\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}You're supposed to give us a lift back to--
+Dialogue: 0,0:18:12.97,0:18:14.22,Default,,0000,0000,0000,,他到底去哪儿了\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Where the hell is he?
+Dialogue: 0,0:18:16.64,0:18:17.51,Default,,0000,0000,0000,,AD\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}A.D.?
+Dialogue: 0,0:18:22.94,0:18:24.06,Default,,0000,0000,0000,,那是血吗\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Is that blood?
+Dialogue: 0,0:18:52.13,0:18:55.88,Default,,0000,0000,0000,,把你的手从我朋友身上挪开 我会把撬棍从你身体里取出来\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Take your hands off my friend, and I'll remove the crowbar from your body.
+Dialogue: 0,0:19:05.73,0:19:07.60,Default,,0000,0000,0000,,我们得打开14号集装箱\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}We'll need to open Container 14.
+Dialogue: 0,0:19:17.45,0:19:19.37,Default,,0000,0000,0000,,谢谢你帮我找特蕾莎\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Thanks for helping me look for Teresa.
+Dialogue: 0,0:19:20.20,0:19:22.29,Default,,0000,0000,0000,,谢谢你帮我扔“垃圾”\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Thanks for helping me take out the trash.
+Dialogue: 0,0:19:22.29,0:19:23.91,Default,,0000,0000,0000,,我不知道你在说什么\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}No idea what you're talking about.
+Dialogue: 0,0:19:25.62,0:19:28.37,Default,,0000,0000,0000,,要是他们看见你带着天使娃娃的枪 那你就死定了\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}If they see you with Angel Doll's gun, you're as dead as he is.
+Dialogue: 0,0:19:28.38,0:19:29.46,Default,,0000,0000,0000,,我会把它藏起来\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}I'll hide it.
+Dialogue: 0,0:19:36.55,0:19:39.26,Default,,0000,0000,0000,,我们今早会搜查笔记本\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}The team and I will go through the laptop in the morning.
+Dialogue: 0,0:19:39.26,0:19:41.22,Default,,0000,0000,0000,,有新发现我会跟你说的\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}I'll update you on what we find.
+Dialogue: 0,0:19:41.22,0:19:42.39,Default,,0000,0000,0000,,好的\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Sounds good.
+Dialogue: 0,0:19:50.69,0:19:51.98,Default,,0000,0000,0000,,- 达菲  - 在呢\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}- Duffy? - Yeah.
+Dialogue: 0,0:19:52.57,0:19:53.44,Default,,0000,0000,0000,,衣服\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Clothes.
+Dialogue: 0,0:19:54.99,0:19:56.74,Default,,0000,0000,0000,,好的 谢谢\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Right. Thanks.
+Dialogue: 0,0:19:58.66,0:20:00.95,Default,,0000,0000,0000,,- 好的 - 好的\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}- Okay. - Okay.
+Dialogue: 0,0:20:03.62,0:20:04.54,Default,,0000,0000,0000,,晚安 达菲\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Night, Duffy.
+Dialogue: 0,0:20:05.79,0:20:06.91,Default,,0000,0000,0000,,晚安\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Good night.
+Dialogue: 0,0:21:12.44,0:21:15.98,Default,,0000,0000,0000,,我们的卡车已经准备好了 干净的标签 一会儿就能出发\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Why, our trucks are ready, clean tags, and they'll be good to go in a few.
+Dialogue: 0,0:21:15.98,0:21:18.57,Default,,0000,0000,0000,,如果人手不够 车子准备好了又有什么用\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Yeah, what good does that do if there's not enough guys to move it?
+Dialogue: 0,0:21:18.57,0:21:22.07,Default,,0000,0000,0000,,难道就我一个人知道 这笔交易对我们有多重要吗\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}I mean, am I the only one with any idea how fucking huge this deal is for us?
+Dialogue: 0,0:21:22.07,0:21:23.11,Default,,0000,0000,0000,,看看谁来了\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Hey, look who it is.
+Dialogue: 0,0:21:23.12,0:21:24.82,Default,,0000,0000,0000,,你至少准时来上班了\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}At least you show up for work.
+Dialogue: 0,0:21:24.83,0:21:25.95,Default,,0000,0000,0000,,怎么回事\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}What's going on?
+Dialogue: 0,0:21:25.95,0:21:27.95,Default,,0000,0000,0000,,大批货物 需要全员出动\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}A big shipment's coming in. It's all hands on deck.
+Dialogue: 0,0:21:27.95,0:21:30.16,Default,,0000,0000,0000,,除了那两个原本该送货的司机\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Except the two drivers that were supposed to take it in.
+Dialogue: 0,0:21:30.16,0:21:31.96,Default,,0000,0000,0000,,什么两名司机\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}What two drivers?
+Dialogue: 0,0:21:33.13,0:21:34.29,Default,,0000,0000,0000,,贝林格和斯科拉\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Bellinger and Sklar.
+Dialogue: 0,0:21:34.29,0:21:37.46,Default,,0000,0000,0000,,就像该死的圣诞精灵 在圣诞夜前夕失踪了一样\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Christmas Eve, and the fucking elves are missing in action.
+Dialogue: 0,0:21:37.46,0:21:39.30,Default,,0000,0000,0000,,要是这单生意黄了 人头得落地\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}If this deal gets fucked up, heads are gonna roll, Duke.
+Dialogue: 0,0:21:39.30,0:21:41.13,Default,,0000,0000,0000,,我这就打电话给尼科尔斯兄弟\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}I'll call the Nichols brothers from Portsmouth.
+Dialogue: 0,0:21:41.13,0:21:43.34,Default,,0000,0000,0000,,他们会替班 五千块就够了\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}I can get 'em to cover the shift for five grand.
+Dialogue: 0,0:21:44.01,0:21:45.55,Default,,0000,0000,0000,,让我来处理吧\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Just let me do it.
+Dialogue: 0,0:21:45.55,0:21:48.14,Default,,0000,0000,0000,,我可以干两个人的活儿 而且你已经付我工资了\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}I can do the work of two of your men, and I'm already on payroll.
+Dialogue: 0,0:21:48.14,0:21:50.10,Default,,0000,0000,0000,,我付你工资是让你照我说的做\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}No, you're on the payroll to do what I tell you to do.
+Dialogue: 0,0:21:50.10,0:21:51.89,Default,,0000,0000,0000,,今天 你带理奇进城\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}And today, you're gonna take Richie into town.
+Dialogue: 0,0:21:51.89,0:21:53.60,Default,,0000,0000,0000,,他想去购物之类的\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}He wants to go shopping or some shit.
+Dialogue: 0,0:21:53.60,0:21:56.94,Default,,0000,0000,0000,,盯紧他 确保他大部分时间都待在那儿\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Just keep an eye on him, make sure he stays down there most of the day.
+Dialogue: 0,0:21:56.94,0:21:58.11,Default,,0000,0000,0000,,明白了吗\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Understood?
+Dialogue: 0,0:21:59.19,0:22:00.49,Default,,0000,0000,0000,,明白\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Understood.
+Dialogue: 0,0:22:14.25,0:22:16.29,Default,,0000,0000,0000,,你不应该再继续捉弄保利\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}You shouldn't keep messing with Paulie.
+Dialogue: 0,0:22:17.17,0:22:19.13,Default,,0000,0000,0000,,我听说了你在健身房对他做的事\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}I heard what you did to him in the gym.
+Dialogue: 0,0:22:19.13,0:22:21.09,Default,,0000,0000,0000,,这招很不明智 那家伙是个疯子\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Bad move. The guy's a psycho.
+Dialogue: 0,0:22:22.97,0:22:26.30,Default,,0000,0000,0000,,如果他是疯子 为什么你爸要让他进家门\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}If he's such a psycho, why does your dad let him live at his house?
+Dialogue: 0,0:22:27.35,0:22:28.51,Default,,0000,0000,0000,,不是他让的\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}He doesn't.
+Dialogue: 0,0:22:29.47,0:22:31.31,Default,,0000,0000,0000,,是朱利叶斯麦凯比\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Julius McCabe does.
+Dialogue: 0,0:22:31.73,0:22:33.14,Default,,0000,0000,0000,,朱利叶斯麦凯比是谁\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Who's Julius McCabe?
+Dialogue: 0,0:22:33.14,0:22:34.27,Default,,0000,0000,0000,,我爸的老板\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}My dad's boss.
+Dialogue: 0,0:22:36.31,0:22:40.23,Default,,0000,0000,0000,,和那人相比 保利简直就是和平大使 祈祷你永远别遇到那个人\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Makes Paulie look like a pacifist, so just pray you never have to meet the guy.
+Dialogue: 0,0:22:40.73,0:22:43.15,Default,,0000,0000,0000,,所以你爸今天才这么激动\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}So that's what's got your dad so worked up today.
+Dialogue: 0,0:22:43.95,0:22:46.74,Default,,0000,0000,0000,,当他说人头落地的时候 他指的是他自己的\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}When he said heads were gonna roll, he was talking about his own.
+Dialogue: 0,0:22:47.28,0:22:50.79,Default,,0000,0000,0000,,他和麦凯比到底做的是什么生意 让他这么担心\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Exactly what kind of business are he and this McCabe guy doing that's got him so worried?
+Dialogue: 0,0:22:52.00,0:22:53.79,Default,,0000,0000,0000,,我已经跟你说了 地毯生意\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}I already told you-- rugs.
+Dialogue: 0,0:22:55.00,0:22:59.09,Default,,0000,0000,0000,,理查德 我杀了一个警察 为了救你 颠覆了我的生活\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Richard, I killed a cop and upended my life to save yours.
+Dialogue: 0,0:22:59.75,0:23:02.59,Default,,0000,0000,0000,,至少你能告诉我我卷入了什么吧\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Least you can do is tell me what I'm involved in here.
+Dialogue: 0,0:23:04.51,0:23:05.34,Default,,0000,0000,0000,,听着\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Look,
+Dialogue: 0,0:23:05.93,0:23:10.22,Default,,0000,0000,0000,,我为了赚钱不得不做各种事 但我不想为此丧命\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}I've had to make my money however I can, but that doesn't mean I'm willing to die over it.
+Dialogue: 0,0:23:10.22,0:23:13.48,Default,,0000,0000,0000,,所以 拜托...帮帮我吧\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}So just... help me out here.
+Dialogue: 0,0:23:14.43,0:23:16.94,Default,,0000,0000,0000,,这份工作到底把我 置于多危险的境地\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Exactly how much danger is this job putting me in?
+Dialogue: 0,0:23:18.94,0:23:19.82,Default,,0000,0000,0000,,他们...\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}They...
+Dialogue: 0,0:23:22.86,0:23:24.07,Default,,0000,0000,0000,,他们只卖地毯\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}They just sell rugs.
+Dialogue: 0,0:23:59.98,0:24:02.27,Default,,0000,0000,0000,,我早就听说你们这代人拒绝长大\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}I've heard your generation refuses to grow up.
+Dialogue: 0,0:24:02.27,0:24:03.73,Default,,0000,0000,0000,,我不是要给自己买\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}It's not for me.
+Dialogue: 0,0:24:04.44,0:24:06.07,Default,,0000,0000,0000,,这是送我爸爸的生日礼物\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}I'm getting a birthday gift for my dad.
+Dialogue: 0,0:24:06.07,0:24:07.24,Default,,0000,0000,0000,,他的五十岁生日\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}It's his 50th.
+Dialogue: 0,0:24:08.11,0:24:11.20,Default,,0000,0000,0000,,我听说了 要办盛大的派对\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}So I've heard. Big party and all that.
+Dialogue: 0,0:24:12.45,0:24:15.58,Default,,0000,0000,0000,,我以为你爸现在已经不玩玩具了\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Thought your dad would be a little past toys by now.
+Dialogue: 0,0:24:18.58,0:24:19.87,Default,,0000,0000,0000,,等一下\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Just a minute.
+Dialogue: 0,0:24:19.88,0:24:24.17,Default,,0000,0000,0000,,他总是说他小时候有一把 罗伊罗杰斯的火帽枪\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Uh, yeah, he always used to talk about this Roy Rogers cap gun he had when he was little.
+Dialogue: 0,0:24:24.17,0:24:26.01,Default,,0000,0000,0000,,是我爷爷传给他的\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}It was handed down from my grandpa.
+Dialogue: 0,0:24:27.22,0:24:29.55,Default,,0000,0000,0000,,爸爸曾说他走到哪儿都带着那把枪\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Yeah, Dad said he took it everywhere with him,
+Dialogue: 0,0:24:29.55,0:24:32.60,Default,,0000,0000,0000,,到处射火帽 把整座小镇搞得鸡犬不宁\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}driving the town nuts, shooting caps off all over the place.
+Dialogue: 0,0:24:33.43,0:24:36.22,Default,,0000,0000,0000,,一天 他的主日学老师 把那把枪没收了\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}And then, one day, his Sunday school teacher confiscated it,
+Dialogue: 0,0:24:36.22,0:24:38.81,Default,,0000,0000,0000,,说是要还给他 但她却弄丢了\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}and was supposed to give it back, but she lost it.
+Dialogue: 0,0:24:40.44,0:24:44.11,Default,,0000,0000,0000,,他常常像谈论 一只走失的狗一样谈论那把枪\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}He used to talk about that pistol the way you talk about a lost dog or something.
+Dialogue: 0,0:24:45.40,0:24:48.32,Default,,0000,0000,0000,,我觉得这可能就是 他痴迷于枪支的开始\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}I think it's how his whole obsession with guns got started.
+Dialogue: 0,0:24:48.32,0:24:51.70,Default,,0000,0000,0000,,老板上周给我打电话 说他找到了一把状态良好的\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}The owner called me last week, said he found one in great condition.
+Dialogue: 0,0:24:54.74,0:24:55.95,Default,,0000,0000,0000,,天啊 在这里\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Oh, man, there it is.
+Dialogue: 0,0:25:01.67,0:25:04.92,Default,,0000,0000,0000,,给一个什么都有的百万富翁 挑礼物一定很难\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Must be tough trying to find a present for a millionaire who has it all.
+Dialogue: 0,0:25:07.34,0:25:09.97,Default,,0000,0000,0000,,他唯一没有的就是时间\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Only thing he doesn't have is time.
+Dialogue: 0,0:25:12.76,0:25:14.89,Default,,0000,0000,0000,,没有属于自己的时间 也没有给我的时间\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Not for himself, not for me,
+Dialogue: 0,0:25:15.97,0:25:18.52,Default,,0000,0000,0000,,当然也没有时间去找那把旧火帽枪\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}definitely not for tracking down an old cap gun.
+Dialogue: 0,0:25:20.19,0:25:21.52,Default,,0000,0000,0000,,我只希望他喜欢\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}I just hope he likes it.
+Dialogue: 0,0:25:22.15,0:25:23.36,Default,,0000,0000,0000,,他肯定会喜欢的\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}I'm sure he will.
+Dialogue: 0,0:25:25.19,0:25:26.32,Default,,0000,0000,0000,,你找到了\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}You found it.
+Dialogue: 0,0:25:27.32,0:25:28.82,Default,,0000,0000,0000,,是不是很漂亮\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Ain't she a beaut?
+Dialogue: 0,0:25:29.57,0:25:31.99,Default,,0000,0000,0000,,你俩先研究枪 我去趟厕所\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Well, while you two figure that out, I'm gonna go hit the head.
+Dialogue: 0,0:25:31.99,0:25:33.37,Default,,0000,0000,0000,,好的 我们门口见\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Yeah, sure. I'll meet you out front.
+Dialogue: 0,0:25:34.03,0:25:36.79,Default,,0000,0000,0000,,枪托上有个小痕迹 但我能修好\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}There's a little mark on the butt, but I can totally fix that.
+Dialogue: 0,0:25:44.92,0:25:47.71,Default,,0000,0000,0000,,- 嘿 有什么发现  - 今天有大事发生\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}- Hey. What do you got? - Something big's coming in today.
+Dialogue: 0,0:25:47.71,0:25:49.00,Default,,0000,0000,0000,,贝克焦虑得不行\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Beck's sweating over it.
+Dialogue: 0,0:25:49.01,0:25:51.51,Default,,0000,0000,0000,,我试着去仓库 但他们让我陪那孩子\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}I tried to get to the warehouse, but they stuck me with the kid,
+Dialogue: 0,0:25:51.51,0:25:52.93,Default,,0000,0000,0000,,他也什么都不肯告诉我\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}and he's not offering up anything.
+Dialogue: 0,0:25:52.93,0:25:55.01,Default,,0000,0000,0000,,你在笔记本上有发现吗\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}You find anything about it on the laptop?
+Dialogue: 0,0:25:55.01,0:25:56.47,Default,,0000,0000,0000,,只有你刚告诉我的那些内容\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Only what you just told me.
+Dialogue: 0,0:25:56.47,0:26:00.06,Default,,0000,0000,0000,,货物预计今天下午发货 但信息非常模糊\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}The shipment's scheduled to arrive this afternoon, but this stuff's cryptic as shit.
+Dialogue: 0,0:26:00.06,0:26:02.06,Default,,0000,0000,0000,,没有发票 也没有装箱单\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}No invoice, no manifest.
+Dialogue: 0,0:26:02.06,0:26:03.94,Default,,0000,0000,0000,,娃娃先生很不称职\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Mr. Doll was crap at his job.
+Dialogue: 0,0:26:03.94,0:26:06.15,Default,,0000,0000,0000,,或者他可能根本没资格知道详情\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Or maybe he just wasn't kept in the loop.
+Dialogue: 0,0:26:06.73,0:26:09.11,Default,,0000,0000,0000,,我虽然混进了组织里 但知道的和你一样多\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}I'm on the inside, and you know as much as I do.
+Dialogue: 0,0:26:09.11,0:26:10.40,Default,,0000,0000,0000,,没人向我透露任何事\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}No one's telling me a damn thing.
+Dialogue: 0,0:26:10.40,0:26:14.15,Default,,0000,0000,0000,,现在 我和维利打算在码头监视运送\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}All right, for now, Villy and I are gonna stake out the docks for that delivery.
+Dialogue: 0,0:26:14.16,0:26:15.70,Default,,0000,0000,0000,,看能发现些什么\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}We'll see what we can see.
+Dialogue: 0,0:26:15.70,0:26:18.08,Default,,0000,0000,0000,,但然后我们只能再次盲目搜查\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}But then we're just searching blindly again, like last night.
+Dialogue: 0,0:26:18.08,0:26:21.87,Default,,0000,0000,0000,,每次我们去找什么 奎因 特蕾莎 以及任何证据\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Every time we go looking for something-- Quinn, Teresa, any kind of evidence--
+Dialogue: 0,0:26:21.87,0:26:24.25,Default,,0000,0000,0000,,我们都空手而归 为什么\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}we come up empty. Why?
+Dialogue: 0,0:26:24.25,0:26:27.67,Default,,0000,0000,0000,,因为所有重要的细节 都被掌握在高层手中\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Because all the important details are being kept inside the upper echelon--
+Dialogue: 0,0:26:28.46,0:26:31.76,Default,,0000,0000,0000,,贝克 杜克 某个叫朱利叶斯麦凯比的人\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Beck, Duke and some guy named Julius McCabe.
+Dialogue: 0,0:26:31.76,0:26:33.38,Default,,0000,0000,0000,,这他妈是谁\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Who the hell's that?
+Dialogue: 0,0:26:33.38,0:26:34.93,Default,,0000,0000,0000,,显然是贝克的老板\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Beck's boss, apparently.
+Dialogue: 0,0:26:34.93,0:26:37.43,Default,,0000,0000,0000,,唯一的新线索 还是那孩子说的\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Only new information I've gathered, and that came from the kid.
+Dialogue: 0,0:26:37.43,0:26:39.01,Default,,0000,0000,0000,,好的 我去查一下\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Okay. I'll run it.
+Dialogue: 0,0:26:39.68,0:26:41.73,Default,,0000,0000,0000,,除了名字 你还得到了什么线索\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Hey, did you get anything other than a name?
+Dialogue: 0,0:26:42.68,0:26:44.35,Default,,0000,0000,0000,,我得到这么多已经很幸运了\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Lucky I got that much.
+Dialogue: 0,0:26:44.35,0:26:47.02,Default,,0000,0000,0000,,我什么都不知道 当线人还有什么意义\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}No point in being an informant if I'm not informed.
+Dialogue: 0,0:26:47.02,0:26:49.61,Default,,0000,0000,0000,,你救了贝克的孩子 但你仍然是新人\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Well, you saved Beck's kid, but you're still brand-new.
+Dialogue: 0,0:26:49.61,0:26:51.69,Default,,0000,0000,0000,,他还不会让你进入核心圈层\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}He's not putting you in the inner circle just yet.
+Dialogue: 0,0:26:51.69,0:26:53.40,Default,,0000,0000,0000,,那我就得自己进去\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Then I got to put myself in.
+Dialogue: 0,0:26:53.40,0:26:55.11,Default,,0000,0000,0000,,你要怎么进去\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}How you gonna manage that?
+Dialogue: 0,0:26:55.11,0:26:57.49,Default,,0000,0000,0000,,通过晋升成为贝克的二把手进去\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}By getting promoted to Beck's number two.
+Dialogue: 0,0:26:57.49,0:27:00.12,Default,,0000,0000,0000,,但如果没有职位空缺 我做不到\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}But I can't do that unless the job's open.
+Dialogue: 0,0:27:00.12,0:27:02.12,Default,,0000,0000,0000,,我得想办法摆脱杜克\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}I got to figure some way to get rid of Duke.
+Dialogue: 0,0:27:02.12,0:27:05.83,Default,,0000,0000,0000,,通常我会反对 但除掉那些混蛋 你也算是对世界干了件大好事\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Well, normally I'd object, but with these assholes, you'd be doing the world a favor.
+Dialogue: 0,0:27:08.04,0:27:11.71,Default,,0000,0000,0000,,天使娃娃的笔记本 你能使用他的邮件吗\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Angel Doll's laptop. Can you get into his email?
+Dialogue: 0,0:27:11.71,0:27:13.59,Default,,0000,0000,0000,,可以 他没关\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Yeah, he left it open.
+Dialogue: 0,0:27:13.59,0:27:14.59,Default,,0000,0000,0000,,很好\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Good.
+Dialogue: 0,0:27:14.84,0:27:18.55,Default,,0000,0000,0000,,我们需要一栋空房子 得是空置房 脱离公共水电网络的地方\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}We need an empty house. Something vacant, off the grid.
+Dialogue: 0,0:27:18.55,0:27:21.97,Default,,0000,0000,0000,,缉毒局在哈特福德郊外的森林里 有一座安全屋\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Well, DEA's got a safe house in the woods, just outside of Hartford.
+Dialogue: 0,0:27:21.97,0:27:23.10,Default,,0000,0000,0000,,完美\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Perfect.
+Dialogue: 0,0:27:23.77,0:27:26.35,Default,,0000,0000,0000,,用天使娃娃的账户 把地址通过邮件发给贝克\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Email the address to Beck from Angel Doll's account.
+Dialogue: 0,0:27:26.64,0:27:30.23,Default,,0000,0000,0000,,告诉他这是皮卡主人的 最后一个已知所在地\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Tell him it's the last known location of the group that owns the pickup.
+Dialogue: 0,0:27:35.78,0:27:39.12,Default,,0000,0000,0000,,天啊 你能别看这老片了吗  这让我头疼\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Oh, my God, can you turn off this old-man shit? It's giving me a headache.
+Dialogue: 0,0:27:39.70,0:27:40.99,Default,,0000,0000,0000,,阿司匹林就在你左手边\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Aspirin's on your left.
+Dialogue: 0,0:27:44.00,0:27:45.96,Default,,0000,0000,0000,,拜托 孩子 你不可能喜欢这玩意\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Come on, kid, you can't like this shit.
+Dialogue: 0,0:27:46.46,0:27:47.96,Default,,0000,0000,0000,,不是特别喜欢\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}I mean, not particularly. No.
+Dialogue: 0,0:27:49.88,0:27:50.79,Default,,0000,0000,0000,,我们得走了\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}We got to roll.
+Dialogue: 0,0:27:50.79,0:27:52.59,Default,,0000,0000,0000,,- 去哪儿  - 我没说你 替补\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}- Where to? - Not you, benchwarmer.
+Dialogue: 0,0:27:52.59,0:27:53.71,Default,,0000,0000,0000,,维利 我们走\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Villy, let's get moving.
+Dialogue: 0,0:27:53.71,0:27:55.59,Default,,0000,0000,0000,,- 认真的吗  - 嘿 女士\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}- Seriously? -  Hey, hey, hey, lady.
+Dialogue: 0,0:27:55.59,0:27:58.76,Default,,0000,0000,0000,,你对我的所作所为 侵犯了我的宪法权利\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Hey, what you're doing to me is against my constitutional rights, you know.
+Dialogue: 0,0:27:58.76,0:28:01.76,Default,,0000,0000,0000,,我一离开这里 就会给国会议员打电话\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Once I get out of here, I'm calling my congressman.
+Dialogue: 0,0:28:03.81,0:28:05.18,Default,,0000,0000,0000,,你再开口说话\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}You open your mouth again,
+Dialogue: 0,0:28:05.18,0:28:08.69,Default,,0000,0000,0000,,你唯一能联系到的国会议员 会是已故的泰迪肯尼迪\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}the only congressman you'll get to talk to is Teddy fuckin' Kennedy.
+Dialogue: 0,0:28:09.65,0:28:13.02,Default,,0000,0000,0000,,因为我会把你埋进冰冷的土里 丢在那里\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}'Cause I will put you in the frozen earth and leave you there.
+Dialogue: 0,0:28:20.49,0:28:22.33,Default,,0000,0000,0000,,- 她没开玩笑 - 闭嘴\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}- She's not kidding. - Shut up.
+Dialogue: 0,0:28:34.67,0:28:36.97,Default,,0000,0000,0000,,天啊 有钱的理奇\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Holy shit. Richie Rich.
+Dialogue: 0,0:28:38.30,0:28:40.68,Default,,0000,0000,0000,,“梵高” 看到你走出家门真令人惊讶\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Surprised to see you out of your house, van Gogh.
+Dialogue: 0,0:28:42.85,0:28:45.81,Default,,0000,0000,0000,,真的吗 伙计们 拜托 我们已经不是高中生了\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Really, guys? Come on. We're not in high school anymore.
+Dialogue: 0,0:28:45.81,0:28:47.14,Default,,0000,0000,0000,,是啊 没错\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Yeah, no shit.
+Dialogue: 0,0:28:47.73,0:28:49.27,Default,,0000,0000,0000,,要是我们还在上高中\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}'Cause see, if we were still in high school,
+Dialogue: 0,0:28:49.27,0:28:52.19,Default,,0000,0000,0000,,我爸还会有工作 我们也还有房子\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}my old man would still have a job, and we'd still have a house.
+Dialogue: 0,0:28:52.19,0:28:55.48,Default,,0000,0000,0000,,但是你那有钱的老爸 买下了庞迪斯的采石场 把它关了\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}But your rich daddy bought the quarry over in Pondice and shut it down
+Dialogue: 0,0:28:55.48,0:28:58.24,Default,,0000,0000,0000,,盖了更多仓库 存放他那些奢华的外国地毯\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}so he could build more warehouses for his fancy foreign rugs.
+Dialogue: 0,0:29:00.66,0:29:03.78,Default,,0000,0000,0000,,你没听到我说的话吗  还是说你的丑耳朵听不见\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Didn't you hear what I told ya, or is your little tortellini ear not working?
+Dialogue: 0,0:29:19.97,0:29:22.34,Default,,0000,0000,0000,,当你在庄园里玩玩具时\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}I said, while you get to play with your toys in your mansion,
+Dialogue: 0,0:29:22.34,0:29:24.89,Default,,0000,0000,0000,,我家却住在卡森溪旁的拖车屋\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}my family gets to live in a double-wide down by Carson Creek.
+Dialogue: 0,0:29:24.89,0:29:26.26,Default,,0000,0000,0000,,这公平吗\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Now how's that fair, huh?
+Dialogue: 0,0:29:26.72,0:29:27.68,Default,,0000,0000,0000,,不公平\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}It's not.
+Dialogue: 0,0:29:29.14,0:29:31.27,Default,,0000,0000,0000,,就像你长得丑一样不公平\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Just like it's not fair that you're ugly.
+Dialogue: 0,0:29:31.27,0:29:33.69,Default,,0000,0000,0000,,有时候我们得量力而行\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Sometimes we got to play the hand we're dealt.
+Dialogue: 0,0:29:34.19,0:29:35.52,Default,,0000,0000,0000,,你是哪根葱\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}And who the hell are you?
+Dialogue: 0,0:29:35.94,0:29:37.15,Default,,0000,0000,0000,,我是理查德的朋友\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}I'm Richard's friend.
+Dialogue: 0,0:29:37.65,0:29:40.20,Default,,0000,0000,0000,,要是你聪明的话 赶在我伤害你之前离开吧\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}So if you're smart, you'll get out of here before I hurt you.
+Dialogue: 0,0:29:41.95,0:29:43.70,Default,,0000,0000,0000,,你现在给自己请了个保姆\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Get yourself a little babysitter now?
+Dialogue: 0,0:29:50.08,0:29:51.87,Default,,0000,0000,0000,,所以 你又蠢又丑\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}So you're stupid and ugly.
+Dialogue: 0,0:30:10.89,0:30:13.69,Default,,0000,0000,0000,,下次见到理查德的时候绕道走\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Next time you see Richard, walk the other way.
+Dialogue: 0,0:30:38.21,0:30:40.80,Default,,0000,0000,0000,,最后一辆卡车现在正在离开 两辆车都来自七号装载坡道\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Last truck's leaving now, both from Slip Seven.
+Dialogue: 0,0:30:40.80,0:30:43.13,Default,,0000,0000,0000,,这是所有文件中提到的那辆\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}It's the same one mentioned in all the files.
+Dialogue: 0,0:30:43.13,0:30:44.55,Default,,0000,0000,0000,,肯定是贝克的东西\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}That's got to be Beck's shit.
+Dialogue: 0,0:30:44.55,0:30:46.59,Default,,0000,0000,0000,,这批货还有别的线索吗\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Nothing else in there on this shipment?
+Dialogue: 0,0:30:46.59,0:30:49.89,Default,,0000,0000,0000,,原产地 货物重量  有什么我们可以利用的线索吗\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Point of origin? Load weight? Anything we can work with?
+Dialogue: 0,0:30:49.89,0:30:51.60,Default,,0000,0000,0000,,只知道箱子的数量\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Just the number of crates.
+Dialogue: 0,0:30:51.60,0:30:54.69,Default,,0000,0000,0000,,这次的订单是以前的两倍 但这是我能找到的所有信息\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}It's twice the size of past orders, but that's all I can find.
+Dialogue: 0,0:30:54.69,0:30:57.60,Default,,0000,0000,0000,,这个记录比之前的更简陋\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}This record's even more bare-bones than the prior ones.
+Dialogue: 0,0:30:57.61,0:30:59.82,Default,,0000,0000,0000,,贝克对交易细节保密\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Beck keeping details under wraps.
+Dialogue: 0,0:30:59.82,0:31:04.28,Default,,0000,0000,0000,,也许吧 或者也许“娃娃”在雷彻 杀掉他之前没能填写完\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Well, maybe. Or maybe Doll didn't finish filling it out before Reacher killed him.
+Dialogue: 0,0:31:05.74,0:31:06.57,Default,,0000,0000,0000,,什么\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}What?
+Dialogue: 0,0:31:07.62,0:31:09.03,Default,,0000,0000,0000,,他别无选择\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}He had no other option.
+Dialogue: 0,0:31:10.24,0:31:12.16,Default,,0000,0000,0000,,我们现在拉开距离了 走吧\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}We got distance now. Let's hit it.
+Dialogue: 0,0:31:12.16,0:31:14.08,Default,,0000,0000,0000,,我快退休了\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}I was about to retire, you know.
+Dialogue: 0,0:31:26.93,0:31:31.10,Default,,0000,0000,0000,,中间有条裂缝 不过用一点环氧树脂就能修好\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}There's a crack running down the middle. Nothing some epoxy can't fix.
+Dialogue: 0,0:31:31.10,0:31:32.47,Default,,0000,0000,0000,,好的 太好了\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Okay. Good.
+Dialogue: 0,0:31:36.98,0:31:38.40,Default,,0000,0000,0000,,这是什么口味的\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}What flavor's this?
+Dialogue: 0,0:31:38.40,0:31:40.90,Default,,0000,0000,0000,,今日限定款 薰衣草香氛茶\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Today's special, lavender infusion.
+Dialogue: 0,0:31:43.28,0:31:45.61,Default,,0000,0000,0000,,这就是为什么有人会在人行道上揍你\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}This is why people beat you up on the sidewalk.
+Dialogue: 0,0:31:46.65,0:31:50.33,Default,,0000,0000,0000,,好吧 那些家伙 从小学开始就一直找我麻烦\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Okay, those guys have messed with me since grade school.
+Dialogue: 0,0:31:50.83,0:31:54.75,Default,,0000,0000,0000,,嘲笑我没有朋友 没有妈妈\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Made fun of me for having no friends, no mom,
+Dialogue: 0,0:31:55.71,0:31:57.54,Default,,0000,0000,0000,,只有一个有钱的混蛋老爸\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}no one but a rich, piece of shit dad.
+Dialogue: 0,0:31:57.54,0:31:59.71,Default,,0000,0000,0000,,谁在乎一群混蛋怎么想啊\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Who cares what a bunch of assholes think?
+Dialogue: 0,0:31:59.71,0:32:02.21,Default,,0000,0000,0000,,但他们没说错 我爸确实是混蛋\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Yeah, but they're not wrong. My dad is a piece of shit.
+Dialogue: 0,0:32:03.67,0:32:07.59,Default,,0000,0000,0000,,但出于某种原因 我还是很爱...\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}But, for some reason, I still...love--
+Dialogue: 0,0:32:07.59,0:32:10.30,Default,,0000,0000,0000,,我不知道 太困惑了\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}I don't know, it's... it's confusing.
+Dialogue: 0,0:32:11.80,0:32:13.26,Default,,0000,0000,0000,,你知道那是什么感觉吗\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Do you know what that's like?
+Dialogue: 0,0:32:13.26,0:32:16.02,Default,,0000,0000,0000,,不知道 我爸是个好人\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}No. My dad was a great guy.
+Dialogue: 0,0:32:19.94,0:32:21.27,Default,,0000,0000,0000,,真蠢啊 我...\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}It's stupid, I...
+Dialogue: 0,0:32:21.90,0:32:25.57,Default,,0000,0000,0000,,我常幻想某天我突然拿着一套钥匙\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}I have this fantasy that, one day, I just grab a set of keys,
+Dialogue: 0,0:32:25.57,0:32:27.40,Default,,0000,0000,0000,,从我爸的车库偷辆车\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}steal one of the cars from my dad's garage,
+Dialogue: 0,0:32:27.40,0:32:29.78,Default,,0000,0000,0000,,冲破大门 然后消失不见\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}and blow through the gates and just disappear.
+Dialogue: 0,0:32:30.95,0:32:32.70,Default,,0000,0000,0000,,这种生活跟传闻一样好\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}It's all it's cracked up to be.
+Dialogue: 0,0:32:33.28,0:32:36.66,Default,,0000,0000,0000,,我想去哪儿就去哪儿 想做什么就做什么 不听任何人的\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}I go wherever I want, do whatever I want, answer to no one.
+Dialogue: 0,0:32:36.66,0:32:39.04,Default,,0000,0000,0000,,等尘埃落定 我往口袋里放几块钱\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Once the dust settles, I put a few bucks in my pocket,
+Dialogue: 0,0:32:39.04,0:32:40.29,Default,,0000,0000,0000,,就再次上路\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}I'm back on the road.
+Dialogue: 0,0:32:40.29,0:32:43.04,Default,,0000,0000,0000,,如果这是你想要的生活 我可以帮你\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}If that's the life you want, I can help you get there.
+Dialogue: 0,0:32:44.09,0:32:48.13,Default,,0000,0000,0000,,但如果你不告诉我 你爸的生意情况 我做不到\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}But I can't do that unless you tell me what the hell's really going on with your father's business.
+Dialogue: 0,0:32:52.14,0:32:54.10,Default,,0000,0000,0000,,我现在救过你两次\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}I've saved your ass twice now.
+Dialogue: 0,0:32:54.10,0:32:56.10,Default,,0000,0000,0000,,你要怎么才能信任我\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}What's it gonna take for you to trust me?
+Dialogue: 0,0:32:57.56,0:32:59.98,Default,,0000,0000,0000,,如果他们发现我说出来了 他们会找我麻烦\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}If they find out I talked, they'll come after me.
+Dialogue: 0,0:33:00.27,0:33:02.11,Default,,0000,0000,0000,,那我会救你第三次\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}So I'll save you a third time.
+Dialogue: 0,0:33:07.11,0:33:08.11,Default,,0000,0000,0000,,好的\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Okay.
+Dialogue: 0,0:33:09.74,0:33:12.74,Default,,0000,0000,0000,,这不是我爸的生意 不再是了\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}It's not my dad's business. Mm, not anymore.
+Dialogue: 0,0:33:14.08,0:33:16.33,Default,,0000,0000,0000,,现在是朱利叶斯麦凯比掌控一切\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Julius McCabe runs everything now,
+Dialogue: 0,0:33:16.33,0:33:19.45,Default,,0000,0000,0000,,我们生活的方方面面 甚至是我上大学的地方\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}every aspect of our lives, even where I went to college.
+Dialogue: 0,0:33:19.46,0:33:22.54,Default,,0000,0000,0000,,他想找个离得近的地方 方便随时找到我\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Wanted someplace close by he can get to me easy.
+Dialogue: 0,0:33:22.54,0:33:23.75,Default,,0000,0000,0000,,从而要挟我爸\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Keeps my dad in line.
+Dialogue: 0,0:33:23.75,0:33:26.09,Default,,0000,0000,0000,,所以那名保镖不是保护你的\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}So that bodyguard's not there to protect you.
+Dialogue: 0,0:33:26.63,0:33:27.96,Default,,0000,0000,0000,,他是我的影子\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}He's my shadow.
+Dialogue: 0,0:33:28.97,0:33:32.55,Default,,0000,0000,0000,,从某种意义上来说 麦凯比始终知道我爸和我的位置\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}McCabe always knows where my dad and I are at, for all intents and purposes.
+Dialogue: 0,0:33:32.55,0:33:35.26,Default,,0000,0000,0000,,之前绑架你的是麦凯比  而且还割掉你的耳朵\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}McCabe's the one who kidnapped you, cut off your ear?
+Dialogue: 0,0:33:36.97,0:33:38.22,Default,,0000,0000,0000,,是的\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Yeah.
+Dialogue: 0,0:33:38.85,0:33:40.44,Default,,0000,0000,0000,,不过脏活是保利干的\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Except the wet work was Paulie.
+Dialogue: 0,0:33:41.94,0:33:43.15,Default,,0000,0000,0000,,那是在...\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}That was after he...
+Dialogue: 0,0:33:44.52,0:33:47.40,Default,,0000,0000,0000,,他把我打得半死 并把我关在后备箱好几天之后\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}beat the hell out of me and locked me in a trunk for days.
+Dialogue: 0,0:33:47.86,0:33:49.94,Default,,0000,0000,0000,,不过这一切都是麦凯比的命令\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}It was all under McCabe's orders, though.
+Dialogue: 0,0:33:49.94,0:33:52.95,Default,,0000,0000,0000,,目的是让我爸按他的要求做事\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}To get my dad to do whatever he wanted.
+Dialogue: 0,0:33:52.95,0:33:55.20,Default,,0000,0000,0000,,比如交出他的生意\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Like hand over his business.
+Dialogue: 0,0:33:55.20,0:33:57.16,Default,,0000,0000,0000,,更像是他的流程\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}More like his process.
+Dialogue: 0,0:33:57.16,0:34:00.70,Default,,0000,0000,0000,,在麦凯比出现前 我爸一直在经营地毯生意\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}My dad was selling rugs long before McCabe entered the picture.
+Dialogue: 0,0:34:00.71,0:34:03.54,Default,,0000,0000,0000,,他曾抱怨运输过程中手续繁琐\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}He'd always complain about the red tape involved with shipping,
+Dialogue: 0,0:34:03.54,0:34:07.09,Default,,0000,0000,0000,,但我爸以前经常吹嘘 自己找到了绕过这些麻烦的办法\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}but my dad used to brag about how he found a way around a lot of it.
+Dialogue: 0,0:34:07.09,0:34:09.76,Default,,0000,0000,0000,,他会收买码头经理 海关官员\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Pay off dock managers, customs officials.
+Dialogue: 0,0:34:09.76,0:34:12.30,Default,,0000,0000,0000,,整个国际物流系统都被他打通了\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}He had the entire international system wired.
+Dialogue: 0,0:34:13.22,0:34:16.09,Default,,0000,0000,0000,,照他的说法 他是“给生意的轮胎抹了点润滑油”\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}The way he put it, he "greased the wheels of commerce."
+Dialogue: 0,0:34:16.10,0:34:19.02,Default,,0000,0000,0000,,他经常和人吹嘘 也和太多人说过\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}He bragged a few too many times to a few too many people.
+Dialogue: 0,0:34:19.85,0:34:22.10,Default,,0000,0000,0000,,最终 朱利叶斯麦凯比听到了风声\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Eventually, this Julius McCabe catches wind.
+Dialogue: 0,0:34:22.10,0:34:24.64,Default,,0000,0000,0000,,麦凯比需要这些运输路线和捷径\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}McCabe needed those routes, those shortcuts,
+Dialogue: 0,0:34:24.65,0:34:28.27,Default,,0000,0000,0000,,但又不想花钱 于是他做了个大动作\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}but didn't want to pay for 'em, so he made a big move.
+Dialogue: 0,0:34:28.27,0:34:31.36,Default,,0000,0000,0000,,- 绑架并折磨你  - 从而接管我爸建立的系统\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}- Kidnapped and tortured you. - To take over the system my dad built.
+Dialogue: 0,0:34:31.36,0:34:33.53,Default,,0000,0000,0000,,现在他利用该系统运送毒品\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}And now he uses it to ship drugs.
+Dialogue: 0,0:34:33.53,0:34:35.03,Default,,0000,0000,0000,,毒品\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Drugs?
+Dialogue: 0,0:34:35.70,0:34:36.99,Default,,0000,0000,0000,,也许吧\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Maybe.
+Dialogue: 0,0:34:36.99,0:34:39.74,Default,,0000,0000,0000,,我不知道他运的是什么货 我爸也不知道\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}I don't know. I don't know what he moves. Neither does my dad.
+Dialogue: 0,0:34:39.74,0:34:43.16,Default,,0000,0000,0000,,他只是把货藏在地毯里 顺利走私到需要的地方\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}He just smuggles his stuff in the rugs and gets it to where it needs to be, and...
+Dialogue: 0,0:34:44.21,0:34:46.29,Default,,0000,0000,0000,,现在我们永远都得受他控制\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}...now we're under his thumb forever.
+Dialogue: 0,0:34:49.42,0:34:52.51,Default,,0000,0000,0000,,你有没有听你爸或者麦凯比 提起过“泽维尔奎因”这个名字\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}You ever hear McCabe or your dad use the name Xavier Quinn?
+Dialogue: 0,0:34:54.05,0:34:55.34,Default,,0000,0000,0000,,我记忆中没有\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Not that I can remember.
+Dialogue: 0,0:34:55.89,0:34:57.14,Default,,0000,0000,0000,,怎么了 奎因是谁\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Why? Who's Quinn?
+Dialogue: 0,0:34:57.72,0:34:59.06,Default,,0000,0000,0000,,我曾见过的人\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Someone I met once.
+Dialogue: 0,0:35:00.56,0:35:02.89,Default,,0000,0000,0000,,我以为他可能是你爸的手下\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Thought he could be working for your dad.
+Dialogue: 0,0:35:04.73,0:35:08.86,Default,,0000,0000,0000,,他为什么不能找一份正常的工作  比如水管工或电工\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Why couldn't he have a normal job like... like a plumber or an electrician?
+Dialogue: 0,0:35:10.02,0:35:12.57,Default,,0000,0000,0000,,我们必须回家吗 我讨厌那里\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Do we have to go home? I hate it there.
+Dialogue: 0,0:35:12.57,0:35:16.07,Default,,0000,0000,0000,,我们就不能整天待在城里吗\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Can't we just, you know, stay in town the rest of the day?
+Dialogue: 0,0:35:16.07,0:35:17.82,Default,,0000,0000,0000,,我接到的命令是盯紧你\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}I was told to keep an eye on you,
+Dialogue: 0,0:35:19.08,0:35:20.54,Default,,0000,0000,0000,,没叫我告诉你去哪儿\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}not tell you where to go.
+Dialogue: 0,0:35:23.58,0:35:24.71,Default,,0000,0000,0000,,谢谢你 雷彻\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Thanks, Reacher.
+Dialogue: 0,0:35:31.00,0:35:32.46,Default,,0000,0000,0000,,你说得对 这太难吃了\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}You're right. This is awful.
+Dialogue: 0,0:35:35.42,0:35:38.47,Default,,0000,0000,0000,,除了巧克力和香草 其他口味都乱七八糟的\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Any flavor other than chocolate or vanilla's nonsense.
+Dialogue: 0,0:35:42.85,0:35:44.02,Default,,0000,0000,0000,,草莓味的呢\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}What about strawberry?
+Dialogue: 0,0:35:45.35,0:35:46.64,Default,,0000,0000,0000,,没有其他选择的时候也行\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Only in a pinch. Ay, dios mío.
+Dialogue: 0,0:36:06.79,0:36:08.92,Default,,0000,0000,0000,,那家伙到底是怎么长得这么大的\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Where the fuck did they grow that monster?
+Dialogue: 0,0:36:08.92,0:36:10.33,Default,,0000,0000,0000,,实验室的产物吗\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}In a lab.
+Dialogue: 0,0:36:20.30,0:36:21.72,Default,,0000,0000,0000,,那是谁\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Who's that?
+Dialogue: 0,0:36:24.93,0:36:29.40,Default,,0000,0000,0000,,私人司机 大家全都停下来看他\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Personal driver. Everyone stops to watch him.
+Dialogue: 0,0:36:30.48,0:36:32.69,Default,,0000,0000,0000,,对着镜头笑一笑 朱利叶斯麦凯比\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Smile for the camera, Julius McCabe.
+Dialogue: 0,0:36:36.90,0:36:39.24,Default,,0000,0000,0000,,一打 你全都检查过了吗\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}A dozen? You checked 'em all?
+Dialogue: 0,0:36:39.24,0:36:41.53,Default,,0000,0000,0000,,是的 但不知道里面是什么\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Yeah, but no idea what's in 'em.
+Dialogue: 0,0:36:41.53,0:36:43.49,Default,,0000,0000,0000,,每个箱子都是密封的\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Every crate was sealed shut.
+Dialogue: 0,0:36:43.49,0:36:45.83,Default,,0000,0000,0000,,不过我们拍到一些麦凯比的清晰照片\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}We got some good shots of McCabe, though.
+Dialogue: 0,0:36:45.83,0:36:46.95,Default,,0000,0000,0000,,真的吗\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}For real?
+Dialogue: 0,0:36:49.37,0:36:50.63,Default,,0000,0000,0000,,等一下\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}One sec.
+Dialogue: 0,0:37:21.70,0:37:23.16,Default,,0000,0000,0000,,收到 回头见\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Copy. See you later.
+Dialogue: 0,0:37:23.66,0:37:24.87,Default,,0000,0000,0000,,- 该死  - 怎么了\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}- Ah, damn it! - What? What? What?
+Dialogue: 0,0:37:24.87,0:37:27.04,Default,,0000,0000,0000,,这该死的椅子又扎到我了\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Th-This goddamn chair jabbed me again.
+Dialogue: 0,0:37:27.04,0:37:30.16,Default,,0000,0000,0000,,- 忍着吧 天啊 - 说真的 我觉得我在流血\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}- Deal with it. Jesus. - No, seriously, man. Look, I-I think I'm bleeding.
+Dialogue: 0,0:37:32.83,0:37:34.58,Default,,0000,0000,0000,,- 你做了什么  - 你什么意思\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}- What did you do? - What you mean, what did I do?
+Dialogue: 0,0:37:34.59,0:37:37.05,Default,,0000,0000,0000,,我试着在这该死的折磨器械上伸脖子\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Man, I just tried to stretch my neck in this fucking torture device you got me cuffed to.
+Dialogue: 0,0:37:37.05,0:37:38.88,Default,,0000,0000,0000,,我已经跟你说了 我不会动你\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Yeah, I told you already, I'm not moving you.
+Dialogue: 0,0:37:38.88,0:37:41.01,Default,,0000,0000,0000,,该死 你至少能帮我包扎一下吧\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Well, shit, man. Could you at least patch me up?
+Dialogue: 0,0:37:41.01,0:37:43.72,Default,,0000,0000,0000,,说真的 我不想感染\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}For real. I don't want an infection.
+Dialogue: 0,0:37:43.72,0:37:46.81,Default,,0000,0000,0000,,天知道这破地方有多少细菌\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}God knows how many loads have been blown in this shithole.
+Dialogue: 0,0:37:50.06,0:37:51.23,Default,,0000,0000,0000,,谢谢\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}I appreciate it.
+Dialogue: 0,0:37:58.73,0:37:59.99,Default,,0000,0000,0000,,天啊\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Ah, man.
+Dialogue: 0,0:38:05.37,0:38:07.62,Default,,0000,0000,0000,,这其实不是我第一次被拘留\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Y-You know, this ain't my first time in custody, right?
+Dialogue: 0,0:38:07.62,0:38:09.12,Default,,0000,0000,0000,,是吗\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Oh, you don't say.
+Dialogue: 0,0:38:10.33,0:38:11.62,Default,,0000,0000,0000,,是啊\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Yup.
+Dialogue: 0,0:38:12.00,0:38:14.37,Default,,0000,0000,0000,,警察通常都不在乎\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}And cops usually don't give a shit.
+Dialogue: 0,0:38:14.38,0:38:17.84,Default,,0000,0000,0000,,他们不在乎你是受伤流血 还是冷得要死\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}They don't care if you're hurt and bleeding out or freezing your balls off.
+Dialogue: 0,0:38:17.84,0:38:20.13,Default,,0000,0000,0000,,我就说说而已 谢谢\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Just saying, appreciate it.
+Dialogue: 0,0:38:23.55,0:38:24.47,Default,,0000,0000,0000,,伙计\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Ah, man.
+Dialogue: 0,0:38:27.26,0:38:28.47,Default,,0000,0000,0000,,我对你感同身受\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Yeah, I feel for you.
+Dialogue: 0,0:38:29.60,0:38:33.02,Default,,0000,0000,0000,,团队中的小透明 只能扮演保姆的角色\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Low man on the pole. Stuck playing babysitter.
+Dialogue: 0,0:38:33.89,0:38:35.23,Default,,0000,0000,0000,,我懂的\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Shit, I get it.
+Dialogue: 0,0:38:35.77,0:38:38.02,Default,,0000,0000,0000,,我每天都得看着贝克的孩子\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}I'm stuck watching the Beck kid every day.
+Dialogue: 0,0:38:38.44,0:38:42.82,Default,,0000,0000,0000,,天啊 我敢打赌 这绝不是我们俩想象中的职业选择\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}My gosh. Not the career choice either of us imagined, I bet.
+Dialogue: 0,0:38:43.45,0:38:45.95,Default,,0000,0000,0000,,- 归根结底... - 我知道你想干什么\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}- But, shit, at the end of the day-- - I know what you're doing.
+Dialogue: 0,0:38:45.95,0:38:48.74,Default,,0000,0000,0000,,你想和我拉关系是因为有什么目的\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Trying to connect with me on a personal level because you want something,
+Dialogue: 0,0:38:48.74,0:38:50.08,Default,,0000,0000,0000,,直接说出来吧\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}so just spit it out.
+Dialogue: 0,0:38:51.66,0:38:53.12,Default,,0000,0000,0000,,罪名成立\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Guilty as charged.
+Dialogue: 0,0:38:53.83,0:38:54.83,Default,,0000,0000,0000,,天啊\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Oh, man.
+Dialogue: 0,0:38:55.42,0:38:58.34,Default,,0000,0000,0000,,好吧 我只是想抽烟\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Okay, look, look, I... I just want a smoke, man.
+Dialogue: 0,0:38:59.71,0:39:01.34,Default,,0000,0000,0000,,拜托 烟就在那边\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Come on, it's just right over there.
+Dialogue: 0,0:39:03.59,0:39:05.09,Default,,0000,0000,0000,,违反规定 不行\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Against regs. No dice.
+Dialogue: 0,0:39:05.09,0:39:07.72,Default,,0000,0000,0000,,- 拜托 老兄 - 看看 完好如初\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}- Come on, man. - Look at that. Good as new.
+Dialogue: 0,0:39:37.33,0:39:38.46,Default,,0000,0000,0000,,“大桥怪”不在\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}No bridge troll.
+Dialogue: 0,0:39:39.92,0:39:41.63,Default,,0000,0000,0000,,只有一些重要的事情才能让他离开\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Only something important could keep him away
+Dialogue: 0,0:39:41.63,0:39:43.96,Default,,0000,0000,0000,,去保护麦凯比最重要的资产\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}from protecting McCabe's most important asset.
+Dialogue: 0,0:39:44.72,0:39:47.26,Default,,0000,0000,0000,,只要能让他离我远点 怎么都行\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}I'm fine with anything that keeps him away from me.
+Dialogue: 0,0:40:01.90,0:40:03.78,Default,,0000,0000,0000,,嘿 城里玩得开心吗\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Hey. How was town?
+Dialogue: 0,0:40:04.74,0:40:05.69,Default,,0000,0000,0000,,挺好的\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Um, fine.
+Dialogue: 0,0:40:08.66,0:40:09.74,Default,,0000,0000,0000,,打开后备箱\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Pop the trunk.
+Dialogue: 0,0:40:12.08,0:40:13.28,Default,,0000,0000,0000,,要去度假吗\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Taking a vacation?
+Dialogue: 0,0:40:13.29,0:40:15.37,Default,,0000,0000,0000,,天使发来了一封邮件\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}An email came in from Angel.
+Dialogue: 0,0:40:15.37,0:40:18.21,Default,,0000,0000,0000,,绑架理奇的那些毒贩 藏在哈特福德的一栋房子里\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}The dealers who went after Richie are holed up in a house in Hartford.
+Dialogue: 0,0:40:18.21,0:40:20.96,Default,,0000,0000,0000,,我们三个现在要去干掉他们\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}So, three of us are gonna go take care of them, right now.
+Dialogue: 0,0:40:22.21,0:40:23.25,Default,,0000,0000,0000,,上车\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Get in.
+Dialogue: 0,0:40:24.26,0:40:25.42,Default,,0000,0000,0000,,我得上个厕所\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}I got to take a leak.
+Dialogue: 0,0:40:27.76,0:40:29.18,Default,,0000,0000,0000,,给你两分钟\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}You got two minutes.
+Dialogue: 0,0:41:26.44,0:41:28.53,Default,,0000,0000,0000,,嘿 那是怎么回事\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Hey. What the hell's that?
+Dialogue: 0,0:41:31.66,0:41:33.91,Default,,0000,0000,0000,,你进我厨房的时候得先擦脚\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Wipe your damn feet when you come into my kitchen.
+Dialogue: 0,0:41:45.13,0:41:46.59,Default,,0000,0000,0000,,好多了\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}That's fucking better.
+Dialogue: 0,0:41:55.05,0:41:56.35,Default,,0000,0000,0000,,你花了很长时间\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Took you long enough.
+Dialogue: 0,0:41:56.35,0:41:58.81,Default,,0000,0000,0000,,今晚是你证明自己值这个价的好机会\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Tonight's your chance to prove you've earned your keep, Reacher.
+Dialogue: 0,0:41:58.81,0:42:01.02,Default,,0000,0000,0000,,什么价 你还没付我钱呢\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}What keep? You haven't paid me yet.
+Dialogue: 0,0:42:01.69,0:42:05.15,Default,,0000,0000,0000,,我之前答应给你五千 对吧  今晚好好表现 我会加到一万\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}What'd I promise you, five grand? Perform tonight, I'll make it ten.
+Dialogue: 0,0:42:06.36,0:42:07.57,Default,,0000,0000,0000,,听起来不错\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Sounds good.
+Dialogue: 0,0:42:35.30,0:42:36.80,Default,,0000,0000,0000,,这条路铺过路面了吗\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Is this road even paved?
+Dialogue: 0,0:42:37.30,0:42:39.47,Default,,0000,0000,0000,,这破地方在树林里 能指望什么\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}It's a dump in the woods. What'd you expect?
+Dialogue: 0,0:42:40.27,0:42:41.52,Default,,0000,0000,0000,,我们快到了\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}We're almost there.
+Dialogue: 0,0:42:44.23,0:42:46.73,Default,,0000,0000,0000,,你要收拾的这些家伙是毒贩\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}These guys you're taking out, they're pill-pushers.
+Dialogue: 0,0:42:47.19,0:42:49.02,Default,,0000,0000,0000,,他们卖的是实验室里做的派对药物\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}They sell party drugs made in a lab.
+Dialogue: 0,0:42:49.02,0:42:51.15,Default,,0000,0000,0000,,雷彻 你以前对付过这种人吗\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}You ever deal with those types before, Reacher?
+Dialogue: 0,0:42:51.86,0:42:53.24,Default,,0000,0000,0000,,据我所知没有\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Not that I'm aware of.
+Dialogue: 0,0:42:53.24,0:42:55.66,Default,,0000,0000,0000,,你要是打过交道就会知道 这些人全都一样\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}You'd know if you had. They're all the same.
+Dialogue: 0,0:42:56.28,0:42:58.24,Default,,0000,0000,0000,,流行什么 他们就喜欢什么\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Whatever's in fashion affects everything they do.
+Dialogue: 0,0:42:58.24,0:42:59.66,Default,,0000,0000,0000,,从生意到球鞋 样样都跟风\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}From their business to their sneakers.
+Dialogue: 0,0:42:59.66,0:43:02.95,Default,,0000,0000,0000,,有时候 大家都穿耐克 下一周就只穿阿迪达斯了\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}One minute, it's nothing but Nike. Next week, you wouldn't be caught dead in anything but Adidas.
+Dialogue: 0,0:43:02.96,0:43:04.25,Default,,0000,0000,0000,,为什么\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Why is that?
+Dialogue: 0,0:43:05.25,0:43:06.87,Default,,0000,0000,0000,,我不穿运动鞋\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}I don't wear sneakers.
+Dialogue: 0,0:43:06.88,0:43:09.79,Default,,0000,0000,0000,,没有理由 不过是他们容易厌烦\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}There's no fucking reason, other than they get bored fast
+Dialogue: 0,0:43:09.80,0:43:11.42,Default,,0000,0000,0000,,手头又有钱烧\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}and they got money to burn.
+Dialogue: 0,0:43:11.42,0:43:12.97,Default,,0000,0000,0000,,为了变而变\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}You know? Change for change's sake.
+Dialogue: 0,0:43:13.63,0:43:15.80,Default,,0000,0000,0000,,就连他们的武器 本来也总是使用MP5K\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Even their weapons, they were always MP5K guys.
+Dialogue: 0,0:43:15.80,0:43:18.39,Default,,0000,0000,0000,,根据你说的 他们现在改用乌兹了\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Now, according to you, they've moved on to Uzis.
+Dialogue: 0,0:43:18.39,0:43:21.26,Default,,0000,0000,0000,,不会忠诚对待任何人或任何事\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}There's no fucking loyalty, to anyone or anything.
+Dialogue: 0,0:43:21.27,0:43:24.10,Default,,0000,0000,0000,,这帮混蛋竟然敢绑架我儿子\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}These fucking savages, come after my son.
+Dialogue: 0,0:43:26.10,0:43:28.52,Default,,0000,0000,0000,,说到这 我今天接到 城里那个冰淇淋店老板\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Speaking of which, I got a call from Earl Mattingly today.
+Dialogue: 0,0:43:28.52,0:43:31.98,Default,,0000,0000,0000,,厄尔马廷利的电话 你有什么要说的吗\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Owns the ice cream shop in town? Anything you want to say?
+Dialogue: 0,0:43:33.03,0:43:35.32,Default,,0000,0000,0000,,有 他家的冰淇淋很难吃\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Yeah. His ice cream sucks.
+Dialogue: 0,0:43:36.95,0:43:40.03,Default,,0000,0000,0000,,他说了你打架的事 我听说你折断了几根骨头\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}About the fight you got into. I heard you broke some bones.
+Dialogue: 0,0:43:40.03,0:43:41.74,Default,,0000,0000,0000,,那都是他们活该\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}They earned every one of 'em.
+Dialogue: 0,0:43:42.91,0:43:44.16,Default,,0000,0000,0000,,厄尔也是这么说的\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}That's what Earl said.
+Dialogue: 0,0:43:44.16,0:43:46.00,Default,,0000,0000,0000,,显然 他们在找理奇的麻烦\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Apparently they were messing with Richie.
+Dialogue: 0,0:43:46.00,0:43:48.54,Default,,0000,0000,0000,,就像我说的 他们活该\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Like I said, they deserved what they got.
+Dialogue: 0,0:43:48.54,0:43:51.05,Default,,0000,0000,0000,,依我看 应该让理奇狠狠被揍一顿\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}You ask me, Richie could've used the ass beating.
+Dialogue: 0,0:43:51.46,0:43:54.84,Default,,0000,0000,0000,,得有人让他硬气点 那孩子就是个孬种\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Somebody needs to toughen him up. Kid's a pussy.
+Dialogue: 0,0:44:02.47,0:44:03.97,Default,,0000,0000,0000,,没人问你\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}No one did ask you.
+Dialogue: 0,0:44:14.11,0:44:15.24,Default,,0000,0000,0000,,关灯\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Turn the lights off.
+Dialogue: 0,0:44:44.01,0:44:46.48,Default,,0000,0000,0000,,就在那儿 穿过树林大概四百米\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}It'll be up there, quarter mile through the trees.
+Dialogue: 0,0:44:49.31,0:44:51.48,Default,,0000,0000,0000,,我要他们全都下地狱\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}I want every last one of them dead.
+Dialogue: 0,0:44:52.19,0:44:54.40,Default,,0000,0000,0000,,把子弹射进他们的脸里\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Unload your clips in their fucking faces.
+Dialogue: 0,0:44:55.69,0:44:58.99,Default,,0000,0000,0000,,传达一条消息 没人能惹我儿子\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Send a message. No one fucks with my son.
+Dialogue: 0,0:44:58.99,0:45:00.99,Default,,0000,0000,0000,,没人能惹麦凯比的生意\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}No one fucks with McCabe's business.
+Dialogue: 0,0:45:02.45,0:45:04.08,Default,,0000,0000,0000,,走吧 混蛋\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Let's go, asshole.
+Dialogue: 0,0:45:35.23,0:45:37.53,Default,,0000,0000,0000,,看来没人在家 太好了\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Looks like no one's home. Great.
+Dialogue: 0,0:45:38.07,0:45:40.32,Default,,0000,0000,0000,,他们可能知道我们要来 正埋伏着等我们\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Could've known we were coming, and they're lying in wait.
+Dialogue: 0,0:45:40.32,0:45:42.32,Default,,0000,0000,0000,,要是他们在里面 那他们的车在哪儿\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Well, if they're in there, where's their fucking car?
+Dialogue: 0,0:45:42.32,0:45:45.16,Default,,0000,0000,0000,,藏起来了 他们想让人觉得这里没人\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Hidden. They'll want to make it look like no one's here.
+Dialogue: 0,0:45:46.03,0:45:49.37,Default,,0000,0000,0000,,要是我想绑架贝克的孩子 我会在这种地方等到风头过去\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}If I tried to kidnap Beck's kid, this is exactly the kind of place I'd wait out the heat.
+Dialogue: 0,0:45:49.37,0:45:52.12,Default,,0000,0000,0000,,我宁愿当个混蛋 也不愿走进埋伏\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Well, I'll be some kind of asshole before I walk into an ambush.
+Dialogue: 0,0:45:52.12,0:45:53.96,Default,,0000,0000,0000,,我想完成我的工作\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Well, I'm gonna do my job.
+Dialogue: 0,0:45:53.96,0:45:56.84,Default,,0000,0000,0000,,你要是想告诉你老板你害怕 那随便你\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}You want to tell your boss you're too scared, be my guest.
+Dialogue: 0,0:45:56.84,0:45:58.76,Default,,0000,0000,0000,,但我一定要拿到我的一万块\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}But I'm gonna get my ten grand.
+Dialogue: 0,0:46:14.27,0:46:16.90,Default,,0000,0000,0000,,客厅里有六个人 被毒品搞得昏头转向\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}There's six of 'em in the living room, drugged out of their minds.
+Dialogue: 0,0:46:16.90,0:46:19.40,Default,,0000,0000,0000,,手边有不少武器 但都拿不着\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Plenty of weapons, but none within reach.
+Dialogue: 0,0:46:19.40,0:46:21.28,Default,,0000,0000,0000,,我先冲进去 你掩护我\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}I'll lead through the door, you have my six.
+Dialogue: 0,0:46:21.28,0:46:23.53,Default,,0000,0000,0000,,你想得美 等他们反应过来\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Uh, nice try. Once they get their bearings,
+Dialogue: 0,0:46:23.53,0:46:25.53,Default,,0000,0000,0000,,第二个进门的通常最惨\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}it's always the second guy who gets hit.
+Dialogue: 0,0:46:25.53,0:46:27.16,Default,,0000,0000,0000,,我打头阵 你跟着\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}I go first, you tail.
+Dialogue: 0,0:46:47.97,0:46:49.22,Default,,0000,0000,0000,,把手指从扳机上拿开\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Finger off the trigger.
+Dialogue: 0,0:46:49.68,0:46:52.48,Default,,0000,0000,0000,,用左手把步枪递给我 枪托朝下 枪口朝上\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Hand me the rifle with your left hand by the barrel, butt down, muzzle up.
+Dialogue: 0,0:46:52.48,0:46:53.60,Default,,0000,0000,0000,,向左转\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Turn to your left.
+Dialogue: 0,0:46:53.60,0:46:55.52,Default,,0000,0000,0000,,你到底在干什么\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}What the hell do you think you're doing?
+Dialogue: 0,0:46:55.52,0:46:57.56,Default,,0000,0000,0000,,对某个混蛋先发制人\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Getting the drop on some kind of asshole.
+Dialogue: 0,0:46:59.44,0:47:01.32,Default,,0000,0000,0000,,现在 告诉我特蕾莎丹尼尔在哪里\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Now tell me where Teresa Daniel is.
+Dialogue: 0,0:47:01.90,0:47:04.95,Default,,0000,0000,0000,,你是联邦调查局的人 我就知道不能信任你\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}You're a fed. Knew I couldn't trust you.
+Dialogue: 0,0:47:04.95,0:47:08.12,Default,,0000,0000,0000,,告诉我特蕾莎丹尼尔在哪里 我就让你活着走出去\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Tell me where Teresa Daniel is, I'll let you walk out of here alive.
+Dialogue: 0,0:47:08.12,0:47:09.54,Default,,0000,0000,0000,,特蕾莎是她的真名吗\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Oh, Teresa's her real name?
+Dialogue: 0,0:47:10.12,0:47:11.12,Default,,0000,0000,0000,,最后的机会\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Last chance.
+Dialogue: 0,0:47:11.12,0:47:12.79,Default,,0000,0000,0000,,你以为你能策反我\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}You think you're gonna flip me?
+Dialogue: 0,0:47:13.25,0:47:14.75,Default,,0000,0000,0000,,麦凯比是个冷血杀手\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}McCabe's a stone-cold killer.
+Dialogue: 0,0:47:14.75,0:47:16.21,Default,,0000,0000,0000,,如果我背叛他 那我死定了\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}I cross him, I'm dead.
+Dialogue: 0,0:47:16.21,0:47:17.75,Default,,0000,0000,0000,,如果我不听你的 你不过是警察\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Cross you, you're a cop.
+Dialogue: 0,0:47:17.75,0:47:20.71,Default,,0000,0000,0000,,最多也就是把我抓起来 所以我什么都不会说的\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}The worst you can do is arrest me, so I'm not saying shit.
+Dialogue: 0,0:47:21.09,0:47:22.97,Default,,0000,0000,0000,,你用完了你最后的机会 蠢货\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}You played your last card, dumbass.
+Dialogue: 0,0:48:39.67,0:48:40.71,Default,,0000,0000,0000,,该死\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Fuck.
+Dialogue: 0,0:48:50.59,0:48:51.51,Default,,0000,0000,0000,,我们得走了\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}We got to go.
+Dialogue: 0,0:48:56.85,0:48:57.89,Default,,0000,0000,0000,,杜克人呢\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Where's Duke?
+Dialogue: 0,0:48:58.98,0:48:59.90,Default,,0000,0000,0000,,死了\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Dead.
+Dialogue: 0,0:49:08.78,0:49:12.24,Default,,0000,0000,0000,,八个人在埋伏我们 最后一个家伙扔了个手雷\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}There were eight of 'em, waiting to ambush us. Last man Hail Mary'd a hand grenade,
+Dialogue: 0,0:49:12.24,0:49:14.45,Default,,0000,0000,0000,,就像当初炸死理奇保镖的那枚一样\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}just like the one that blew up Richard's bodyguard.
+Dialogue: 0,0:49:14.45,0:49:17.12,Default,,0000,0000,0000,,我找到了掩体 但杜克没有\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}I was able to find cover. Duke didn't.
+Dialogue: 0,0:49:17.12,0:49:20.37,Default,,0000,0000,0000,,- 你看清楚他们了吗  - 太黑了\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}- Did you get a good look at any of them? - It was too dark.
+Dialogue: 0,0:49:20.37,0:49:22.00,Default,,0000,0000,0000,,其中一个掉了这个\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}One of 'em did drop this.
+Dialogue: 0,0:49:23.71,0:49:25.63,Default,,0000,0000,0000,,我真不敢相信\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}I don't fucking believe this.
+Dialogue: 0,0:49:25.88,0:49:26.96,Default,,0000,0000,0000,,这是天使的枪\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}This is Angel's gun.
+Dialogue: 0,0:49:26.96,0:49:28.05,Default,,0000,0000,0000,,你怎么知道\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Well, how do you know?
+Dialogue: 0,0:49:28.05,0:49:31.09,Default,,0000,0000,0000,,这是一把HKP7 70年代的德国警用武器\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}It's a H&K P7. German police weapon from the '70s.
+Dialogue: 0,0:49:31.39,0:49:34.14,Default,,0000,0000,0000,,在这个国家很少见 这把枪是我给他的\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}It's rare in this country. I gave it to him.
+Dialogue: 0,0:49:34.14,0:49:37.14,Default,,0000,0000,0000,,我糊涂了 不是天使娃娃 让我们过来的吗\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}I'm confused. Didn't Angel Doll send us there?
+Dialogue: 0,0:49:37.89,0:49:40.98,Default,,0000,0000,0000,,那个混蛋 他一直跟他们是一伙的\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}The son of a bitch. He was in their pocket the entire time.
+Dialogue: 0,0:49:40.98,0:49:44.02,Default,,0000,0000,0000,,绑架失败 然后他们换了策略\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Then the kidnapping failed. Then they switched tactics.
+Dialogue: 0,0:49:44.02,0:49:47.23,Default,,0000,0000,0000,,所以他们收买了天使 让他把我们直接引到他们那儿\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}So they bought off Angel and got him to point us right to 'em.
+Dialogue: 0,0:49:49.57,0:49:51.36,Default,,0000,0000,0000,,拿着吧 现在这是你的了\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Here, take it. It's yours now.
+Dialogue: 0,0:49:53.57,0:49:56.41,Default,,0000,0000,0000,,除了他 我巢穴里还有别的叛徒吗\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Was it just him, or do I have other rats in the nest?
+Dialogue: 0,0:49:57.79,0:49:59.75,Default,,0000,0000,0000,,说起来\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}You know, come to think of it,
+Dialogue: 0,0:49:59.75,0:50:02.04,Default,,0000,0000,0000,,的确有两个看起来有点眼熟\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}two of 'em did seem sort of familiar.
+Dialogue: 0,0:50:02.04,0:50:05.04,Default,,0000,0000,0000,,挺像我们那天换货车的那帮人\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Kind of reminded me of the guys we switched trucks with the other day.
+Dialogue: 0,0:50:05.75,0:50:08.05,Default,,0000,0000,0000,,所以今早行动时 他们没来\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}That's why they were MIA this morning.
+Dialogue: 0,0:50:08.05,0:50:09.34,Default,,0000,0000,0000,,我觉得我们完蛋了\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}I think we're fucked.
+Dialogue: 0,0:50:09.34,0:50:11.51,Default,,0000,0000,0000,,我觉得我有一万块快入账了\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}I think I got ten grand coming my way.
+Dialogue: 0,0:50:12.26,0:50:14.55,Default,,0000,0000,0000,,你会收到不止一万\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}You got more than ten grand.
+Dialogue: 0,0:50:14.55,0:50:18.22,Default,,0000,0000,0000,,我有种预感 你马上就要成为 我的新二把手了\N{\fnCronos Pro Subhead\fs15\1c&H3CF1F3&}Something tells me you're about to be my
