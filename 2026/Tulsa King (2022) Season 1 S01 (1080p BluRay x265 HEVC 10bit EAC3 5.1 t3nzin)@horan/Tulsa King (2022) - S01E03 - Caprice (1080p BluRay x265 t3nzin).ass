@@ -1,0 +1,518 @@
+﻿[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+ScaledBorderAndShadow: Yes
+PlayResX: 384
+PlayResY: 288
+Timer: 100.0000
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Style_Foreign,Arial,14,&H000092ff,&H000000ff,&H00000000,&H80000000,0,0,0,0,100.00,100.00,0.00,0.00,1,1.00,0.50,2,10,10,5,1
+Style: Default,Arial,20,&H00ffffff,&H000000ff,&H00000000,&H00000000,0,0,0,0,100.00,100.00,0.00,0.00,1,2.00,2.00,2,10,10,10,1
+Style: Style_CN,Microsoft YaHei,21,&H00ffffff,&H000000ff,&H00000000,&H80000000,0,0,0,0,100.00,100.00,0.00,0.00,1,1.00,1.00,2,10,10,5,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:02.00,0:00:07.00,Style_CN,,0000,0000,0000,,{\an8\fs18\fad(500,500)}字幕翻译制作：AI_Srt
+Dialogue: 0,0:00:07.34,0:00:08.84,Style_CN,,0000,0000,0000,,德怀特曼弗雷迪\N{\rStyle_Foreign}Dwight Manfredi.
+Dialogue: 0,0:00:08.92,0:00:11.09,Style_CN,,0000,0000,0000,,他的犯罪纪录 都能追溯到披头四出道前了\N{\rStyle_Foreign}I got a rap sheet in front of me. Goes back to before the Beatles.
+Dialogue: 0,0:00:11.18,0:00:13.51,Style_CN,,0000,0000,0000,,他请我喝酒，什么事都没发生\N{\rStyle_Foreign}He bought me a drink. Nothing happened.
+Dialogue: 0,0:00:13.60,0:00:15.14,Style_CN,,0000,0000,0000,,我是枪管局探员\N{\rStyle_Foreign}I'm an ATF agent.
+Dialogue: 0,0:00:15.22,0:00:16.52,Style_CN,,0000,0000,0000,,我的办公室收到你的照片\N{\rStyle_Foreign}Your picture came through my office.
+Dialogue: 0,0:00:16.60,0:00:17.73,Style_CN,,0000,0000,0000,,去哪里，老大？\N{\rStyle_Foreign}Where to, boss?
+Dialogue: 0,0:00:18.93,0:00:19.98,Style_CN,,0000,0000,0000,,你应该去上大学\N{\rStyle_Foreign}You should be in college.
+Dialogue: 0,0:00:20.06,0:00:22.27,Style_CN,,0000,0000,0000,,他是生意人 我可以从他身上学到很多\N{\rStyle_Foreign}Dude a businessman. I can learn a lot from.
+Dialogue: 0,0:00:22.35,0:00:23.61,Style_CN,,0000,0000,0000,,我们会赚进大把钞票\N{\rStyle_Foreign}We'll be making money
+Dialogue: 0,0:00:23.69,0:00:25.32,Style_CN,,0000,0000,0000,,联邦探员也拿我们没辙\N{\rStyle_Foreign}and the feds won't be able to touch it.
+Dialogue: 0,0:00:25.40,0:00:29.19,Style_CN,,0000,0000,0000,,请出示证件 这1998年就过期了\N{\rStyle_Foreign}Need to see some ID. This expired in 1998.
+Dialogue: 0,0:00:30.45,0:00:31.74,Style_CN,,0000,0000,0000,,这是临时驾照\N{\rStyle_Foreign}That's the learners permit.
+Dialogue: 0,0:00:31.82,0:00:33.32,Style_CN,,0000,0000,0000,,还有其他大麻农场\N{\rStyle_Foreign}There's other weed farms.
+Dialogue: 0,0:00:33.41,0:00:35.53,Style_CN,,0000,0000,0000,,你得算便宜一点，吉米\N{\rStyle_Foreign}You got to do better on the price, Jimmy.
+Dialogue: 0,0:00:35.62,0:00:39.41,Style_CN,,0000,0000,0000,,前10个单位是1200元，之后是750元\N{\rStyle_Foreign}1200 for the first ten units and 750 after that.
+Dialogue: 0,0:00:39.50,0:00:42.08,Style_CN,,0000,0000,0000,,我吞下这块饼干后 我的报价就不算数了\N{\rStyle_Foreign}The offer expires when I swallow this cracker.
+Dialogue: 0,0:00:43.08,0:00:44.75,Style_CN,,0000,0000,0000,,你真会讨价还价\N{\rStyle_Foreign}You drive a hard bargain.
+Dialogue: 0,0:00:44.84,0:00:45.92,Style_CN,,0000,0000,0000,,文斯的事\N{\rStyle_Foreign}The thing with them.
+Dialogue: 0,0:00:47.25,0:00:49.38,Style_CN,,0000,0000,0000,,你得摆平这件事，十万块应该就行了\N{\rStyle_Foreign}You gotta make this right. A hundred grand would do it.
+Dialogue: 0,0:00:50.22,0:00:51.88,Style_CN,,0000,0000,0000,,你的家人对你来此有什么看法？\N{\rStyle_Foreign}What does your family think about you being here?
+Dialogue: 0,0:00:51.97,0:00:52.80,Style_CN,,0000,0000,0000,,你的女儿\N{\rStyle_Foreign}-Your daughter.
+Dialogue: 0,0:00:52.89,0:00:54.01,Style_CN,,0000,0000,0000,,蒂娜\N{\rStyle_Foreign}-Tina.
+Dialogue: 0,0:00:54.97,0:00:56.31,Style_CN,,0000,0000,0000,,是他\N{\rStyle_Foreign}It's him. The psycho.
+Dialogue: 0,0:00:56.39,0:00:57.89,Style_CN,,0000,0000,0000,,-是艾克 -他是来杀我的\N{\rStyle_Foreign}Here's here to kill me.
+Dialogue: 0,0:00:57.97,0:01:01.48,Style_CN,,0000,0000,0000,,我要找一位朋友 我相信他住在贵饭店\N{\rStyle_Foreign}I'm looking for a friend. I believe he's staying at your hotel.
+Dialogue: 0,0:01:01.56,0:01:04.35,Style_CN,,0000,0000,0000,,曼斯先生 来自纽约，对吧？\N{\rStyle_Foreign}Oh, Mr. Man. From New York, right?
+Dialogue: 0,0:01:05.15,0:01:06.11,Style_CN,,0000,0000,0000,,就是他\N{\rStyle_Foreign}That's him.
+Dialogue: 0,0:01:22.96,0:01:25.25,Style_CN,,0000,0000,0000,,有员警中枪，目前情况稳定\N{\rStyle_Foreign}We have an officer shot. Condition currently stable.
+Dialogue: 0,0:01:25.33,0:01:27.21,Style_CN,,0000,0000,0000,,救护车正开往塔尔萨综合医院\N{\rStyle_Foreign}Ambulance en route to Tulsa General.
+Dialogue: 0,0:01:27.29,0:01:29.38,Style_CN,,0000,0000,0000,,嫌犯被困住了，周边安全\N{\rStyle_Foreign}Suspect is barricaded. Perimeter is secure.
+Dialogue: 0,0:01:32.01,0:01:33.63,Style_CN,,0000,0000,0000,,收到\N{\rStyle_Foreign}Copy that. 10-4.
+Dialogue: 0,0:01:33.72,0:01:38.18,Style_CN,,0000,0000,0000,,杜蒙先生 我给你一个放下枪投降的机会\N{\rStyle_Foreign}Mr. Dumont, I'm giving you the opportunity to surrender peacefully.
+Dialogue: 0,0:01:38.26,0:01:41.35,Style_CN,,0000,0000,0000,,只要你肯配合，我保证你不会受伤\N{\rStyle_Foreign}If you comply, I guarantee you will not be harmed.
+Dialogue: 0,0:01:41.43,0:01:43.89,Style_CN,,0000,0000,0000,,滚出我家\N{\rStyle_Foreign}Get off my fucking property!
+Dialogue: 0,0:01:44.52,0:01:46.44,Style_CN,,0000,0000,0000,,这不是你家，杜蒙先生\N{\rStyle_Foreign}This is not your property, Mr. Dumont.
+Dialogue: 0,0:01:46.52,0:01:47.52,Style_CN,,0000,0000,0000,,去死\N{\rStyle_Foreign}Fuck you.
+Dialogue: 0,0:01:52.36,0:01:53.40,Style_CN,,0000,0000,0000,,救兵来了\N{\rStyle_Foreign}Cue the cavalry.
+Dialogue: 0,0:02:05.04,0:02:07.67,Style_CN,,0000,0000,0000,,-别激动，杜蒙 -奇尔\N{\rStyle_Foreign}-Easy, Dumont! -Keel!
+Dialogue: 0,0:02:10.25,0:02:11.09,Style_CN,,0000,0000,0000,,是你吗？\N{\rStyle_Foreign}That you?
+Dialogue: 0,0:02:13.51,0:02:14.97,Style_CN,,0000,0000,0000,,你能跟他谈谈吗？\N{\rStyle_Foreign}Can you talk to him?
+Dialogue: 0,0:02:16.97,0:02:19.18,Style_CN,,0000,0000,0000,,听起来他的立场很明确\N{\rStyle_Foreign}Sounds to me like his position is pretty clear.
+Dialogue: 0,0:02:19.26,0:02:21.35,Style_CN,,0000,0000,0000,,不想帮忙的话你来做什么？\N{\rStyle_Foreign}What the fuck are you doing here if you're not going to help?
+Dialogue: 0,0:02:24.85,0:02:25.69,Style_CN,,0000,0000,0000,,当证人\N{\rStyle_Foreign}Eh, witness.
+Dialogue: 0,0:02:26.77,0:02:27.69,Style_CN,,0000,0000,0000,,把他带走\N{\rStyle_Foreign}Get him the fuck out of here.
+Dialogue: 0,0:02:28.31,0:02:29.94,Style_CN,,0000,0000,0000,,他们让你别无选择，杜蒙\N{\rStyle_Foreign}They left you no choice Dumont.
+Dialogue: 0,0:02:35.78,0:02:37.28,Style_CN,,0000,0000,0000,,我要把狗放出去\N{\rStyle_Foreign}I'm letting my dogs out.
+Dialogue: 0,0:02:38.70,0:02:39.74,Style_CN,,0000,0000,0000,,别伤害牠们\N{\rStyle_Foreign}Don't hurt them.
+Dialogue: 0,0:02:43.04,0:02:44.12,Style_CN,,0000,0000,0000,,牠们都是好孩子\N{\rStyle_Foreign}They're good boys.
+Dialogue: 0,0:03:25.62,0:03:28.58,Style_CN,,0000,0000,0000,,（塔尔萨）
+Dialogue: 0,0:03:31.71,0:03:34.67,Style_CN,,0000,0000,0000,,（塔尔萨）
+Dialogue: 0,0:03:56.07,0:03:59.03,Style_CN,,0000,0000,0000,,（卢索父子水管公司）
+Dialogue: 0,0:04:02.62,0:04:08.25,Style_CN,,0000,0000,0000,,塔尔萨之王
+Dialogue: 0,0:04:16.00,0:04:22.01,Style_CN,,0000,0000,0000,,（三角咖啡馆）
+Dialogue: 0,0:04:53.88,0:04:56.25,Style_CN,,0000,0000,0000,,-那是老飞行员 -我之前看过牠\N{\rStyle_Foreign}-That's old Pilot. -Yeah, I've seen him around.
+Dialogue: 0,0:04:56.88,0:04:58.84,Style_CN,,0000,0000,0000,,牠家离这里大概一哩\N{\rStyle_Foreign}Lives about a mile from here.
+Dialogue: 0,0:04:59.63,0:05:01.80,Style_CN,,0000,0000,0000,,他们就让牠这样走来走去？\N{\rStyle_Foreign}They just let him walk around like that?
+Dialogue: 0,0:05:01.88,0:05:03.18,Style_CN,,0000,0000,0000,,牠就是这样\N{\rStyle_Foreign}That's all him.
+Dialogue: 0,0:05:03.26,0:05:06.47,Style_CN,,0000,0000,0000,,不是所有马都喜欢牧场\N{\rStyle_Foreign}You know, not all horses are a fan of the pasture.
+Dialogue: 0,0:05:06.56,0:05:07.51,Style_CN,,0000,0000,0000,,还用你说\N{\rStyle_Foreign}Tell me about it.
+Dialogue: 0,0:05:15.11,0:05:18.11,Style_CN,,0000,0000,0000,,-你真的很喜欢老歌，是吧？ -爱死了\N{\rStyle_Foreign}Do you really like this old stuff? Love it.
+Dialogue: 0,0:05:18.19,0:05:21.49,Style_CN,,0000,0000,0000,,下个路口左转，别忘了打手势\N{\rStyle_Foreign}Make that next left over there, don't forget your hand signal either.
+Dialogue: 0,0:05:21.99,0:05:23.32,Style_CN,,0000,0000,0000,,现在没人打手势了\N{\rStyle_Foreign}No one does that anymore--
+Dialogue: 0,0:05:23.41,0:05:25.45,Style_CN,,0000,0000,0000,,想通过路考就得打手势\N{\rStyle_Foreign}Not unless they want to pass the road test.
+Dialogue: 0,0:05:36.75,0:05:38.17,Style_CN,,0000,0000,0000,,-要我来开车吗？ -我来吧\N{\rStyle_Foreign}You want me to drive? -I got it.
+Dialogue: 0,0:05:38.25,0:05:39.55,Style_CN,,0000,0000,0000,,你确定？我不介意开车\N{\rStyle_Foreign}-You sure? I don't mind driving.
+Dialogue: 0,0:05:39.63,0:05:41.63,Style_CN,,0000,0000,0000,,你不该介意，我付你很多钱\N{\rStyle_Foreign}Oh, you shouldn't mind. I pay you enough.
+Dialogue: 0,0:05:43.09,0:05:44.97,Style_CN,,0000,0000,0000,,-说到这个… -等等\N{\rStyle_Foreign}-About that, uh-- -Hey.
+Dialogue: 0,0:05:45.68,0:05:49.18,Style_CN,,0000,0000,0000,,我知道你没种这么快就要我帮你加薪\N{\rStyle_Foreign}I know you don't have the balls to be asking me for a raise this soon.
+Dialogue: 0,0:05:49.26,0:05:50.77,Style_CN,,0000,0000,0000,,好，那我问你\N{\rStyle_Foreign}All right, well, let me ask you this.
+Dialogue: 0,0:05:52.43,0:05:54.60,Style_CN,,0000,0000,0000,,你认为我五年后会在哪里？\N{\rStyle_Foreign}Where you see me in the next five years?
+Dialogue: 0,0:06:04.95,0:06:08.53,Style_CN,,0000,0000,0000,,-我认为你… -五年后会在哪里？\N{\rStyle_Foreign}-Where do I-- -See me? Yeah. Five years.
+Dialogue: 0,0:06:09.28,0:06:10.79,Style_CN,,0000,0000,0000,,你知道我是罪犯吧？\N{\rStyle_Foreign}You realize I'm a criminal, right?
+Dialogue: 0,0:06:10.87,0:06:12.95,Style_CN,,0000,0000,0000,,我有查到，我对你了若指掌\N{\rStyle_Foreign}I got Google, man. I know all about you.
+Dialogue: 0,0:06:13.46,0:06:17.63,Style_CN,,0000,0000,0000,,你认为你自己五年后会在哪里？\N{\rStyle_Foreign}Where do you see you in five years?
+Dialogue: 0,0:06:17.71,0:06:21.25,Style_CN,,0000,0000,0000,,位高权重，像是分部老大？\N{\rStyle_Foreign}Like a position of power or something, like a-- a capo?
+Dialogue: 0,0:06:21.34,0:06:23.47,Style_CN,,0000,0000,0000,,-你不能当分部老大 -因为我不是意大利人？\N{\rStyle_Foreign}-You can't be a capo. -Oh, 'cause I'm not Italian?
+Dialogue: 0,0:06:23.55,0:06:25.05,Style_CN,,0000,0000,0000,,这也是，但不只如此\N{\rStyle_Foreign}Ye-- that and beyond that.
+Dialogue: 0,0:06:25.13,0:06:27.39,Style_CN,,0000,0000,0000,,不只如此是什么意思？为什么？\N{\rStyle_Foreign}"Beyond that." What? What? Why?
+Dialogue: 0,0:06:27.47,0:06:28.80,Style_CN,,0000,0000,0000,,听着，小子\N{\rStyle_Foreign}Listen kid.
+Dialogue: 0,0:06:29.39,0:06:30.31,Style_CN,,0000,0000,0000,,听我说
+Dialogue: 0,0:06:30.97,0:06:34.85,Style_CN,,0000,0000,0000,,你不是乖乖牌，但也不是坏人\N{\rStyle_Foreign}You're not a boy scout, but you're not a bad guy either.
+Dialogue: 0,0:06:35.77,0:06:36.69,Style_CN,,0000,0000,0000,,你懂吗？\N{\rStyle_Foreign}You know what I'm saying?
+Dialogue: 0,0:06:42.86,0:06:46.49,Style_CN,,0000,0000,0000,,来吧，你开车，反正你技术比较好\N{\rStyle_Foreign}Come on, you drive. You're a better driver anyway.
+Dialogue: 0,0:06:47.61,0:06:49.45,Style_CN,,0000,0000,0000,,（更高的境界）
+Dialogue: 0,0:07:02.75,0:07:04.55,Style_CN,,0000,0000,0000,,这是廉价的伍兹托克音乐节吗？\N{\rStyle_Foreign}What's this, a cut-rate Woodstock?
+Dialogue: 0,0:07:04.63,0:07:07.59,Style_CN,,0000,0000,0000,,-伍兹托克音乐节是什么？ -你居然不知道？天啊\N{\rStyle_Foreign}-What's Woodstock? -"What's Woodstock?" Jesus.
+Dialogue: 0,0:07:17.52,0:07:19.86,Style_CN,,0000,0000,0000,,-恶心 -跟烟熏火腿没两样\N{\rStyle_Foreign}-Gross. -No different from baloney.
+Dialogue: 0,0:07:19.94,0:07:21.15,Style_CN,,0000,0000,0000,,我也不吃那个\N{\rStyle_Foreign}I wouldn't eat that either.
+Dialogue: 0,0:07:34.70,0:07:38.00,Style_CN,,0000,0000,0000,,比利，他们有笑气，老兄\N{\rStyle_Foreign}Billy! They got nitrous, dude!
+Dialogue: 0,0:07:38.08,0:07:39.96,Style_CN,,0000,0000,0000,,我的天啊
+Dialogue: 0,0:07:40.04,0:07:41.17,Style_CN,,0000,0000,0000,,有人倒下\N{\rStyle_Foreign}-Man down.
+Dialogue: 0,0:07:41.75,0:07:43.30,Style_CN,,0000,0000,0000,,真的\N{\rStyle_Foreign}-Word.
+Dialogue: 0,0:07:43.38,0:07:46.05,Style_CN,,0000,0000,0000,,我去那边拿瓶啤酒，马上回来\N{\rStyle_Foreign}I'mma run over here, get a beer. I'll be back.
+Dialogue: 0,0:07:52.89,0:07:55.47,Style_CN,,0000,0000,0000,,-可以给我两瓶吗？两瓶啤酒？ -可以\N{\rStyle_Foreign}Can I get two? Two beers?
+Dialogue: 0,0:07:55.56,0:07:58.27,Style_CN,,0000,0000,0000,,-你们到了 -我帮你买了巴罗洛\N{\rStyle_Foreign}-You made it. -Yeah, I got you some Barolo.
+Dialogue: 0,0:07:58.35,0:08:01.44,Style_CN,,0000,0000,0000,,巴罗洛红酒？谢谢，你不必送的\N{\rStyle_Foreign}-Barolo? -Mm-hmm. Thanks. You didn't have to do that.
+Dialogue: 0,0:08:01.52,0:08:03.27,Style_CN,,0000,0000,0000,,我发现了\N{\rStyle_Foreign}I can see that now.
+Dialogue: 0,0:08:03.36,0:08:06.65,Style_CN,,0000,0000,0000,,-记得葛瑞丝吗？ -记得 你好吗？葛瑞丝？\N{\rStyle_Foreign}-You remember Grace? -I do. How you doing Grace?
+Dialogue: 0,0:08:06.74,0:08:09.53,Style_CN,,0000,0000,0000,,无意冒犯 但我很容易想起过去的创伤\N{\rStyle_Foreign}No offense, but I get triggered pretty easily.
+Dialogue: 0,0:08:10.49,0:08:11.32,Style_CN,,0000,0000,0000,,什么意思？\N{\rStyle_Foreign}What's "triggered?"
+Dialogue: 0,0:08:12.87,0:08:14.28,Style_CN,,0000,0000,0000,,就是创伤的回忆\N{\rStyle_Foreign}Triggered.
+Dialogue: 0,0:08:14.37,0:08:16.70,Style_CN,,0000,0000,0000,,那天你用水瓶打弗雷德\N{\rStyle_Foreign}The other day when you hit Fred with the water bottle.
+Dialogue: 0,0:08:17.25,0:08:19.04,Style_CN,,0000,0000,0000,,抱歉，我会更小心的\N{\rStyle_Foreign}Sorry, I'll be more careful.
+Dialogue: 0,0:08:23.08,0:08:24.09,Style_CN,,0000,0000,0000,,她有点脆弱\N{\rStyle_Foreign}-A little fragile. -Ha.
+Dialogue: 0,0:08:26.38,0:08:29.97,Style_CN,,0000,0000,0000,,看到了吗？联邦探员突袭斯提沃特那间药房？\N{\rStyle_Foreign}Did you see? The Feds raided that dispensary at Stillwater?
+Dialogue: 0,0:08:30.05,0:08:31.30,Style_CN,,0000,0000,0000,,我来了算你走运\N{\rStyle_Foreign}You're lucky I came around.
+Dialogue: 0,0:08:32.43,0:08:35.39,Style_CN,,0000,0000,0000,,-对，我的德怀特骑士 -真好笑\N{\rStyle_Foreign}-Yeah, my Dwight Knight. -Yeah? Wise guy.
+Dialogue: 0,0:08:36.14,0:08:38.73,Style_CN,,0000,0000,0000,,-他是怎么回事？ -该死\N{\rStyle_Foreign}-What's his story? -Oh, shit.
+Dialogue: 0,0:08:38.81,0:08:40.48,Style_CN,,0000,0000,0000,,克林特\N{\rStyle_Foreign}Hey, Clint!
+Dialogue: 0,0:08:41.23,0:08:42.35,Style_CN,,0000,0000,0000,,能带他去山顶道吗？\N{\rStyle_Foreign}Will you take him to Hillcrest?
+Dialogue: 0,0:08:42.44,0:08:44.77,Style_CN,,0000,0000,0000,,-气球里是什么？ -氧化亚氮\N{\rStyle_Foreign}-What's in that balloon? -N2O.
+Dialogue: 0,0:08:45.52,0:08:49.03,Style_CN,,0000,0000,0000,,笑气 一颗笑气气球五元？\N{\rStyle_Foreign}-Nitrous oxide. -$5 a pop for laughing gas?
+Dialogue: 0,0:08:49.11,0:08:51.66,Style_CN,,0000,0000,0000,,奥加拉拉乐园卖十元\N{\rStyle_Foreign}They sell it for ten at Ogallala-Land.
+Dialogue: 0,0:08:51.74,0:08:53.91,Style_CN,,0000,0000,0000,,奥什么乐园？\N{\rStyle_Foreign}Wha-- la- what land?
+Dialogue: 0,0:08:53.99,0:08:56.83,Style_CN,,0000,0000,0000,,奥加拉拉乐园，是个音乐节\N{\rStyle_Foreign}Ogallala-Land. It's a music festival.
+Dialogue: 0,0:08:57.62,0:08:58.70,Style_CN,,0000,0000,0000,,他们是谁？\N{\rStyle_Foreign}And who are they?
+Dialogue: 0,0:08:59.62,0:09:03.63,Style_CN,,0000,0000,0000,,他们很特别\N{\rStyle_Foreign}They are, um... different.
+Dialogue: 0,0:09:05.92,0:09:08.46,Style_CN,,0000,0000,0000,,他们不属于这个社区\N{\rStyle_Foreign}They're not really a part of the community.
+Dialogue: 0,0:09:13.93,0:09:15.35,Style_CN,,0000,0000,0000,,-你来了 -怎么了？\N{\rStyle_Foreign}-Hey. -What's going on?
+Dialogue: 0,0:09:15.43,0:09:16.55,Style_CN,,0000,0000,0000,,谢谢\N{\rStyle_Foreign}-Thanks.
+Dialogue: 0,0:09:16.64,0:09:18.10,Style_CN,,0000,0000,0000,,我问你一件事\N{\rStyle_Foreign}Let me ask you something.
+Dialogue: 0,0:09:19.22,0:09:22.98,Style_CN,,0000,0000,0000,,一个气瓶的气能装多少颗气球？\N{\rStyle_Foreign}How many balloons do you think you get out of one of the tanks?
+Dialogue: 0,0:09:23.06,0:09:25.81,Style_CN,,0000,0000,0000,,350颗 怎么了？\N{\rStyle_Foreign}350. Why?
+Dialogue: 0,0:09:26.44,0:09:28.19,Style_CN,,0000,0000,0000,,没什么，我喜欢数字\N{\rStyle_Foreign}Nothing. I like numbers.
+Dialogue: 0,0:09:36.03,0:09:37.03,Style_CN,,0000,0000,0000,,（野马酒馆）
+Dialogue: 0,0:09:37.12,0:09:38.87,Style_CN,,0000,0000,0000,,你对氧化亚氮了解多少？\N{\rStyle_Foreign}What do you know about nitrous oxide?
+Dialogue: 0,0:09:38.95,0:09:40.58,Style_CN,,0000,0000,0000,,那是派对毒品\N{\rStyle_Foreign}Party drug.
+Dialogue: 0,0:09:40.66,0:09:42.00,Style_CN,,0000,0000,0000,,我跟一个年轻人谈过\N{\rStyle_Foreign}I was talking to this kid.
+Dialogue: 0,0:09:42.54,0:09:46.13,Style_CN,,0000,0000,0000,,他说一个气瓶可以装满350颗气球\N{\rStyle_Foreign}He says one of those tanks makes about 350 balloons
+Dialogue: 0,0:09:46.21,0:09:47.63,Style_CN,,0000,0000,0000,,一颗卖10元\N{\rStyle_Foreign}at $10 a pop.
+Dialogue: 0,0:09:48.13,0:09:50.42,Style_CN,,0000,0000,0000,,他还说镇上要办演唱会\N{\rStyle_Foreign}He also said there's this concert coming to town,
+Dialogue: 0,0:09:50.51,0:09:51.72,Style_CN,,0000,0000,0000,,名字很拗口\N{\rStyle_Foreign}something with a crazy name.
+Dialogue: 0,0:09:51.80,0:09:54.09,Style_CN,,0000,0000,0000,,-奥加拉拉乐园音乐节 -对\N{\rStyle_Foreign}-Ogallala-Land Festival. -Right.
+Dialogue: 0,0:09:54.59,0:09:57.01,Style_CN,,0000,0000,0000,,假设你有十个气瓶\N{\rStyle_Foreign}Now, let's just say you got ten tanks there,
+Dialogue: 0,0:09:57.10,0:09:59.01,Style_CN,,0000,0000,0000,,三个晚上，一颗十元\N{\rStyle_Foreign}three nights, $10 a pop.
+Dialogue: 0,0:10:00.14,0:10:02.93,Style_CN,,0000,0000,0000,,大概十万多元 没错\N{\rStyle_Foreign}-It's a little over 100 grand. -That's right.
+Dialogue: 0,0:10:05.48,0:10:06.94,Style_CN,,0000,0000,0000,,我能拿到多少？\N{\rStyle_Foreign}So, how do I figure in all this?
+Dialogue: 0,0:10:10.19,0:10:13.57,Style_CN,,0000,0000,0000,,严格来说，这是餐厅吧？\N{\rStyle_Foreign}Technically, this is a restaurant, right?
+Dialogue: 0,0:10:13.65,0:10:15.49,Style_CN,,0000,0000,0000,,有待商榷，但严格来说没错\N{\rStyle_Foreign}That's debatable, but yeah, technically,
+Dialogue: 0,0:10:15.57,0:10:17.53,Style_CN,,0000,0000,0000,,所以你可以大量购买氮气\N{\rStyle_Foreign}So you can buy nitrous in bulk.
+Dialogue: 0,0:10:18.37,0:10:20.79,Style_CN,,0000,0000,0000,,就像你会突然需要大量的发泡鲜奶油\N{\rStyle_Foreign}Like, if you had a sudden need for a ton of whipped cream,
+Dialogue: 0,0:10:22.83,0:10:25.71,Style_CN,,0000,0000,0000,,仔细想想，我可能真的需要\N{\rStyle_Foreign}Come to think of it, I just might.
+Dialogue: 0,0:10:41.18,0:10:43.27,Style_CN,,0000,0000,0000,,今天是大日子，你感觉如何？\N{\rStyle_Foreign}It's a big day today. How you feeling?
+Dialogue: 0,0:10:43.35,0:10:44.98,Style_CN,,0000,0000,0000,,开什么玩笑？等我拿到驾照\N{\rStyle_Foreign}-How you feeling? -You kidding? When I get my license,
+Dialogue: 0,0:10:45.06,0:10:47.81,Style_CN,,0000,0000,0000,,我就能带美女佩姬苏去汽车电影院了\N{\rStyle_Foreign}I'll be able to take pretty Peggy Sue -to the drive-in.
+Dialogue: 0,0:11:13.05,0:11:14.26,Style_CN,,0000,0000,0000,,你在想什么？\N{\rStyle_Foreign}What's on your mind?
+Dialogue: 0,0:11:15.09,0:11:17.26,Style_CN,,0000,0000,0000,,好，我知道你觉得我在开玩笑\N{\rStyle_Foreign}Okay, I know you think it's some type of joke
+Dialogue: 0,0:11:17.34,0:11:18.89,Style_CN,,0000,0000,0000,,但你看过「四海好家伙」吗？\N{\rStyle_Foreign}or something, but you seen Goodfellas?
+Dialogue: 0,0:11:18.97,0:11:22.35,Style_CN,,0000,0000,0000,,雷李欧塔只有一半意大利血统\N{\rStyle_Foreign}Ray Liotta, he was only half Italian,
+Dialogue: 0,0:11:22.43,0:11:24.18,Style_CN,,0000,0000,0000,,但他还是黑帮的内核人物\N{\rStyle_Foreign}but he was still in the thick of that shit.
+Dialogue: 0,0:11:25.64,0:11:28.56,Style_CN,,0000,0000,0000,,他算是高端干部，对吧？\N{\rStyle_Foreign}So, he was, like, a high level associate, right?
+Dialogue: 0,0:11:28.65,0:11:30.56,Style_CN,,0000,0000,0000,,我五年后也能变成他那样\N{\rStyle_Foreign}I can be like that in five years.
+Dialogue: 0,0:11:31.11,0:11:34.48,Style_CN,,0000,0000,0000,,你知道雷李欧塔饰演的亨利希尔\N{\rStyle_Foreign}You realize Henry Hill, Ray Liotta's character,
+Dialogue: 0,0:11:34.57,0:11:37.49,Style_CN,,0000,0000,0000,,他和他的家人差点被干掉吗？\N{\rStyle_Foreign}came that close to getting whacked? Him and his family.
+Dialogue: 0,0:11:37.57,0:11:40.12,Style_CN,,0000,0000,0000,,我不会做那种蠢事，我会放聪明点\N{\rStyle_Foreign}Okay, well, I wouldn't do that dumb shit, you know, I'd be smart about it.
+Dialogue: 0,0:11:40.20,0:11:41.91,Style_CN,,0000,0000,0000,,想变聪明？去上大学\N{\rStyle_Foreign}Wanna be smart? Go to college.
+Dialogue: 0,0:11:43.12,0:11:45.62,Style_CN,,0000,0000,0000,,我试过了，不适合我\N{\rStyle_Foreign}I already tried that and it's not for me.
+Dialogue: 0,0:11:46.33,0:11:49.50,Style_CN,,0000,0000,0000,,课程表、课程、成绩等等\N{\rStyle_Foreign}Schedules, your curriculum, grades and all of that.
+Dialogue: 0,0:11:49.58,0:11:52.09,Style_CN,,0000,0000,0000,,-这才是重点 -什么？\N{\rStyle_Foreign}-That's the whole point. -What is?
+Dialogue: 0,0:11:52.17,0:11:55.30,Style_CN,,0000,0000,0000,,你以为有人在乎你主修什么吗？\N{\rStyle_Foreign}Do you think anyone really gives a shit about what your major is?
+Dialogue: 0,0:11:55.38,0:11:58.17,Style_CN,,0000,0000,0000,,要读英国文学还是生物学都随便你\N{\rStyle_Foreign}English literature, biology, whatever.
+Dialogue: 0,0:11:58.26,0:12:02.68,Style_CN,,0000,0000,0000,,大学文凭的意义就是让潜在雇主\N{\rStyle_Foreign}The whole point of a college degree is to show a potential employer
+Dialogue: 0,0:12:02.76,0:12:06.22,Style_CN,,0000,0000,0000,,看到你连续四年出现在同一个地方\N{\rStyle_Foreign}that you showed up someplace four years in a row,
+Dialogue: 0,0:12:06.31,0:12:11.06,Style_CN,,0000,0000,0000,,好好地准时完成了一系列任务\N{\rStyle_Foreign}completed a series of tasks reasonably well, and on time.
+Dialogue: 0,0:12:11.15,0:12:12.77,Style_CN,,0000,0000,0000,,如果他雇用你\N{\rStyle_Foreign}So if he hires you,
+Dialogue: 0,0:12:12.86,0:12:17.36,Style_CN,,0000,0000,0000,,你很有可能会每天出现 而且不会搞砸他的生意\N{\rStyle_Foreign}there's a semi-decent chance that you'll show up there every day and not fuck his business up.
+Dialogue: 0,0:12:17.44,0:12:19.40,Style_CN,,0000,0000,0000,,你觉得这是大学的意义？\N{\rStyle_Foreign}That's what you think college is about?
+Dialogue: 0,0:12:19.49,0:12:22.07,Style_CN,,0000,0000,0000,,还有喝啤酒和上床\N{\rStyle_Foreign}That, drinking beer and getting laid.
+Dialogue: 0,0:12:25.08,0:12:30.33,Style_CN,,0000,0000,0000,,（公共安全部）
+Dialogue: 0,0:12:41.43,0:12:43.09,Style_CN,,0000,0000,0000,,这些家伙一点都没变\N{\rStyle_Foreign}These guys never change.
+Dialogue: 0,0:12:47.52,0:12:48.73,Style_CN,,0000,0000,0000,,-早安 -早安\N{\rStyle_Foreign}-Morning. -Good morning.
+Dialogue: 0,0:12:49.64,0:12:50.89,Style_CN,,0000,0000,0000,,我是保罗奇弗斯\N{\rStyle_Foreign}-I'm Paul Cheevers. -Mm-hmm.
+Dialogue: 0,0:12:52.15,0:12:54.77,Style_CN,,0000,0000,0000,,你的主考官，曼弗雷迪先生\N{\rStyle_Foreign}I'll be administering your test Mr. Manfredi.
+Dialogue: 0,0:12:54.86,0:12:57.61,Style_CN,,0000,0000,0000,,-叫我德怀特就好 -好，德怀特\N{\rStyle_Foreign}No, call me Dwight. -Okay, Dwight.
+Dialogue: 0,0:12:57.69,0:12:59.78,Style_CN,,0000,0000,0000,,-好，保罗 -如果你准备好了\N{\rStyle_Foreign}-Okay, Paul. Well, if you're ready...
+Dialogue: 0,0:13:01.03,0:13:02.86,Style_CN,,0000,0000,0000,,就请你开出去，然后左转\N{\rStyle_Foreign}let's have you pull out and make a left.
+Dialogue: 0,0:13:05.45,0:13:07.83,Style_CN,,0000,0000,0000,,真是的，该死\N{\rStyle_Foreign}Fuck. Goddamnit.
+Dialogue: 0,0:13:13.58,0:13:14.96,Style_CN,,0000,0000,0000,,我有一阵子没开了\N{\rStyle_Foreign}Been a while.
+Dialogue: 0,0:13:15.04,0:13:16.21,Style_CN,,0000,0000,0000,,开出去左转\N{\rStyle_Foreign}So just pull out and make a left
+Dialogue: 0,0:13:16.29,0:13:17.46,Style_CN,,0000,0000,0000,,-我们从那里开始 -好\N{\rStyle_Foreign}that's where we are going to start off,
+Dialogue: 0,0:13:17.55,0:13:19.26,Style_CN,,0000,0000,0000,,左转，很好\N{\rStyle_Foreign}just make a left, okay.
+Dialogue: 0,0:13:22.63,0:13:24.14,Style_CN,,0000,0000,0000,,你是新手驾驶吗？\N{\rStyle_Foreign}So, you a new driver?
+Dialogue: 0,0:13:24.22,0:13:26.55,Style_CN,,0000,0000,0000,,不是，开什么玩笑，我开了一辈子了\N{\rStyle_Foreign}Nah, you kidding? I've been driving my whole life,
+Dialogue: 0,0:13:26.64,0:13:30.60,Style_CN,,0000,0000,0000,,我刚从纽约搬过来 他们说我得再考一次驾照\N{\rStyle_Foreign}I just relocated from New York and they said I had to take a test again.
+Dialogue: 0,0:13:31.56,0:13:34.35,Style_CN,,0000,0000,0000,,-我在1980年代去过纽约 -全盛时期\N{\rStyle_Foreign}I went to New York once in the '80s. The heyday.
+Dialogue: 0,0:13:34.44,0:13:36.77,Style_CN,,0000,0000,0000,,我和父母被一个拿武士刀的人抢劫\N{\rStyle_Foreign}Parents and I got mugged by a guy with a samurai sword.
+Dialogue: 0,0:13:37.86,0:13:40.61,Style_CN,,0000,0000,0000,,不是每个人都适合纽约 请在前面右转\N{\rStyle_Foreign}-It's not for everybody. -Let's have you make a right.
+Dialogue: 0,0:13:50.20,0:13:53.50,Style_CN,,0000,0000,0000,,过了这个红绿灯后靠边停 然后三点调头\N{\rStyle_Foreign}After this light let's have you pull over and make a K turn.
+Dialogue: 0,0:13:53.58,0:13:54.75,Style_CN,,0000,0000,0000,,好的\N{\rStyle_Foreign}Okey-doke.
+Dialogue: 0,0:14:00.34,0:14:02.38,Style_CN,,0000,0000,0000,,-保罗，我表现如何？ -好极了\N{\rStyle_Foreign}-So, Paul, how am I doing? -Excellent.
+Dialogue: 0,0:14:02.47,0:14:04.38,Style_CN,,0000,0000,0000,,你显然经验丰富，有些孩子…\N{\rStyle_Foreign}It's obvious that you're an experienced driver. Some of these kids--
+Dialogue: 0,0:14:04.47,0:14:05.59,Style_CN,,0000,0000,0000,,趴下\N{\rStyle_Foreign}-Get down!
+Dialogue: 0,0:14:06.76,0:14:10.72,Style_CN,,0000,0000,0000,,-天啊，我中枪了，天啊 -趴好\N{\rStyle_Foreign}Oh, God! Oh, God, I'm hit! Oh, God! Stay down!
+Dialogue: 0,0:14:22.86,0:14:24.99,Style_CN,,0000,0000,0000,,天啊…\N{\rStyle_Foreign}Oh, God! Oh!
+Dialogue: 0,0:14:31.66,0:14:33.83,Style_CN,,0000,0000,0000,,你在做什么？停车\N{\rStyle_Foreign}What are you doing? Pull over!
+Dialogue: 0,0:14:38.13,0:14:40.50,Style_CN,,0000,0000,0000,,天啊，你会害死我们的，拜托\N{\rStyle_Foreign}Stop! You're going to get us killed!
+Dialogue: 0,0:15:07.95,0:15:10.12,Style_CN,,0000,0000,0000,,天啊，你在做什么？\N{\rStyle_Foreign}Oh, God! What are you doing?
+Dialogue: 0,0:15:10.20,0:15:12.70,Style_CN,,0000,0000,0000,,我需要去医院，送我去医院\N{\rStyle_Foreign}I need a hospital! Get me to a hospital!
+Dialogue: 0,0:15:13.20,0:15:16.12,Style_CN,,0000,0000,0000,,-我需要… -听好 闭嘴\N{\rStyle_Foreign}-I need a hos-- -Look! Shut the fuck up.
+Dialogue: 0,0:15:30.85,0:15:32.22,Style_CN,,0000,0000,0000,,我的老天爷啊\N{\rStyle_Foreign}Jesus, Mary and Joseph!
+Dialogue: 0,0:15:50.16,0:15:51.20,Style_CN,,0000,0000,0000,,可恶
+Dialogue: 0,0:15:51.28,0:15:52.33,Style_CN,,0000,0000,0000,,我觉得我快死了\N{\rStyle_Foreign}I think I'm dying.
+Dialogue: 0,0:15:53.37,0:15:55.95,Style_CN,,0000,0000,0000,,你不会死的，你会死的话早就死了\N{\rStyle_Foreign}You're not dying, if you were dying you'd already be dead.
+Dialogue: 0,0:15:57.37,0:16:00.00,Style_CN,,0000,0000,0000,,-你在做什么？ -我看到部分车牌\N{\rStyle_Foreign}-What are you doing? -I got a partial plate.
+Dialogue: 0,0:16:00.38,0:16:02.17,Style_CN,,0000,0000,0000,,血不够多，过来\N{\rStyle_Foreign}-Come here.
+Dialogue: 0,0:16:02.25,0:16:03.59,Style_CN,,0000,0000,0000,,住手，会感染的\N{\rStyle_Foreign}-Stop! You're gonna infect it!
+Dialogue: 0,0:16:04.88,0:16:07.22,Style_CN,,0000,0000,0000,,9F\N{\rStyle_Foreign}9, F.
+Dialogue: 0,0:16:10.64,0:16:14.18,Style_CN,,0000,0000,0000,,听好 你什么都没看到，保罗\N{\rStyle_Foreign}Listen, you didn't see anything Paul.
+Dialogue: 0,0:16:14.26,0:16:16.56,Style_CN,,0000,0000,0000,,什么都没看到，懂吗？\N{\rStyle_Foreign}Nothing. Okay?
+Dialogue: 0,0:16:18.10,0:16:19.73,Style_CN,,0000,0000,0000,,你们都没事吧？\N{\rStyle_Foreign}Everybody okay?
+Dialogue: 0,0:16:19.81,0:16:21.60,Style_CN,,0000,0000,0000,,（杜威大道）
+Dialogue: 0,0:16:21.69,0:16:23.15,Style_CN,,0000,0000,0000,,午安，警官\N{\rStyle_Foreign}-You okay? -Afternoon, officer.
+Dialogue: 0,0:16:23.23,0:16:26.19,Style_CN,,0000,0000,0000,,你在考驾照，在等红绿灯，然后…\N{\rStyle_Foreign}So you're at the light taking your driver's test, and then--
+Dialogue: 0,0:16:26.28,0:16:27.65,Style_CN,,0000,0000,0000,,然后有人突然冒出来\N{\rStyle_Foreign}Someone comes out of nowhere
+Dialogue: 0,0:16:27.74,0:16:29.65,Style_CN,,0000,0000,0000,,从另一辆车上朝我们开枪\N{\rStyle_Foreign}and starts shooting at us from another car.
+Dialogue: 0,0:16:29.74,0:16:32.49,Style_CN,,0000,0000,0000,,毫无理由，直接开枪？\N{\rStyle_Foreign}Unprovoked. Just, boom, boom, boom?
+Dialogue: 0,0:16:32.57,0:16:34.08,Style_CN,,0000,0000,0000,,就像我之前说的，26枪\N{\rStyle_Foreign}Like I said 26 times before.
+Dialogue: 0,0:16:34.16,0:16:37.66,Style_CN,,0000,0000,0000,,另一辆车呢？不知道厂牌、型号或颜色？\N{\rStyle_Foreign}And this other car, no make, model or color?
+Dialogue: 0,0:16:37.75,0:16:39.66,Style_CN,,0000,0000,0000,,一切发生得太快，有可乐吗？\N{\rStyle_Foreign}It happened so fast. Do you have a Coke?
+Dialogue: 0,0:16:39.75,0:16:40.58,Style_CN,,0000,0000,0000,,等一下再给你\N{\rStyle_Foreign}In a minute.
+Dialogue: 0,0:16:41.92,0:16:43.38,Style_CN,,0000,0000,0000,,我们在系统里查过你的名字\N{\rStyle_Foreign}You know, we ran your name through the system.
+Dialogue: 0,0:16:43.46,0:16:44.88,Style_CN,,0000,0000,0000,,那你知道我是狮子座\N{\rStyle_Foreign}Then you know I'm a Leo.
+Dialogue: 0,0:16:44.96,0:16:46.63,Style_CN,,0000,0000,0000,,你有很多前科，曼弗雷迪先生\N{\rStyle_Foreign}You've got a lot of priors, Mr. Manfredi.
+Dialogue: 0,0:16:46.71,0:16:49.30,Style_CN,,0000,0000,0000,,那是前科，我坐过牢了\N{\rStyle_Foreign}Priors is the key word. I did my time.
+Dialogue: 0,0:16:49.38,0:16:51.47,Style_CN,,0000,0000,0000,,你不是小角色，这是肯定的\N{\rStyle_Foreign}You are no lightweight, that's for sure.
+Dialogue: 0,0:16:51.55,0:16:54.18,Style_CN,,0000,0000,0000,,我可能会因为差点中枪被起诉？\N{\rStyle_Foreign}So, I might be charged with almost getting shot?
+Dialogue: 0,0:16:54.26,0:16:57.47,Style_CN,,0000,0000,0000,,因为我想就算在奥克拉荷马 那也不算犯罪\N{\rStyle_Foreign}'Cause I don't think that's a crime, even in Oklahoma.
+Dialogue: 0,0:16:57.56,0:16:59.64,Style_CN,,0000,0000,0000,,等你做完笔录，我们就会释放你\N{\rStyle_Foreign}Once your statement's complete, we'll release you.
+Dialogue: 0,0:16:59.73,0:17:02.35,Style_CN,,0000,0000,0000,,「释放」？我被拘留了？\N{\rStyle_Foreign}"Release?" -I'm being held?
+Dialogue: 0,0:17:02.44,0:17:03.81,Style_CN,,0000,0000,0000,,不一定\N{\rStyle_Foreign}- Not necessarily.
+Dialogue: 0,0:17:04.44,0:17:06.52,Style_CN,,0000,0000,0000,,我们只是想听听你的说法\N{\rStyle_Foreign}We just want to hear your version of things.
+Dialogue: 0,0:17:06.61,0:17:08.74,Style_CN,,0000,0000,0000,,比如是谁想置你于死地\N{\rStyle_Foreign}Like, who it is might want you dead.
+Dialogue: 0,0:17:08.82,0:17:10.07,Style_CN,,0000,0000,0000,,说真的\N{\rStyle_Foreign}Honestly...
+Dialogue: 0,0:17:11.28,0:17:14.57,Style_CN,,0000,0000,0000,,我想不管是谁干的 都是冲着驾驶教练来的\N{\rStyle_Foreign}I think whoever did this had it out for the driving instructor.
+Dialogue: 0,0:17:15.28,0:17:17.87,Style_CN,,0000,0000,0000,,我猜他有让很多人没能考到驾照\N{\rStyle_Foreign}I got a feeling he failed a lot of people.
+Dialogue: 0,0:18:05.46,0:18:06.29,Style_CN,,0000,0000,0000,,你好\N{\rStyle_Foreign}Hey.
+Dialogue: 0,0:18:07.25,0:18:08.29,Style_CN,,0000,0000,0000,,你在这里做什么？\N{\rStyle_Foreign}What are you doing here?
+Dialogue: 0,0:18:08.38,0:18:10.55,Style_CN,,0000,0000,0000,,博克警官跟我说了，你没事吧？\N{\rStyle_Foreign}Officer Burke filled me in. You okay?
+Dialogue: 0,0:18:10.63,0:18:13.09,Style_CN,,0000,0000,0000,,我通过路考了\N{\rStyle_Foreign}I passed my driving test, there is that.
+Dialogue: 0,0:18:13.59,0:18:14.76,Style_CN,,0000,0000,0000,,恭喜\N{\rStyle_Foreign}Congratulations.
+Dialogue: 0,0:18:14.84,0:18:16.22,Style_CN,,0000,0000,0000,,说真的，你来做什么？\N{\rStyle_Foreign}Seriously, what are you doing here?
+Dialogue: 0,0:18:17.89,0:18:20.22,Style_CN,,0000,0000,0000,,无线电说有枪击案 还提到了你的名字\N{\rStyle_Foreign}Came over the radio, there was a shooting, they mentioned your name.
+Dialogue: 0,0:18:27.02,0:18:28.19,Style_CN,,0000,0000,0000,,你知道你可以走了吧？\N{\rStyle_Foreign}You know you're free to go, right?
+Dialogue: 0,0:18:29.61,0:18:32.32,Style_CN,,0000,0000,0000,,怎么回事？烟酒枪械管理局为何要插手？\N{\rStyle_Foreign}What the fuck's going on? Why is the ATF butting in?
+Dialogue: 0,0:18:35.20,0:18:38.62,Style_CN,,0000,0000,0000,,他在参与更大的调查 我只能说这么多\N{\rStyle_Foreign}He's part of a bigger investigation, that's all I can say.
+Dialogue: 0,0:18:38.70,0:18:41.29,Style_CN,,0000,0000,0000,,-只能还是只会？ -介于两者之间\N{\rStyle_Foreign}-Can or will?
+Dialogue: 0,0:18:44.75,0:18:47.50,Style_CN,,0000,0000,0000,,你不必请我吃晚餐的\N{\rStyle_Foreign}You know, you didn't have to buy me dinner.
+Dialogue: 0,0:18:47.58,0:18:51.75,Style_CN,,0000,0000,0000,,还是这是为了弥补 我们上次短暂的见面？\N{\rStyle_Foreign}Or is this to make up for the brevity of our last encounter?
+Dialogue: 0,0:18:56.43,0:18:59.39,Style_CN,,0000,0000,0000,,对一个刚中枪的人来说 你胃口还真好\N{\rStyle_Foreign}Got a pretty good appetite for someone who was just shot at.
+Dialogue: 0,0:18:59.47,0:19:02.01,Style_CN,,0000,0000,0000,,如果每次有人想伤害我，我就不吃饭\N{\rStyle_Foreign}If I stopped eating every time someone tried to hurt me
+Dialogue: 0,0:19:02.10,0:19:03.06,Style_CN,,0000,0000,0000,,我会瘦成皮包骨\N{\rStyle_Foreign}I'd be a skeleton.
+Dialogue: 0,0:19:04.18,0:19:05.14,Style_CN,,0000,0000,0000,,你有头绪吗？\N{\rStyle_Foreign}You got any ideas?
+Dialogue: 0,0:19:07.10,0:19:09.40,Style_CN,,0000,0000,0000,,是谁想要杀你？\N{\rStyle_Foreign}Who tried to hurt you?
+Dialogue: 0,0:19:11.73,0:19:14.03,Style_CN,,0000,0000,0000,,你在奥克拉荷马州 这个鬼地方做什么？\N{\rStyle_Foreign}What are you doing in Cow Pattie, Oklahoma?
+Dialogue: 0,0:19:15.61,0:19:18.16,Style_CN,,0000,0000,0000,,阻止坏人炸掉我们的国家\N{\rStyle_Foreign}Stopping bad guys from blowing up our country.
+Dialogue: 0,0:19:18.24,0:19:20.45,Style_CN,,0000,0000,0000,,你有参与昨天的爆炸案？\N{\rStyle_Foreign}You were involved with that explosion yesterday,
+Dialogue: 0,0:19:20.53,0:19:22.03,Style_CN,,0000,0000,0000,,那个引爆炸弹的家伙？\N{\rStyle_Foreign}-the guy with the bombs? -Mm-hmm.
+Dialogue: 0,0:19:23.74,0:19:27.08,Style_CN,,0000,0000,0000,,-大家都不太好受吧？ -总比卖保险好\N{\rStyle_Foreign}-Tough day at the office? -Beats selling insurance.
+Dialogue: 0,0:19:29.75,0:19:33.59,Style_CN,,0000,0000,0000,,看来我们都选择了 常会有烂事发生的工作\N{\rStyle_Foreign}Seems like both of us sought out careers with their share of tough days.
+Dialogue: 0,0:19:34.63,0:19:35.84,Style_CN,,0000,0000,0000,,你觉得是为什么？\N{\rStyle_Foreign}Why do you think that is?
+Dialogue: 0,0:19:37.05,0:19:38.80,Style_CN,,0000,0000,0000,,因为我们都是疯子\N{\rStyle_Foreign}Because we're both fucking crazy.
+Dialogue: 0,0:19:40.93,0:19:44.85,Style_CN,,0000,0000,0000,,天啊，终于有人发现这一点了\N{\rStyle_Foreign}Oh, man. Finally, someone addresses the elephant in the room.
+Dialogue: 0,0:19:45.60,0:19:47.52,Style_CN,,0000,0000,0000,,所以你离开纽约来到这里？\N{\rStyle_Foreign}So you left New York to come here?
+Dialogue: 0,0:19:49.77,0:19:51.61,Style_CN,,0000,0000,0000,,我之前待过其他几个地方\N{\rStyle_Foreign}I popped around a few places before.
+Dialogue: 0,0:19:52.94,0:19:56.19,Style_CN,,0000,0000,0000,,911事件前在海关工作，后来被招募\N{\rStyle_Foreign}I was in customs before 9/11, got recruited.
+Dialogue: 0,0:19:56.28,0:19:59.28,Style_CN,,0000,0000,0000,,-转到烟酒枪械管理局 -所以你被调到塔尔萨？\N{\rStyle_Foreign}-Switched to ATF. -So you transferred to Tulsa?
+Dialogue: 0,0:19:59.36,0:20:01.62,Style_CN,,0000,0000,0000,,不，他们要求我离开\N{\rStyle_Foreign}No, I was asked to leave.
+Dialogue: 0,0:20:02.24,0:20:04.29,Style_CN,,0000,0000,0000,,-要求？ -命令\N{\rStyle_Foreign}-Asked? -Ordered.
+Dialogue: 0,0:20:04.37,0:20:07.41,Style_CN,,0000,0000,0000,,所以我打包了自己和我的植物\N{\rStyle_Foreign}So I packed up myself and my plants
+Dialogue: 0,0:20:07.50,0:20:09.25,Style_CN,,0000,0000,0000,,还有我现在的前夫爱德华\N{\rStyle_Foreign}and my now ex-husband Edward and...
+Dialogue: 0,0:20:15.76,0:20:17.13,Style_CN,,0000,0000,0000,,当时我失控了\N{\rStyle_Foreign}I basically lost my shit.
+Dialogue: 0,0:20:18.05,0:20:20.72,Style_CN,,0000,0000,0000,,显然在烟酒枪械管理局眼里\N{\rStyle_Foreign}And apparently
+Dialogue: 0,0:20:20.80,0:20:23.64,Style_CN,,0000,0000,0000,,塔尔萨就像西伯利亚一样荒凉\N{\rStyle_Foreign}Tulsa is one of the ATF's many versions of Siberia.
+Dialogue: 0,0:20:23.72,0:20:24.85,Style_CN,,0000,0000,0000,,少来了\N{\rStyle_Foreign}Come on now.
+Dialogue: 0,0:20:25.89,0:20:29.77,Style_CN,,0000,0000,0000,,911事件？当时大家都有点失控\N{\rStyle_Foreign}9/11? It's not like everybody didn't lose their shit
+Dialogue: 0,0:20:29.85,0:20:32.81,Style_CN,,0000,0000,0000,,其实不是911事件后，是更晚\N{\rStyle_Foreign}-a little bit. -It wasn't 9/11, actually. It was later.
+Dialogue: 0,0:20:34.23,0:20:35.23,Style_CN,,0000,0000,0000,,911事件时\N{\rStyle_Foreign}9/11...
+Dialogue: 0,0:20:36.15,0:20:37.65,Style_CN,,0000,0000,0000,,我是明日之星\N{\rStyle_Foreign}I was a rockstar.
+Dialogue: 0,0:20:38.69,0:20:42.32,Style_CN,,0000,0000,0000,,警察优异表现奖章 警察杰出服务勋章\N{\rStyle_Foreign}Police Meritorious Service Medal. Police Distinguished Service Medal.
+Dialogue: 0,0:20:43.66,0:20:44.78,Style_CN,,0000,0000,0000,,他们爱我\N{\rStyle_Foreign}They loved me.
+Dialogue: 0,0:20:46.74,0:20:49.91,Style_CN,,0000,0000,0000,,-然后发生萨利事件 -萨利？\N{\rStyle_Foreign}-And then Sully happened. -Sully?
+Dialogue: 0,0:20:50.00,0:20:52.75,Style_CN,,0000,0000,0000,,把飞机降落在哈德逊河的机长？\N{\rStyle_Foreign}The guy who landed the plane in the Hudson River?
+Dialogue: 0,0:20:52.83,0:20:55.84,Style_CN,,0000,0000,0000,,我当时值四点到十二点的班 正要去上班\N{\rStyle_Foreign}I was doing a 4 to 12. Headed into work.
+Dialogue: 0,0:20:56.50,0:20:59.22,Style_CN,,0000,0000,0000,,我在第十二大道看见这架飞机\N{\rStyle_Foreign}I was on 12th Ave and I saw this plane...
+Dialogue: 0,0:21:00.01,0:21:02.01,Style_CN,,0000,0000,0000,,独自飞行，我心想…\N{\rStyle_Foreign}it was flying solo and I thought...
+Dialogue: 0,0:21:04.01,0:21:06.52,Style_CN,,0000,0000,0000,,「还能是什么？又来了」\N{\rStyle_Foreign}"What else could it be? Here we go again."
+Dialogue: 0,0:21:07.52,0:21:10.18,Style_CN,,0000,0000,0000,,我吓坏了 可以理解\N{\rStyle_Foreign}-I freaked out. -It's understandable.
+Dialogue: 0,0:21:10.27,0:21:11.60,Style_CN,,0000,0000,0000,,我这一行的人可不会\N{\rStyle_Foreign}Not in my line of work.
+Dialogue: 0,0:21:13.19,0:21:14.40,Style_CN,,0000,0000,0000,,如果在你的工作中\N{\rStyle_Foreign}What happens in your work...
+Dialogue: 0,0:21:15.69,0:21:20.61,Style_CN,,0000,0000,0000,,有人失控 让仰赖他的同事陷入危险\N{\rStyle_Foreign}If someone loses their shit and puts their... associate,
+Dialogue: 0,0:21:21.61,0:21:23.03,Style_CN,,0000,0000,0000,,该怎么办？\N{\rStyle_Foreign}someone who counts on them at risk?
+Dialogue: 0,0:21:24.20,0:21:25.87,Style_CN,,0000,0000,0000,,结果可能不太好\N{\rStyle_Foreign}Probably wouldn't turn out so well.
+Dialogue: 0,0:21:29.54,0:21:32.08,Style_CN,,0000,0000,0000,,你记得我们上次见面的时候吗？\N{\rStyle_Foreign}Do you remember the last time we were together?
+Dialogue: 0,0:21:32.16,0:21:33.04,Style_CN,,0000,0000,0000,,你说…\N{\rStyle_Foreign}You said...
+Dialogue: 0,0:21:34.25,0:21:36.75,Style_CN,,0000,0000,0000,,如果我在这里被逮捕 你完全帮不了我\N{\rStyle_Foreign}you couldn't help me if I got jammed up.
+Dialogue: 0,0:21:38.21,0:21:41.42,Style_CN,,0000,0000,0000,,我能说什么？看来我不太擅长我的工作\N{\rStyle_Foreign}What can I say? I guess I'm shitty at my job.
+Dialogue: 0,0:21:48.35,0:21:53.02,Style_CN,,0000,0000,0000,,这种事不能发生，也不会再发生\N{\rStyle_Foreign}This cannot and will not...
+Dialogue: 0,0:21:53.10,0:21:54.27,Style_CN,,0000,0000,0000,,-好吗？ -好\N{\rStyle_Foreign}-happen again, okay? -Okay.
+Dialogue: 0,0:21:56.02,0:21:57.52,Style_CN,,0000,0000,0000,,别笑了\N{\rStyle_Foreign}-Stop smiling.
+Dialogue: 0,0:21:58.36,0:21:59.86,Style_CN,,0000,0000,0000,,-不 -需要帮你穿鞋吗？\N{\rStyle_Foreign}No. You need some help with this shoe?
+Dialogue: 0,0:21:59.94,0:22:01.28,Style_CN,,0000,0000,0000,,不用，我可以，谢谢\N{\rStyle_Foreign}No, I've got it. Thank you.
+Dialogue: 0,0:22:01.36,0:22:03.03,Style_CN,,0000,0000,0000,,毕竟昨晚是我帮你脱掉的\N{\rStyle_Foreign}I helped you get it off.
+Dialogue: 0,0:22:03.53,0:22:04.49,Style_CN,,0000,0000,0000,,谢谢你的晚餐\N{\rStyle_Foreign}Thank you for dinner.
+Dialogue: 0,0:22:05.57,0:22:07.03,Style_CN,,0000,0000,0000,,史黛西\N{\rStyle_Foreign}Stacy.
+Dialogue: 0,0:22:07.12,0:22:09.37,Style_CN,,0000,0000,0000,,查到是谁想杀我再告诉我\N{\rStyle_Foreign}Let me know if you find out who tried to shoot me.
+Dialogue: 0,0:22:13.08,0:22:16.46,Style_CN,,0000,0000,0000,,（梅奥饭店）
+Dialogue: 0,0:22:16.54,0:22:20.09,Style_CN,,0000,0000,0000,,-真荣幸，你打来找我了 -我可能就没你这么开心了\N{\rStyle_Foreign}What do I owe the pleasure? I think the pleasure might be one sided.
+Dialogue: 0,0:22:20.17,0:22:21.09,Style_CN,,0000,0000,0000,,什么意思？\N{\rStyle_Foreign}What do you mean?
+Dialogue: 0,0:22:21.17,0:22:23.97,Style_CN,,0000,0000,0000,,昨天有人想杀我\N{\rStyle_Foreign}Somebody tried to kill me yesterday.
+Dialogue: 0,0:22:24.05,0:22:26.26,Style_CN,,0000,0000,0000,,什么？不可能，怎么回事？\N{\rStyle_Foreign}Whoa, what? Get the fuck out. What happened?
+Dialogue: 0,0:22:26.34,0:22:27.47,Style_CN,,0000,0000,0000,,我在等红灯\N{\rStyle_Foreign}Stopped at a light.
+Dialogue: 0,0:22:28.22,0:22:30.56,Style_CN,,0000,0000,0000,,-有人开枪 -是谁？\N{\rStyle_Foreign}-Guy started shooting. -Who was it?
+Dialogue: 0,0:22:31.72,0:22:33.52,Style_CN,,0000,0000,0000,,我还希望你能告诉我\N{\rStyle_Foreign}I was hoping you could tell me.
+Dialogue: 0,0:22:34.48,0:22:35.44,Style_CN,,0000,0000,0000,,我怎么会知道？\N{\rStyle_Foreign}How the fuck should I know?
+Dialogue: 0,0:22:35.52,0:22:38.73,Style_CN,,0000,0000,0000,,我只问你一次，你要老实回答\N{\rStyle_Foreign}I'm going to ask you this one time and you be straight with me.
+Dialogue: 0,0:22:39.52,0:22:41.32,Style_CN,,0000,0000,0000,,是文斯搞的鬼吗？\N{\rStyle_Foreign}Is this Vince's hand?
+Dialogue: 0,0:22:41.40,0:22:45.78,Style_CN,,0000,0000,0000,,我跟各方协调出公平的结果\N{\rStyle_Foreign}Hey, I mediated a fair outcome with all parties.
+Dialogue: 0,0:22:45.86,0:22:46.86,Style_CN,,0000,0000,0000,,问题已经解决了\N{\rStyle_Foreign}The issue is dead.
+Dialogue: 0,0:22:46.95,0:22:51.54,Style_CN,,0000,0000,0000,,你是说这个混蛋 不可能因为我打断他的下巴\N{\rStyle_Foreign}So you're telling me there's no chance of this punk going rogue on account of me breaking his jaw
+Dialogue: 0,0:22:51.62,0:22:53.16,Style_CN,,0000,0000,0000,,教训他的大嘴巴而抓狂？\N{\rStyle_Foreign}because of his big fucking mouth?
+Dialogue: 0,0:22:54.50,0:22:55.66,Style_CN,,0000,0000,0000,,他到底在说什么？\N{\rStyle_Foreign}What's he fucking saying?
+Dialogue: 0,0:22:58.38,0:23:00.46,Style_CN,,0000,0000,0000,,你很有种，你知道吗？\N{\rStyle_Foreign}You know, you got some fucking balls, -you know that?
+Dialogue: 0,0:23:00.54,0:23:03.26,Style_CN,,0000,0000,0000,,是吗？等有人想在等红灯时杀了你\N{\rStyle_Foreign}-Do I? Let someone try to take you out at a stoplight
+Dialogue: 0,0:23:03.34,0:23:05.22,Style_CN,,0000,0000,0000,,我们再听听你的嫌犯名单\N{\rStyle_Foreign}and we'll hear your list of suspects.
+Dialogue: 0,0:23:05.30,0:23:08.01,Style_CN,,0000,0000,0000,,你在暗示什么？我很软弱吗？\N{\rStyle_Foreign}What are you referring? That I'm weak?
+Dialogue: 0,0:23:08.09,0:23:10.39,Style_CN,,0000,0000,0000,,我连自己的手下都管不好？\N{\rStyle_Foreign}That I can't control my own fucking crew?
+Dialogue: 0,0:23:10.47,0:23:13.14,Style_CN,,0000,0000,0000,,我告诉文斯都结束了，一切就结束了\N{\rStyle_Foreign}I told Vince it's over. It's fucking over.
+Dialogue: 0,0:23:13.22,0:23:14.81,Style_CN,,0000,0000,0000,,你自尊心受创不关我的事，奇克\N{\rStyle_Foreign}Fuck your bruised ego, Chickie,
+Dialogue: 0,0:23:14.89,0:23:18.35,Style_CN,,0000,0000,0000,,我被一个戴滑雪面罩的孬种开枪攻击\N{\rStyle_Foreign}I got shot at by some ball-less sack of shit -in a ski mask.
+Dialogue: 0,0:23:18.44,0:23:20.77,Style_CN,,0000,0000,0000,,好，我懂，好吗？\N{\rStyle_Foreign}-Okay. I get it, all right?
+Dialogue: 0,0:23:22.07,0:23:23.48,Style_CN,,0000,0000,0000,,我也给你答案了\N{\rStyle_Foreign}And I gave you my answer.
+Dialogue: 0,0:23:24.32,0:23:28.03,Style_CN,,0000,0000,0000,,顺便说一下 先撇开你和我爸长年的友谊\N{\rStyle_Foreign}But by the way, your lifelong friendship with my father aside
+Dialogue: 0,0:23:28.11,0:23:30.41,Style_CN,,0000,0000,0000,,纯粹谈生意决策\N{\rStyle_Foreign}just as a pure fucking business decision,
+Dialogue: 0,0:23:30.49,0:23:32.79,Style_CN,,0000,0000,0000,,我一定是疯了才会想杀你\N{\rStyle_Foreign}I got to be out of my mind to take you out.
+Dialogue: 0,0:23:32.87,0:23:34.75,Style_CN,,0000,0000,0000,,你很会赚钱\N{\rStyle_Foreign}You're a great earner.
+Dialogue: 0,0:23:34.83,0:23:36.29,Style_CN,,0000,0000,0000,,当然，我在想什么？\N{\rStyle_Foreign}Of course. What was I thinking?
+Dialogue: 0,0:23:36.37,0:23:39.08,Style_CN,,0000,0000,0000,,我问你，你在外面有树敌吗？\N{\rStyle_Foreign}Now let me ask you, you make any enemies out there
+Dialogue: 0,0:23:39.17,0:23:41.42,Style_CN,,0000,0000,0000,,搞上某个牛仔的老婆之类的？\N{\rStyle_Foreign}fucking some cowboys wife or something?
+Dialogue: 0,0:23:41.50,0:23:42.75,Style_CN,,0000,0000,0000,,别侮辱我\N{\rStyle_Foreign}Don't insult me.
+Dialogue: 0,0:23:42.84,0:23:45.17,Style_CN,,0000,0000,0000,,你自己查出来，好吗？有消息通知我\N{\rStyle_Foreign}Well, you figure it out. Okay? You let me know.
+Dialogue: 0,0:23:45.92,0:23:47.80,Style_CN,,0000,0000,0000,,但你没事吧？我是说除此之外\N{\rStyle_Foreign}But you all right, though? I mean, otherwise.
+Dialogue: 0,0:23:49.01,0:23:50.43,Style_CN,,0000,0000,0000,,对，我很幸运\N{\rStyle_Foreign}Yeah, I'm blessed.
+Dialogue: 0,0:23:50.51,0:23:52.51,Style_CN,,0000,0000,0000,,你有九条命\N{\rStyle_Foreign}You with the nine fucking lives.
+Dialogue: 0,0:23:52.60,0:23:54.10,Style_CN,,0000,0000,0000,,我很高兴有人记得这点\N{\rStyle_Foreign}I'm glad somebody is counting.
+Dialogue: 0,0:23:55.35,0:23:57.27,Style_CN,,0000,0000,0000,,帮我亲一下你爸\N{\rStyle_Foreign}Give your father a kiss for me.
+Dialogue: 0,0:23:57.77,0:23:58.94,Style_CN,,0000,0000,0000,,好\N{\rStyle_Foreign}Yeah.
+Dialogue: 0,0:24:12.37,0:24:13.58,Style_CN,,0000,0000,0000,,暂停\N{\rStyle_Foreign}Stop.
+Dialogue: 0,0:24:14.20,0:24:15.58,Style_CN,,0000,0000,0000,,那是考兰沃崔\N{\rStyle_Foreign}That's Caolan Waltrip.
+Dialogue: 0,0:24:15.66,0:24:18.62,Style_CN,,0000,0000,0000,,他是一个飙车族帮派 黑石帮的老大\N{\rStyle_Foreign}He's the head of Black Macadam, a one percenter motorcycle gang.
+Dialogue: 0,0:24:19.29,0:24:21.58,Style_CN,,0000,0000,0000,,前几天我们包围炸弹客时他也有去\N{\rStyle_Foreign}He showed up during the standoff at the house the other day.
+Dialogue: 0,0:24:22.38,0:24:23.29,Style_CN,,0000,0000,0000,,不知道为什么\N{\rStyle_Foreign}For some reason,
+Dialogue: 0,0:24:23.38,0:24:25.96,Style_CN,,0000,0000,0000,,他和手下突然全副武装\N{\rStyle_Foreign}he and his crew are suddenly arming themselves to the teeth.
+Dialogue: 0,0:24:26.05,0:24:27.76,Style_CN,,0000,0000,0000,,致命武器攻击、杀人未遂\N{\rStyle_Foreign}Assault with a deadly weapon, attempted murder,
+Dialogue: 0,0:24:27.84,0:24:30.30,Style_CN,,0000,0000,0000,,窃盗未遂、杀人未遂\N{\rStyle_Foreign}attempted larceny, attempted murder.
+Dialogue: 0,0:24:30.38,0:24:33.22,Style_CN,,0000,0000,0000,,他因为重大持械抢劫 在亚地加服刑六年\N{\rStyle_Foreign}He did six years in Attica. Major armed robberies.
+Dialogue: 0,0:24:33.72,0:24:35.47,Style_CN,,0000,0000,0000,,被释放后又重操旧业\N{\rStyle_Foreign}Got released and picked up where he left off.
+Dialogue: 0,0:24:37.02,0:24:39.85,Style_CN,,0000,0000,0000,,那是艾格杜蒙，沃崔以前的狱友\N{\rStyle_Foreign}Ooh, that is Edgar Dumont. Former cell made of Waltrip's.
+Dialogue: 0,0:24:39.94,0:24:42.15,Style_CN,,0000,0000,0000,,就是那个炸死自己的疯子\N{\rStyle_Foreign}He's the lunatic who blew himself up.
+Dialogue: 0,0:24:45.07,0:24:46.28,Style_CN,,0000,0000,0000,,罗比楚卡和卡森派克\N{\rStyle_Foreign}Robbie Trucotte and Carson Pike.
+Dialogue: 0,0:24:46.36,0:24:48.99,Style_CN,,0000,0000,0000,,对，如果想接近沃崔\N{\rStyle_Foreign}Yeah, nobody gets within 20 feet of Waltrip
+Dialogue: 0,0:24:49.07,0:24:50.82,Style_CN,,0000,0000,0000,,一定要先过派克这一关\N{\rStyle_Foreign}without going through Pike first.
+Dialogue: 0,0:24:52.95,0:24:54.24,Style_CN,,0000,0000,0000,,这个家伙是谁？\N{\rStyle_Foreign}Who's this wacko?
+Dialogue: 0,0:24:54.33,0:24:57.54,Style_CN,,0000,0000,0000,,「萝西」萝珊哈灵顿\N{\rStyle_Foreign}That is Rochelle "Roxy" Harrington.
+Dialogue: 0,0:24:57.62,0:24:59.04,Style_CN,,0000,0000,0000,,她其实是军火专家\N{\rStyle_Foreign}She's actually a munitions expert.
+Dialogue: 0,0:24:59.12,0:25:02.04,Style_CN,,0000,0000,0000,,派驻阿富汗三次 沃崔很重视她的意见\N{\rStyle_Foreign}Did three tours in Afghanistan. She's got Waltrip's ear.
+Dialogue: 0,0:25:02.12,0:25:04.79,Style_CN,,0000,0000,0000,,她位阶这么高 我们却没什么她的信息\N{\rStyle_Foreign}Kinda thin file for someone moving that far up the food chain,
+Dialogue: 0,0:25:04.88,0:25:07.00,Style_CN,,0000,0000,0000,,可能只是升迁受阻才转换跑道的\N{\rStyle_Foreign}She probably hit the glass ceiling.
+Dialogue: 0,0:25:08.51,0:25:12.01,Style_CN,,0000,0000,0000,,杜蒙已经死了 我们该专心调查这三个人\N{\rStyle_Foreign}With Dumont out of the picture I think we focus on these three guys.
+Dialogue: 0,0:25:19.56,0:25:21.85,Style_CN,,0000,0000,0000,,-你好，保罗 -曼弗雷迪先生\N{\rStyle_Foreign}-Hello, Paul. -Mr. Manfredi.
+Dialogue: 0,0:25:22.90,0:25:25.27,Style_CN,,0000,0000,0000,,-真没想到 -这是我最起码能做的\N{\rStyle_Foreign}-This is unexpected. -Hey, it's the least I can do.
+Dialogue: 0,0:25:30.15,0:25:31.20,Style_CN,,0000,0000,0000,,看看这些好东西\N{\rStyle_Foreign}Look at all these goodies.
+Dialogue: 0,0:25:35.74,0:25:38.04,Style_CN,,0000,0000,0000,,-我可以用这个吗？ -应该可以\N{\rStyle_Foreign}-Okay if I use this? -I guess.
+Dialogue: 0,0:25:42.79,0:25:45.88,Style_CN,,0000,0000,0000,,谢谢，虽然没必要，但我很感激\N{\rStyle_Foreign}Thank you. Not necessary, but very much appreciated.
+Dialogue: 0,0:25:45.96,0:25:47.42,Style_CN,,0000,0000,0000,,不客气\N{\rStyle_Foreign}Don't mention it.
+Dialogue: 0,0:26:01.77,0:26:03.98,Style_CN,,0000,0000,0000,,警方知道是谁干的吗？\N{\rStyle_Foreign}So, the police, do they know who did it?
+Dialogue: 0,0:26:04.06,0:26:05.65,Style_CN,,0000,0000,0000,,他们没有头绪\N{\rStyle_Foreign}They're coming up short.
+Dialogue: 0,0:26:06.44,0:26:10.23,Style_CN,,0000,0000,0000,,人手太少了，我觉得你也许能帮忙\N{\rStyle_Foreign}They're understaffed. I was thinking maybe you could help out.
+Dialogue: 0,0:26:11.53,0:26:13.36,Style_CN,,0000,0000,0000,,-我？ -就是你，保罗\N{\rStyle_Foreign}-Me? -You, Paul. You.
+Dialogue: 0,0:26:14.66,0:26:15.99,Style_CN,,0000,0000,0000,,对了\N{\rStyle_Foreign}Oh.
+Dialogue: 0,0:26:16.91,0:26:19.41,Style_CN,,0000,0000,0000,,我有东西要给你，早日康复卡\N{\rStyle_Foreign}Got something for you. Get well card.
+Dialogue: 0,0:26:20.33,0:26:21.62,Style_CN,,0000,0000,0000,,打开看看\N{\rStyle_Foreign}Open it.
+Dialogue: 0,0:26:24.67,0:26:27.13,Style_CN,,0000,0000,0000,,-这是什么？ -看起来是一万元\N{\rStyle_Foreign}-What is this? -Looks like ten grand to me.
+Dialogue: 0,0:26:27.21,0:26:28.13,Style_CN,,0000,0000,0000,,一万元？\N{\rStyle_Foreign}-$10,000? -Shh!
+Dialogue: 0,0:26:30.46,0:26:34.30,Style_CN,,0000,0000,0000,,这是我至少能做的 补偿你的痛苦和折磨\N{\rStyle_Foreign}This is the least I can do to compensate for your pain and suffering.
+Dialogue: 0,0:26:35.59,0:26:37.18,Style_CN,,0000,0000,0000,,我不知道，这样不对吧\N{\rStyle_Foreign}I don't know, this seems wrong.
+Dialogue: 0,0:26:37.26,0:26:40.35,Style_CN,,0000,0000,0000,,你会觉得不对 是因为你觉得无功不受禄\N{\rStyle_Foreign}It only seems wrong because you feel like you didn't earn it,
+Dialogue: 0,0:26:40.43,0:26:42.43,Style_CN,,0000,0000,0000,,所以你就帮我一点忙\N{\rStyle_Foreign}so here is what we're going to do.
+Dialogue: 0,0:26:42.52,0:26:44.23,Style_CN,,0000,0000,0000,,那辆车是蓝色雪佛兰狂想\N{\rStyle_Foreign}It was a blue Chevy Caprice.
+Dialogue: 0,0:26:45.19,0:26:47.31,Style_CN,,0000,0000,0000,,这是车牌的前四个号码\N{\rStyle_Foreign}These are the first four numbers on the plate.
+Dialogue: 0,0:26:48.15,0:26:51.03,Style_CN,,0000,0000,0000,,我要你打给在监理所的朋友\N{\rStyle_Foreign}I want you to call your buddies down at the DMV
+Dialogue: 0,0:26:51.11,0:26:52.23,Style_CN,,0000,0000,0000,,看能查到什么\N{\rStyle_Foreign}and see what they come up with.
+Dialogue: 0,0:26:53.19,0:26:54.11,Style_CN,,0000,0000,0000,,警察不是应该…\N{\rStyle_Foreign}Shouldn't the police--
+Dialogue: 0,0:26:56.36,0:26:57.36,Style_CN,,0000,0000,0000,,我以你为荣，保罗\N{\rStyle_Foreign}I'm proud of you, Paul.
+Dialogue: 0,0:27:06.96,0:27:08.13,Style_CN,,0000,0000,0000,,这是重播\N{\rStyle_Foreign}It's a rerun.
+Dialogue: 0,0:27:13.05,0:27:14.42,Style_CN,,0000,0000,0000,,祝你早日康复\N{\rStyle_Foreign}Feel better
+Dialogue: 0,0:27:36.32,0:27:42.08,Style_CN,,0000,0000,0000,,（餐厅）
+Dialogue: 0,0:27:44.95,0:27:46.62,Style_CN,,0000,0000,0000,,那是什么？巧克力碎片？\N{\rStyle_Foreign}What's that, chocolate chip?
+Dialogue: 0,0:27:51.79,0:27:54.09,Style_CN,,0000,0000,0000,,这是什么？你的遣散费\N{\rStyle_Foreign}-What's this? -Your severance.
+Dialogue: 0,0:27:56.92,0:27:58.68,Style_CN,,0000,0000,0000,,看到车上的弹孔了吗？\N{\rStyle_Foreign}You see the bullet holes in that car?
+Dialogue: 0,0:27:58.76,0:28:01.26,Style_CN,,0000,0000,0000,,和你的头差不多高的 副驾驶座窗户也不见了？\N{\rStyle_Foreign}The missing windows where your head could have been?
+Dialogue: 0,0:28:02.30,0:28:03.14,Style_CN,,0000,0000,0000,,我看到了\N{\rStyle_Foreign}Yeah, I seen it.
+Dialogue: 0,0:28:04.47,0:28:05.97,Style_CN,,0000,0000,0000,,我不是来害你没命的\N{\rStyle_Foreign}I'm not here to get you killed.
+Dialogue: 0,0:28:06.89,0:28:09.73,Style_CN,,0000,0000,0000,,那辆车整晚停在你家门口已经够糟了\N{\rStyle_Foreign}It's bad enough that thing was parked in front of your house all night.
+Dialogue: 0,0:28:09.81,0:28:13.32,Style_CN,,0000,0000,0000,,万一你妈、你妹或有人经过时\N{\rStyle_Foreign}God forbid your mother, your sister, somebody walks by
+Dialogue: 0,0:28:13.40,0:28:14.57,Style_CN,,0000,0000,0000,,被误认成我怎么办？\N{\rStyle_Foreign}-and gets mistaken for me.
+Dialogue: 0,0:28:14.65,0:28:17.69,Style_CN,,0000,0000,0000,,我懂，好吗？我只是说我愿意付出代价\N{\rStyle_Foreign}-Look, I hear you, okay? I'm just saying that I'm willing to pay my dues.
+Dialogue: 0,0:28:17.78,0:28:21.03,Style_CN,,0000,0000,0000,,-什么代价？ -我知道你认为我很胆小，但我不是\N{\rStyle_Foreign}What dues? Look, I know you think I'm some punk ass bitch,
+Dialogue: 0,0:28:21.12,0:28:24.16,Style_CN,,0000,0000,0000,,我愿意努力，给我一个机会\N{\rStyle_Foreign}but I'm not, I'm willing to put the work in, -just give me a chance.
+Dialogue: 0,0:28:24.24,0:28:25.95,Style_CN,,0000,0000,0000,,-听着，小子 -我不是小子\N{\rStyle_Foreign}-Listen, kid. I'm not a kid.
+Dialogue: 0,0:28:26.04,0:28:27.87,Style_CN,,0000,0000,0000,,我25岁了，我懂其中的风险\N{\rStyle_Foreign}I'm 25 years old. I get it.
+Dialogue: 0,0:28:37.76,0:28:39.80,Style_CN,,0000,0000,0000,,是你选择留下的\N{\rStyle_Foreign}This is your choice.
+Dialogue: 0,0:28:42.47,0:28:43.47,Style_CN,,0000,0000,0000,,当然\N{\rStyle_Foreign}Fine.
+Dialogue: 0,0:28:47.89,0:28:49.18,Style_CN,,0000,0000,0000,,你需要什么？\N{\rStyle_Foreign}Now, what do you need?
+Dialogue: 0,0:28:49.27,0:28:52.06,Style_CN,,0000,0000,0000,,首先，我需要一辆新车\N{\rStyle_Foreign}First of all, I want a new car.
+Dialogue: 0,0:28:52.15,0:28:54.77,Style_CN,,0000,0000,0000,,-去找那个经销商 -没问题\N{\rStyle_Foreign}So go see that guy at the dealership. Done.
+Dialogue: 0,0:28:55.48,0:28:57.78,Style_CN,,0000,0000,0000,,不要领航者，也不要黑色\N{\rStyle_Foreign}And not a Navigator, and not black.
+Dialogue: 0,0:28:57.86,0:29:00.20,Style_CN,,0000,0000,0000,,-我知道了 -而且我要免费的\N{\rStyle_Foreign}-Oh, I get it. -And I want it for free.
+Dialogue: 0,0:29:01.82,0:29:04.07,Style_CN,,0000,0000,0000,,-免费？什么意思？ -那辆是事故车\N{\rStyle_Foreign}-For free? What you mean? -That one's a lemon.
+Dialogue: 0,0:29:04.74,0:29:06.33,Style_CN,,0000,0000,0000,,上面都是弹孔\N{\rStyle_Foreign}It's got bullet holes all over it.
+Dialogue: 0,0:30:38.25,0:30:41.00,Style_CN,,0000,0000,0000,,曼弗雷迪先生 我是塔尔萨监理所的保罗奇弗斯\N{\rStyle_Foreign}Mr. Manfredi, this is Paul Cheevers from the Tulsa DMV.
+Dialogue: 0,0:30:41.09,0:30:44.38,Style_CN,,0000,0000,0000,,你要找的东西\N{\rStyle_Foreign}The, um,
+Dialogue: 0,0:30:44.47,0:30:47.22,Style_CN,,0000,0000,0000,,被塔尔萨卫生局标记\N{\rStyle_Foreign}object you're looking for was dumped and tagged by Tulsa Sanitation
+Dialogue: 0,0:30:47.30,0:30:51.43,Style_CN,,0000,0000,0000,,并丢弃在 橡树街和奥兰多街附近的废车场\N{\rStyle_Foreign}at an abandoned lot near Oak and Orlando.
+Dialogue: 0,0:30:51.52,0:30:54.02,Style_CN,,0000,0000,0000,,不用回电，最好永远不要\N{\rStyle_Foreign}No need to call back. Ever.
+Dialogue: 0,0:31:04.32,0:31:07.61,Style_CN,,0000,0000,0000,,大老都会戴黑手套，我懂了\N{\rStyle_Foreign}Okay, OG got on them Isotoners. I see you.
+Dialogue: 0,0:31:10.58,0:31:14.29,Style_CN,,0000,0000,0000,,火需要氧气才能燃烧 这个白痴没开窗户\N{\rStyle_Foreign}Fire needs oxygen to burn. This idiot kept the windows closed.
+Dialogue: 0,0:31:21.13,0:31:24.01,Style_CN,,0000,0000,0000,,二甲基亚？二甲基亚\N{\rStyle_Foreign}-DMSO? -DMSO.
+Dialogue: 0,0:31:28.26,0:31:32.76,Style_CN,,0000,0000,0000,,这是帮马减轻发炎的擦剂\N{\rStyle_Foreign}It's a liniment used to reduce inflammation in horses.
+Dialogue: 0,0:31:32.85,0:31:33.97,Style_CN,,0000,0000,0000,,高度易燃\N{\rStyle_Foreign}It's highly flammable.
+Dialogue: 0,0:31:36.98,0:31:39.86,Style_CN,,0000,0000,0000,,-那是什么？看起来像「FR」吗？ -是「FR」\N{\rStyle_Foreign}What's that? Look like "FR" to you? That's FR.
+Dialogue: 0,0:31:40.73,0:31:42.40,Style_CN,,0000,0000,0000,,输入「FR」和「马」查查\N{\rStyle_Foreign}Type in "FR" and "horses."
+Dialogue: 0,0:31:46.95,0:31:48.32,Style_CN,,0000,0000,0000,,距离这里大约五哩\N{\rStyle_Foreign}Place about five miles from here.
+Dialogue: 0,0:31:49.62,0:31:50.70,Style_CN,,0000,0000,0000,,芬纳里欧牧场\N{\rStyle_Foreign}Fennario Ranch.
+Dialogue: 0,0:31:52.16,0:31:52.99,Style_CN,,0000,0000,0000,,就在那里
+Dialogue: 0,0:31:53.08,0:31:54.37,Style_CN,,0000,0000,0000,,（芬纳里欧牧场）
+Dialogue: 0,0:31:55.79,0:31:56.62,Style_CN,,0000,0000,0000,,你要去吗？\N{\rStyle_Foreign}So you want to go?
+Dialogue: 0,0:31:59.50,0:32:00.67,Style_CN,,0000,0000,0000,,我要自己去\N{\rStyle_Foreign}I'm gonna do this alone.
+Dialogue: 0,0:32:37.20,0:32:40.04,Style_CN,,0000,0000,0000,,-你们的老板在吗？ -去后面的马厩看看\N{\rStyle_Foreign}-Your boss around? -Check the stables out back.
+Dialogue: 0,0:33:09.03,0:33:09.86,Style_CN,,0000,0000,0000,,不好意思\N{\rStyle_Foreign}Excuse me.
+Dialogue: 0,0:33:14.57,0:33:15.83,Style_CN,,0000,0000,0000,,芬纳里欧女士？\N{\rStyle_Foreign}Mrs. Fennario?
+Dialogue: 0,0:33:16.91,0:33:19.87,Style_CN,,0000,0000,0000,,我姓德佛罗 芬纳里欧只是牧场的名字\N{\rStyle_Foreign}Miss Devereaux. Fennario is just the name of the ranch.
+Dialogue: 0,0:33:21.12,0:33:22.92,Style_CN,,0000,0000,0000,,我还以为你是我的同乡\N{\rStyle_Foreign}See, that's me thinking you're a paisan.
+Dialogue: 0,0:33:23.54,0:33:25.13,Style_CN,,0000,0000,0000,,我喜欢意大利料理，这样算吗？\N{\rStyle_Foreign}Well, I like Italian food. Does that count?
+Dialogue: 0,0:33:25.21,0:33:27.88,Style_CN,,0000,0000,0000,,-当然 -我能帮你什么，请问贵姓？\N{\rStyle_Foreign}Of course it does. -How can I help you, Mister--
+Dialogue: 0,0:33:27.96,0:33:30.30,Style_CN,,0000,0000,0000,,我是马可尼，私家侦探\N{\rStyle_Foreign}-Marconi. I'm a private investigator.
+Dialogue: 0,0:33:30.92,0:33:33.18,Style_CN,,0000,0000,0000,,我有一个客户的车被偷走，还被烧了\N{\rStyle_Foreign}A client's car was stolen and set on fire,
+Dialogue: 0,0:33:33.26,0:33:34.97,Style_CN,,0000,0000,0000,,我在后座找到这个\N{\rStyle_Foreign}and I found this in the back seat.
+Dialogue: 0,0:33:37.51,0:33:39.18,Style_CN,,0000,0000,0000,,这些东西真浪费钱\N{\rStyle_Foreign}Ah, these things are a waste of money.
+Dialogue: 0,0:33:40.10,0:33:42.14,Style_CN,,0000,0000,0000,,我一买完就被偷了\N{\rStyle_Foreign}Get stolen as soon as I buy them.
+Dialogue: 0,0:33:42.23,0:33:45.90,Style_CN,,0000,0000,0000,,我还找到一罐二甲基亚 好，所以呢？\N{\rStyle_Foreign}-Also found a can of DMSO. -Okay, so?
+Dialogue: 0,0:33:46.57,0:33:50.36,Style_CN,,0000,0000,0000,,你觉得在这里工作的人 会做出这种事吗？\N{\rStyle_Foreign}Do you think anybody working here is capable of doing something like that?
+Dialogue: 0,0:33:50.44,0:33:53.45,Style_CN,,0000,0000,0000,,-烧掉车子？ -或是开枪杀人\N{\rStyle_Foreign}Burning a car? You know, or shooting somebody.
+Dialogue: 0,0:33:56.74,0:34:00.08,Style_CN,,0000,0000,0000,,我不知道你是谁或你要找什么\N{\rStyle_Foreign}Like, I don't know who you are or what you want.
+Dialogue: 0,0:34:00.16,0:34:02.96,Style_CN,,0000,0000,0000,,-我是私家侦探 -我还是太空人呢\N{\rStyle_Foreign}-I'm a private investigator. -Right. And I'm an astronaut.
+Dialogue: 0,0:34:04.12,0:34:05.88,Style_CN,,0000,0000,0000,,我雇用了171人\N{\rStyle_Foreign}I employ 171 people.
+Dialogue: 0,0:34:06.38,0:34:08.50,Style_CN,,0000,0000,0000,,我可以担保他们在牧场的职业道德\N{\rStyle_Foreign}I can vouch for the work ethic while they're here,
+Dialogue: 0,0:34:08.59,0:34:10.51,Style_CN,,0000,0000,0000,,但出了这座大门就不关我的事了\N{\rStyle_Foreign}but once they're through those gates--
+Dialogue: 0,0:34:10.59,0:34:13.72,Style_CN,,0000,0000,0000,,-你介意我打听一下吗？ -在我的土地上？\N{\rStyle_Foreign}Well, do you mind if I ask around? On my property?
+Dialogue: 0,0:34:14.34,0:34:17.14,Style_CN,,0000,0000,0000,,-我介意 -好吧\N{\rStyle_Foreign}-Yeah, I do mind. -Fair enough.
+Dialogue: 0,0:34:18.14,0:34:20.14,Style_CN,,0000,0000,0000,,-还有别的事吗？ -有\N{\rStyle_Foreign}-Anything else? -Yeah.
+Dialogue: 0,0:34:21.27,0:34:23.02,Style_CN,,0000,0000,0000,,你会教骑马吗？\N{\rStyle_Foreign}Do you give riding lessons?
+Dialogue: 0,0:34:27.02,0:34:28.90,Style_CN,,0000,0000,0000,,打网站上的电话预约\N{\rStyle_Foreign}Call the number on the website.
+Dialogue: 0,0:34:35.82,0:34:36.99,Style_CN,,0000,0000,0000,,我喜欢这个州\N{\rStyle_Foreign}I like this state.
+Dialogue: 0,0:34:42.83,0:34:46.63,Style_CN,,0000,0000,0000,,你以为你很厉害？敢动我的人？\N{\rStyle_Foreign}You think you so badass, huh? -Run up on my boy?
+Dialogue: 0,0:34:48.25,0:34:49.46,Style_CN,,0000,0000,0000,,敢动我的人？\N{\rStyle_Foreign}Run up on my boy?
+Dialogue: 0,0:34:50.50,0:34:51.76,Style_CN,,0000,0000,0000,,乱开枪？\N{\rStyle_Foreign}Take potshots?
+Dialogue: 0,0:34:52.88,0:34:54.84,Style_CN,,0000,0000,0000,,躲起来偷袭？\N{\rStyle_Foreign}Sneak up and ambush some motherfucker?
+Dialogue: 0,0:34:57.22,0:34:58.51,Style_CN,,0000,0000,0000,,真是不明智\N{\rStyle_Foreign}Oh, that's a bad move,
+Dialogue: 0,0:34:59.85,0:35:02.72,Style_CN,,0000,0000,0000,,因为你… 我跟他\N{\rStyle_Foreign}'Cause you, uh, you know me and him...
+Dialogue: 0,0:35:04.18,0:35:05.14,Style_CN,,0000,0000,0000,,我们关系很好\N{\rStyle_Foreign}we tight
+Dialogue: 0,0:35:10.11,0:35:11.02,Style_CN,,0000,0000,0000,,我们关系很好\N{\rStyle_Foreign}We tight.
+Dialogue: 0,0:35:13.24,0:35:15.78,Style_CN,,0000,0000,0000,,你敢动他，就最好连我一起杀掉\N{\rStyle_Foreign}You make a move on him, you best make a move on me, too.
+Dialogue: 0,0:35:19.83,0:35:21.16,Style_CN,,0000,0000,0000,,你敢动他\N{\rStyle_Foreign}You make a move on him...
+Dialogue: 0,0:35:22.91,0:35:24.70,Style_CN,,0000,0000,0000,,就最好连我一起杀掉\N{\rStyle_Foreign}You best make a move on me, too.
+Dialogue: 0,0:35:28.42,0:35:30.96,Style_CN,,0000,0000,0000,,我会火力全开\N{\rStyle_Foreign}Coming in guns blazing.
+Dialogue: 0,0:35:33.96,0:35:35.17,Style_CN,,0000,0000,0000,,我会杀了你\N{\rStyle_Foreign}I will kill you.
+Dialogue: 0,0:35:52.02,0:35:54.23,Style_CN,,0000,0000,0000,,（芬纳里欧牧场）
+Dialogue: 0,0:36:03.41,0:36:05.45,Style_CN,,0000,0000,0000,,-你好吗？ -我养了一只狗\N{\rStyle_Foreign}-How are you doing? -I got a dog.
+Dialogue: 0,0:36:07.12,0:36:09.67,Style_CN,,0000,0000,0000,,流浪狗，年纪有点大，病痛缠身\N{\rStyle_Foreign}He's a stray. He's a little old and beat up.
+Dialogue: 0,0:36:09.75,0:36:11.63,Style_CN,,0000,0000,0000,,看来某人就喜欢这种的\N{\rStyle_Foreign}Well, somebody's got a type.
+Dialogue: 0,0:36:12.09,0:36:15.21,Style_CN,,0000,0000,0000,,-你晚点有空吗？ -抱歉，有安排了\N{\rStyle_Foreign}You around later? Sorry. Plans.
+Dialogue: 0,0:36:16.80,0:36:17.63,Style_CN,,0000,0000,0000,,没关系\N{\rStyle_Foreign}Oh, that's okay.
+Dialogue: 0,0:36:19.22,0:36:20.43,Style_CN,,0000,0000,0000,,你要帮狗取什么名字？\N{\rStyle_Foreign}What are you naming the dog?
+Dialogue: 0,0:36:21.22,0:36:24.39,Style_CN,,0000,0000,0000,,我想叫牠机会\N{\rStyle_Foreign}I was thinking about naming him Chance.
+Dialogue: 0,0:36:24.47,0:36:26.89,Style_CN,,0000,0000,0000,,第二次还是最后一次机会？\N{\rStyle_Foreign}As in second or last?
+Dialogue: 0,0:36:29.73,0:36:32.65,Style_CN,,0000,0000,0000,,还没决定，我还没想那么远\N{\rStyle_Foreign}TBD. I haven't gotten that far yet.
+Dialogue: 0,0:36:35.11,0:36:37.90,Style_CN,,0000,0000,0000,,我得走了 有消息通知我\N{\rStyle_Foreign}I gotta go. Keep me posted.
+Dialogue: 0,0:37:31.83,0:37:35.96,Style_CN,,0000,0000,0000,,我的小家伙 你好吗？我的乖儿子好吗？\N{\rStyle_Foreign}Hey my man! My little man! How are you? -How's my best boy?
+Dialogue: 0,0:37:36.04,0:37:36.92,Style_CN,,0000,0000,0000,,拜托，爸\N{\rStyle_Foreign}-Come on, Dad!
+Dialogue: 0,0:38:02.65,0:38:04.74,Style_CN,,0000,0000,0000,,我在牢里度过三分之一的人生\N{\rStyle_Foreign}I went away for a third of my life
+Dialogue: 0,0:38:05.53,0:38:06.78,Style_CN,,0000,0000,0000,,你竟想一枪毙了我\N{\rStyle_Foreign}and you try to shoot me?
+Dialogue: 0,0:38:07.83,0:38:09.54,Style_CN,,0000,0000,0000,,我老婆随时会回来\N{\rStyle_Foreign}My wife is going to be home any minute now.
+Dialogue: 0,0:38:09.62,0:38:10.70,Style_CN,,0000,0000,0000,,我会留字条\N{\rStyle_Foreign}I'll leave a note.
+Dialogue: 0,0:38:11.25,0:38:12.29,Style_CN,,0000,0000,0000,,（下集预告）
+Dialogue: 0,0:38:12.37,0:38:14.71,Style_CN,,0000,0000,0000,,-去赚钱吧 -你们要气球吗？\N{\rStyle_Foreign}Go out there and make some money. You guys want a balloon?
+Dialogue: 0,0:38:14.79,0:38:16.29,Style_CN,,0000,0000,0000,,这是我们的地盘\N{\rStyle_Foreign}This is our territory.
+Dialogue: 0,0:38:16.38,0:38:19.71,Style_CN,,0000,0000,0000,,笑气就是我们的生存之道\N{\rStyle_Foreign}This nitro is our existence.
+Dialogue: 0,0:38:20.38,0:38:22.76,Style_CN,,0000,0000,0000,,-你读过「孙子兵法」吗？ -真的假的？\N{\rStyle_Foreign}You ever read "The Art of War?" -Really?
+Dialogue: 0,0:38:23.30,0:38:24.47,Style_CN,,0000,0000,0000,,我有个计划\N{\rStyle_Foreign}-I got a plan.
+Dialogue: 0,0:38:24.55,0:38:26.34,Style_CN,,0000,0000,0000,,朋友越多越好\N{\rStyle_Foreign}You need all the friends you can get.
+Dialogue: 0,0:38:27.51,0:38:29.06,Style_CN,,0000,0000,0000,,走吧，孩子们\N{\rStyle_Foreign}Let's go, my children.

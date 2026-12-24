@@ -1,0 +1,910 @@
+﻿[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+ScaledBorderAndShadow: No
+PlayResX: 384
+PlayResY: 288
+Timer: 100.0000
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Lyrics,Microsoft YaHei,14,&H00dfdfdf,&H0000ffff,&H00000000,&H00000000,0,0,0,0,100.00,100.00,0.00,0.00,1,1.00,0.00,8,5,5,3,1
+Style: Default,Microsoft YaHei,22,&H00dfdfdf,&H0000ffff,&H00000000,&H00000000,-1,0,0,0,100.00,100.00,0.00,0.00,1,2.00,1.00,2,5,5,5,134
+Style: Eng,Microsoft YaHei,11,&H00027ccf,&H00000000,&H00000000,&H00000000,-1,0,0,0,100.00,100.00,0.00,0.00,1,2.00,1.00,2,5,5,5,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:04.86,0:00:08.90,Default,,0000,0000,0000,,我在做风险分析，看看哪个代价较高\N{\rEng}I'm doing a risk analysis to see what's more expensive
+Dialogue: 0,0:00:08.98,0:00:10.90,Default,,0000,0000,0000,,是钻井还是被告\N{\rEng}drilling the well or getting sued.
+Dialogue: 0,0:00:10.98,0:00:12.44,Default,,0000,0000,0000,,结论是？\N{\rEng}What'd you come up with?
+Dialogue: 0,0:00:12.52,0:00:14.23,Default,,0000,0000,0000,,无论怎样都他妈的惨了\N{\rEng}We're pretty fucked either way.
+Dialogue: 0,0:00:14.31,0:00:16.31,Default,,0000,0000,0000,,《石油天王》前情提要…
+Dialogue: 0,0:00:16.40,0:00:17.44,Default,,0000,0000,0000,,那地方晚上可以很乱\N{\rEng}You know, that place can be pretty rough at night.
+Dialogue: 0,0:00:17.52,0:00:19.23,Default,,0000,0000,0000,,吧台后面是最安全的地方\N{\rEng}Behind the bar is the safest spot.
+Dialogue: 0,0:00:19.31,0:00:21.27,Default,,0000,0000,0000,,吧台前就是完全不同的世界了\N{\rEng}In front of the bar's a completely different story.
+Dialogue: 0,0:00:22.06,0:00:23.48,Default,,0000,0000,0000,,这位是查尔斯纽森\N{\rEng}This is Charles Newsom.
+Dialogue: 0,0:00:23.56,0:00:26.44,Default,,0000,0000,0000,,专精离岸钻探的地质学家\N{\rEng}He's a geologist who specializes in offshore drilling.
+Dialogue: 0,0:00:26.52,0:00:27.65,Default,,0000,0000,0000,,你觉得是气体\N{\rEng}You think that's gas?
+Dialogue: 0,0:00:27.73,0:00:30.56,Default,,0000,0000,0000,,成功发现资源的几率是10%\N{\rEng}The likelihood of a successful strike is ten percent.
+Dialogue: 0,0:00:30.65,0:00:32.56,Default,,0000,0000,0000,,10%几率降雨等于不会下雨\N{\rEng}A ten percent chance of rain is no chance at all.
+Dialogue: 0,0:00:32.65,0:00:34.02,Default,,0000,0000,0000,,而你认为就在那？\N{\rEng}And you think it's there?
+Dialogue: 0,0:00:34.11,0:00:35.23,Default,,0000,0000,0000,,毫无疑问地存在\N{\rEng}There's no question it's there.
+Dialogue: 0,0:00:35.31,0:00:36.19,Default,,0000,0000,0000,,去找吧\N{\rEng}Go find it.
+Dialogue: 0,0:00:36.61,0:00:37.98,Default,,0000,0000,0000,,我说的是解释\N{\rEng}I said explain it...
+Dialogue: 0,0:00:38.06,0:00:38.98,Default,,0000,0000,0000,,不是像那种… 嘿\N{\rEng}...not sell it like a fucking time-share. Hey.
+Dialogue: 0,0:00:39.06,0:00:40.15,Default,,0000,0000,0000,,享受时刻的该死推销\N{\rEng}...not sell it like a fucking time-share.
+Dialogue: 0,0:00:40.23,0:00:42.31,Default,,0000,0000,0000,,我个人比较偏好，关系更进一步之后\N{\rEng}You know, me personally, I prefer the relationship to evolve
+Dialogue: 0,0:00:42.40,0:00:44.48,Default,,0000,0000,0000,,再开始替人说谎\N{\rEng}a little bit further before I start fucking lying for somebody.
+Dialogue: 0,0:00:44.56,0:00:46.52,Default,,0000,0000,0000,,我们没有关系\N{\rEng}We don't have a "relationship."
+Dialogue: 0,0:00:46.61,0:00:49.35,Default,,0000,0000,0000,,你放弃确定的收益，去追一个可能性\N{\rEng}You're abandoning a sure thing for a maybe.
+Dialogue: 0,0:00:49.44,0:00:51.40,Default,,0000,0000,0000,,这是你的公司，谁知道 也许你是对的\N{\rEng}It's your company. Who knows, maybe you're right.
+Dialogue: 0,0:00:51.48,0:00:53.02,Default,,0000,0000,0000,,我要成功\N{\rEng}I want success.
+Dialogue: 0,0:00:53.11,0:00:54.65,Default,,0000,0000,0000,,帮我做到\N{\rEng}Get that for me.
+Dialogue: 0,0:00:54.73,0:00:56.98,Default,,0000,0000,0000,,我就说了不会成功 我给了她承诺，汤米\N{\rEng}I'm telling you, it won't work. I gave her my word, Tommy.
+Dialogue: 0,0:00:57.06,0:00:58.61,Default,,0000,0000,0000,,会毁公司吗？绝对会\N{\rEng}Does it kill the company? Absolutely,
+Dialogue: 0,0:00:58.69,0:01:00.94,Default,,0000,0000,0000,,但公司早在她老公过世就完了\N{\rEng}but that company died when her husband died.
+Dialogue: 0,0:01:01.02,0:01:03.61,Default,,0000,0000,0000,,她老公是个中好手，但她不是她老公\N{\rEng}Her husband was the best, but she ain't her husband.
+Dialogue: 0,0:01:55.90,0:01:58.23,Default,,0000,0000,0000,,我要拖曳之前 平台上所有设备都就位\N{\rEng}I need all the shit on the rig before we tow it.
+Dialogue: 0,0:01:58.31,0:02:00.40,Default,,0000,0000,0000,,因为如果把船开过去\N{\rEng}Because it'll cost five times as much
+Dialogue: 0,0:02:00.48,0:02:02.48,Default,,0000,0000,0000,,再吊上接驳船，成本会变五倍\N{\rEng}if we drive the ship down there onto the barge, that's why.
+Dialogue: 0,0:02:02.56,0:02:04.61,Default,,0000,0000,0000,,不…不，我要的是桥本身的规格\N{\rEng}No, no, no. I need the specs on the bridge itself.
+Dialogue: 0,0:02:04.69,0:02:06.19,Default,,0000,0000,0000,,什么？你说什么？ 不…不对！\N{\rEng}What? What did you say? No, no, no! No!
+Dialogue: 0,0:02:06.27,0:02:07.61,Default,,0000,0000,0000,,我知道那不是活动桥\N{\rEng}I know it's not a fucking drawbridge,
+Dialogue: 0,0:02:07.69,0:02:09.61,Default,,0000,0000,0000,,所以我们才要拆掉它 等我一下\N{\rEng}that's why we're taking it down. Have to put me on hold.
+Dialogue: 0,0:02:09.69,0:02:12.19,Default,,0000,0000,0000,,嘿，内特？交通部核准我们拆桥吗？\N{\rEng}Hey, Nate? Does DOT approve of us taking down the bridge?
+Dialogue: 0,0:02:12.27,0:02:14.86,Default,,0000,0000,0000,,对，但我们还需要海事局 LOTA和LDNR\N{\rEng}Yes, but we also need MARAD, LOTA and LDNR.
+Dialogue: 0,0:02:14.94,0:02:16.02,Default,,0000,0000,0000,,我现在正跟LDNR通话\N{\rEng}I'm on with LDNR right now.
+Dialogue: 0,0:02:16.11,0:02:18.90,Default,,0000,0000,0000,,这小子说还要海巡单位什么鬼的核准\N{\rEng}Well, this little boy, he's saying that we need Coast Guard approval or some shit.
+Dialogue: 0,0:02:18.98,0:02:21.56,Default,,0000,0000,0000,,LOTA跟路易斯安那州签完 我们再送海事局\N{\rEng}Once LOTA and LDNR sign off... then we go to MARAD,
+Dialogue: 0,0:02:21.65,0:02:23.15,Default,,0000,0000,0000,,然后才是海巡\N{\rEng}then we go to the Coast Guard.
+Dialogue: 0,0:02:23.23,0:02:25.19,Default,,0000,0000,0000,,拜托，让律师做律师的事 好啦\N{\rEng}Dale. Let the lawyer play lawyer. Please. All right.
+Dialogue: 0,0:02:25.27,0:02:28.94,Default,,0000,0000,0000,,我知道，但我不懂 为什么她不能住饭店\N{\rEng}I know. But I don't understand why she can't stay at a hotel for the week.
+Dialogue: 0,0:02:29.02,0:02:30.31,Default,,0000,0000,0000,,一周 你还在吗？\N{\rEng}for the week. Are you there?
+Dialogue: 0,0:02:30.40,0:02:32.52,Default,,0000,0000,0000,,你知道吗？这里有点失控\N{\rEng}You know what, it's a little nuts around here.
+Dialogue: 0,0:02:32.61,0:02:35.48,Default,,0000,0000,0000,,我再打给你，不是，我等等打给你\N{\rEng}Let me call you back. No, I'm gonna call you back.
+Dialogue: 0,0:02:35.56,0:02:37.19,Default,,0000,0000,0000,,他们怎么说，妈妈？\N{\rEng}What did they say? Mama?
+Dialogue: 0,0:02:37.27,0:02:39.56,Default,,0000,0000,0000,,我再打给你，好的\N{\rEng}I'm just gonna call you back. All right.
+Dialogue: 0,0:02:39.65,0:02:40.69,Default,,0000,0000,0000,,谢谢\N{\rEng}Thank you.
+Dialogue: 0,0:02:41.86,0:02:43.56,Default,,0000,0000,0000,,你必须住宿舍，宝贝\N{\rEng}You have to stay in the dorm, baby.
+Dialogue: 0,0:02:43.65,0:02:45.44,Default,,0000,0000,0000,,没关系 我有关系\N{\rEng}It's fine. I'm not fine with it.
+Dialogue: 0,0:02:45.52,0:02:46.77,Default,,0000,0000,0000,,我不在乎\N{\rEng}I don't care.
+Dialogue: 0,0:02:46.86,0:02:48.69,Default,,0000,0000,0000,,我的宝贝要离开了\N{\rEng}My baby's leaving.
+Dialogue: 0,0:02:48.77,0:02:50.56,Default,,0000,0000,0000,,汤米，我们的宝贝要走了\N{\rEng}Tommy, our baby's leaving.
+Dialogue: 0,0:02:52.27,0:02:53.19,Default,,0000,0000,0000,,好\N{\rEng}Uh-huh. Okay.
+Dialogue: 0,0:02:53.31,0:02:55.15,Default,,0000,0000,0000,,亲爱的，她不是要去打仗\N{\rEng}Honey, she's not going to war.
+Dialogue: 0,0:02:55.23,0:02:57.90,Default,,0000,0000,0000,,她只是去该死的啦啦队营，好吗？\N{\rEng}She's going to a fucking cheerleading camp, okay?
+Dialogue: 0,0:02:57.98,0:02:59.77,Default,,0000,0000,0000,,冷静点，来，喝点咖啡\N{\rEng}Just calm down. Here. Drink that coffee.
+Dialogue: 0,0:02:59.86,0:03:01.06,Default,,0000,0000,0000,,不用，我等等\N{\rEng}No, I'll wait.
+Dialogue: 0,0:03:01.15,0:03:03.19,Default,,0000,0000,0000,,那就他妈快一点，他应该有答案\N{\rEng}Well, put fuckin' Gates on. He has some answers.
+Dialogue: 0,0:03:03.27,0:03:05.02,Default,,0000,0000,0000,,你显然没有，我他妈在这耗一天了\N{\rEng}Apparently, you don't. I'm here all goddamn day.
+Dialogue: 0,0:03:10.11,0:03:11.61,Default,,0000,0000,0000,,老爸，大家今天早上\N{\rEng}Pop, everybody's running around
+Dialogue: 0,0:03:11.69,0:03:14.06,Default,,0000,0000,0000,,都像无头苍蝇一样乱窜\N{\rEng}like chickens with their heads cut off this morning, so...
+Dialogue: 0,0:03:14.15,0:03:16.65,Default,,0000,0000,0000,,所以如果你要吃早餐，最好现在就点\N{\rEng}if you want breakfast, you might want to put your order in right now.
+Dialogue: 0,0:03:16.73,0:03:18.65,Default,,0000,0000,0000,,我不想吃早餐\N{\rEng}Ah, I don't want breakfast.
+Dialogue: 0,0:03:21.31,0:03:22.40,Default,,0000,0000,0000,,你在干嘛？\N{\rEng}What are you doing?
+Dialogue: 0,0:03:23.06,0:03:24.52,Default,,0000,0000,0000,,看马\N{\rEng}Watching the horses.
+Dialogue: 0,0:03:31.52,0:03:33.48,Default,,0000,0000,0000,,你不打算问我今天要干嘛？\N{\rEng}You not gonna ask me about my day?
+Dialogue: 0,0:03:33.56,0:03:35.81,Default,,0000,0000,0000,,你说你每天都一样\N{\rEng}Said your days are all the same.
+Dialogue: 0,0:03:35.90,0:03:37.61,Default,,0000,0000,0000,,那你也没要跟我一起出门？\N{\rEng}So you're not gonna ask to go with me?
+Dialogue: 0,0:03:37.69,0:03:40.31,Default,,0000,0000,0000,,我们试过了，一次就够了\N{\rEng}We tried that. Once was enough.
+Dialogue: 0,0:03:44.27,0:03:46.73,Default,,0000,0000,0000,,你就打算坐在那，什么都不抱怨？\N{\rEng}You're just gonna sit there and not complain about anything?
+Dialogue: 0,0:03:47.98,0:03:49.94,Default,,0000,0000,0000,,可能晚点去看《观点》\N{\rEng}I might watch that View later.
+Dialogue: 0,0:03:50.02,0:03:52.40,Default,,0000,0000,0000,,你说得对，他们满搞笑的\N{\rEng}You're right, they're pretty funny.
+Dialogue: 0,0:03:52.48,0:03:54.90,Default,,0000,0000,0000,,我不认为他们是故意搞笑的 但真的很好笑\N{\rEng}I don't think they're trying to be funny, but they are.
+Dialogue: 0,0:03:54.98,0:03:56.73,Default,,0000,0000,0000,,所以你打算今天就这样？\N{\rEng}So that's all you're gonna do?
+Dialogue: 0,0:03:56.81,0:04:00.23,Default,,0000,0000,0000,,下午可能有物理治疗\N{\rEng}I think I got physical therapy this afternoon.
+Dialogue: 0,0:04:00.31,0:04:02.06,Default,,0000,0000,0000,,好喔\N{\rEng}Okay.
+Dialogue: 0,0:04:02.15,0:04:03.61,Default,,0000,0000,0000,,那就对了\N{\rEng}That explains it.
+Dialogue: 0,0:04:03.69,0:04:04.65,Default,,0000,0000,0000,,我就知道会有用\N{\rEng}I knew it'd work.
+Dialogue: 0,0:04:05.40,0:04:06.98,Default,,0000,0000,0000,,是你的主意？\N{\rEng}That was you?
+Dialogue: 0,0:04:07.06,0:04:09.35,Default,,0000,0000,0000,,生日快乐、圣诞快乐，还有所有\N{\rEng}Happy birthday, Merry Christmas, and any other holiday
+Dialogue: 0,0:04:09.44,0:04:11.23,Default,,0000,0000,0000,,需要送礼的节日\N{\rEng}that warrants a gift.
+Dialogue: 0,0:04:11.31,0:04:13.19,Default,,0000,0000,0000,,我想夏安可以全包了\N{\rEng}And I think Cheyenne covers it all.
+Dialogue: 0,0:04:13.94,0:04:15.65,Default,,0000,0000,0000,,她确实是\N{\rEng}That she does.
+Dialogue: 0,0:04:15.73,0:04:17.86,Default,,0000,0000,0000,,不过先说好\N{\rEng}Well, just so you know,
+Dialogue: 0,0:04:17.94,0:04:21.81,Default,,0000,0000,0000,,她没有真的物理治疗学位\N{\rEng}she ain't exactly got a degree in physical therapy,
+Dialogue: 0,0:04:21.90,0:04:25.44,Default,,0000,0000,0000,,所以如果她叫你做什么 奇怪的后弯或爬水管\N{\rEng}so if she asks you to do any weird backbends or climb up the drainpipe,
+Dialogue: 0,0:04:25.52,0:04:26.44,Default,,0000,0000,0000,,别照做\N{\rEng}don't do it.
+Dialogue: 0,0:04:26.52,0:04:29.61,Default,,0000,0000,0000,,儿子，夏安要我做的 我没有什么不会去试的\N{\rEng}Son, there is very little Cheyenne can ask me to do that I wouldn't try.
+Dialogue: 0,0:04:31.27,0:04:32.69,Default,,0000,0000,0000,,好吧，那…\N{\rEng}Yeah, well...
+Dialogue: 0,0:04:33.61,0:04:35.94,Default,,0000,0000,0000,,我想也是有更糟的死法\N{\rEng}I guess there's worse ways to go.
+Dialogue: 0,0:04:36.02,0:04:38.44,Default,,0000,0000,0000,,嘿，把那垃圾捞起来\N{\rEng}Hey, scoop that shit out of there.
+Dialogue: 0,0:04:38.52,0:04:40.44,Default,,0000,0000,0000,,我下午还要做水疗耶\N{\rEng}I got aqua therapy this afternoon.
+Dialogue: 0,0:04:40.52,0:04:41.90,Default,,0000,0000,0000,,靠北\N{\rEng}Damn it.
+Dialogue: 0,0:04:49.69,0:04:50.90,Default,,0000,0000,0000,,好啦，满意了吗？\N{\rEng}Okay, you happy now?
+Dialogue: 0,0:04:52.15,0:04:53.73,Default,,0000,0000,0000,,这又不是什么兄弟会宿舍\N{\rEng}This ain't no fucking frat house.
+Dialogue: 0,0:04:53.81,0:04:56.15,Default,,0000,0000,0000,,已经很接近了啦\N{\rEng}It's about as close as you can get to one.
+Dialogue: 0,0:04:58.02,0:04:59.35,Default,,0000,0000,0000,,晚点见\N{\rEng}I'll see you later.
+Dialogue: 0,0:04:59.44,0:05:00.48,Default,,0000,0000,0000,,好\N{\rEng}Yeah.
+Dialogue: 0,0:05:07.86,0:05:10.15,Default,,0000,0000,0000,,飞机什么时候到，内特？ 飞机准备好了\N{\rEng}When's the plane get here, Nate? Plane's ready.
+Dialogue: 0,0:05:10.23,0:05:12.02,Default,,0000,0000,0000,,那就好了吧，亲爱的？ 我们开车去\N{\rEng}All right. You ready, honey? We're gonna drive.
+Dialogue: 0,0:05:12.11,0:05:15.11,Default,,0000,0000,0000,,开去沃斯堡？ 我们需要时间聊聊\N{\rEng}To Fort Worth? We need the time to talk.
+Dialogue: 0,0:05:15.98,0:05:18.15,Default,,0000,0000,0000,,我们宝贝长大了\N{\rEng}Our baby is a woman now.
+Dialogue: 0,0:05:18.23,0:05:19.61,Default,,0000,0000,0000,,对，对，我知道，亲爱的\N{\rEng}Yeah, yeah, I know, honey.
+Dialogue: 0,0:05:19.69,0:05:21.77,Default,,0000,0000,0000,,我今天真的没时间处理这些，好吗？\N{\rEng}I-I don't have time for all that today. Okay?
+Dialogue: 0,0:05:21.86,0:05:23.81,Default,,0000,0000,0000,,FBO机场见，好吗？\N{\rEng}I'll see y'all at the FBO. All right?
+Dialogue: 0,0:05:26.44,0:05:27.90,Default,,0000,0000,0000,,嘿，宝贝\N{\rEng}Bye, baby.
+Dialogue: 0,0:05:27.98,0:05:29.15,Default,,0000,0000,0000,,嗨\N{\rEng}Bye.
+Dialogue: 0,0:05:29.23,0:05:31.40,Default,,0000,0000,0000,,在你那小营队好好玩 我会的\N{\rEng}Have fun at your little camp. I will.
+Dialogue: 0,0:05:31.48,0:05:32.86,Default,,0000,0000,0000,,好，判断力要好一点\N{\rEng}Okay. Use good judgement.
+Dialogue: 0,0:05:32.94,0:05:34.31,Default,,0000,0000,0000,,是指什么方面？\N{\rEng}In regards to what?
+Dialogue: 0,0:05:34.40,0:05:36.69,Default,,0000,0000,0000,,如果你跟你那群 金发、蹦蹦跳的啦啦队朋友\N{\rEng}Well, if you and your little blonde, bouncy cheerleader friends
+Dialogue: 0,0:05:36.77,0:05:40.27,Default,,0000,0000,0000,,到城里玩，正打算 点第五杯玛格丽特的时候\N{\rEng}are out on the town having fun, contemplating the fifth margarita,
+Dialogue: 0,0:05:40.35,0:05:42.44,Default,,0000,0000,0000,,记得判断力要好一点，就这样\N{\rEng}just use good judgement. That's all.
+Dialogue: 0,0:05:42.52,0:05:44.65,Default,,0000,0000,0000,,好，不过我通常不喝玛格丽特\N{\rEng}Okay. But I typically don't drink margaritas.
+Dialogue: 0,0:05:44.73,0:05:46.06,Default,,0000,0000,0000,,调酒加太多糖了\N{\rEng}There's too much sugar in the mix.
+Dialogue: 0,0:05:46.15,0:05:47.69,Default,,0000,0000,0000,,我现在放心多了\N{\rEng}I feel better already.
+Dialogue: 0,0:05:47.77,0:05:48.90,Default,,0000,0000,0000,,好吧，那再见啰\N{\rEng}Okay, well, bye.
+Dialogue: 0,0:05:48.98,0:05:51.81,Default,,0000,0000,0000,,我只好一个人经历这个人生里程碑\N{\rEng}I'll just suffer this milestone all alone
+Dialogue: 0,0:05:51.90,0:05:55.19,Default,,0000,0000,0000,,你就去玩你的小油槽吧，嗯？\N{\rEng}while you go play with your little oil tankers. Okay?
+Dialogue: 0,0:05:55.81,0:05:58.40,Default,,0000,0000,0000,,而且我才不管玛格丽特里有没有糖\N{\rEng}And I don't give a fuck about sugar in my margarita.
+Dialogue: 0,0:05:58.48,0:06:01.23,Default,,0000,0000,0000,,没事的，别想太多\N{\rEng}It's gonna be okay. Don't worry so much.
+Dialogue: 0,0:06:01.31,0:06:02.40,Default,,0000,0000,0000,,爱你\N{\rEng}Love you.
+Dialogue: 0,0:06:03.61,0:06:06.81,Default,,0000,0000,0000,,不要这样走掉，你这个王八蛋\N{\rEng}Don't walk out on me, you fucking asshole.
+Dialogue: 0,0:06:08.23,0:06:10.48,Default,,0000,0000,0000,,好像忘了什么 帮我们拿行李！\N{\rEng}I feel like I'm forgetting something. Help us with the bags!
+Dialogue: 0,0:06:10.56,0:06:11.40,Default,,0000,0000,0000,,爹地！\N{\rEng}Daddy!
+Dialogue: 0,0:06:11.48,0:06:13.65,Default,,0000,0000,0000,,我发誓，你不是离开这个家\N{\rEng}I swear to God, you don't leave this house,
+Dialogue: 0,0:06:13.73,0:06:15.52,Default,,0000,0000,0000,,你只是在逃跑\N{\rEng}you just fucking escape it.
+Dialogue: 0,0:07:32.40,0:07:36.86,Default,,0000,0000,0000,,{\an2\c&H006F35FC\b0\fs19\pos(192,287)}《石油天王 第二季》\N{\blur0\fnMicrosoft JhengHei\fs15\1c&H62a8eb&\b1}本剧集由{\1c&HFF8000&\fs17\b1}米奇爸爸\N{\fs15\1c&H62a8eb&\b1}基于CATCHPLAY官方字幕校订
+Dialogue: 0,0:07:50.02,0:07:51.77,Default,,0000,0000,0000,,噢，靠！ 天啊！\N{\rEng}Oh, fuck! Ah, Jesus!
+Dialogue: 0,0:07:51.86,0:07:53.73,Default,,0000,0000,0000,,搞什么鬼？ 靠，你吓死…\N{\rEng}What the fuck? God, you scared the hell...
+Dialogue: 0,0:07:53.81,0:07:55.56,Default,,0000,0000,0000,,我吓…？是你吓死我吧！\N{\rEng}I scared the hell out... You scared the hell out of me!
+Dialogue: 0,0:07:59.15,0:08:00.35,Default,,0000,0000,0000,,早安\N{\rEng}Good morning.
+Dialogue: 0,0:08:00.44,0:08:01.40,Default,,0000,0000,0000,,早安\N{\rEng}Good morning.
+Dialogue: 0,0:08:02.27,0:08:04.86,Default,,0000,0000,0000,,好吧，上次我们讲话的时候 感觉已经结束了，所以…\N{\rEng}Well, this felt pretty over the last time we spoke, so...
+Dialogue: 0,0:08:04.94,0:08:07.69,Default,,0000,0000,0000,,我…我有点带入个人情感\N{\rEng}I... I made it personal.
+Dialogue: 0,0:08:08.44,0:08:10.11,Default,,0000,0000,0000,,那不应该\N{\rEng}I had no business doing that.
+Dialogue: 0,0:08:10.19,0:08:11.73,Default,,0000,0000,0000,,但那确实是个人恩怨\N{\rEng}Well, it was personal.
+Dialogue: 0,0:08:11.81,0:08:13.65,Default,,0000,0000,0000,,是很个人恩怨，不好意思\N{\rEng}It is personal. Excuse me.
+Dialogue: 0,0:08:13.73,0:08:15.65,Default,,0000,0000,0000,,我很生气\N{\rEng}I was upset.
+Dialogue: 0,0:08:16.31,0:08:18.61,Default,,0000,0000,0000,,对，你的表现非常明显\N{\rEng}Yep. You made that very clear.
+Dialogue: 0,0:08:23.11,0:08:25.44,Default,,0000,0000,0000,,听着，我…\N{\rEng}Look, what...
+Dialogue: 0,0:08:26.35,0:08:28.15,Default,,0000,0000,0000,,我想说的是…\N{\rEng}What I'm trying to say is...
+Dialogue: 0,0:08:29.02,0:08:30.65,Default,,0000,0000,0000,,靠，怎么这么难？\N{\rEng}Fuck, why is this so hard?
+Dialogue: 0,0:08:30.73,0:08:34.15,Default,,0000,0000,0000,,我不想让我们之间…\N{\rEng}I don't want our time together...
+Dialogue: 0,0:08:35.27,0:08:36.35,Default,,0000,0000,0000,,就这样结束\N{\rEng}to be over.
+Dialogue: 0,0:08:42.19,0:08:43.90,Default,,0000,0000,0000,,我没有听到道歉\N{\rEng}You know, I don't hear an apology.
+Dialogue: 0,0:08:43.98,0:08:46.48,Default,,0000,0000,0000,,我没有要道歉，这只是停战\N{\rEng}I'm not offering one. This is a truce.
+Dialogue: 0,0:08:46.56,0:08:48.77,Default,,0000,0000,0000,,对，我也没想要那种\N{\rEng}Yeah, not looking for one of those.
+Dialogue: 0,0:08:50.48,0:08:51.86,Default,,0000,0000,0000,,对不起\N{\rEng}I'm sorry.
+Dialogue: 0,0:08:54.48,0:08:55.65,Default,,0000,0000,0000,,你是对的…\N{\rEng}You were right.
+Dialogue: 0,0:08:56.35,0:08:57.56,Default,,0000,0000,0000,,关于我的看法\N{\rEng}About me.
+Dialogue: 0,0:08:58.65,0:09:01.52,Default,,0000,0000,0000,,而且不是〝总有一天〞\N{\rEng}And it's not "one day."
+Dialogue: 0,0:09:04.15,0:09:05.40,Default,,0000,0000,0000,,我现在就很孤单\N{\rEng}I'm lonely now.
+Dialogue: 0,0:09:08.06,0:09:09.61,Default,,0000,0000,0000,,不对，孤单是你选的\N{\rEng}You know, lonely is what you chose.
+Dialogue: 0,0:09:09.69,0:09:11.06,Default,,0000,0000,0000,,我…\N{\rEng}I'm...
+Dialogue: 0,0:09:12.23,0:09:14.11,Default,,0000,0000,0000,,我正在做别种选择\N{\rEng}I'm choosing different.
+Dialogue: 0,0:09:17.40,0:09:18.69,Default,,0000,0000,0000,,至少，我在努力\N{\rEng}Trying to, anyway.
+Dialogue: 0,0:09:18.77,0:09:20.27,Default,,0000,0000,0000,,而你让这件事变得很难\N{\rEng}You're not making it very easy for me.
+Dialogue: 0,0:09:24.48,0:09:26.35,Default,,0000,0000,0000,,只是让你付出点努力\N{\rEng}Just making you work for it.
+Dialogue: 0,0:09:26.44,0:09:28.52,Default,,0000,0000,0000,,对，你做到了\N{\rEng}Yeah, you are.
+Dialogue: 0,0:09:30.02,0:09:31.86,Default,,0000,0000,0000,,你不太喜欢这样，对吧？\N{\rEng}Don't like that very much, do you?
+Dialogue: 0,0:09:32.56,0:09:33.77,Default,,0000,0000,0000,,不对 不对？\N{\rEng}No. No?
+Dialogue: 0,0:09:33.86,0:09:35.31,Default,,0000,0000,0000,,我不喜欢\N{\rEng}I do not.
+Dialogue: 0,0:09:35.40,0:09:36.44,Default,,0000,0000,0000,,但是，你知道…\N{\rEng}But, you know...
+Dialogue: 0,0:09:37.94,0:09:39.81,Default,,0000,0000,0000,,什么？ 你动心了\N{\rEng}What? But you're smitten.
+Dialogue: 0,0:09:42.11,0:09:44.44,Default,,0000,0000,0000,,我不知道〝动心〞是不是正确的形容\N{\rEng}I don't know if "smitten" is the right word.
+Dialogue: 0,0:09:44.52,0:09:47.23,Default,,0000,0000,0000,,不是吗？早上七点半就站在我家门口\N{\rEng}Oh, no? Standing on my porch at 7:30 in the morning,
+Dialogue: 0,0:09:47.31,0:09:49.02,Default,,0000,0000,0000,,我认为你至少对什么动心了\N{\rEng}I think you're smitten about something.
+Dialogue: 0,0:09:49.11,0:09:52.40,Default,,0000,0000,0000,,不对，我理性到可以忽略 你难看的饰品\N{\rEng}No, I'm intellectually astute enough to look past the bad jewelry
+Dialogue: 0,0:09:52.48,0:09:53.81,Default,,0000,0000,0000,,和糟透的发型\N{\rEng}and worse haircut...
+Dialogue: 0,0:09:53.90,0:09:55.15,Default,,0000,0000,0000,,你在说什…？\N{\rEng}What are you talking... This is...
+Dialogue: 0,0:09:55.23,0:09:56.94,Default,,0000,0000,0000,,这是…这条项链是大卫雅曼的耶\N{\rEng}this necklace is David Yurman.
+Dialogue: 0,0:09:57.02,0:09:58.19,Default,,0000,0000,0000,,好啦，好吧 不对，就是\N{\rEng}Okay, fine. No, it is.
+Dialogue: 0,0:09:58.27,0:10:00.02,Default,,0000,0000,0000,,那证明你见识不够 我动心了\N{\rEng}Well, it shows what you know. I'm smitten.
+Dialogue: 0,0:10:03.44,0:10:04.65,Default,,0000,0000,0000,,我喜欢你\N{\rEng}I like you.
+Dialogue: 0,0:10:08.23,0:10:11.52,Default,,0000,0000,0000,,我喜欢跟你相处\N{\rEng}I like spending time with you.
+Dialogue: 0,0:10:15.19,0:10:16.19,Default,,0000,0000,0000,,还有…\N{\rEng}And...
+Dialogue: 0,0:10:17.11,0:10:19.90,Default,,0000,0000,0000,,我爱你挑选清洁用品的品味\N{\rEng}I love your taste in grooming products.
+Dialogue: 0,0:10:21.56,0:10:23.27,Default,,0000,0000,0000,,这点对男人来说很罕见\N{\rEng}That's rare in a man.
+Dialogue: 0,0:10:30.65,0:10:33.19,Default,,0000,0000,0000,,你知道我接下来六个月 都要待在平台上吧？\N{\rEng}You understand I'm gonna be on a rig for the next six months?
+Dialogue: 0,0:10:36.61,0:10:37.56,Default,,0000,0000,0000,,那是…\N{\rEng}Mm-hmm. It's...
+Dialogue: 0,0:10:38.48,0:10:39.98,Default,,0000,0000,0000,,浅层平台吧\N{\rEng}a shallow rig, I thought.
+Dialogue: 0,0:10:40.06,0:10:41.61,Default,,0000,0000,0000,,不过…\N{\rEng}Just...
+Dialogue: 0,0:10:41.69,0:10:44.69,Default,,0000,0000,0000,,不过就在近海 我想，那不算太远\N{\rEng}Just right offshore. It's not that far away, I guess.
+Dialogue: 0,0:10:44.77,0:10:46.98,Default,,0000,0000,0000,,就搭艘气垫船\N{\rEng}Jump on one of those airboats.
+Dialogue: 0,0:10:47.06,0:10:48.90,Default,,0000,0000,0000,,你知道的，躲几只鳄鱼\N{\rEng}You know? Dodge a few alligators.
+Dialogue: 0,0:10:48.98,0:10:51.90,Default,,0000,0000,0000,,对，我是律师，天天都在对付鳄鱼\N{\rEng}Yeah, I'm a lawyer. I deal with alligators for a living.
+Dialogue: 0,0:10:51.98,0:10:53.44,Default,,0000,0000,0000,,对啦，你就是只鲨鱼\N{\rEng}That's right. You're a shark.
+Dialogue: 0,0:10:59.40,0:11:01.44,Default,,0000,0000,0000,,你知道，六个月很久\N{\rEng}You know, six months is a long time.
+Dialogue: 0,0:11:02.94,0:11:04.81,Default,,0000,0000,0000,,我可能会需要一些…\N{\rEng}I might require some, um...
+Dialogue: 0,0:11:04.90,0:11:06.61,Default,,0000,0000,0000,,你懂得，家庭视频\N{\rEng}you know, some home videos.
+Dialogue: 0,0:11:06.69,0:11:07.98,Default,,0000,0000,0000,,没错\N{\rEng}Yeah.
+Dialogue: 0,0:11:08.06,0:11:10.86,Default,,0000,0000,0000,,希望是那种违反你\N{\rEng}Hopefully ones that violate every
+Dialogue: 0,0:11:10.94,0:11:12.35,Default,,0000,0000,0000,,所有道德界线的\N{\rEng}moral boundary that you've set yourself.
+Dialogue: 0,0:11:14.56,0:11:15.81,Default,,0000,0000,0000,,好吗？很好\N{\rEng}All right? Good.
+Dialogue: 0,0:11:17.61,0:11:20.15,Default,,0000,0000,0000,,我要消化一下\N{\rEng}I'm, uh, going to process that.
+Dialogue: 0,0:11:20.98,0:11:22.31,Default,,0000,0000,0000,,然后可能会告你\N{\rEng}And then probably sue you.
+Dialogue: 0,0:11:23.02,0:11:24.40,Default,,0000,0000,0000,,那也没关系\N{\rEng}Well, that's fine.
+Dialogue: 0,0:11:24.48,0:11:25.69,Default,,0000,0000,0000,,你可以告我\N{\rEng}You can sue me.
+Dialogue: 0,0:11:25.77,0:11:28.98,Default,,0000,0000,0000,,不过记得拍完视频再告，好吗？\N{\rEng}Just... sue me after you make the video, yeah?
+Dialogue: 0,0:11:31.23,0:11:33.77,Default,,0000,0000,0000,,如果你是阿拉巴马州之类的地方来的\N{\rEng}You know, if you were from Alabama or something,
+Dialogue: 0,0:11:33.86,0:11:36.44,Default,,0000,0000,0000,,我们就不会有这段对话了 你知道的吧？\N{\rEng}we wouldn't be having this conversation. You know that, right?
+Dialogue: 0,0:11:36.52,0:11:39.23,Default,,0000,0000,0000,,我一直很惊讶，在美国 口音可以这么加分\N{\rEng}I'm always amazed at the mileage an accent buys you in the States.
+Dialogue: 0,0:11:41.81,0:11:44.06,Default,,0000,0000,0000,,在伦敦，我绝对混不下去\N{\rEng}I'd never get away with this in London.
+Dialogue: 0,0:11:44.15,0:11:47.69,Default,,0000,0000,0000,,好啦，10%真的是烂到不行的几率\N{\rEng}Well, ten percent is pretty shitty odds.
+Dialogue: 0,0:11:48.65,0:11:49.65,Default,,0000,0000,0000,,就在那里\N{\rEng}It's there.
+Dialogue: 0,0:11:50.31,0:11:51.31,Default,,0000,0000,0000,,等着看\N{\rEng}You watch.
+Dialogue: 0,0:11:52.23,0:11:54.02,Default,,0000,0000,0000,,假设中了\N{\rEng}Let's say it hits.
+Dialogue: 0,0:11:57.02,0:11:58.06,Default,,0000,0000,0000,,然后呢？\N{\rEng}Then what?
+Dialogue: 0,0:11:58.15,0:11:59.98,Default,,0000,0000,0000,,我是寻宝猎人\N{\rEng}Well, I'm a treasure hunter.
+Dialogue: 0,0:12:01.61,0:12:03.11,Default,,0000,0000,0000,,假如中了…\N{\rEng}It hits...
+Dialogue: 0,0:12:03.19,0:12:04.98,Default,,0000,0000,0000,,我就出发去找下一个\N{\rEng}I'm going for the next one.
+Dialogue: 0,0:12:11.81,0:12:14.11,Default,,0000,0000,0000,,在我去找你之前… 嗯？\N{\rEng}Uh, before I come visit... Yeah?
+Dialogue: 0,0:12:16.11,0:12:17.61,Default,,0000,0000,0000,,我想先讨论一下那颗狼尾头\N{\rEng}...I'd like to discuss the mullet.
+Dialogue: 0,0:12:55.61,0:12:57.31,Default,,0000,0000,0000,,你今天几点下班？\N{\rEng}How long is your day today?
+Dialogue: 0,0:12:58.06,0:12:59.98,Default,,0000,0000,0000,,大概七点到家，你呢？\N{\rEng}Uh, should be home by 7:00. You?
+Dialogue: 0,0:13:00.06,0:13:02.23,Default,,0000,0000,0000,,我上连班，所以会很晚\N{\rEng}Working a double. So, late.
+Dialogue: 0,0:13:05.56,0:13:08.06,Default,,0000,0000,0000,,好吧，那我回家路上 顺便过去打个招呼\N{\rEng}Okay. I'll, uh, I'll swing by on the way home. Say hi.
+Dialogue: 0,0:13:08.15,0:13:09.31,Default,,0000,0000,0000,,不要\N{\rEng}Oh. No.
+Dialogue: 0,0:13:09.40,0:13:11.15,Default,,0000,0000,0000,,我不想让你看我在吧台工作\N{\rEng}I don't want you to watch me bartending.
+Dialogue: 0,0:13:11.23,0:13:13.65,Default,,0000,0000,0000,,为什么？ 因为…我不知道\N{\rEng}Why not? 'Cause it's... I don't know.
+Dialogue: 0,0:13:13.73,0:13:15.73,Default,,0000,0000,0000,,我不介意陌生人看我工作\N{\rEng}I don't mind strangers watching me serve.
+Dialogue: 0,0:13:15.81,0:13:17.61,Default,,0000,0000,0000,,但不确定想让你看到\N{\rEng}Not sure I want you watching.
+Dialogue: 0,0:13:18.61,0:13:20.73,Default,,0000,0000,0000,,不想让你胡思乱想\N{\rEng}Don't need you getting any ideas.
+Dialogue: 0,0:13:20.81,0:13:22.27,Default,,0000,0000,0000,,我只是想见到你\N{\rEng}I just want to see you.
+Dialogue: 0,0:13:22.35,0:13:24.06,Default,,0000,0000,0000,,不在乎你在干嘛\N{\rEng}I don't care what you're doing.
+Dialogue: 0,0:13:25.73,0:13:27.56,Default,,0000,0000,0000,,你根本不是我的菜\N{\rEng}You're not even kind of my type.
+Dialogue: 0,0:13:28.94,0:13:30.61,Default,,0000,0000,0000,,但你那种流浪狗眼神…\N{\rEng}But those stray-dog eyes...
+Dialogue: 0,0:13:31.86,0:13:34.06,Default,,0000,0000,0000,,我是说，每次都正中我\N{\rEng}Mm, they get me every time.
+Dialogue: 0,0:13:34.81,0:13:36.73,Default,,0000,0000,0000,,我要带米格尔去隔壁了\N{\rEng}I'm gonna take Miguel next door.
+Dialogue: 0,0:13:39.27,0:13:41.44,Default,,0000,0000,0000,,如果我不是你的菜 那你喜欢什么型？\N{\rEng}Hey, if I'm not your type, what is your type?
+Dialogue: 0,0:13:42.44,0:13:44.48,Default,,0000,0000,0000,,看来〝流浪狗〞现在就是 我喜欢的型了\N{\rEng}Guess "stray dog" is my type now.
+Dialogue: 0,0:13:46.65,0:13:48.48,Default,,0000,0000,0000,,好吧，算是称赞\N{\rEng}Yeah, that's a compliment.
+Dialogue: 0,0:13:50.94,0:13:53.77,Default,,0000,0000,0000,,嗨，米格尔\N{\rEng}Hi.
+Dialogue: 0,0:13:54.11,0:13:55.35,Default,,0000,0000,0000,,是啊\N{\rEng}You ready to go? Yeah.
+Dialogue: 0,0:13:55.77,0:13:57.19,Default,,0000,0000,0000,,嘿，我该剪头发吗？\N{\rEng}Hey, should I get a haircut?
+Dialogue: 0,0:13:57.27,0:13:58.94,Default,,0000,0000,0000,,什么都不要变\N{\rEng}Don't change a thing.
+Dialogue: 0,0:14:01.19,0:14:02.73,Default,,0000,0000,0000,,还是该剪头发\N{\rEng}I should get a haircut.
+Dialogue: 0,0:14:51.81,0:14:53.19,Default,,0000,0000,0000,,喔，亚麻的耶\N{\rEng}Ooh, linen?
+Dialogue: 0,0:14:53.27,0:14:56.48,Default,,0000,0000,0000,,嘿，对阿 我今天要待在外面，会非常热\N{\rEng}Hey. Yeah. I'm gonna be outside, it's gonna be very hot.
+Dialogue: 0,0:14:56.56,0:14:57.65,Default,,0000,0000,0000,,过来\N{\rEng}Come here.
+Dialogue: 0,0:14:58.23,0:14:59.94,Default,,0000,0000,0000,,外面哪里？\N{\rEng}Outside where?
+Dialogue: 0,0:15:00.86,0:15:02.19,Default,,0000,0000,0000,,你今天什么行程？\N{\rEng}What's your day like?
+Dialogue: 0,0:15:03.48,0:15:06.90,Default,,0000,0000,0000,,跟女孩们吃午餐，可能去村里逛逛\N{\rEng}Mm, having lunch with the girls. And maybe I'll go to the village.
+Dialogue: 0,0:15:10.02,0:15:11.31,Default,,0000,0000,0000,,那为什么不跟我一起出门？\N{\rEng}Why don't you come with me?
+Dialogue: 0,0:15:11.40,0:15:13.31,Default,,0000,0000,0000,,让你看看未来\N{\rEng}Let me show you the future.
+Dialogue: 0,0:15:13.40,0:15:15.81,Default,,0000,0000,0000,,未来？你有水晶球吗？\N{\rEng}The future? Do you have a crystal ball?
+Dialogue: 0,0:15:15.90,0:15:17.40,Default,,0000,0000,0000,,说不定有喔\N{\rEng}I think maybe so.
+Dialogue: 0,0:15:17.48,0:15:19.02,Default,,0000,0000,0000,,而且你说会很热？\N{\rEng}And you said it's gonna be hot?
+Dialogue: 0,0:15:19.11,0:15:21.15,Default,,0000,0000,0000,,非常热，而且很潮湿\N{\rEng}Very hot and very humid.
+Dialogue: 0,0:15:21.23,0:15:23.52,Default,,0000,0000,0000,,我想我刚好有一件很适合的洋装\N{\rEng}I think I have just the right dress for that.
+Dialogue: 0,0:15:27.90,0:15:29.11,Default,,0000,0000,0000,,真会撩人\N{\rEng}Such a tease.
+Dialogue: 0,0:15:55.98,0:15:57.81,Default,,0000,0000,0000,,早安，各位\N{\rEng}Morning, everyone.
+Dialogue: 0,0:15:57.90,0:15:59.69,Default,,0000,0000,0000,,早安，卡米 早啊\N{\rEng}Morning, Cami. Morning.
+Dialogue: 0,0:16:00.77,0:16:03.02,Default,,0000,0000,0000,,今早感觉运气不错吧，汤米？\N{\rEng}You feeling lucky this morning, Tommy?
+Dialogue: 0,0:16:03.44,0:16:06.19,Default,,0000,0000,0000,,幸运可无法钻井，卡米，一点也别想\N{\rEng}Well, luck never drilled a well, Cami. Not one.
+Dialogue: 0,0:16:07.77,0:16:11.81,Default,,0000,0000,0000,,也许无法，但有多少男人 是因此受激发去探钻的？\N{\rEng}Well, maybe not, but how many men did it inspire to drill?
+Dialogue: 0,0:16:11.90,0:16:13.15,Default,,0000,0000,0000,,这才是问题\N{\rEng}Now, that's the question.
+Dialogue: 0,0:16:13.23,0:16:14.48,Default,,0000,0000,0000,,是吗？\N{\rEng}Is it?
+Dialogue: 0,0:16:14.56,0:16:17.90,Default,,0000,0000,0000,,好吧，我问的问题是\N{\rEng}Well, that's the question I'm asking.
+Dialogue: 0,0:16:18.86,0:16:21.77,Default,,0000,0000,0000,,我是说，直觉骗过你多少次？\N{\rEng}I mean, how many times has your gut lied to you?
+Dialogue: 0,0:16:21.86,0:16:24.02,Default,,0000,0000,0000,,那不是直觉，那是贪婪\N{\rEng}Well, that's not your gut talking. That's greed.
+Dialogue: 0,0:16:24.11,0:16:26.35,Default,,0000,0000,0000,,贪婪钻了上百万口井\N{\rEng}Greed's dug a million wells.
+Dialogue: 0,0:16:26.44,0:16:29.19,Default,,0000,0000,0000,,现在问问我，有几次贪婪是对的\N{\rEng}Now ask me how many times greed was right.
+Dialogue: 0,0:16:30.40,0:16:33.15,Default,,0000,0000,0000,,好吧，六个月后，我们就知道答案了\N{\rEng}Well, I guess in six months we'll have our answer.
+Dialogue: 0,0:16:34.77,0:16:37.02,Default,,0000,0000,0000,,好啦，让我们开工吧\N{\rEng}All right, let's get this show on the road.
+Dialogue: 0,0:16:57.90,0:17:00.11,Default,,0000,0000,0000,,我的小鸽子要飞走了\N{\rEng}My little dove is flying away.
+Dialogue: 0,0:17:00.19,0:17:02.40,Default,,0000,0000,0000,,才一个星期，妈妈\N{\rEng}It's just a week, Mama.
+Dialogue: 0,0:17:02.48,0:17:04.23,Default,,0000,0000,0000,,这是在预告我的未来\N{\rEng}It is foreshadowing my future.
+Dialogue: 0,0:17:05.23,0:17:08.15,Default,,0000,0000,0000,,我的意思是，很快就只剩下假日…\N{\rEng}I mean, soon it's just gonna be holidays and...
+Dialogue: 0,0:17:08.81,0:17:09.94,Default,,0000,0000,0000,,和周末…\N{\rEng}...weekends...
+Dialogue: 0,0:17:11.19,0:17:12.90,Default,,0000,0000,0000,,然后到你结婚\N{\rEng}...until you get married
+Dialogue: 0,0:17:14.23,0:17:16.56,Default,,0000,0000,0000,,再带着你那一窝小孩来家里\N{\rEng}and bring over your little brood of babies.
+Dialogue: 0,0:17:16.65,0:17:19.40,Default,,0000,0000,0000,,老天啊，拜托是双胞胎女儿 这样我可以帮她们装扮\N{\rEng}Dear God, let them be twin girls that I can dress.
+Dialogue: 0,0:17:20.94,0:17:26.44,Default,,0000,0000,0000,,整栋房子都会是尿布跟 婴儿爽身粉的味道\N{\rEng}The whole house is gonna smell like, uh... diapers and... baby powder.
+Dialogue: 0,0:17:27.98,0:17:29.73,Default,,0000,0000,0000,,我每天晚上都会打给你\N{\rEng}I'm gonna call you every night.
+Dialogue: 0,0:17:29.81,0:17:31.19,Default,,0000,0000,0000,,每天早上也会\N{\rEng}Every morning.
+Dialogue: 0,0:17:31.27,0:17:34.06,Default,,0000,0000,0000,,而且每天练习后，我都会打给你\N{\rEng}And I'm gonna call you every day after practice.
+Dialogue: 0,0:17:34.85,0:17:36.65,Default,,0000,0000,0000,,除非我发现一家超棒的日间SPA\N{\rEng}Unless I find a really good day spa.
+Dialogue: 0,0:17:36.73,0:17:38.73,Default,,0000,0000,0000,,那我就会在结束后才打\N{\rEng}Then I'm gonna call you right after that.
+Dialogue: 0,0:17:43.10,0:17:44.73,Default,,0000,0000,0000,,好，去吧，去上课\N{\rEng}Okay. Go, go ahead.
+Dialogue: 0,0:17:52.56,0:17:54.52,Default,,0000,0000,0000,,我走了 好\N{\rEng}Here I go. Okay.
+Dialogue: 0,0:17:55.31,0:17:56.85,Default,,0000,0000,0000,,迎向世界 好\N{\rEng}Out into the world. Okay.
+Dialogue: 0,0:17:57.90,0:17:59.31,Default,,0000,0000,0000,,爱你\N{\rEng}Love you.
+Dialogue: 0,0:18:02.10,0:18:04.27,Default,,0000,0000,0000,,如果是真心爱着，就要学会放手\N{\rEng}If you love something, set it free.
+Dialogue: 0,0:18:37.69,0:18:38.85,Default,,0000,0000,0000,,好吧\N{\rEng}Okay.
+Dialogue: 0,0:18:43.31,0:18:44.73,Default,,0000,0000,0000,,你想打给谁？\N{\rEng}Who do you want to call?
+Dialogue: 0,0:18:46.06,0:18:47.81,Default,,0000,0000,0000,,打给尼曼马库斯\N{\rEng}Call Neiman Marcus.
+Dialogue: 0,0:18:51.19,0:18:53.44,Default,,0000,0000,0000,,尼曼马库斯，购物管家服务\N{\rEng}Neiman Marcus Shopping Concierge.
+Dialogue: 0,0:18:53.52,0:18:54.52,Default,,0000,0000,0000,,洁米\N{\rEng}Jamie.
+Dialogue: 0,0:18:55.23,0:18:56.27,Default,,0000,0000,0000,,安琪拉？\N{\rEng}Angela?
+Dialogue: 0,0:18:57.19,0:18:58.65,Default,,0000,0000,0000,,我需要你\N{\rEng}I need you.
+Dialogue: 0,0:18:59.69,0:19:00.98,Default,,0000,0000,0000,,好，宝贝，我在\N{\rEng}Oh. Okay, babe. I'm here.
+Dialogue: 0,0:19:01.06,0:19:02.44,Default,,0000,0000,0000,,好\N{\rEng}Okay.
+Dialogue: 0,0:19:02.52,0:19:04.60,Default,,0000,0000,0000,,我过去 好\N{\rEng}I'm coming. Okay.
+Dialogue: 0,0:19:04.69,0:19:06.23,Default,,0000,0000,0000,,等等见 好\N{\rEng}I'll see you soon. Okay.
+Dialogue: 0,0:19:13.02,0:19:15.19,Default,,0000,0000,0000,,电梯坏了 对\N{\rEng}The elevator's broken. Yeah, thank...
+Dialogue: 0,0:19:15.27,0:19:16.90,Default,,0000,0000,0000,,谢谢 不客气\N{\rEng}thank you. You're welcome.
+Dialogue: 0,0:19:29.52,0:19:30.52,Default,,0000,0000,0000,,嗨\N{\rEng}Hi.
+Dialogue: 0,0:19:35.02,0:19:36.35,Default,,0000,0000,0000,,嗨\N{\rEng}Hi.
+Dialogue: 0,0:19:39.31,0:19:40.56,Default,,0000,0000,0000,,好可爱\N{\rEng}Oh. Cute.
+Dialogue: 0,0:19:54.06,0:19:54.94,Default,,0000,0000,0000,,嗨！\N{\rEng}Hi!
+Dialogue: 0,0:19:56.23,0:19:57.60,Default,,0000,0000,0000,,你是…？\N{\rEng}Are you...
+Dialogue: 0,0:19:57.69,0:19:59.15,Default,,0000,0000,0000,,你的室友 对\N{\rEng}Your roommate. Yes.
+Dialogue: 0,0:19:59.23,0:20:01.02,Default,,0000,0000,0000,,你是啦啦队的吗？\N{\rEng}Are you on the cheerleading team?
+Dialogue: 0,0:20:01.81,0:20:03.23,Default,,0000,0000,0000,,我看起来像该死的啦啦队吗？\N{\rEng}Do I look like a fucking cheerleader?
+Dialogue: 0,0:20:05.23,0:20:07.44,Default,,0000,0000,0000,,我是说，你当金字塔底座一定很稳\N{\rEng}I mean, you would make a very strong base for a pyramid.
+Dialogue: 0,0:20:08.56,0:20:10.19,Default,,0000,0000,0000,,我是运动医学系的\N{\rEng}I'm in the sports medicine program.
+Dialogue: 0,0:20:10.27,0:20:11.56,Default,,0000,0000,0000,,哦，酷喔\N{\rEng}Oh, cool.
+Dialogue: 0,0:20:11.65,0:20:13.77,Default,,0000,0000,0000,,看来秋季学期，我们也被分配在一起\N{\rEng}Looks like they have us paired up in the fall as well.
+Dialogue: 0,0:20:13.85,0:20:15.19,Default,,0000,0000,0000,,我很期待\N{\rEng}I'm excited.
+Dialogue: 0,0:20:15.27,0:20:16.85,Default,,0000,0000,0000,,我叫佩金\N{\rEng}I'm Paigyn.
+Dialogue: 0,0:20:16.94,0:20:18.02,Default,,0000,0000,0000,,我是安丝莉\N{\rEng}I'm, uh, Ainsley.
+Dialogue: 0,0:20:18.10,0:20:19.77,Default,,0000,0000,0000,,佩甘？ 佩-金\N{\rEng}Pagan? Pay-gin.
+Dialogue: 0,0:20:19.85,0:20:21.52,Default,,0000,0000,0000,,像异教徒的名字？\N{\rEng}Like the godless religion?
+Dialogue: 0,0:20:22.69,0:20:25.40,Default,,0000,0000,0000,,其实是拉丁文，意思是〝乡村居民〞\N{\rEng}Um, it's actually Latin. It means "country dweller."
+Dialogue: 0,0:20:26.77,0:20:28.27,Default,,0000,0000,0000,,你是乡下来的吗？\N{\rEng}Are you from the country?
+Dialogue: 0,0:20:28.85,0:20:31.23,Default,,0000,0000,0000,,我来自明尼亚波利斯\N{\rEng}I am from Minneapolis.
+Dialogue: 0,0:20:31.31,0:20:33.06,Default,,0000,0000,0000,,佩金是维京人的名字吗？\N{\rEng}Is Paigyn Viking?
+Dialogue: 0,0:20:33.65,0:20:36.02,Default,,0000,0000,0000,,你也知道，因为那个橄榄球队？\N{\rEng}You know, 'cause... the football team.
+Dialogue: 0,0:20:38.06,0:20:41.40,Default,,0000,0000,0000,,就拉丁文，我刚刚七秒前才说了\N{\rEng}Uh... it's still Latin, like I said seven seconds ago.
+Dialogue: 0,0:20:44.35,0:20:45.44,Default,,0000,0000,0000,,那是宠物老鼠吗？\N{\rEng}Is that a pet rat?
+Dialogue: 0,0:20:46.73,0:20:48.02,Default,,0000,0000,0000,,是雪貂\N{\rEng}It's a ferret.
+Dialogue: 0,0:20:48.35,0:20:49.85,Default,,0000,0000,0000,,雪貂是什么？\N{\rEng}What's a ferret?
+Dialogue: 0,0:20:49.94,0:20:51.23,Default,,0000,0000,0000,,鼬科\N{\rEng}From the weasel family.
+Dialogue: 0,0:20:51.31,0:20:52.69,Default,,0000,0000,0000,,什么是鼬？\N{\rEng}What's a weasel?
+Dialogue: 0,0:20:55.40,0:20:57.40,Default,,0000,0000,0000,,基本上就是比较大的雪貂\N{\rEng}Uh... basically, a big ferret.
+Dialogue: 0,0:20:58.27,0:20:59.73,Default,,0000,0000,0000,,你可以跟牠打招呼\N{\rEng}You can say hi.
+Dialogue: 0,0:21:00.90,0:21:01.90,Default,,0000,0000,0000,,嗨\N{\rEng}Hi.
+Dialogue: 0,0:21:01.98,0:21:03.69,Default,,0000,0000,0000,,牠在习惯你的味道\N{\rEng}Just getting used to your smell.
+Dialogue: 0,0:21:09.10,0:21:11.27,Default,,0000,0000,0000,,你介意用个芳香喷雾吗？\N{\rEng}Would you be opposed to a room freshener?
+Dialogue: 0,0:21:11.35,0:21:15.10,Default,,0000,0000,0000,,那种吸进我肺里的有毒石化气体？\N{\rEng}A toxic airborne petrochemical that I breathe into my lungs?
+Dialogue: 0,0:21:23.98,0:21:25.52,Default,,0000,0000,0000,,那你的性别代名词是什么？\N{\rEng}So, what are your pronouns?
+Dialogue: 0,0:21:26.27,0:21:27.69,Default,,0000,0000,0000,,我的性别代名词？\N{\rEng}My pronouns?
+Dialogue: 0,0:21:29.23,0:21:30.94,Default,,0000,0000,0000,,我想这很明显吧\N{\rEng}Well, I would hope that's pretty clear.
+Dialogue: 0,0:21:31.02,0:21:32.90,Default,,0000,0000,0000,,是啦，但我不擅自推测\N{\rEng}Yeah, I don't make assumptions.
+Dialogue: 0,0:21:32.98,0:21:34.60,Default,,0000,0000,0000,,你也可能认同自己是朵向日葵\N{\rEng}You could identify as a sunflower.
+Dialogue: 0,0:21:34.69,0:21:36.19,Default,,0000,0000,0000,,也是啦，也有人说我很像\N{\rEng}You know, I've been told I look like one.
+Dialogue: 0,0:21:37.02,0:21:38.10,Default,,0000,0000,0000,,我的代名词会用她们\N{\rEng}I use they/them.
+Dialogue: 0,0:21:40.52,0:21:42.31,Default,,0000,0000,0000,,你知道，我一直很好奇\N{\rEng}You know, I've always been curious...
+Dialogue: 0,0:21:42.40,0:21:44.19,Default,,0000,0000,0000,,为什么是她们？\N{\rEng}why they/them?
+Dialogue: 0,0:21:44.90,0:21:46.94,Default,,0000,0000,0000,,因为你不过一个人 但那是复数代名词\N{\rEng}'Cause there's just one of you, and those are plural pronouns.
+Dialogue: 0,0:21:47.02,0:21:50.06,Default,,0000,0000,0000,,我真的不太懂性别代名词这件事 为什么要搞这么大\N{\rEng}Just never really understood the hoopla of pronouns.
+Dialogue: 0,0:21:51.02,0:21:52.77,Default,,0000,0000,0000,,我的名字是安丝莉\N{\rEng}My name's Ainsley
+Dialogue: 0,0:21:52.85,0:21:55.77,Default,,0000,0000,0000,,我实在想不出理由\N{\rEng}and I just can't really come up with a reason
+Dialogue: 0,0:21:55.85,0:21:59.19,Default,,0000,0000,0000,,为什么在一段我本人参与的对话里 你要用第三人称来称呼我\N{\rEng}why you would address me in third person in a conversation that I'm a part of.
+Dialogue: 0,0:21:59.27,0:22:01.60,Default,,0000,0000,0000,,那如果你真这样做，我大概也不在场\N{\rEng}So, if you do, I'm probably not there,
+Dialogue: 0,0:22:01.69,0:22:03.90,Default,,0000,0000,0000,,所以我也不会知道你是用什么代名词\N{\rEng}so I wouldn't really know what pronouns you're using anyways,
+Dialogue: 0,0:22:04.69,0:22:05.77,Default,,0000,0000,0000,,那么到底有什么差？\N{\rEng}so why would it matter?
+Dialogue: 0,0:22:05.85,0:22:07.23,Default,,0000,0000,0000,,你闻起来像大海\N{\rEng}You smell like the beach.
+Dialogue: 0,0:22:07.31,0:22:08.52,Default,,0000,0000,0000,,大家都这么说\N{\rEng}Everyone says that.
+Dialogue: 0,0:22:08.60,0:22:11.40,Default,,0000,0000,0000,,我想这是因为我用椰子油保湿\N{\rEng}You know, I think it's 'cause I use coconut oil as a moisturizer.
+Dialogue: 0,0:22:11.48,0:22:13.69,Default,,0000,0000,0000,,在所有护肤油里，可以渗透最深\N{\rEng}Of all the oils, it penetrates the deepest.
+Dialogue: 0,0:22:14.35,0:22:15.77,Default,,0000,0000,0000,,这个闻起来也像椰子\N{\rEng}This one smells like coconut, too.
+Dialogue: 0,0:22:15.85,0:22:19.35,Default,,0000,0000,0000,,我希望你不要使用那个字\N{\rEng}I would appreciate if you didn't use that word.
+Dialogue: 0,0:22:19.44,0:22:21.31,Default,,0000,0000,0000,,椰子？ 渗透\N{\rEng}Coconut? "Penetrate."
+Dialogue: 0,0:22:21.40,0:22:22.94,Default,,0000,0000,0000,,那个字会刺激到我\N{\rEng}It's triggering.
+Dialogue: 0,0:22:23.02,0:22:25.10,Default,,0000,0000,0000,,暗示着父权体制下阳具的权力\N{\rEng}It insinuates the patriarchal power of the phallus.
+Dialogue: 0,0:22:25.19,0:22:27.19,Default,,0000,0000,0000,,阳具？ 阴茎\N{\rEng}Phallus? Penis.
+Dialogue: 0,0:22:28.98,0:22:30.19,Default,,0000,0000,0000,,确实很容易被刺激\N{\rEng}They sure can be triggering.
+Dialogue: 0,0:22:30.27,0:22:32.40,Default,,0000,0000,0000,,我曾经交过一个男友\N{\rEng}Dude, I dated a boy one time
+Dialogue: 0,0:22:32.48,0:22:35.85,Default,,0000,0000,0000,,他的…大概像第三只前臂\N{\rEng}and his was like, it was like a third forearm.
+Dialogue: 0,0:22:35.94,0:22:39.44,Default,,0000,0000,0000,,我只能吐口水在上面 帮他手动，然后假装昏倒\N{\rEng}And I used to just spit on it and stroke it and pretend to pass out,
+Dialogue: 0,0:22:39.52,0:22:42.19,Default,,0000,0000,0000,,因为那根树干不可能进得去我身体\N{\rEng}'cause there was no way that tree trunk was going inside me.
+Dialogue: 0,0:22:44.56,0:22:46.27,Default,,0000,0000,0000,,你吃肉吗？\N{\rEng}Do... do you eat meat?
+Dialogue: 0,0:22:47.94,0:22:50.27,Default,,0000,0000,0000,,我们还在聊阴茎吗？ 我是纯素主义\N{\rEng}Are we still talking about penises? I'm vegan.
+Dialogue: 0,0:22:50.35,0:22:52.69,Default,,0000,0000,0000,,我希望你不要在这个房间里吃肉\N{\rEng}I would prefer you don't eat meat in this room.
+Dialogue: 0,0:22:52.77,0:22:55.44,Default,,0000,0000,0000,,我也希望你不要把任何 动物制品带进来\N{\rEng}I would really appreciate it if you didn't bring any animal products
+Dialogue: 0,0:22:55.52,0:22:59.44,Default,,0000,0000,0000,,例如你那双鞋，大概是牛皮\N{\rEng}in this room, like those shoes are probably cowhide.
+Dialogue: 0,0:22:59.52,0:23:01.02,Default,,0000,0000,0000,,不是啦，宝贝，这是周仰杰的耶\N{\rEng}Oh, no, babe. These are Jimmy Choo.
+Dialogue: 0,0:23:01.10,0:23:02.77,Default,,0000,0000,0000,,我中午会冥想\N{\rEng}I meditate at noon.
+Dialogue: 0,0:23:02.85,0:23:04.02,Default,,0000,0000,0000,,好的\N{\rEng}Okay.
+Dialogue: 0,0:23:04.10,0:23:05.31,Default,,0000,0000,0000,,我不喜欢音乐\N{\rEng}And I don't like music.
+Dialogue: 0,0:23:05.40,0:23:06.98,Default,,0000,0000,0000,,好吧，我也不是音乐家\N{\rEng}Well, I'm not a musician.
+Dialogue: 0,0:23:07.06,0:23:08.85,Default,,0000,0000,0000,,我是说不喜欢在房间里播音乐\N{\rEng}I mean I don't like it played in the room.
+Dialogue: 0,0:23:09.98,0:23:13.06,Default,,0000,0000,0000,,这是我的安全空间，我需要营造环境\N{\rEng}This is my safe space and I need my environment crafted
+Dialogue: 0,0:23:13.15,0:23:14.77,Default,,0000,0000,0000,,来维持我的心理健康\N{\rEng}to support my mental health.
+Dialogue: 0,0:23:15.56,0:23:19.06,Default,,0000,0000,0000,,我觉得越重视心理健康\N{\rEng}I think the... more attention you give your mental health,
+Dialogue: 0,0:23:19.15,0:23:20.69,Default,,0000,0000,0000,,越好，佩冈\N{\rEng}the better, Pagan.
+Dialogue: 0,0:23:20.77,0:23:21.81,Default,,0000,0000,0000,,佩金\N{\rEng}Pay-gin.
+Dialogue: 0,0:23:23.48,0:23:24.48,Default,,0000,0000,0000,,我就是那么说\N{\rEng}That's what I said.
+Dialogue: 0,0:23:24.56,0:23:25.73,Default,,0000,0000,0000,,不是\N{\rEng}No.
+Dialogue: 0,0:23:26.35,0:23:27.35,Default,,0000,0000,0000,,你刚刚念得不一样\N{\rEng}You said it different.
+Dialogue: 0,0:23:46.65,0:23:49.69,Default,,0000,0000,0000,,我让你…\N{\rEng}Uh... I'm gonna let you,
+Dialogue: 0,0:23:49.77,0:23:53.10,Default,,0000,0000,0000,,是她们，不是你，她们，冥想\N{\rEng}um, they... I'm gonna let you... they... meditate.
+Dialogue: 0,0:23:53.19,0:23:54.48,Default,,0000,0000,0000,,然后…\N{\rEng}And...
+Dialogue: 0,0:23:55.56,0:23:57.06,Default,,0000,0000,0000,,我们等等见\N{\rEng}I will see they later.
+Dialogue: 0,0:23:57.15,0:23:58.31,Default,,0000,0000,0000,,我晚点回来\N{\rEng}I'll be back.
+Dialogue: 0,0:24:16.60,0:24:18.52,Default,,0000,0000,0000,,天啊，我好久没看到这种了\N{\rEng}Man, I ain't seen one of these in ages.
+Dialogue: 0,0:24:18.60,0:24:20.40,Default,,0000,0000,0000,,在这里也很少见了\N{\rEng}You don't ever see 'em around here.
+Dialogue: 0,0:24:20.48,0:24:22.56,Default,,0000,0000,0000,,不对，在潘汉德尔那还有，大概吧\N{\rEng}No. Up in the Panhandle, maybe.
+Dialogue: 0,0:24:23.73,0:24:24.81,Default,,0000,0000,0000,,这口井多深？\N{\rEng}How deep is this well?
+Dialogue: 0,0:24:24.90,0:24:26.73,Default,,0000,0000,0000,,大概一千英呎\N{\rEng}'Bout 1,000 feet.
+Dialogue: 0,0:24:27.60,0:24:31.35,Default,,0000,0000,0000,,天哪，以前的人只是祷告完就钻吧？\N{\rEng}Hmm. Boy, they just prayed and drilled back in the day, huh?
+Dialogue: 0,0:24:32.60,0:24:34.02,Default,,0000,0000,0000,,现在每天还能产五桶油\N{\rEng}Still producing five barrels a day.
+Dialogue: 0,0:24:35.23,0:24:36.77,Default,,0000,0000,0000,,两吋管？\N{\rEng}That two inch?
+Dialogue: 0,0:24:38.44,0:24:40.40,Default,,0000,0000,0000,,我们下一口井就在这\N{\rEng}This is where our next one's going.
+Dialogue: 0,0:24:40.48,0:24:42.85,Default,,0000,0000,0000,,库柏，这只是在吸一个小油袋\N{\rEng}But Coop, this is just sucking on a little pocket.
+Dialogue: 0,0:24:42.94,0:24:45.31,Default,,0000,0000,0000,,你再往下钻就不保证了\N{\rEng}You drill any further, there's no guarantees.
+Dialogue: 0,0:24:47.27,0:24:48.90,Default,,0000,0000,0000,,这是一条断层\N{\rEng}This is a fault line.
+Dialogue: 0,0:24:50.85,0:24:54.40,Default,,0000,0000,0000,,一、两万年前 地震打开一道矿层连通\N{\rEng}Ten, 20,000 years ago, an earthquake opened up a seam
+Dialogue: 0,0:24:54.48,0:24:55.90,Default,,0000,0000,0000,,六千英呎下的储层\N{\rEng}to a reservoir about 6,000 feet down.
+Dialogue: 0,0:24:55.98,0:24:57.40,Default,,0000,0000,0000,,你有地震数据佐证吗？\N{\rEng}You got seismic to back that up?
+Dialogue: 0,0:24:57.48,0:24:59.56,Default,,0000,0000,0000,,我有六口井当证据\N{\rEng}I got six wells to back it up.
+Dialogue: 0,0:25:01.15,0:25:03.31,Default,,0000,0000,0000,,沿着这条线钻，我们会持续有收获\N{\rEng}We keep drilling on this line, we keep hitting.
+Dialogue: 0,0:25:04.35,0:25:05.65,Default,,0000,0000,0000,,下一口就在这里\N{\rEng}Next one goes here.
+Dialogue: 0,0:25:06.90,0:25:08.60,Default,,0000,0000,0000,,我先去跟汤米和戴尔说\N{\rEng}Let me tell it to Tommy and Dale.
+Dialogue: 0,0:25:08.69,0:25:10.52,Default,,0000,0000,0000,,看看他们… 嘿，这现在是我的班底\N{\rEng}See what they... Hey. This is my crew now.
+Dialogue: 0,0:25:12.77,0:25:13.85,Default,,0000,0000,0000,,你们是不是我的人？\N{\rEng}Are you not my crew?
+Dialogue: 0,0:25:16.27,0:25:17.52,Default,,0000,0000,0000,,是还是不是？\N{\rEng}Yes or no?
+Dialogue: 0,0:25:18.52,0:25:20.19,Default,,0000,0000,0000,,是，我们是你的人\N{\rEng}Yeah, we're your crew.
+Dialogue: 0,0:25:20.85,0:25:22.06,Default,,0000,0000,0000,,那就好\N{\rEng}Okay, then.
+Dialogue: 0,0:25:22.15,0:25:23.90,Default,,0000,0000,0000,,我们不需要让戴尔先过目\N{\rEng}We're not running anything by Dale.
+Dialogue: 0,0:25:24.60,0:25:26.75,Default,,0000,0000,0000,,你们负责钻，我负责选位置\N{\rEng}It's your job to drill, it's my job to choose where.
+Dialogue: 0,0:25:26.83,0:25:28.48,Default,,0000,0000,0000,,我就选这里\N{\rEng}I choose right here.
+Dialogue: 0,0:25:36.19,0:25:38.48,Default,,0000,0000,0000,,好啦，好啦\N{\rEng}All right. All right.
+Dialogue: 0,0:25:39.23,0:25:40.85,Default,,0000,0000,0000,,开始规划平台吧\N{\rEng}Let's start working on a pad.
+Dialogue: 0,0:25:42.06,0:25:44.06,Default,,0000,0000,0000,,纯野猫钻探耶\N{\rEng}Just wildcatting now.
+Dialogue: 0,0:25:44.15,0:25:45.77,Default,,0000,0000,0000,,我超爱 酷\N{\rEng}Fucking love it. Cool.
+Dialogue: 0,0:25:45.85,0:25:47.19,Default,,0000,0000,0000,,耶哈！\N{\rEng}Yeehaw. Here we go.
+Dialogue: 0,0:25:47.27,0:25:49.60,Default,,0000,0000,0000,,这要是失败，我们就完了\N{\rEng}If this thing doesn't work, it's our asses.
+Dialogue: 0,0:25:49.69,0:25:51.15,Default,,0000,0000,0000,,老大，要是失败\N{\rEng}Boss, if this thing doesn't work,
+Dialogue: 0,0:25:51.23,0:25:53.19,Default,,0000,0000,0000,,就是几百万美金丢进一口干井\N{\rEng}it's a couple million dollars down a dry hole.
+Dialogue: 0,0:25:53.27,0:25:55.27,Default,,0000,0000,0000,,拿我们的命也补不起\N{\rEng}Our asses ain't gonna begin to cover it.
+Dialogue: 0,0:26:25.81,0:26:28.19,Default,,0000,0000,0000,,{\an8}招生办公室
+Dialogue: 0,0:26:29.69,0:26:31.02,Default,,0000,0000,0000,,嗨，葛蕾特\N{\rEng}Hi, Gretel.
+Dialogue: 0,0:26:32.10,0:26:34.31,Default,,0000,0000,0000,,延续上次的话题\N{\rEng}Picking up where we left off.
+Dialogue: 0,0:26:34.40,0:26:35.60,Default,,0000,0000,0000,,葛蕾塔，葛蕾塔！天啊，我很抱歉\N{\rEng}Greta. Greta! Gosh, I'm so sorry.
+Dialogue: 0,0:26:36.27,0:26:37.77,Default,,0000,0000,0000,,我只想跟你说几句\N{\rEng}I just need a quick word.
+Dialogue: 0,0:26:38.60,0:26:42.02,Default,,0000,0000,0000,,我今天拿到分配的宿舍 也见到室友，然后…\N{\rEng}Well, I got my dorm assignment today and I met my roommate, and...
+Dialogue: 0,0:26:42.10,0:26:43.81,Default,,0000,0000,0000,,我感觉我们不太合得来\N{\rEng}you know, I don't feel like we're a match.
+Dialogue: 0,0:26:45.65,0:26:46.90,Default,,0000,0000,0000,,来看看喔\N{\rEng}Let's see.
+Dialogue: 0,0:26:48.73,0:26:52.10,Default,,0000,0000,0000,,佩金米斯特，大二，主修运动医学\N{\rEng}Uh... Paigyn Meester. Sophomore. Majoring in sports medicine.
+Dialogue: 0,0:26:52.19,0:26:54.81,Default,,0000,0000,0000,,看起来还不错啊，你是啦啦队\N{\rEng}Would seem like it's a good fit, as you are a cheerleader,
+Dialogue: 0,0:26:54.90,0:26:56.15,Default,,0000,0000,0000,,也算是一种运动\N{\rEng}and that is a sport, sort of.
+Dialogue: 0,0:26:56.23,0:26:58.10,Default,,0000,0000,0000,,对，不过主要是性格上的问题\N{\rEng}Yeah, it's just more of a personality thing.
+Dialogue: 0,0:26:58.19,0:26:59.60,Default,,0000,0000,0000,,怎么说？\N{\rEng}How so?
+Dialogue: 0,0:26:59.69,0:27:01.31,Default,,0000,0000,0000,,好吧，举例来说\N{\rEng}Well, for example,
+Dialogue: 0,0:27:01.40,0:27:03.90,Default,,0000,0000,0000,,她希望我们的房间是一个安全空间\N{\rEng}she wants our room to be a safe space.
+Dialogue: 0,0:27:03.98,0:27:07.10,Default,,0000,0000,0000,,而你反对宿舍房间成为 学生感到安全的地方？\N{\rEng}And you oppose your dorm room being a place where a student feels safe?
+Dialogue: 0,0:27:07.19,0:27:08.77,Default,,0000,0000,0000,,不是不是，但…\N{\rEng}No, no. But...
+Dialogue: 0,0:27:08.85,0:27:11.73,Default,,0000,0000,0000,,但由她在决定什么是安全\N{\rEng}Well, but she's deciding what is safe,
+Dialogue: 0,0:27:11.81,0:27:14.77,Default,,0000,0000,0000,,对她来说像是 不能有音乐，不能说话\N{\rEng}which for her is like, no music, no talking,
+Dialogue: 0,0:27:14.85,0:27:16.65,Default,,0000,0000,0000,,房间里只允许纯素点心\N{\rEng}only vegan snacks in the room, like...
+Dialogue: 0,0:27:16.73,0:27:19.44,Default,,0000,0000,0000,,就像，我们只吃碳水化合物一样\N{\rEng}Hello, let's just have a diet that's only carbs.
+Dialogue: 0,0:27:19.52,0:27:21.73,Default,,0000,0000,0000,,而且她养了一只雪貂\N{\rEng}And she has a ferret.
+Dialogue: 0,0:27:21.81,0:27:23.65,Default,,0000,0000,0000,,宿舍允许养宠物吗？\N{\rEng}Can we even have pets in the dorm room?
+Dialogue: 0,0:27:23.73,0:27:25.06,Default,,0000,0000,0000,,雪貂？\N{\rEng}A ferret?
+Dialogue: 0,0:27:25.15,0:27:27.44,Default,,0000,0000,0000,,我也不知道那是什么 但你知道腊肠狗吗？\N{\rEng}I didn't know what it was, either. But you know those sausage dogs?
+Dialogue: 0,0:27:27.52,0:27:29.15,Default,,0000,0000,0000,,腊肠狗？\N{\rEng}A Dachshund?
+Dialogue: 0,0:27:29.23,0:27:31.35,Default,,0000,0000,0000,,嗯，就是像那种小型版的仓鼠\N{\rEng}Yeah, it's like the hamster version of that.
+Dialogue: 0,0:27:31.44,0:27:34.27,Default,,0000,0000,0000,,就像仓鼠的味道，但闻起来更糟\N{\rEng}And it kind of smells like a hamster, but worse.
+Dialogue: 0,0:27:34.35,0:27:37.35,Default,,0000,0000,0000,,安丝莉，住校的好处之一\N{\rEng}Ainsley, one of the many benefits of university housing
+Dialogue: 0,0:27:37.44,0:27:40.85,Default,,0000,0000,0000,,就是可以学会表达自己\N{\rEng}is the opportunity to learn how to both express yourself
+Dialogue: 0,0:27:40.94,0:27:44.35,Default,,0000,0000,0000,,同时尊重其他人的表达方式\N{\rEng}while accommodating those who express themselves differently.
+Dialogue: 0,0:27:45.52,0:27:47.90,Default,,0000,0000,0000,,对，我不觉得她想让我表达自己\N{\rEng}Yeah, I don't get the sense that she wants me to express myself at all.
+Dialogue: 0,0:27:47.98,0:27:49.06,Default,,0000,0000,0000,,怎么说？\N{\rEng}How so?
+Dialogue: 0,0:27:49.15,0:27:52.31,Default,,0000,0000,0000,,比方说，她的代名词…\N{\rEng}Well, for example, their pronouns...
+Dialogue: 0,0:27:52.40,0:27:54.06,Default,,0000,0000,0000,,开始了 什么？\N{\rEng}Here we go. What?
+Dialogue: 0,0:27:54.15,0:27:56.90,Default,,0000,0000,0000,,没什么，我只是在准备自己被冒犯\N{\rEng}Nothing. I'm just preparing myself to be offended.
+Dialogue: 0,0:27:56.98,0:27:57.85,Default,,0000,0000,0000,,你请便… 不是这样\N{\rEng}By all means... No, I-I-I don't care
+Dialogue: 0,0:27:57.94,0:27:59.81,Default,,0000,0000,0000,,我不在乎别人的代名词是什么\N{\rEng}what someone's pronouns are.
+Dialogue: 0,0:27:59.90,0:28:03.52,Default,,0000,0000,0000,,我只是…我是说用复数代名词\N{\rEng}I-I just, I mean, using a-a plural pronoun for one person
+Dialogue: 0,0:28:03.60,0:28:05.23,Default,,0000,0000,0000,,来指称一个人，感觉不太对\N{\rEng}is just kind of incorrect.
+Dialogue: 0,0:28:05.31,0:28:07.48,Default,,0000,0000,0000,,谁说的？ 英文文法\N{\rEng}Says who? Well, the English language.
+Dialogue: 0,0:28:07.56,0:28:10.06,Default,,0000,0000,0000,,安丝莉，我不会跟你争论\N{\rEng}Ainsley, I'm not going to argue
+Dialogue: 0,0:28:10.15,0:28:11.23,Default,,0000,0000,0000,,代名词演变的问题\N{\rEng}the evolving nature of pronoun usage with you.
+Dialogue: 0,0:28:11.31,0:28:13.48,Default,,0000,0000,0000,,她们希望你用她们来称呼\N{\rEng}They would prefer you use them.
+Dialogue: 0,0:28:13.56,0:28:15.02,Default,,0000,0000,0000,,这对你有问题吗？\N{\rEng}Why is that an issue for you? It's not,
+Dialogue: 0,0:28:15.10,0:28:16.56,Default,,0000,0000,0000,,没有，但她在告诉我…\N{\rEng}but, so, she's telling...
+Dialogue: 0,0:28:18.44,0:28:20.40,Default,,0000,0000,0000,,她们告诉我该怎么称呼\N{\rEng}...they're telling me what to call them
+Dialogue: 0,0:28:20.48,0:28:23.65,Default,,0000,0000,0000,,告诉我不能放音乐\N{\rEng}and they're telling me no music
+Dialogue: 0,0:28:23.73,0:28:24.90,Default,,0000,0000,0000,,还有…\N{\rEng}and...
+Dialogue: 0,0:28:25.69,0:28:27.81,Default,,0000,0000,0000,,所有让她们舒适的规定\N{\rEng}all the things that they need to feel comfortable,
+Dialogue: 0,0:28:27.90,0:28:30.40,Default,,0000,0000,0000,,但却没问过我想要什么\N{\rEng}but they're not asking what I need to feel comfortable.
+Dialogue: 0,0:28:30.48,0:28:33.85,Default,,0000,0000,0000,,你有跟你们说 你需要什么才能感到自在吗？\N{\rEng}Did you inform them of what you need to feel comfortable?
+Dialogue: 0,0:28:34.65,0:28:36.15,Default,,0000,0000,0000,,她们没给我机会\N{\rEng}They didn't give me a chance to.
+Dialogue: 0,0:28:36.27,0:28:39.27,Default,,0000,0000,0000,,听起来你和室友有很多事要讨论\N{\rEng}Then it sounds like you and your roommate have a lot to discuss.
+Dialogue: 0,0:28:39.35,0:28:43.27,Default,,0000,0000,0000,,安丝莉，我不是来当裁判的 你和室友之间的问题要自己解决\N{\rEng}Ainsley, I'm not here to referee issues between you and your roommate.
+Dialogue: 0,0:28:43.35,0:28:45.23,Default,,0000,0000,0000,,那现在是你的工作\N{\rEng}That's your job now.
+Dialogue: 0,0:28:45.31,0:28:46.69,Default,,0000,0000,0000,,要有主见\N{\rEng}Assert yourself.
+Dialogue: 0,0:28:46.77,0:28:50.27,Default,,0000,0000,0000,,开始像驾照上所写的成年人那般行事\N{\rEng}Start acting like the adult your driver's license says you are.
+Dialogue: 0,0:28:50.98,0:28:52.90,Default,,0000,0000,0000,,我要打电话给我妈\N{\rEng}I'm calling my mom.
+Dialogue: 0,0:28:52.98,0:28:56.77,Default,,0000,0000,0000,,或者无视我的建议 继续像11岁小孩一样\N{\rEng}Or ignore my advice and act like you're 11.
+Dialogue: 0,0:29:00.44,0:29:03.86,Default,,0000,0000,0000,,洁米，你有一天也会明白\N{\rEng}Jamie... Someday, it'll happen to you.
+Dialogue: 0,0:29:03.94,0:29:07.11,Default,,0000,0000,0000,,你把所有的爱都投入在孩子身上\N{\rEng}You'll pump all your love into a child
+Dialogue: 0,0:29:07.94,0:29:10.11,Default,,0000,0000,0000,,然后看她们长大离开…\N{\rEng}only to watch them outgrow you and...
+Dialogue: 0,0:29:10.19,0:29:11.56,Default,,0000,0000,0000,,喔，真好看\N{\rEng}Ooh, that's nice.
+Dialogue: 0,0:29:12.15,0:29:14.06,Default,,0000,0000,0000,,卡沃利的？ 夏季系列\N{\rEng}Cavalli? Summer collection.
+Dialogue: 0,0:29:20.69,0:29:22.48,Default,,0000,0000,0000,,宝贝？ 妈妈？\N{\rEng}Baby? Mama?
+Dialogue: 0,0:29:23.56,0:29:29.40,Default,,0000,0000,0000,,我的室友又凶又可怕，而且讨厌音乐\N{\rEng}My roommate... she's mean and scary and... and she hates music.
+Dialogue: 0,0:29:30.98,0:29:32.02,Default,,0000,0000,0000,,可以换房吗？\N{\rEng}Can you switch?
+Dialogue: 0,0:29:32.11,0:29:34.35,Default,,0000,0000,0000,,我问过住宿顾问\N{\rEng}I asked the admissions counselor.
+Dialogue: 0,0:29:34.44,0:29:35.98,Default,,0000,0000,0000,,她说不行\N{\rEng}She said no.
+Dialogue: 0,0:29:38.40,0:29:39.94,Default,,0000,0000,0000,,她说要〝像成年人那般行事〞\N{\rEng}She said to "act like an adult."
+Dialogue: 0,0:29:40.02,0:29:41.11,Default,,0000,0000,0000,,她说什么？\N{\rEng}She said what?
+Dialogue: 0,0:29:41.19,0:29:43.06,Default,,0000,0000,0000,,她说：〝像驾照上所写的\N{\rEng}She said "act like an adult,
+Dialogue: 0,0:29:43.15,0:29:45.69,Default,,0000,0000,0000,,成年人那般行事〝\N{\rEng}like it says on my driver's license."
+Dialogue: 0,0:29:45.77,0:29:47.61,Default,,0000,0000,0000,,事实上根本没那样写\N{\rEng}Which it doesn't say anywhere.
+Dialogue: 0,0:29:48.35,0:29:50.86,Default,,0000,0000,0000,,好吧，别打开行李 我来了，好吗，宝贝？\N{\rEng}Oh, oh. Well, don't unpack. I'm on my way. Okay, baby?
+Dialogue: 0,0:29:50.94,0:29:52.06,Default,,0000,0000,0000,,好\N{\rEng}Okay.
+Dialogue: 0,0:29:52.77,0:29:53.98,Default,,0000,0000,0000,,谢谢你\N{\rEng}Thank you.
+Dialogue: 0,0:29:54.06,0:29:55.23,Default,,0000,0000,0000,,好，我爱你\N{\rEng}Okay, I love you.
+Dialogue: 0,0:30:06.94,0:30:09.48,Default,,0000,0000,0000,,看来她还没完全长大\N{\rEng}Looks like she hasn't outgrown me just yet.
+Dialogue: 0,0:30:09.56,0:30:11.02,Default,,0000,0000,0000,,我一小时后回来\N{\rEng}I'll be back in an hour.
+Dialogue: 0,0:30:23.23,0:30:24.73,Default,,0000,0000,0000,,关掉\N{\rEng}Turn it off.
+Dialogue: 0,0:30:25.40,0:30:26.69,Default,,0000,0000,0000,,但我看不到\N{\rEng}Oh, but I can't see.
+Dialogue: 0,0:30:26.77,0:30:27.94,Default,,0000,0000,0000,,我在冥想\N{\rEng}I'm meditating.
+Dialogue: 0,0:30:30.35,0:30:31.52,Default,,0000,0000,0000,,抱歉\N{\rEng}Sorry.
+Dialogue: 0,0:30:32.31,0:30:34.31,Default,,0000,0000,0000,,就这样入侵我的安全空间\N{\rEng}Just... invading my safe space.
+Dialogue: 0,0:31:00.77,0:31:01.81,Default,,0000,0000,0000,,请进\N{\rEng}Come in.
+Dialogue: 0,0:31:04.65,0:31:07.77,Default,,0000,0000,0000,,让我猜猜，安丝莉诺里斯的妈妈？\N{\rEng}Let me guess: Ainsley Norris' mother.
+Dialogue: 0,0:31:08.23,0:31:10.98,Default,,0000,0000,0000,,你还有个小名牌，真可爱啊？\N{\rEng}Oh, you've got a little name placard, isn't that cute?
+Dialogue: 0,0:31:11.06,0:31:12.98,Default,,0000,0000,0000,,现在一切都很明白了\N{\rEng}Everything makes so much sense now.
+Dialogue: 0,0:31:13.06,0:31:15.31,Default,,0000,0000,0000,,听起来我们有点宿舍问题\N{\rEng}So, it sounds like we have a little housing issue.
+Dialogue: 0,0:31:15.40,0:31:17.11,Default,,0000,0000,0000,,我们根本没问题\N{\rEng}Oh, we don't have an issue at all.
+Dialogue: 0,0:31:17.19,0:31:19.19,Default,,0000,0000,0000,,安丝莉和室友有些问题\N{\rEng}Ainsley and her roommate
+Dialogue: 0,0:31:19.27,0:31:20.73,Default,,0000,0000,0000,,得靠她们自己解决\N{\rEng}have some problems they need to work out between themselves.
+Dialogue: 0,0:31:20.81,0:31:24.27,Default,,0000,0000,0000,,听着，我女儿有问题，我就有问题\N{\rEng}See, when my daughter has a problem, I have a problem.
+Dialogue: 0,0:31:24.35,0:31:25.77,Default,,0000,0000,0000,,而当我有问题\N{\rEng}And when I have a problem,
+Dialogue: 0,0:31:25.86,0:31:29.90,Default,,0000,0000,0000,,阻挡我解决方法的人 就会有更大的问题\N{\rEng}everyone in the path of my solution has a bigger fucking problem.
+Dialogue: 0,0:31:29.98,0:31:32.65,Default,,0000,0000,0000,,听起来像是在威胁\N{\rEng}That sounds like a threat of some sort.
+Dialogue: 0,0:31:34.23,0:31:38.23,Default,,0000,0000,0000,,我读过，可视化是大学常用工具\N{\rEng}I've read that visualization is a tool that universities are using
+Dialogue: 0,0:31:38.31,0:31:39.90,Default,,0000,0000,0000,,帮助学生达成目标\N{\rEng}to help students achieve their goals.
+Dialogue: 0,0:31:39.98,0:31:43.02,Default,,0000,0000,0000,,是的，我们发现非常有效\N{\rEng}Yes, we, um... We find it very effective
+Dialogue: 0,0:31:43.11,0:31:46.19,Default,,0000,0000,0000,,尤其对于运动员与公开演讲者\N{\rEng}for athletes and public speakers...
+Dialogue: 0,0:31:46.27,0:31:47.65,Default,,0000,0000,0000,,那就可视化吧\N{\rEng}So, let's visualize.
+Dialogue: 0,0:31:47.73,0:31:50.44,Default,,0000,0000,0000,,可视化我对这个该死宿舍问题\N{\rEng}Let's visualize the level of fucking tornado
+Dialogue: 0,0:31:50.52,0:31:52.65,Default,,0000,0000,0000,,可能准备引发的龙卷风程度\N{\rEng}that I am prepared to become over this housing issue.
+Dialogue: 0,0:31:53.69,0:31:57.06,Default,,0000,0000,0000,,闭上眼睛想像一下\N{\rEng}Just close your eyes and imagine that.
+Dialogue: 0,0:31:57.15,0:32:00.19,Default,,0000,0000,0000,,不需要闭眼，我看的很清楚\N{\rEng}I don't need to close my eyes. I can see it clearly.
+Dialogue: 0,0:32:02.40,0:32:03.56,Default,,0000,0000,0000,,你知道自己在哪吗？\N{\rEng}You know where you are?
+Dialogue: 0,0:32:04.40,0:32:06.40,Default,,0000,0000,0000,,我的办公室？\N{\rEng}M-My office?
+Dialogue: 0,0:32:08.65,0:32:10.19,Default,,0000,0000,0000,,不是我的办公室\N{\rEng}Mm-mm. Not my office.
+Dialogue: 0,0:32:10.27,0:32:11.52,Default,,0000,0000,0000,,不对\N{\rEng}Nope.
+Dialogue: 0,0:32:12.48,0:32:14.90,Default,,0000,0000,0000,,我…\N{\rEng}I am...
+Dialogue: 0,0:32:16.06,0:32:18.52,Default,,0000,0000,0000,,阻挡了你的解决方法？\N{\rEng}...blocking the path to your solution?
+Dialogue: 0,0:32:19.56,0:32:20.48,Default,,0000,0000,0000,,天啊\N{\rEng}Boy.
+Dialogue: 0,0:32:21.23,0:32:23.65,Default,,0000,0000,0000,,那个可视化真的有用\N{\rEng}That visualization really does work.
+Dialogue: 0,0:32:23.73,0:32:25.98,Default,,0000,0000,0000,,你对这个问题的解决方法是什么？\N{\rEng}What would be your solution to this particular problem?
+Dialogue: 0,0:32:26.06,0:32:27.44,Default,,0000,0000,0000,,我有三个想法，好吗？\N{\rEng}I have three, actually. Okay? Oh. Okay.
+Dialogue: 0,0:32:27.52,0:32:29.94,Default,,0000,0000,0000,,一，把安丝莉移到另一间房\N{\rEng}One, move Ainsley into another dorm.
+Dialogue: 0,0:32:30.02,0:32:32.98,Default,,0000,0000,0000,,二，把她室友移到另一间房\N{\rEng}Uh... Two, move her roommate to another dorm.
+Dialogue: 0,0:32:33.06,0:32:34.44,Default,,0000,0000,0000,,或者，三\N{\rEng}Or three...
+Dialogue: 0,0:32:34.52,0:32:36.77,Default,,0000,0000,0000,,我觉得你会很喜欢这个\N{\rEng}and I think you're gonna really like this one...
+Dialogue: 0,0:32:37.73,0:32:40.19,Default,,0000,0000,0000,,给她新生住宿豁免\N{\rEng}give her a waiver to the freshman housing requirements
+Dialogue: 0,0:32:40.27,0:32:42.44,Default,,0000,0000,0000,,我帮她在城里找公寓\N{\rEng}and I will get her an apartment in town.
+Dialogue: 0,0:32:42.52,0:32:44.02,Default,,0000,0000,0000,,那是我最喜欢的办法 很好\N{\rEng}That is by far my favorite. Great.
+Dialogue: 0,0:32:44.11,0:32:46.19,Default,,0000,0000,0000,,不过她需要医疗理由\N{\rEng}However, she requires a medical reason.
+Dialogue: 0,0:32:47.44,0:32:49.19,Default,,0000,0000,0000,,她有过敏\N{\rEng}She has allergies.
+Dialogue: 0,0:32:49.27,0:32:50.90,Default,,0000,0000,0000,,过敏，就这个\N{\rEng}Allergies it is. Mm-hmm.
+Dialogue: 0,0:32:50.98,0:32:53.40,Default,,0000,0000,0000,,我会草拟豁免，放进她的文件\N{\rEng}I will draft up a waiver and add it to her file.
+Dialogue: 0,0:32:53.48,0:32:55.35,Default,,0000,0000,0000,,等你有公寓地址就可以…\N{\rEng}When you have an address for the apartment, you can...
+Dialogue: 0,0:33:09.73,0:33:11.56,Default,,0000,0000,0000,,博伊宅邸 嘿，瑞克\N{\rEng}Bowie House. Hey, Rick.
+Dialogue: 0,0:33:11.65,0:33:12.90,Default,,0000,0000,0000,,安琪拉，你好吗？\N{\rEng}Angela, how are you?
+Dialogue: 0,0:33:13.44,0:33:15.65,Default,,0000,0000,0000,,很好，我还是我\N{\rEng}Any better and I'd still be me.
+Dialogue: 0,0:33:15.73,0:33:17.90,Default,,0000,0000,0000,,索瑞尔套房是空的吗？\N{\rEng}Hey, is the Sorrel Suite available?
+Dialogue: 0,0:33:17.98,0:33:19.35,Default,,0000,0000,0000,,你需要，就是空的\N{\rEng}For you, it is.
+Dialogue: 0,0:33:19.44,0:33:21.48,Default,,0000,0000,0000,,我需要住一周 是你的了\N{\rEng}I'm gonna need it for the week. It's yours.
+Dialogue: 0,0:33:21.56,0:33:22.81,Default,,0000,0000,0000,,太棒了\N{\rEng}Love it.
+Dialogue: 0,0:33:22.90,0:33:24.40,Default,,0000,0000,0000,,嘿，地址是？\N{\rEng}Hey, what's the address there?
+Dialogue: 0,0:33:24.48,0:33:26.56,Default,,0000,0000,0000,,3700博伊营大道 记好了？\N{\rEng}Uh, 3700 Camp Bowie. Got that?
+Dialogue: 0,0:33:28.69,0:33:31.52,Default,,0000,0000,0000,,谢谢，宝贝，30分钟后见？\N{\rEng}Thank you, doll. I'll see you in about 30 minutes, okay?
+Dialogue: 0,0:33:31.61,0:33:33.98,Default,,0000,0000,0000,,要不要帮你预约泳池躺椅？\N{\rEng}Hey, do you want me to, uh, reserve any loungers by the pool for you?
+Dialogue: 0,0:33:34.06,0:33:35.48,Default,,0000,0000,0000,,好主意，好耶\N{\rEng}What a great idea. Yes.
+Dialogue: 0,0:33:35.56,0:33:37.15,Default,,0000,0000,0000,,啦啦队有多少人？\N{\rEng}How many girls are on the cheerleading squad?
+Dialogue: 0,0:33:37.23,0:33:38.44,Default,,0000,0000,0000,,我不会透露…\N{\rEng}I wouldn't have that inf...
+Dialogue: 0,0:33:38.52,0:33:40.69,Default,,0000,0000,0000,,八？十？ 差不多\N{\rEng}Eight, ten? Uh, something like that.
+Dialogue: 0,0:33:40.77,0:33:42.23,Default,,0000,0000,0000,,帮我留十张，瑞克\N{\rEng}Save me ten, Rick.
+Dialogue: 0,0:33:42.31,0:33:43.27,Default,,0000,0000,0000,,没问题\N{\rEng}Done.
+Dialogue: 0,0:33:43.35,0:33:44.52,Default,,0000,0000,0000,,谢谢\N{\rEng}Thank you.
+Dialogue: 0,0:33:44.61,0:33:46.06,Default,,0000,0000,0000,,谢了，葛蕾塔\N{\rEng}Thank you, Greta.
+Dialogue: 0,0:33:46.15,0:33:47.94,Default,,0000,0000,0000,,我不确定我做了什么\N{\rEng}I'm not sure what I did.
+Dialogue: 0,0:33:48.02,0:33:49.86,Default,,0000,0000,0000,,你让我顺利解决问题\N{\rEng}You got out of my way.
+Dialogue: 0,0:33:52.90,0:33:56.98,Default,,0000,0000,0000,,真可悲，TCU竟然还在乎角蛙\N{\rEng}That's really sad, because if TCU really cared about horned frogs,
+Dialogue: 0,0:33:57.06,0:33:59.69,Default,,0000,0000,0000,,我是说，很明显，牠们是蜥蜴 但如果他们真的在乎\N{\rEng}I mean, obviously, they're lizards, but, like, if they actually cared about their mascot
+Dialogue: 0,0:33:59.77,0:34:02.65,Default,,0000,0000,0000,,他们的吉祥物或吉祥物的命名来源\N{\rEng}or the namesake of their mascot,
+Dialogue: 0,0:34:02.73,0:34:05.11,Default,,0000,0000,0000,,就应该要采取行动 牠们其实正面临濒危的现实\N{\rEng}they would do something about the reality that they're endangered, right?
+Dialogue: 0,0:34:05.19,0:34:08.48,Default,,0000,0000,0000,,因为基本上，现在火蚁大举入侵…\N{\rEng}Because, basically, there's this influx of fire ants...
+Dialogue: 0,0:34:08.56,0:34:09.81,Default,,0000,0000,0000,,宝贝？ 你邀请了谁吗？\N{\rEng}Baby? Did you invite someone? 'Cause I really
+Dialogue: 0,0:34:09.90,0:34:11.98,Default,,0000,0000,0000,,我不想陌生人进我房间 是我妈\N{\rEng}don't want a stranger in my space. It's my mom.
+Dialogue: 0,0:34:17.02,0:34:18.48,Default,,0000,0000,0000,,收拾你的小行李，宝贝\N{\rEng}Grab your little suitcase, baby.
+Dialogue: 0,0:34:18.56,0:34:20.48,Default,,0000,0000,0000,,我帮你订了博伊宅邸的索瑞尔套房\N{\rEng}I booked you the Sorrel Suite at the Bowie House.
+Dialogue: 0,0:34:20.56,0:34:23.15,Default,,0000,0000,0000,,真的吗？我能住多久？\N{\rEng}Really? Mm-hmm. How long can I stay there?
+Dialogue: 0,0:34:23.23,0:34:25.81,Default,,0000,0000,0000,,整段营队期间，然后秋天 我们帮你租间公寓\N{\rEng}All of camp. Then we're gonna rent you an apartment for the fall.
+Dialogue: 0,0:34:25.90,0:34:27.02,Default,,0000,0000,0000,,你要离开？\N{\rEng}You're leaving?
+Dialogue: 0,0:34:28.23,0:34:29.65,Default,,0000,0000,0000,,这不是你想要的吗？\N{\rEng}That's what you wanted, isn't it?
+Dialogue: 0,0:34:29.73,0:34:32.02,Default,,0000,0000,0000,,你最好是别想跟她交朋友\N{\rEng}God forbid you try to make her a friend.
+Dialogue: 0,0:34:32.11,0:34:34.56,Default,,0000,0000,0000,,说到朋友，我订好泳池\N{\rEng}Speaking of friends, I reserved the pool.
+Dialogue: 0,0:34:34.65,0:34:36.86,Default,,0000,0000,0000,,你可以叫你啦啦队小伙伴们来\N{\rEng}You ought to invite all your little cheerleaders to come.
+Dialogue: 0,0:34:36.94,0:34:38.02,Default,,0000,0000,0000,,好主意\N{\rEng}Great idea.
+Dialogue: 0,0:34:38.11,0:34:39.56,Default,,0000,0000,0000,,这是我唯一有的啦啦队\N{\rEng}That's the only kind I have.
+Dialogue: 0,0:34:42.52,0:34:45.65,Default,,0000,0000,0000,,我也会请你来，但你不喜欢音乐\N{\rEng}I would invite you, too, but you said that you don't like music
+Dialogue: 0,0:34:45.73,0:34:49.31,Default,,0000,0000,0000,,那里会有音乐、舞蹈和好玩的\N{\rEng}and there's gonna be music and dancing and fun,
+Dialogue: 0,0:34:49.40,0:34:51.73,Default,,0000,0000,0000,,还有所有你讨厌的一切\N{\rEng}and all the things that you said you don't like.
+Dialogue: 0,0:34:51.81,0:34:53.73,Default,,0000,0000,0000,,好可惜错过机会\N{\rEng}Quite the missed opportunity.
+Dialogue: 0,0:34:53.81,0:34:57.02,Default,,0000,0000,0000,,一群晕头转向的啦啦队 在玩马可波罗？\N{\rEng}Bunch of dizzy cheerleaders playing Marco Polo?
+Dialogue: 0,0:34:58.06,0:34:59.94,Default,,0000,0000,0000,,有什么好机会？\N{\rEng}What's the big opportunity?
+Dialogue: 0,0:35:00.02,0:35:01.27,Default,,0000,0000,0000,,交朋友\N{\rEng}To make a friend.
+Dialogue: 0,0:35:01.90,0:35:03.19,Default,,0000,0000,0000,,来吧，宝贝\N{\rEng}Come on, baby.
+Dialogue: 0,0:35:04.40,0:35:05.52,Default,,0000,0000,0000,,再见\N{\rEng}Bye.
+Dialogue: 0,0:35:11.73,0:35:12.98,Default,,0000,0000,0000,,谢谢你，妈妈\N{\rEng}Thank you, Mama.
+Dialogue: 0,0:35:13.73,0:35:15.11,Default,,0000,0000,0000,,她好凶\N{\rEng}She was so mean.
+Dialogue: 0,0:35:15.19,0:35:17.81,Default,,0000,0000,0000,,你有没有注意到凶的人 闻起来都像剩菜？\N{\rEng}You ever notice how mean people smell like leftovers?
+Dialogue: 0,0:35:17.90,0:35:19.65,Default,,0000,0000,0000,,你的小眼睛、小鼻子\N{\rEng}Your little eyes and your little nose
+Dialogue: 0,0:35:19.73,0:35:21.35,Default,,0000,0000,0000,,还有小心灵都连在一起\N{\rEng}and your little heart are all connected.
+Dialogue: 0,0:35:21.44,0:35:23.61,Default,,0000,0000,0000,,她对你不好，你才觉得她味道不好\N{\rEng}She treated you bad, so you felt like she smelled bad.
+Dialogue: 0,0:35:23.69,0:35:25.44,Default,,0000,0000,0000,,她还没凶之前就臭了\N{\rEng}She smelled bad before she was mean.
+Dialogue: 0,0:35:25.52,0:35:26.69,Default,,0000,0000,0000,,可能是雪貂的味道\N{\rEng}Might be the ferret.
+Dialogue: 0,0:35:26.77,0:35:28.56,Default,,0000,0000,0000,,我要怎么去营队？\N{\rEng}How am I gonna get to camp?
+Dialogue: 0,0:35:28.65,0:35:30.86,Default,,0000,0000,0000,,我想我只能待一周，开车送你啰\N{\rEng}Guess I'm just gonna have to stay the week and drive you.
+Dialogue: 0,0:35:31.61,0:35:33.86,Default,,0000,0000,0000,,我希望整个大学期间 你都能和我住在一起\N{\rEng}I wish you could stay with me all of college.
+Dialogue: 0,0:35:33.94,0:35:37.23,Default,,0000,0000,0000,,宝贝女儿，那或许可以计划喔\N{\rEng}Well, baby girl, that just might be the plan.
+Dialogue: 0,0:35:37.86,0:35:39.61,Default,,0000,0000,0000,,好耶\N{\rEng}Yes.
+Dialogue: 0,0:35:39.69,0:35:40.81,Default,,0000,0000,0000,,拜托\N{\rEng}Please.
+Dialogue: 0,0:35:48.06,0:35:49.61,Default,,0000,0000,0000,,好了\N{\rEng}Okay.
+Dialogue: 0,0:35:50.27,0:35:51.61,Default,,0000,0000,0000,,再见\N{\rEng}Bye.
+Dialogue: 0,0:35:52.44,0:35:53.69,Default,,0000,0000,0000,,掰！\N{\rEng}Bye!
+Dialogue: 0,0:36:43.81,0:36:45.56,Default,,0000,0000,0000,,我的天哪\N{\rEng}Oh, my God.
+Dialogue: 0,0:36:45.65,0:36:48.35,Default,,0000,0000,0000,,好吧，好潮湿 但跟路易斯安那河口不一样\N{\rEng}Well, there's humid, and then there's the Louisiana bayou.
+Dialogue: 0,0:36:48.44,0:36:50.40,Default,,0000,0000,0000,,欢迎来到路易斯安那州 那什么味道？\N{\rEng}Welcome to Louisiana. What's that smell?
+Dialogue: 0,0:36:50.48,0:36:51.65,Default,,0000,0000,0000,,钱的味道\N{\rEng}That's money.
+Dialogue: 0,0:36:51.73,0:36:55.19,Default,,0000,0000,0000,,海湾里藏有730亿桶石油\N{\rEng}There's 73 billion barrels of oil in the Gulf.
+Dialogue: 0,0:36:55.27,0:36:59.35,Default,,0000,0000,0000,,还有440兆立方英呎天然气\N{\rEng}And 440 trillion cubic feet of natural gas.
+Dialogue: 0,0:36:59.44,0:37:02.40,Default,,0000,0000,0000,,谢谢你来，搭档\N{\rEng}Well, thank you for joining, partner.
+Dialogue: 0,0:37:02.48,0:37:04.69,Default,,0000,0000,0000,,我怎么可能错过 哈啰\N{\rEng}I wouldn't miss it for the world. Hello.
+Dialogue: 0,0:37:04.77,0:37:07.44,Default,,0000,0000,0000,,你这架小型喷射机好可爱\N{\rEng}Let me just say what a cute little jet you have.
+Dialogue: 0,0:37:08.44,0:37:10.52,Default,,0000,0000,0000,,六千万美金\N{\rEng}$60 million dollar airplane.
+Dialogue: 0,0:37:10.61,0:37:13.27,Default,,0000,0000,0000,,飞行每小时要花一万美金\N{\rEng}Costs $10,000 an hour to fly it.
+Dialogue: 0,0:37:17.56,0:37:19.48,Default,,0000,0000,0000,,大日子，伙伴\N{\rEng}Big day, partner.
+Dialogue: 0,0:37:19.56,0:37:21.61,Default,,0000,0000,0000,,大概六个月后才会是大日子\N{\rEng}Big day's about six months from now.
+Dialogue: 0,0:37:49.23,0:37:50.27,Default,,0000,0000,0000,,TL？\N{\rEng}TL?
+Dialogue: 0,0:37:55.40,0:37:56.40,Default,,0000,0000,0000,,TL？\N{\rEng}TL?
+Dialogue: 0,0:38:04.73,0:38:07.06,Default,,0000,0000,0000,,还在确定我是不是醒着\N{\rEng}Trying to decide if I'm still asleep.
+Dialogue: 0,0:38:07.15,0:38:08.65,Default,,0000,0000,0000,,你在做梦？\N{\rEng}You dreaming?
+Dialogue: 0,0:38:09.56,0:38:10.73,Default,,0000,0000,0000,,是在争论\N{\rEng}Mm. That's the debate.
+Dialogue: 0,0:38:11.48,0:38:13.27,Default,,0000,0000,0000,,梦里发生什么事？\N{\rEng}What happens in the dream version of this?
+Dialogue: 0,0:38:13.98,0:38:19.02,Default,,0000,0000,0000,,如果我说了，醒着的家伙 可能会吓得逃跑\N{\rEng}If I tell you, the awake version might tuck tail and haul ass.
+Dialogue: 0,0:38:22.35,0:38:25.52,Default,,0000,0000,0000,,对，梦里是这样的\N{\rEng}Yep, this is how the dream version goes.
+Dialogue: 0,0:38:30.31,0:38:31.98,Default,,0000,0000,0000,,我记得带泳衣\N{\rEng}I remembered a bathing suit.
+Dialogue: 0,0:38:32.06,0:38:34.77,Default,,0000,0000,0000,,该死，我分不清楚是醒着还是作梦\N{\rEng}Shit, I can't tell if I'm awake or not.
+Dialogue: 0,0:38:37.35,0:38:38.35,Default,,0000,0000,0000,,开始工作吧\N{\rEng}Let's get to work.
+Dialogue: 0,0:38:50.98,0:38:54.35,Default,,0000,0000,0000,,这是我住过最怪的社区\N{\rEng}This is the strangest fucking neighborhood I've ever lived in.
+Dialogue: 0,0:39:49.35,0:39:50.27,Default,,0000,0000,0000,,怎么了？\N{\rEng}What?
+Dialogue: 0,0:39:51.86,0:39:53.06,Default,,0000,0000,0000,,没事\N{\rEng}Nothing.
+Dialogue: 0,0:40:29.69,0:40:31.61,Default,,0000,0000,0000,,我叫了点心 什么点心？\N{\rEng}I ordered snacks. What kind?
+Dialogue: 0,0:40:31.69,0:40:33.73,Default,,0000,0000,0000,,鸡尾酒虾、玉米片跟酪梨酱\N{\rEng}Shrimp cocktail, chips and guacamole.
+Dialogue: 0,0:40:33.81,0:40:35.15,Default,,0000,0000,0000,,好\N{\rEng}Yes.
+Dialogue: 0,0:40:35.23,0:40:36.52,Default,,0000,0000,0000,,鲔鱼生鱼片碗，哇！\N{\rEng}Tuna poke, whoo!
+Dialogue: 0,0:40:36.61,0:40:38.27,Default,,0000,0000,0000,,柠檬腌鱼，好吃\N{\rEng}Ceviche, yum.
+Dialogue: 0,0:40:41.06,0:40:42.15,Default,,0000,0000,0000,,谢谢\N{\rEng}Thank you.
+Dialogue: 0,0:40:45.31,0:40:47.69,Default,,0000,0000,0000,,这就是我想像中的大学\N{\rEng}This is how I imagined college would be.
+Dialogue: 0,0:40:48.31,0:40:50.44,Default,,0000,0000,0000,,本来就应该是这样\N{\rEng}I mean, this is how it should be.
+Dialogue: 0,0:40:52.69,0:40:55.61,Default,,0000,0000,0000,,这就是人生该有的样子，宝贝 同意\N{\rEng}This is how life should be, baby. I agree.
+Dialogue: 0,0:40:55.69,0:40:57.65,Default,,0000,0000,0000,,你知道，每一天\N{\rEng}You know, every day,
+Dialogue: 0,0:40:57.73,0:40:59.86,Default,,0000,0000,0000,,都要找到庆祝生活的方法\N{\rEng}you got to find a way to celebrate life.
+Dialogue: 0,0:40:59.94,0:41:01.52,Default,,0000,0000,0000,,那是诀窍\N{\rEng}I mean, that's the trick.
+Dialogue: 0,0:41:02.19,0:41:03.65,Default,,0000,0000,0000,,如果不…\N{\rEng}If you don't...
+Dialogue: 0,0:41:03.73,0:41:05.35,Default,,0000,0000,0000,,那你就会是我室友\N{\rEng}Well, then you're my roommate.
+Dialogue: 0,0:41:05.44,0:41:06.61,Default,,0000,0000,0000,,前室友\N{\rEng}Ex-roommate.
+Dialogue: 0,0:41:07.31,0:41:09.02,Default,,0000,0000,0000,,她只是在对这个世界生气\N{\rEng}She's just mad at the world.
+Dialogue: 0,0:41:09.98,0:41:11.19,Default,,0000,0000,0000,,毫无理由\N{\rEng}For no reason.
+Dialogue: 0,0:41:12.11,0:41:13.65,Default,,0000,0000,0000,,她其实有理由\N{\rEng}I mean, she has a reason.
+Dialogue: 0,0:41:14.69,0:41:16.02,Default,,0000,0000,0000,,那她的理由是什么？\N{\rEng}What's her reason?
+Dialogue: 0,0:41:16.11,0:41:17.94,Default,,0000,0000,0000,,她不喜欢自己\N{\rEng}She doesn't like herself.
+Dialogue: 0,0:41:19.35,0:41:21.65,Default,,0000,0000,0000,,无法改变自己不喜欢的事\N{\rEng}Instead of fixing the things she doesn't like,
+Dialogue: 0,0:41:21.73,0:41:23.61,Default,,0000,0000,0000,,就怪给别人\N{\rEng}she blames it on everyone else.
+Dialogue: 0,0:41:25.06,0:41:26.27,Default,,0000,0000,0000,,太可悲了\N{\rEng}That's so sad.
+Dialogue: 0,0:41:26.35,0:41:27.65,Default,,0000,0000,0000,,是很可悲\N{\rEng}It's so sad.
+Dialogue: 0,0:41:28.31,0:41:30.94,Default,,0000,0000,0000,,安丝莉，我们要玩 玛格丽特马可波罗\N{\rEng}Ainsley, we're gonna play margarita Marco Polo.
+Dialogue: 0,0:41:31.02,0:41:32.44,Default,,0000,0000,0000,,等一下，什么？\N{\rEng}Wait, what is that?
+Dialogue: 0,0:41:32.52,0:41:34.27,Default,,0000,0000,0000,,谁被抓到就喝一杯玛格丽特\N{\rEng}If whoever's it tags you, you gotta drink a margarita.
+Dialogue: 0,0:41:35.35,0:41:36.52,Default,,0000,0000,0000,,你玩吗？ 要\N{\rEng}You in? Yes.
+Dialogue: 0,0:41:36.61,0:41:38.11,Default,,0000,0000,0000,,你要玩吗？ 不要\N{\rEng}Want to play? No.
+Dialogue: 0,0:41:39.69,0:41:41.02,Default,,0000,0000,0000,,看看那颗小屁屁\N{\rEng}Look at that little butt.
+Dialogue: 0,0:41:44.73,0:41:45.94,Default,,0000,0000,0000,,那才是我的宝贝\N{\rEng}That's my baby.
+Dialogue: 0,0:41:46.02,0:41:49.35,Default,,0000,0000,0000,,揪住人生，狠狠掌控！\N{\rEng}Grab life by the balls and twist.
+Dialogue: 0,0:41:49.44,0:41:50.86,Default,,0000,0000,0000,,波罗！\N{\rEng}Polo!
+Dialogue: 0,0:41:50.94,0:41:51.86,Default,,0000,0000,0000,,马可！\N{\rEng}Marco!
+Dialogue: 0,0:41:51.94,0:41:53.35,Default,,0000,0000,0000,,波罗！\N{\rEng}Polo!
+Dialogue: 0,0:41:53.44,0:41:54.81,Default,,0000,0000,0000,,马可！\N{\rEng}Marco!
+Dialogue: 0,0:41:54.90,0:41:55.90,Default,,0000,0000,0000,,波罗！\N{\rEng}Polo!
+Dialogue: 0,0:42:09.15,0:42:10.73,Default,,0000,0000,0000,,好了\N{\rEng}All right.
+Dialogue: 0,0:42:10.81,0:42:11.69,Default,,0000,0000,0000,,准备好了吗？\N{\rEng}Are we ready?
+Dialogue: 0,0:42:16.77,0:42:18.23,Default,,0000,0000,0000,,从业三十年\N{\rEng}30 years in this business,
+Dialogue: 0,0:42:18.31,0:42:21.65,Default,,0000,0000,0000,,我从没看过钻井平台启动的观礼派对\N{\rEng}I have never seen a viewing party for a rig launch.
+Dialogue: 0,0:42:21.73,0:42:25.02,Default,,0000,0000,0000,,是啊，她真的留下了自己的印记\N{\rEng}Yeah. She put her own stamp on this thing, that's for sure.
+Dialogue: 0,0:42:35.73,0:42:37.40,Default,,0000,0000,0000,,谢谢大家莅临\N{\rEng}Thank y'all for coming.
+Dialogue: 0,0:42:41.11,0:42:42.69,Default,,0000,0000,0000,,啊，法尔肯小姐\N{\rEng}Ah, Ms. Falcone.
+Dialogue: 0,0:42:42.77,0:42:45.98,Default,,0000,0000,0000,,这可不是我们说的启动证明\N{\rEng}This, uh, this wasn't what we meant when we said proof of launch.
+Dialogue: 0,0:42:46.06,0:42:48.40,Default,,0000,0000,0000,,但我认为这也算证明了，不是吗？\N{\rEng}Well, I'd say this proves it, though. Wouldn't you?
+Dialogue: 0,0:42:48.48,0:42:50.35,Default,,0000,0000,0000,,看着钻井平台漂过\N{\rEng}When I see a rig float by.
+Dialogue: 0,0:42:50.44,0:42:52.44,Default,,0000,0000,0000,,感谢你迅速安排这一切\N{\rEng}We appreciate the swiftness you put this together.
+Dialogue: 0,0:42:53.31,0:42:55.11,Default,,0000,0000,0000,,我必须说，仪式很令人印象深刻\N{\rEng}And I must say, I'm impressed with the ceremony.
+Dialogue: 0,0:42:55.19,0:42:58.19,Default,,0000,0000,0000,,虽然没有必要，但还是很震撼\N{\rEng}It's unnecessary, but... impressive nonetheless.
+Dialogue: 0,0:42:58.27,0:43:00.02,Default,,0000,0000,0000,,希望你们有看到我们\N{\rEng}Well, hopefully, you see our commitment
+Dialogue: 0,0:43:00.11,0:43:02.27,Default,,0000,0000,0000,,对履行责任的认真态度\N{\rEng}to honoring our obligations.
+Dialogue: 0,0:43:03.81,0:43:05.44,Default,,0000,0000,0000,,难以忽视\N{\rEng}It's pretty hard to miss.
+Dialogue: 0,0:43:06.65,0:43:08.02,Default,,0000,0000,0000,,来吧\N{\rEng}Here we go.
+Dialogue: 0,0:43:08.61,0:43:10.61,Default,,0000,0000,0000,,薄荷朱利普 好\N{\rEng}Mint julep. Okay.
+Dialogue: 0,0:43:10.69,0:43:13.52,Default,,0000,0000,0000,,我喜欢你的行事风格 如果要冒险\N{\rEng}I like your style. Well, if you're gonna take a risk,
+Dialogue: 0,0:43:13.61,0:43:15.11,Default,,0000,0000,0000,,那最好就尽情庆祝吧\N{\rEng}you might as well celebrate.
+Dialogue: 0,0:43:15.19,0:43:16.61,Default,,0000,0000,0000,,干杯，汤米？ 不了，我不用\N{\rEng}Cheers. Tommy? No, I'm good.
+Dialogue: 0,0:43:20.35,0:43:21.19,Default,,0000,0000,0000,,真不错\N{\rEng}Mm.
+Dialogue: 0,0:43:21.27,0:43:22.65,Default,,0000,0000,0000,,非常新鲜\N{\rEng}This is lovely. Very fresh.
+Dialogue: 0,0:43:27.86,0:43:29.52,Default,,0000,0000,0000,,减肥又泡汤了，戴尔\N{\rEng}There goes the diet, Dale.
+Dialogue: 0,0:43:29.61,0:43:31.98,Default,,0000,0000,0000,,我就说了，我没有在节食，好吗？\N{\rEng}Told you, I ain't on no fucking diet, all right?
+Dialogue: 0,0:43:32.06,0:43:33.73,Default,,0000,0000,0000,,这些卡津人很会煮，我要吃\N{\rEng}These Cajuns can cook. I'm eating.
+Dialogue: 0,0:43:37.19,0:43:38.94,Default,,0000,0000,0000,,跟我到旁边坐一下\N{\rEng}Come sit with me for a minute.
+Dialogue: 0,0:43:48.06,0:43:49.52,Default,,0000,0000,0000,,完美的时机\N{\rEng}Oh, perfect timing.
+Dialogue: 0,0:43:52.40,0:43:53.61,Default,,0000,0000,0000,,对\N{\rEng}Yep.
+Dialogue: 0,0:44:12.44,0:44:14.27,Default,,0000,0000,0000,,抱歉，嗨\N{\rEng}Excuse me, hi.
+Dialogue: 0,0:44:14.35,0:44:15.94,Default,,0000,0000,0000,,那是什么？ 鳄鱼穷小子三明治\N{\rEng}What are those? Alligator po'boys.
+Dialogue: 0,0:44:17.02,0:44:19.02,Default,,0000,0000,0000,,鳄鱼穷小子三明治？靠\N{\rEng}Alligator po'boys? Shit.
+Dialogue: 0,0:44:26.02,0:44:27.06,Default,,0000,0000,0000,,该死！\N{\rEng}Damn.
+Dialogue: 0,0:44:27.15,0:44:28.56,Default,,0000,0000,0000,,戴尔 嗯？\N{\rEng}Dale. Yeah?
+Dialogue: 0,0:44:28.65,0:44:30.31,Default,,0000,0000,0000,,来了 好，好啦\N{\rEng}It's coming. Yeah, yeah.
+Dialogue: 0,0:44:30.40,0:44:31.73,Default,,0000,0000,0000,,钻井平台快过来了\N{\rEng}The rig's about to pass. Look, man,
+Dialogue: 0,0:44:31.81,0:44:33.69,Default,,0000,0000,0000,,我花了两年待在那种东西上\N{\rEng}I spent two years on one of them sons of bitches, okay?
+Dialogue: 0,0:44:33.77,0:44:35.65,Default,,0000,0000,0000,,我不需要看它漂过去\N{\rEng}I do not need to watch one float past.
+Dialogue: 0,0:44:35.73,0:44:38.69,Default,,0000,0000,0000,,我来这里纯属道义支持 还有吃东西的，好吗？\N{\rEng}I'm here for moral support and the food, all right?
+Dialogue: 0,0:44:38.77,0:44:39.94,Default,,0000,0000,0000,,试试这个穷小子三明治\N{\rEng}You need to try one of these po'boys.
+Dialogue: 0,0:44:40.02,0:44:41.48,Default,,0000,0000,0000,,这是什么？ 鳄鱼\N{\rEng}What is it? Alligator.
+Dialogue: 0,0:44:42.27,0:44:43.44,Default,,0000,0000,0000,,很好吃\N{\rEng}Delicious.
+Dialogue: 0,0:44:44.15,0:44:45.48,Default,,0000,0000,0000,,真的很好吃耶\N{\rEng}Very well done.
+Dialogue: 0,0:44:46.86,0:44:48.06,Default,,0000,0000,0000,,对 靠，对耶\N{\rEng}Oh! Mm-hmm. Yeah.
+Dialogue: 0,0:44:48.15,0:44:49.19,Default,,0000,0000,0000,,是啊，很好吃\N{\rEng}Fuck yeah. Yeah, okay. It's good.
+Dialogue: 0,0:44:49.27,0:44:50.56,Default,,0000,0000,0000,,我知道，天哪\N{\rEng}I know, man.
+Dialogue: 0,0:44:59.94,0:45:01.52,Default,,0000,0000,0000,,我现在明白了\N{\rEng}I understand it now.
+Dialogue: 0,0:45:03.02,0:45:04.40,Default,,0000,0000,0000,,是什么推动着他\N{\rEng}What drove him.
+Dialogue: 0,0:45:07.31,0:45:09.81,Default,,0000,0000,0000,,有种…刺激\N{\rEng}There's a rush...
+Dialogue: 0,0:45:11.31,0:45:13.44,Default,,0000,0000,0000,,风险所带来的快感\N{\rEng}...an exhilaration, to the risk.
+Dialogue: 0,0:45:13.52,0:45:15.86,Default,,0000,0000,0000,,拉斯维加斯就是创建在这种快感上\N{\rEng}Las Vegas was built on that rush.
+Dialogue: 0,0:45:20.23,0:45:21.73,Default,,0000,0000,0000,,你感受不到吗？\N{\rEng}Don't you feel it?
+Dialogue: 0,0:45:23.56,0:45:24.98,Default,,0000,0000,0000,,没有，女士，感觉不到\N{\rEng}No, ma'am. I don't.
+Dialogue: 0,0:45:29.06,0:45:31.48,Default,,0000,0000,0000,,但你曾感受过吧？\N{\rEng}But you felt it once, didn't you?
+Dialogue: 0,0:45:31.56,0:45:32.94,Default,,0000,0000,0000,,我确实感受过\N{\rEng}I sure did.
+Dialogue: 0,0:45:35.11,0:45:37.31,Default,,0000,0000,0000,,那种快感让我失去一切\N{\rEng}And that rush cost me everything.
+Dialogue: 0,0:45:39.44,0:45:41.94,Default,,0000,0000,0000,,现在我会尽量避开\N{\rEng}Now, I do anything I can to avoid it.
+Dialogue: 0,0:45:42.77,0:45:46.35,Default,,0000,0000,0000,,然而，你却在为一间创建于 风险之上的公司工作\N{\rEng}And yet you work for a company built on that risk.
+Dialogue: 0,0:45:47.90,0:45:50.27,Default,,0000,0000,0000,,我丈夫创建的公司，靠风险茁壮\N{\rEng}Built by my husband, who thrived on it.
+Dialogue: 0,0:45:51.27,0:45:53.40,Default,,0000,0000,0000,,靠风险创建财富\N{\rEng}Who built a fortune because of it.
+Dialogue: 0,0:45:55.44,0:45:57.48,Default,,0000,0000,0000,,他死于风险，卡米\N{\rEng}He died because of it, Cami.
+Dialogue: 0,0:45:57.56,0:45:59.02,Default,,0000,0000,0000,,不对，我不同意\N{\rEng}No, I disagree.
+Dialogue: 0,0:46:02.11,0:46:04.69,Default,,0000,0000,0000,,我会说，那是让他活得精彩的原因\N{\rEng}I'd say it's what allowed him to live.
+Dialogue: 0,0:46:12.86,0:46:14.35,Default,,0000,0000,0000,,我公司的总裁\N{\rEng}President of my company can't be averse
+Dialogue: 0,0:46:14.44,0:46:17.19,Default,,0000,0000,0000,,不能排斥那造就这间公司的风险\N{\rEng}to the very thing that built it.
+Dialogue: 0,0:46:23.98,0:46:25.52,Default,,0000,0000,0000,,你想说什么？\N{\rEng}What are you saying?
+Dialogue: 0,0:46:30.06,0:46:31.77,Default,,0000,0000,0000,,我说的是，你被炒了\N{\rEng}I'm saying you're fired.
+Dialogue: 0,0:46:50.94,0:46:52.52,Default,,0000,0000,0000,,就是这样\N{\rEng}Thanks.
+Dialogue: 0,0:46:53.90,0:46:54.94,Default,,0000,0000,0000,,太棒了
+Dialogue: 0,0:47:46.40,0:47:48.11,Default,,0000,0000,0000,,我以前住在休士顿\N{\rEng}I used to live in Houston.
+Dialogue: 0,0:47:49.15,0:47:52.27,Default,,0000,0000,0000,,看向天空时，什么星都看不到\N{\rEng}And when you look up at the sky there, there ain't any stars.
+Dialogue: 0,0:47:53.15,0:47:57.06,Default,,0000,0000,0000,,城市灯光把星光都盖掉了 休士顿根本没有夜空\N{\rEng}All the city lights drown 'em out, so Houston ain't really got a night.
+Dialogue: 0,0:47:57.15,0:47:58.19,Default,,0000,0000,0000,,就这样…\N{\rEng}It's just this...
+Dialogue: 0,0:47:59.19,0:48:02.56,Default,,0000,0000,0000,,一片泥泞的天空，直到日出\N{\rEng}...this muddy sky until the sun rises.
+Dialogue: 0,0:48:06.11,0:48:07.61,Default,,0000,0000,0000,,你以前在休士顿做什么？\N{\rEng}What were you doing in Houston?
+Dialogue: 0,0:48:08.52,0:48:10.19,Default,,0000,0000,0000,,跟在这里一样\N{\rEng}Same thing I'm doing here.
+Dialogue: 0,0:48:11.15,0:48:13.02,Default,,0000,0000,0000,,除了物理治疗\N{\rEng}Minus the physical therapy.
+Dialogue: 0,0:48:19.15,0:48:22.11,Default,,0000,0000,0000,,这颗银脑袋里在想什么？\N{\rEng}What's going on in that silver-headed brain of yours?
+Dialogue: 0,0:48:23.81,0:48:25.02,Default,,0000,0000,0000,,只是在想\N{\rEng}Just thinking.
+Dialogue: 0,0:48:25.11,0:48:26.86,Default,,0000,0000,0000,,如果我年轻30岁\N{\rEng}If I was 30 years younger,
+Dialogue: 0,0:48:26.94,0:48:29.61,Default,,0000,0000,0000,,我会像水蝇一样在泳池追着你\N{\rEng}I'd be chasing you around this pool like a water bug.
+Dialogue: 0,0:48:32.23,0:48:35.56,Default,,0000,0000,0000,,TL，如果你年轻30岁\N{\rEng}T.L., if you was 30 years younger,
+Dialogue: 0,0:48:36.35,0:48:37.94,Default,,0000,0000,0000,,我真可能就让你抓到我\N{\rEng}I just might let you catch me.
+Dialogue: 0,0:48:44.86,0:48:46.52,Default,,0000,0000,0000,,你想知道我在想什么吗？\N{\rEng}You want to know what I wonder?
+Dialogue: 0,0:48:48.98,0:48:51.61,Default,,0000,0000,0000,,关于人生，尤其是我的人生\N{\rEng}About life, like, my life in particular.
+Dialogue: 0,0:48:53.52,0:48:55.27,Default,,0000,0000,0000,,我的人生对我有什么安排？\N{\rEng}What's the plan for me?
+Dialogue: 0,0:48:57.86,0:48:59.81,Default,,0000,0000,0000,,人生不会为你安排\N{\rEng}Life ain't got a plan for you.
+Dialogue: 0,0:49:01.23,0:49:03.11,Default,,0000,0000,0000,,得自己计划\N{\rEng}You got to have the plan.
+Dialogue: 0,0:49:03.19,0:49:06.19,Default,,0000,0000,0000,,然后你跟人生搏斗，实现计划\N{\rEng}Then you wrestle with life to make it come true.
+Dialogue: 0,0:49:09.31,0:49:10.81,Default,,0000,0000,0000,,你想要什么？\N{\rEng}Hmm. What do you want?
+Dialogue: 0,0:49:10.90,0:49:13.06,Default,,0000,0000,0000,,跟大家一样，大概吧\N{\rEng}What everybody wants, I guess.
+Dialogue: 0,0:49:13.65,0:49:17.02,Default,,0000,0000,0000,,谈谈恋爱，看看世界\N{\rEng}To be in love, and... to see the world.
+Dialogue: 0,0:49:20.11,0:49:22.06,Default,,0000,0000,0000,,想知道我存了多少钱吗？\N{\rEng}Want to know how much money I've saved up?
+Dialogue: 0,0:49:22.86,0:49:23.86,Default,,0000,0000,0000,,多少？\N{\rEng}How much?
+Dialogue: 0,0:49:24.94,0:49:26.81,Default,,0000,0000,0000,,16万2\N{\rEng}$162,000.
+Dialogue: 0,0:49:26.90,0:49:29.06,Default,,0000,0000,0000,,那还不错啊\N{\rEng}That is a pretty good chunk.
+Dialogue: 0,0:49:29.15,0:49:30.90,Default,,0000,0000,0000,,想知道我要打算怎么用？\N{\rEng}Want to know what I'm gonna do with it?
+Dialogue: 0,0:49:30.98,0:49:32.40,Default,,0000,0000,0000,,我不知道\N{\rEng}Ain't got a clue.
+Dialogue: 0,0:49:33.48,0:49:35.52,Default,,0000,0000,0000,,我也不知道\N{\rEng}Me, neither. Not a clue.
+Dialogue: 0,0:49:36.61,0:49:40.69,Default,,0000,0000,0000,,所以，我决定继续存 直到知道怎么花\N{\rEng}So, I figure I'll just keep socking it away until I know.
+Dialogue: 0,0:49:40.77,0:49:42.56,Default,,0000,0000,0000,,看吧？你也有计划\N{\rEng}See, you do have a plan.
+Dialogue: 0,0:49:44.44,0:49:45.77,Default,,0000,0000,0000,,那你的计划本来是什么？\N{\rEng}What was your plan?
+Dialogue: 0,0:49:46.98,0:49:48.35,Default,,0000,0000,0000,,我的计划没成功\N{\rEng}My plan didn't work out.
+Dialogue: 0,0:49:48.44,0:49:49.65,Default,,0000,0000,0000,,没有吗？\N{\rEng}No?
+Dialogue: 0,0:49:52.61,0:49:53.81,Default,,0000,0000,0000,,那现在的计划是什么？\N{\rEng}So what's your plan now?
+Dialogue: 0,0:49:55.19,0:49:56.69,Default,,0000,0000,0000,,我正在努力想\N{\rEng}I'm working on it.
+Dialogue: 0,0:49:59.31,0:50:01.11,Default,,0000,0000,0000,,看来我们计划差不多\N{\rEng}Looks like we have the same plan.
+Dialogue: 0,0:50:13.86,0:50:15.98,Default,,0000,0000,0000,,我的名字不叫夏安\N{\rEng}My name ain't really Cheyenne.
+Dialogue: 0,0:50:16.06,0:50:17.65,Default,,0000,0000,0000,,是这样吗？\N{\rEng}Is that a fact?
+Dialogue: 0,0:50:19.86,0:50:21.23,Default,,0000,0000,0000,,是佩妮\N{\rEng}It's Penny.
+Dialogue: 0,0:50:22.98,0:50:24.27,Default,,0000,0000,0000,,别告诉别人\N{\rEng}Don't tell anybody.
+Dialogue: 0,0:50:25.15,0:50:27.11,Default,,0000,0000,0000,,这是我们的秘密\N{\rEng}It'll be our secret.
+Dialogue: 0,0:50:27.81,0:50:30.27,Default,,0000,0000,0000,,既然我们都坦白了\N{\rEng}And since we're coming clean about everything, um...
+Dialogue: 0,0:50:31.11,0:50:33.77,Default,,0000,0000,0000,,我也不是真正的物理治疗师\N{\rEng}I'm not really a physical therapist.
+Dialogue: 0,0:50:33.86,0:50:35.48,Default,,0000,0000,0000,,还要你说？\N{\rEng}You don't say?
+Dialogue: 0,0:50:38.81,0:50:40.15,Default,,0000,0000,0000,,但我喜欢这工作\N{\rEng}But I like it.
+Dialogue: 0,0:50:41.06,0:50:42.86,Default,,0000,0000,0000,,我不觉得自己很厉害，但…\N{\rEng}I don't think I'm any good at it, but...
+Dialogue: 0,0:50:42.94,0:50:45.44,Default,,0000,0000,0000,,别小看自己，佩妮\N{\rEng}Don't sell yourself short, Penny.
+Dialogue: 0,0:50:46.81,0:50:49.35,Default,,0000,0000,0000,,这是我做过最棒的治疗\N{\rEng}This is the best therapy I've ever had.
+Dialogue: 0,0:51:36.48,0:51:37.48,Default,,0000,0000,0000,,嘿 嗯？\N{\rEng}Hey. Yeah?
+Dialogue: 0,0:51:37.56,0:51:39.65,Default,,0000,0000,0000,,我都跟上进度了 我要去确认一下我儿子\N{\rEng}I'm all caught up. I'm gonna go check on my son.
+Dialogue: 0,0:51:39.73,0:51:40.94,Default,,0000,0000,0000,,替我盯着这边，尤达？\N{\rEng}You want to watch my side for me, Yoda?
+Dialogue: 0,0:51:41.02,0:51:43.27,Default,,0000,0000,0000,,我会照顾好你的客人\N{\rEng}Cover your patrons, I will.
+Dialogue: 0,0:51:43.35,0:51:45.02,Default,,0000,0000,0000,,我听不懂猪拉丁文\N{\rEng}I don't understand the Pig Latin.
+Dialogue: 0,0:51:45.11,0:51:46.94,Default,,0000,0000,0000,,拜托，那是尤达拉丁文\N{\rEng}Oh, come on, that's Yoda-Latin.
+Dialogue: 0,0:51:47.02,0:51:49.06,Default,,0000,0000,0000,,哦，是吗？少来了 我们说过了\N{\rEng}Oh, is it? We've been over this.
+Dialogue: 0,0:51:49.15,0:51:50.77,Default,,0000,0000,0000,,书呆子！ 对\N{\rEng}Oh, come on. Nerd! Yeah.
+Dialogue: 0,0:51:50.86,0:51:52.31,Default,,0000,0000,0000,,啤酒，好\N{\rEng}Hola, hola.
+Dialogue: 0,0:52:16.61,0:52:17.77,Default,,0000,0000,0000,,好吧，掰\N{\rEng}All right. Bye.
+Dialogue: 0,0:52:19.73,0:52:22.48,Default,,0000,0000,0000,,你这个翘鼻子的小贱人\N{\rEng}All you spic bitches with your nose in the air.
+Dialogue: 0,0:52:23.61,0:52:25.61,Default,,0000,0000,0000,,你的工作是要服务我的\N{\rEng}When your job was to serve me.
+Dialogue: 0,0:52:26.48,0:52:28.06,Default,,0000,0000,0000,,你被禁止进入咖啡馆\N{\rEng}You're banned from the cafe.
+Dialogue: 0,0:52:28.73,0:52:31.19,Default,,0000,0000,0000,,我们不在咖啡馆\N{\rEng}We're not in the cafe.
+Dialogue: 0,0:52:31.27,0:52:33.48,Default,,0000,0000,0000,,我们在咖啡馆后面\N{\rEng}We're behind the cafe.
+Dialogue: 0,0:52:34.40,0:52:36.23,Default,,0000,0000,0000,,好吧，你被禁止进入这个地方\N{\rEng}Well, you're banned from the property.
+Dialogue: 0,0:52:36.31,0:52:38.27,Default,,0000,0000,0000,,你是擅闯 你才是擅闯\N{\rEng}You're trespassing. You're trespassing.
+Dialogue: 0,0:52:39.02,0:52:40.65,Default,,0000,0000,0000,,你有证件吗，墨西哥非法移民？\N{\rEng}You got some ID on you, wetback?
+Dialogue: 0,0:52:53.11,0:52:54.35,Default,,0000,0000,0000,,不要！\N{\rEng}No! No!
+Dialogue: 0,0:53:23.61,0:53:25.15,Default,,0000,0000,0000,,嘿，老兄，阿丽亚娜在吗？\N{\rEng}Hey, man. Ariana here?
+Dialogue: 0,0:53:25.23,0:53:26.35,Default,,0000,0000,0000,,你哪位？\N{\rEng}Who's asking?
+Dialogue: 0,0:53:26.44,0:53:27.69,Default,,0000,0000,0000,,她未婚夫，库柏\N{\rEng}Fiancé. Cooper.
+Dialogue: 0,0:53:27.77,0:53:28.94,Default,,0000,0000,0000,,你自己说啊\N{\rEng}Says you, man.
+Dialogue: 0,0:53:38.65,0:53:39.90,Default,,0000,0000,0000,,喔，该死\N{\rEng}Oh, shit.
+Dialogue: 0,0:53:41.31,0:53:43.02,Default,,0000,0000,0000,,好吧，我想你就是库柏\N{\rEng}All right, well, I guess you're Cooper.
+Dialogue: 0,0:53:44.44,0:53:45.94,Default,,0000,0000,0000,,好吧，她在后面\N{\rEng}Oh, yeah. She's out back.
+Dialogue: 0,0:53:46.02,0:53:47.81,Default,,0000,0000,0000,,那扇门？ 对，就是那里\N{\rEng}That door? Yeah, that's the one.
+Dialogue: 0,0:53:47.90,0:53:49.23,Default,,0000,0000,0000,,谢啦 嗯\N{\rEng}Appreciate it. Yep.
+Dialogue: 0,0:53:55.73,0:53:57.27,Default,,0000,0000,0000,,不要！不要！\N{\rEng}No! No!
+Dialogue: 0,0:53:57.81,0:53:58.77,Default,,0000,0000,0000,,不要！\N{\rEng}No!
+Dialogue: 0,0:53:59.86,0:54:01.19,Default,,0000,0000,0000,,住手！\N{\rEng}Stop!
+Dialogue: 0,0:54:19.90,0:54:21.86,Default,,0000,0000,0000,,库柏，库柏\N{\rEng}Cooper. Cooper.
+Dialogue: 0,0:54:23.81,0:54:25.52,Default,,0000,0000,0000,,库柏！\N{\rEng}Cooper!
+Dialogue: 0,0:54:27.65,0:54:29.15,Default,,0000,0000,0000,,停手！你快杀了他了！\N{\rEng}Stop! You're killing him!
+Dialogue: 0,0:54:29.23,0:54:30.86,Default,,0000,0000,0000,,库柏！\N{\rEng}Cooper!
+Dialogue: 0,0:54:30.94,0:54:32.44,Default,,0000,0000,0000,,对，我就是要了他的命\N{\rEng}You're goddamn right I'm killing him.
+Dialogue: 0,0:54:32.52,0:54:34.27,Default,,0000,0000,0000,,库柏！\N{\rEng}Cooper!
+Dialogue: 0,0:54:35.48,0:54:37.77,Default,,0000,0000,0000,,不要为了那种垃圾去坐牢，拜托\N{\rEng}Don't go to jail for this piece of shit. Please.
+Dialogue: 0,0:54:37.86,0:54:39.19,Default,,0000,0000,0000,,别那么对我\N{\rEng}Don't do that to me.
+Dialogue: 0,0:54:48.56,0:54:49.77,Default,,0000,0000,0000,,你没事吧？\N{\rEng}You okay? Mm-hmm.
+Dialogue: 0,0:54:52.23,0:54:53.73,Default,,0000,0000,0000,,嘿，我们开始有点…\N{\rEng}Hey, we're starting to get...
+Dialogue: 0,0:54:55.65,0:54:56.61,Default,,0000,0000,0000,,搞什么？\N{\rEng}What the fuck?
+Dialogue: 0,0:54:56.69,0:54:57.81,Default,,0000,0000,0000,,你们没事吧？\N{\rEng}Are you okay?
+Dialogue: 0,0:54:57.90,0:54:59.27,Default,,0000,0000,0000,,他在等我\N{\rEng}He was waiting for me.
+Dialogue: 0,0:54:59.35,0:55:02.48,Default,,0000,0000,0000,,我要打给敖德萨警察局\N{\rEng}I'm gonna, uh, call Odessa PD.
+Dialogue: 0,0:55:02.56,0:55:04.98,Default,,0000,0000,0000,,嘿，保持躺着 我受伤了\N{\rEng}Hey, stay on your fucking back! I'm hurt.
+Dialogue: 0,0:55:05.06,0:55:06.81,Default,,0000,0000,0000,,受伤，你这混帐？ 别，嘿…嘿！\N{\rEng}You're hurt, pendejo? No, hey, hey!
+Dialogue: 0,0:55:06.90,0:55:09.81,Default,,0000,0000,0000,,哇，嘿，嘿，嘿！住手，住手 我顾她，我顾好她了\N{\rEng}Hey, hey, hey, stop, stop, stop, stop. I got her, I got her.
+Dialogue: 0,0:55:09.90,0:55:11.35,Default,,0000,0000,0000,,快来，快来，快来\N{\rEng}Come on.
+Dialogue: 0,0:55:17.27,0:55:18.52,Default,,0000,0000,0000,,没事了\N{\rEng}It's okay.
+Dialogue: 0,0:55:19.86,0:55:20.98,Default,,0000,0000,0000,,没事了\N{\rEng}It's okay.
+Dialogue: 0,0:55:27.31,0:55:30.35,Default,,0000,0000,0000,,好了，就看着他，好吗？\N{\rEng}Okay. Fucking just... watch him, all right?
+Dialogue: 0,0:55:30.44,0:55:33.27,Default,,0000,0000,0000,,确保他别动，不要…不要 嘿，老兄\N{\rEng}Make sure he doesn't fucking move. No, no, no. Hey, man.
+Dialogue: 0,0:55:33.35,0:55:34.27,Default,,0000,0000,0000,,警察要到了\N{\rEng}Uh... the cops are gonna come.
+Dialogue: 0,0:55:34.35,0:55:35.90,Default,,0000,0000,0000,,待在这，确保他们往这后面来\N{\rEng}Stay, make sure that they get back here.
+Dialogue: 0,0:55:35.98,0:55:37.23,Default,,0000,0000,0000,,他们动作很快\N{\rEng}That they can get around.
+Dialogue: 0,0:56:27.35,0:56:29.35,Default,,0000,0000,0000,,字幕翻译：陈逸婷
+Dialogue: 0,0:39:07.21,0:39:10.94,Lyrics,,0000,0000,0000,,你尽管点着这油田边的房子，伙计\NYou can set my house on fire, baby
+Dialogue: 0,0:39:11.04,0:39:13.95,Lyrics,,0000,0000,0000,,让它烧成钻塔下的灰烬与浓烟\NYou can turn it into cinder and smoke
+Dialogue: 0,0:39:16.58,0:39:18.72,Lyrics,,0000,0000,0000,,这屋子早就冷得像停产的油井\N'Cause this house is mighty cold
+Dialogue: 0,0:39:18.82,0:39:21.05,Lyrics,,0000,0000,0000,,我只盼着\NAnd I feel like
+Dialogue: 0,0:39:22.12,0:39:24.62,Lyrics,,0000,0000,0000,,用一把火把这冰封的债都烧光\NMelting all the snow away
+Dialogue: 0,0:39:43.71,0:39:46.88,Lyrics,,0000,0000,0000,,瞧瞧这双沾满原油的靴子\NYou see these boots I'm wearing
+Dialogue: 0,0:39:46.98,0:39:49.18,Lyrics,,0000,0000,0000,,够硬，能踩穿所有合同与谎言\NThey're tough enough to go...
+Dialogue: 0,0:39:59.02,0:40:02.26,Lyrics,,0000,0000,0000,,烧吧，连同地契和回忆一起\NYou can set my house on fire, baby
+Dialogue: 0,0:40:03.73,0:40:05.70,Lyrics,,0000,0000,0000,,你签下那份租赁协议时，对我已是死人\NYou ain't gotta die to be dead to me
+Dialogue: 0,0:40:07.93,0:40:11.04,Lyrics,,0000,0000,0000,,不必断气，你的良心早埋在了油污里\NYou ain't gotta die to be dead to me
+Dialogue: 0,0:40:14.57,0:40:17.31,Lyrics,,0000,0000,0000,,用不着六尺之下\NWell, you ain't gotta be six feet deep
+Dialogue: 0,0:40:17.41,0:40:19.28,Lyrics,,0000,0000,0000,,在压裂的水泥地里假装开花\NPushing up daisies through concrete
+Dialogue: 0,0:40:19.41,0:40:20.91,Lyrics,,0000,0000,0000,,你还喘着气\NYou ain't gotta die
+Dialogue: 0,0:40:20.98,0:40:22.62,Lyrics,,0000,0000,0000,,灵魂却早就枯竭了\NTo be dead to me
+Dialogue: 0,0:40:24.42,0:40:27.79,Lyrics,,0000,0000,0000,,他曾对着油田吼叫，酒杯里晃着贪婪\NHe was a-drinkin' and a-hollerin'
+Dialogue: 0,0:40:27.89,0:40:29.46,Lyrics,,0000,0000,0000,,而你知道这片土地的代价\NAnd you know...
+Dialogue: 0,0:51:20.44,0:51:22.37,Lyrics,,0000,0000,0000,,我生在这片争执之地\NI's made in a field
+Dialogue: 0,0:51:22.47,0:51:25.08,Lyrics,,0000,0000,0000,,长满产权纠纷与贪婪的刺\NFull of stick tights and thistles
+Dialogue: 0,0:51:27.48,0:51:32.85,Lyrics,,0000,0000,0000,,像一口喷发的油井，随时沸腾\NReady from the jump like a kettle when it whistles
+Dialogue: 0,0:51:34.09,0:51:36.29,Lyrics,,0000,0000,0000,,碰不得，一触即燃\NHot to the touch...
+Dialogue: 0,0:51:49.87,0:51:51.77,Lyrics,,0000,0000,0000,,就算油区的龙卷风\N-A panhandle twister*
+Dialogue: 0,0:51:51.87,0:51:53.77,Lyrics,,0000,0000,0000,,也扯不断这土地的束缚\NCouldn't break this chain
+Dialogue: 0,0:51:53.84,0:51:57.74,Lyrics,,0000,0000,0000,,沙漠的烈日烙着每一个石油契约\NBy the power of the desert high sun...
+Dialogue: 0,0:53:12.05,0:53:13.35,Lyrics,,0000,0000,0000,,我这份不顾一切\NMy reckless
+Dialogue: 0,0:53:13.45,0:53:16.56,Lyrics,,0000,0000,0000,,就像在干旱的德州求一场雨\NIs like prayin' for rain
+Dialogue: 0,0:53:16.69,0:53:19.02,Lyrics,,0000,0000,0000,,在这被石油灼伤的土地上\NIn Texas
+Dialogue: 0,0:53:19.82,0:53:23.43,Lyrics,,0000,0000,0000,,噢-噢-噢-\NOh-oh-oh-oh, oh...
+Dialogue: 0,0:53:30.20,0:53:32.34,Lyrics,,0000,0000,0000,,千匹烈马也拉不回\NA thousand stallions
+Dialogue: 0,0:53:32.40,0:53:34.37,Lyrics,,0000,0000,0000,,我这被石油浸透的倔强\NCouldn't settle me straight
+Dialogue: 0,0:53:34.47,0:53:37.88,Lyrics,,0000,0000,0000,,龙卷风也扯不断这钻探的锁链\NA panhandle twister couldn't break this chain...
+Dialogue: 0,0:53:49.05,0:53:50.89,Lyrics,,0000,0000,0000,,别想让我让步\NDon't change
+Dialogue: 0,0:53:50.96,0:53:53.22,Lyrics,,0000,0000,0000,,别想叫我挂断这通关乎土地的电话\NAsking me to hang up...

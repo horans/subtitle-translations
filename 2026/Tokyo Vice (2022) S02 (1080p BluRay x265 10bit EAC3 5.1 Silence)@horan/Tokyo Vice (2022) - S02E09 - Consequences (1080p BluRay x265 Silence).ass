@@ -1,0 +1,643 @@
+﻿[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+ScaledBorderAndShadow: No
+PlayResX: 384
+PlayResY: 288
+Timer: 100.0000
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Ch,Microsoft YaHei,20,&H00e1e1e1,&H0000ffff,&H00000000,&H80000000,0,0,0,0,100.00,100.00,0.00,0.00,1,1.00,0.00,2,20,20,20,134
+Style: JP,Microsoft YaHei,20,&H00ffffff,&H00d7d7c8,&H00000000,&H80000000,0,0,0,0,100.00,100.00,0.00,0.00,1,1.00,0.00,2,20,20,20,134
+Style: En,Arial,12,&H008ce1ff,&Hff000000,&H00000000,&H20000000,0,-1,0,0,100.00,100.00,0.00,0.00,1,1.00,0.00,2,10,10,3,1
+Style: Default,Arial,18,&H00ffffff,&H0000ffff,&H00000000,&H00000000,-1,0,0,0,100.00,100.00,0.00,0.00,1,2.00,3.00,2,20,20,20,1
+Style: Mark,Microsoft YaHei,16,&H00ffffff,&H0000ffff,&H00000000,&H80000000,-1,-1,0,0,100.00,100.00,0.00,0.00,1,1.00,0.00,2,20,20,20,134
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:01:23.15,0:01:24.75,JP,,0000,0000,0000,,打扰了
+Dialogue: 0,0:01:26.07,0:01:28.11,JP,,0000,0000,0000,,我被调职到三泽了
+Dialogue: 0,0:01:31.11,0:01:32.79,JP,,0000,0000,0000,,我听说了
+Dialogue: 0,0:01:33.43,0:01:34.95,JP,,0000,0000,0000,,得向上级提出抗议
+Dialogue: 0,0:01:35.63,0:01:37.39,JP,,0000,0000,0000,,没有用的
+Dialogue: 0,0:01:38.63,0:01:42.67,JP,,0000,0000,0000,,我已在允许范围内尽了全力\N.
+Dialogue: 0,0:01:43.19,0:01:45.47,JP,,0000,0000,0000,,但在我离开之前…
+Dialogue: 0,0:01:45.55,0:01:47.59,JP,,0000,0000,0000,,我找了政风室的朋友帮忙\N.
+Dialogue: 0,0:01:47.67,0:01:49.79,JP,,0000,0000,0000,,2年前曾讯问过他\N.
+Dialogue: 0,0:01:49.87,0:01:52.87,JP,,0000,0000,0000,,最后以证据不足结案\N.
+Dialogue: 0,0:01:54.07,0:01:56.39,JP,,0000,0000,0000,,我猜户泽发现了这件事\N.
+Dialogue: 0,0:01:56.47,0:01:58.35,JP,,0000,0000,0000,,用这件事来威胁他
+Dialogue: 0,0:01:58.43,0:02:00.03,JP,,0000,0000,0000,,船木…
+Dialogue: 0,0:02:01.75,0:02:04.95,JP,,0000,0000,0000,,片桐刑警，这事就交给你了
+Dialogue: 0,0:02:05.83,0:02:08.43,JP,,0000,0000,0000,,毕竟是我俩一起展开的战斗
+Dialogue: 0,0:02:19.55,0:02:20.75,JP,,0000,0000,0000,,进来
+Dialogue: 0,0:02:21.43,0:02:23.67,JP,,0000,0000,0000,,打扰了…
+Dialogue: 0,0:02:23.75,0:02:24.95,JP,,0000,0000,0000,,玄回来了吗？
+Dialogue: 0,0:02:25.03,0:02:26.35,JP,,0000,0000,0000,,还没
+Dialogue: 0,0:02:31.91,0:02:33.63,JP,,0000,0000,0000,,怎么了？
+Dialogue: 0,0:02:34.07,0:02:38.27,JP,,0000,0000,0000,,今天有5个人没来
+Dialogue: 0,0:02:40.03,0:02:41.39,JP,,0000,0000,0000,,其他人呢？
+Dialogue: 0,0:02:41.47,0:02:44.11,JP,,0000,0000,0000,,跟选择离开的人一样紧张\N.
+Dialogue: 0,0:02:44.19,0:02:46.59,JP,,0000,0000,0000,,老大遇害，街头帮派互斗\N.
+Dialogue: 0,0:02:46.67,0:02:48.63,JP,,0000,0000,0000,,而且户泽他…
+Dialogue: 0,0:02:49.63,0:02:52.07,JP,,0000,0000,0000,,他怎样了，有话快说\N.
+Dialogue: 0,0:02:52.15,0:02:53.80,JP,,0000,0000,0000,,只是传言啦，但…
+Dialogue: 0,0:02:53.85,0:02:54.55,JP,,0000,0000,0000,,不仅是传言
+Dialogue: 0,0:02:55.63,0:02:58.91,JP,,0000,0000,0000,,他一一去找剩下的帮派\N.
+Dialogue: 0,0:02:58.99,0:03:01.91,JP,,0000,0000,0000,,要他们加入，不然就死路一条\N.
+Dialogue: 0,0:03:02.43,0:03:03.79,JP,,0000,0000,0000,,二少
+Dialogue: 0,0:03:05.91,0:03:07.91,JP,,0000,0000,0000,,我们该怎么办？
+Dialogue: 0,0:03:09.59,0:03:10.75,JP,,0000,0000,0000,,去备车
+Dialogue: 0,0:03:12.39,0:03:13.71,JP,,0000,0000,0000,,遵命
+Dialogue: 0,0:03:16.47,0:03:17.75,JP,,0000,0000,0000,,先下去了
+Dialogue: 0,0:03:18.83,0:03:20.11,Ch,,0000,0000,0000,,户泽已掌控此人\N.\N{\rEn}Tozawa owns this guy,{\r}
+Dialogue: 0,0:03:20.19,0:03:21.87,Ch,,0000,0000,0000,,用吉野号视频威胁他\N.\N{\rEn}blackmailing him with the Yoshino videotape.{\r}
+Dialogue: 0,0:03:21.95,0:03:24.39,Ch,,0000,0000,0000,,现在又搭上联调局\N{\rEn}Now he's got the FBI in his pocket.{\r}
+Dialogue: 0,0:03:24.47,0:03:27.15,Ch,,0000,0000,0000,,要不是恨之入骨，我还会佩服他\N{\rEn}If I didn't hate that fucker so much, I would be impressed.{\r}
+Dialogue: 0,0:03:27.83,0:03:28.99,Ch,,0000,0000,0000,,若要此事见报\N{\rEn}To publish anything, we need evidence{\r}
+Dialogue: 0,0:03:29.07,0:03:33.11,Ch,,0000,0000,0000,,得先掌握户泽非法器官移植的证据\N{\rEn}Tozawa actually got this illegal transplant.{\r}
+Dialogue: 0,0:03:33.19,0:03:34.87,Ch,,0000,0000,0000,,并揭露谁在帮助他\N{\rEn}And name who helped him do it.{\r}
+Dialogue: 0,0:03:34.95,0:03:36.35,Ch,,0000,0000,0000,,是琳恩奥本费尔\N{\rEn}It was Lynn Oberfeld.{\r}
+Dialogue: 0,0:03:36.87,0:03:38.95,Ch,,0000,0000,0000,,-为升官不择手段 -又没有证据\N{\rEn}- She's on the take. - We have no proof.{\r}
+Dialogue: 0,0:03:39.03,0:03:41.39,Ch,,0000,0000,0000,,杰克的间接证据很有说服力\N{\rEn}Jake's circumstantial evidence is strong.{\r}
+Dialogue: 0,0:03:41.47,0:03:44.47,Ch,,0000,0000,0000,,明调新闻不刊载间接证据\N{\rEn}Circumstantial doesn't get printed by the "Meicho."{\r}
+Dialogue: 0,0:03:44.91,0:03:45.91,Ch,,0000,0000,0000,,想想看\N{\rEn}Think about it.{\r}
+Dialogue: 0,0:03:45.99,0:03:50.07,Ch,,0000,0000,0000,,一个联调局专员真有这么大本事？\N{\rEn}Do we really believe one FBI agent could make this happen?{\r}
+Dialogue: 0,0:03:52.95,0:03:56.47,Ch,,0000,0000,0000,,万一全联调局都有份呢？\N{\rEn}What if the FBI itself made it happen?{\r}
+Dialogue: 0,0:03:59.31,0:04:02.23,Ch,,0000,0000,0000,,-夏威夷 -三浦组落网\N{\rEn}- Hawaii. - The Miura-gumi bust.{\r}
+Dialogue: 0,0:04:02.83,0:04:04.71,Ch,,0000,0000,0000,,户泽知道自己来日不多\N{\rEn}Tozawa knows he is dying.{\r}
+Dialogue: 0,0:04:04.79,0:04:06.91,Ch,,0000,0000,0000,,重松拒绝帮他从禁飞名单移除\N{\rEn}He cannot get Shigematsu to take him off the no-fly list.{\r}
+Dialogue: 0,0:04:06.99,0:04:08.35,Ch,,0000,0000,0000,,于是他转向联调局\N{\rEn}- So he contacts the FBI.{\r}
+Dialogue: 0,0:04:08.43,0:04:11.07,Ch,,0000,0000,0000,,没错，以提供日本黑道在美的线报\N{\rEn}Yes.Offers them information on yakuza activity in America.{\r}
+Dialogue: 0,0:04:11.15,0:04:12.79,Ch,,0000,0000,0000,,来换取自己的性命\N{\rEn}In exchange for keeping him alive.{\r}
+Dialogue: 0,0:04:12.87,0:04:17.51,Ch,,0000,0000,0000,,3个月前旧金山也有一场扫黑\N{\rEn}There was another FBI yakuza bust in San Francisco three months ago.{\r}
+Dialogue: 0,0:04:20.83,0:04:22.79,Ch,,0000,0000,0000,,这还只是推论而已\N{\rEn}It's still just a theory.{\r}
+Dialogue: 0,0:04:24.19,0:04:26.63,Ch,,0000,0000,0000,,若得到美国使馆的确认就不同了\N{\rEn}Not if we can get someone at the U.S. embassy to confirm it.{\r}
+Dialogue: 0,0:04:28.43,0:04:30.07,Ch,,0000,0000,0000,,你朋友杰森呢？\N{\rEn}What about your friend Jason?{\r}
+Dialogue: 0,0:04:30.15,0:04:31.47,Ch,,0000,0000,0000,,去问问他吧\N{\rEn}See what he knows.{\r}
+Dialogue: 0,0:04:32.59,0:04:35.79,Ch,,0000,0000,0000,,我去找户泽的医生，杰克取得病历表的诊所\N{\rEn}I will go to Tozawa's doctor, where Jake got those medical records.{\r}
+Dialogue: 0,0:04:35.87,0:04:39.47,Ch,,0000,0000,0000,,看他是否曾与美国当局联系\N{\rEn}Find out if he had any contact with U.S. authorities{\r}
+Dialogue: 0,0:04:39.55,0:04:41.87,Ch,,0000,0000,0000,,或是明尼亚波利斯的医院\N{\rEn}or hospitals in Minneapolis.{\r}
+Dialogue: 0,0:04:47.63,0:04:50.47,Ch,,0000,0000,0000,,这项指控非同小可\N{\rEn}This is a very inflammatory claim.{\r}
+Dialogue: 0,0:04:50.55,0:04:54.79,Ch,,0000,0000,0000,,不管查到什么…只能向我回报\N{\rEn}Whatever you learn, report it only to me.{\r}
+Dialogue: 0,0:04:54.87,0:04:55.87,JP,,0000,0000,0000,,先这样
+Dialogue: 0,0:05:05.18,0:05:07.52,Ch,,0000,0000,0000,,我想向你们道谢\N{\rEn}Hey, I just want to thank you guys.{\r}
+Dialogue: 0,0:05:07.52,0:05:08.16,Ch,,0000,0000,0000,,谢什么？\N{\rEn}For what? {\r}
+Dialogue: 0,0:05:08.43,0:05:09.56,Ch,,0000,0000,0000,,多谢你们情义相挺\N{\rEn}For having my back.{\r}
+Dialogue: 0,0:05:09.56,0:05:12.23,Ch,,0000,0000,0000,,明知危险仍继续追查此案\N{\rEn}For chasing this even though you know how dangerous it is.{\r}
+Dialogue: 0,0:05:12.23,0:05:14.07,Ch,,0000,0000,0000,,我只是为了署名撰文\N{\rEn}I'm only doing it for the byline.{\r}
+Dialogue: 0,0:05:14.07,0:05:15.32,Ch,,0000,0000,0000,,我也是\N{\rEn}Yeah, me too.{\r}
+Dialogue: 0,0:05:25.11,0:05:26.23,Ch,,0000,0000,0000,,手机给我\N{\rEn}Give me your phone.{\r}
+Dialogue: 0,0:05:26.31,0:05:27.47,Ch,,0000,0000,0000,,放心，我用抛弃式手机\N{\rEn}It's okay. I'm using a burner.{\r}
+Dialogue: 0,0:05:27.55,0:05:31.87,Ch,,0000,0000,0000,,警方能监听户泽，他也能监听你\N{\rEn}Jake, if the police can tap Tozawa's burners,he can tap yours.{\r}
+Dialogue: 0,0:05:45.03,0:05:46.51,JP,,0000,0000,0000,,仅以此聊表心意
+Dialogue: 0,0:05:51.87,0:05:55.79,JP,,0000,0000,0000,,怎么是你来，叶山呢？
+Dialogue: 0,0:05:56.67,0:05:58.11,JP,,0000,0000,0000,,叶山出局了
+Dialogue: 0,0:05:59.07,0:06:00.51,JP,,0000,0000,0000,,出局？
+Dialogue: 0,0:06:07.47,0:06:09.34,JP,,0000,0000,0000,,市川组长
+Dialogue: 0,0:06:09.47,0:06:14.67,JP,,0000,0000,0000,,户泽正持续扩张势力，摧毁所有不服从他的组\N.
+Dialogue: 0,0:06:09.75,0:06:18.87,JP,,0000,0000,0000,,若市川组和千原会联手\N.
+Dialogue: 0,0:06:18.95,0:06:20.99,JP,,0000,0000,0000,,我们就能对抗户泽
+Dialogue: 0,0:06:21.07,0:06:22.95,JP,,0000,0000,0000,,-我确信… -够了\N.
+Dialogue: 0,0:06:23.03,0:06:25.39,JP,,0000,0000,0000,,现在已没人挡得住户泽
+Dialogue: 0,0:06:26.43,0:06:30.19,JP,,0000,0000,0000,,大多组都已和他谈妥条件\N.
+Dialogue: 0,0:06:33.59,0:06:35.47,JP,,0000,0000,0000,,我们也不例外
+Dialogue: 0,0:06:36.15,0:06:40.99,JP,,0000,0000,0000,,在消耗战中，资源最多的就是赢家\N.
+Dialogue: 0,0:06:41.63,0:06:46.83,JP,,0000,0000,0000,,加入他才有活路，反抗是死路一条\N.
+Dialogue: 0,0:06:55.39,0:06:56.47,JP,,0000,0000,0000,,原来如此
+Dialogue: 0,0:06:57.75,0:06:59.95,JP,,0000,0000,0000,,谢谢你抽空见我
+Dialogue: 0,0:07:02.15,0:07:03.55,JP,,0000,0000,0000,,告辞
+Dialogue: 0,0:07:05.63,0:07:06.63,JP,,0000,0000,0000,,佐藤
+Dialogue: 0,0:07:11.63,0:07:15.59,JP,,0000,0000,0000,,看你这么有义气，我也以礼回报\N.
+Dialogue: 0,0:07:16.23,0:07:21.15,JP,,0000,0000,0000,,叶山不在了，表示有交涉的余地\N.
+Dialogue: 0,0:07:22.19,0:07:24.31,JP,,0000,0000,0000,,我来帮你安排一下
+Dialogue: 0,0:07:24.39,0:07:28.87,JP,,0000,0000,0000,,户泽或许仍有空间容纳千原会\N.
+Dialogue: 0,0:07:29.87,0:07:31.91,JP,,0000,0000,0000,,老方法已经不管用了
+Dialogue: 0,0:07:32.79,0:07:34.63,JP,,0000,0000,0000,,妥协才是正解
+Dialogue: 0,0:07:34.71,0:07:38.63,JP,,0000,0000,0000,,否则千原会将被赶尽杀绝\N.
+Dialogue: 0,0:07:40.03,0:07:45.43,JP,,0000,0000,0000,,这难道是石田老大要的？\N.
+Dialogue: 0,0:08:01.47,0:08:02.91,JP,,0000,0000,0000,,干吗？
+Dialogue: 0,0:08:03.95,0:08:06.91,JP,,0000,0000,0000,,看自己的丈夫不行吗？
+Dialogue: 0,0:08:08.55,0:08:11.67,JP,,0000,0000,0000,,你看起来仍像我俩初识时\N.
+Dialogue: 0,0:08:14.39,0:08:18.55,JP,,0000,0000,0000,,自从你回来后，我俩有些争执\N.
+Dialogue: 0,0:08:19.07,0:08:20.99,JP,,0000,0000,0000,,我们再从头来过吧？
+Dialogue: 0,0:08:21.07,0:08:25.19,JP,,0000,0000,0000,,我们不是好搭档吗？
+Dialogue: 0,0:08:33.35,0:08:36.15,JP,,0000,0000,0000,,你以为这招管用吗？
+Dialogue: 0,0:08:36.91,0:08:40.63,JP,,0000,0000,0000,,说点好听话，我就会听你的？\N.
+Dialogue: 0,0:08:42.67,0:08:49.11,JP,,0000,0000,0000,,你不过是我达成目标的手段
+Dialogue: 0,0:08:50.31,0:08:55.79,JP,,0000,0000,0000,,经过这么多年，目标就在眼前了\N.
+Dialogue: 0,0:08:55.87,0:08:58.75,JP,,0000,0000,0000,,一手掌握全国财富的男人
+Dialogue: 0,0:08:58.83,0:09:01.31,JP,,0000,0000,0000,,等我进入董事会
+Dialogue: 0,0:09:01.39,0:09:06.19,JP,,0000,0000,0000,,那些人所拥有的，迟早会成为我的\N.
+Dialogue: 0,0:09:06.27,0:09:08.75,JP,,0000,0000,0000,,跟寄生虫一样
+Dialogue: 0,0:09:09.35,0:09:12.83,JP,,0000,0000,0000,,寄生虫是靠宿主活命
+Dialogue: 0,0:09:13.79,0:09:15.95,JP,,0000,0000,0000,,不久后，我就会是那宿主
+Dialogue: 0,0:09:18.79,0:09:20.95,JP,,0000,0000,0000,,你若想对我有用处
+Dialogue: 0,0:09:21.03,0:09:22.99,JP,,0000,0000,0000,,就好好把孩子养大
+Dialogue: 0,0:09:23.07,0:09:25.11,JP,,0000,0000,0000,,善尽妻子的责任
+Dialogue: 0,0:09:25.91,0:09:29.67,JP,,0000,0000,0000,,最重要的是不要碍手碍脚
+Dialogue: 0,0:09:33.03,0:09:37.47,JP,,0000,0000,0000,,说我一辈子只能是关西流氓？\N.
+Dialogue: 0,0:09:39.75,0:09:42.33,JP,,0000,0000,0000,,选择与我为敌…
+Dialogue: 0,0:09:43.27,0:09:46.07,JP,,0000,0000,0000,,一定让你后悔
+Dialogue: 0,0:09:51.67,0:09:52.91,JP,,0000,0000,0000,,请进
+Dialogue: 0,0:09:54.83,0:09:57.15,JP,,0000,0000,0000,,设备都是最新的
+Dialogue: 0,0:09:57.23,0:09:59.43,JP,,0000,0000,0000,,浴室更是令人惊艳
+Dialogue: 0,0:10:00.39,0:10:04.47,JP,,0000,0000,0000,,若有意购入展示品，请告诉我\N.
+Dialogue: 0,0:10:04.55,0:10:06.55,JP,,0000,0000,0000,,这里真的很不错
+Dialogue: 0,0:10:07.23,0:10:09.99,JP,,0000,0000,0000,,你男友出手真大方
+Dialogue: 0,0:10:14.35,0:10:17.67,JP,,0000,0000,0000,,抱歉，我先失陪一下
+Dialogue: 0,0:10:18.52,0:10:21.11,JP,,0000,0000,0000,,卧室在这里
+Dialogue: 0,0:10:22.07,0:10:25.27,JP,,0000,0000,0000,,美咲，快点来哦
+Dialogue: 0,0:10:31.47,0:10:35.07,JP,,0000,0000,0000,,我是杰克艾道斯汀，请留言\N.
+Dialogue: 0,0:10:35.10,0:10:38.02,Ch,,0000,0000,0000,,为什么不接电话？\N{\rEn}Why are you not answering?{\r}
+Dialogue: 0,0:10:38.02,0:10:40.81,Ch,,0000,0000,0000,,户泽太太知道我们的事了，回电给我\N{\rEn}Tozawa's wife, she knows. Call me.{\r}
+Dialogue: 0,0:10:44.99,0:10:46.63,Ch,,0000,0000,0000,,你听说过这种事吗？\N{\rEn}You ever heard anything like this before?{\r}
+Dialogue: 0,0:10:46.71,0:10:50.35,Ch,,0000,0000,0000,,据说几年前有个横滨黑道分子\N{\rEn}There was talk years ago about a yakuza out of Yokohama{\r}
+Dialogue: 0,0:10:50.43,0:10:52.83,Ch,,0000,0000,0000,,成了联调局线民\N{\rEn}being an FBI informant.{\r}
+Dialogue: 0,0:10:53.67,0:10:55.55,Ch,,0000,0000,0000,,叫原田勇\N{\rEn}Harada Isamu.{\r}
+Dialogue: 0,0:11:00.39,0:11:03.39,Ch,,0000,0000,0000,,原田勇…我听说过这人\N{\rEn}Harada Isamu. Yeah, I've heard of him before.{\r}
+Dialogue: 0,0:11:03.47,0:11:08.87,Ch,,0000,0000,0000,,有人声称，看过他在联调局同意书上签名\N{\rEn}Someone claimed to have seen his signature on an official FBI agreement.{\r}
+Dialogue: 0,0:11:10.39,0:11:13.31,Ch,,0000,0000,0000,,我来把这项消息传给同事\N{\rEn}Okay. I'm gonna take this information back to my colleagues.{\r}
+Dialogue: 0,0:11:13.38,0:11:14.20,Ch,,0000,0000,0000,,-查出什么再告诉你 -杰克\N{\rEn}- I'll let you know what we find out. - Jake.{\r}
+Dialogue: 0,0:11:15.20,0:11:16.81,JP,,0000,0000,0000,,你确定够小心行事吗？
+Dialogue: 0,0:11:17.05,0:11:21.11,JP,,0000,0000,0000,,我用市内电话，没人知道我来这里\N.
+Dialogue: 0,0:11:22.35,0:11:25.43,JP,,0000,0000,0000,,昨晚你还叫我放下恐惧\N.
+Dialogue: 0,0:11:25.51,0:11:27.99,JP,,0000,0000,0000,,那是在得知此事之前\N.
+Dialogue: 0,0:11:28.59,0:11:32.75,JP,,0000,0000,0000,,我国从未有过受黑道控制的总理\N.
+Dialogue: 0,0:11:32.83,0:11:36.11,JP,,0000,0000,0000,,总之，万事请小心
+Dialogue: 0,0:11:46.83,0:11:50.27,Ch,,0000,0000,0000,,想请你私下帮个忙\N{\rEn}I have a favor to ask you. Confidentially.{\r}
+Dialogue: 0,0:11:51.23,0:11:52.87,Ch,,0000,0000,0000,,好啊，什么事？\N{\rEn}Of course. What is it?{\r}
+Dialogue: 0,0:11:55.71,0:12:00.79,Ch,,0000,0000,0000,,我们正在调查黑道分子，在美接受器官移植\N{\rEn}We are working on the story about the yakuza who got a liver transplant in the U.S.{\r}
+Dialogue: 0,0:12:01.89,0:12:07.90,Ch,,0000,0000,0000,,我同事认为联调局从中协助\N{\rEn}There is a belief among my colleagues he did so with help from the FBI.{\r}
+Dialogue: 0,0:12:07.90,0:12:10.03,Ch,,0000,0000,0000,,-真的？-没错\N{\rEn}- Seriously? - Yes.{\r}
+Dialogue: 0,0:12:10.03,0:12:14.86,Ch,,0000,0000,0000,,我们认为他以黑道在美线报为交换\N{\rEn}In exchange, we think he provided information about yakuza activity in the States.{\r}
+Dialogue: 0,0:12:15.79,0:12:19.31,Ch,,0000,0000,0000,,同事说此事已有先例\N{\rEn}A colleague just told me that in another such case,{\r}
+Dialogue: 0,0:12:19.33,0:12:25.62,Ch,,0000,0000,0000,,联调局甚至和该黑道分子签署合约\N{\rEn}there was a signed contract between the FBI and the Japanese criminal informant.{\r}
+Dialogue: 0,0:12:25.62,0:12:28.17,Ch,,0000,0000,0000,,我不可能要得到那种资料\N{\rEn}You know I wouldn't have access to that information.{\r}
+Dialogue: 0,0:12:28.17,0:12:30.55,Ch,,0000,0000,0000,,你在华府有认识的人吧\N{\rEn}You have connections in Washington, D.C.{\r}
+Dialogue: 0,0:12:30.55,0:12:32.71,Ch,,0000,0000,0000,,你现在是把我当线人吗？\N{\rEn}Is that what I am to you? A source?{\r}
+Dialogue: 0,0:12:32.71,0:12:34.26,Ch,,0000,0000,0000,,你明知道不是这样\N{\rEn}You know what you mean to me.{\r}
+Dialogue: 0,0:12:37.31,0:12:40.15,Ch,,0000,0000,0000,,若找不出证据\N{\rEn}If we do not prove this story,{\r}
+Dialogue: 0,0:12:40.67,0:12:43.91,Ch,,0000,0000,0000,,我朋友杰克可能会丧命\N{\rEn}my friend Jake could be killed.{\r}
+Dialogue: 0,0:12:45.87,0:12:47.03,Ch,,0000,0000,0000,,拜托你了\N{\rEn}Please.{\r}
+Dialogue: 0,0:12:54.27,0:12:55.91,Ch,,0000,0000,0000,,那人叫什么名字？\N{\rEn}What's the guy's name?{\r}
+Dialogue: 0,0:12:57.23,0:12:58.83,Ch,,0000,0000,0000,,户泽信三\N{\rEn}Shinzo Tozawa.{\r}
+Dialogue: 0,0:13:00.31,0:13:01.51,Ch,,0000,0000,0000,,你知道他吗？\N{\rEn}You know him?{\r}
+Dialogue: 0,0:13:02.59,0:13:03.99,Ch,,0000,0000,0000,,我听过这人\N{\rEn}I've heard of him.{\r}
+Dialogue: 0,0:13:05.11,0:13:06.39,Ch,,0000,0000,0000,,我该走了\N{\rEn}I have to go.{\r}
+Dialogue: 0,0:13:08.39,0:13:11.39,Ch,,0000,0000,0000,,还有其他要我提供的吗？\N{\rEn}Unless there's something else I can do for you?{\r}
+Dialogue: 0,0:13:12.11,0:13:13.59,Ch,,0000,0000,0000,,核武密码要吗？\N{\rEn}Nuclear codes maybe?{\r}
+Dialogue: 0,0:13:15.59,0:13:17.03,Ch,,0000,0000,0000,,我可以试试看\N{\rEn}I'll see what I can do.{\r}
+Dialogue: 0,0:13:17.59,0:13:18.87,Ch,,0000,0000,0000,,不保证有结果\N{\rEn}No guarantees.{\r}
+Dialogue: 0,0:13:36.99,0:13:39.35,JP,,0000,0000,0000,,-现在不方便 -2分钟就好
+Dialogue: 0,0:13:40.35,0:13:43.19,JP,,0000,0000,0000,,妈妈，你说要念故事给我听
+Dialogue: 0,0:13:43.27,0:13:44.47,JP,,0000,0000,0000,,你先进去
+Dialogue: 0,0:13:44.55,0:13:46.19,JP,,0000,0000,0000,,你好，莎曼珊姐姐
+Dialogue: 0,0:13:46.27,0:13:50.11,JP,,0000,0000,0000,,你好，大地，可以先让我跟妈妈说话吗？\N.
+Dialogue: 0,0:13:51.35,0:13:52.35,JP,,0000,0000,0000,,可以
+Dialogue: 0,0:13:53.15,0:13:54.83,JP,,0000,0000,0000,,你先进去，我一会儿就来
+Dialogue: 0,0:13:55.01,0:13:56.07,Ch,,0000,0000,0000,,好\N{\rEn}Okay.{\r}
+Dialogue: 0,0:14:04.23,0:14:05.71,Ch,,0000,0000,0000,,你差点就杀了那人\N{\rEn}You could have killed that man.{\r}
+Dialogue: 0,0:14:05.79,0:14:07.55,Ch,,0000,0000,0000,,那不在计划中\N{\rEn}That was never the plan.{\r}
+Dialogue: 0,0:14:08.75,0:14:09.79,Ch,,0000,0000,0000,,我是一时失控\N{\rEn}I lost my shit.{\r}
+Dialogue: 0,0:14:09.87,0:14:11.39,Ch,,0000,0000,0000,,原来你早有计划\N{\rEn}So there was a plan.{\r}
+Dialogue: 0,0:14:12.07,0:14:14.79,Ch,,0000,0000,0000,,但你知道我不会帮忙所以不告诉我\N{\rEn}But you didn't tell me because you knew I wouldn't help.{\r}
+Dialogue: 0,0:14:14.87,0:14:17.87,Ch,,0000,0000,0000,,他害波丽娜上了户泽那艘船\N{\rEn}He's the reason Polina ended up on Tozawa's boat.{\r}
+Dialogue: 0,0:14:20.31,0:14:22.35,Ch,,0000,0000,0000,,-还是说不过去 -你说的对\N{\rEn}- Even so. - You're right.{\r}
+Dialogue: 0,0:14:22.95,0:14:24.11,Ch,,0000,0000,0000,,对不起\N{\rEn}I'm sorry.{\r}
+Dialogue: 0,0:14:34.15,0:14:35.47,Ch,,0000,0000,0000,,莎曼珊\N{\rEn}Samantha.{\r}
+Dialogue: 0,0:14:37.43,0:14:39.87,Ch,,0000,0000,0000,,你老是往混乱的方向去\N{\rEn}You always run toward chaos.{\r}
+Dialogue: 0,0:14:41.11,0:14:45.31,Ch,,0000,0000,0000,,或许情势越糟，你越有活着的感觉\N{\rEn}Maybe you feel most alive when everything around you is falling apart.{\r}
+Dialogue: 0,0:14:46.87,0:14:48.43,Ch,,0000,0000,0000,,但我不是这样\N{\rEn}But I don't.{\r}
+Dialogue: 0,0:14:50.27,0:14:53.43,Ch,,0000,0000,0000,,-你的酒店很成功 -谢谢\N{\rEn}The club you made was a beautiful thing.Thank you.{\r}
+Dialogue: 0,0:14:55.15,0:14:56.51,Ch,,0000,0000,0000,,但到此为止吧\N{\rEn}But we are done.{\r}
+Dialogue: 0,0:14:57.75,0:15:00.43,Ch,,0000,0000,0000,,-我们别再往来了 -绘里香…\N{\rEn}-You and I. -Erika.{\r}
+Dialogue: 0,0:15:00.51,0:15:02.43,Ch,,0000,0000,0000,,我不想再从事特种行业\N{\rEn}I'm finished with the mizu shobai.{\r}
+Dialogue: 0,0:15:02.51,0:15:05.87,Ch,,0000,0000,0000,,也不想再有秘密和欺瞒\N{\rEn}But, also, I'm done with the world of secrets and lies.{\r}
+Dialogue: 0,0:15:07.51,0:15:10.03,Ch,,0000,0000,0000,,你大概无法过正当生活\N{\rEn}And I don't think you know how to live in a different one.{\r}
+Dialogue: 0,0:15:11.75,0:15:13.19,JP,,0000,0000,0000,,妈妈，快来
+Dialogue: 0,0:15:17.19,0:15:18.67,Ch,,0000,0000,0000,,自己保重\N{\rEn}Take care of yourself.{\r}
+Dialogue: 0,0:15:19.67,0:15:20.83,Ch,,0000,0000,0000,,你也是\N{\rEn}You too.{\r}
+Dialogue: 0,0:15:34.31,0:15:37.23,JP,,0000,0000,0000,,听说你要我帮忙进行侦讯\N.
+Dialogue: 0,0:15:39.43,0:15:41.47,JP,,0000,0000,0000,,人呢？
+Dialogue: 0,0:15:41.55,0:15:43.39,JP,,0000,0000,0000,,这是目前掌握的证据
+Dialogue: 0,0:15:52.79,0:15:57.91,JP,,0000,0000,0000,,这明明是机密资料
+Dialogue: 0,0:15:57.99,0:16:00.31,JP,,0000,0000,0000,,算什么机密
+Dialogue: 0,0:16:01.07,0:16:03.63,JP,,0000,0000,0000,,看来户泽也知道这件事
+Dialogue: 0,0:16:09.87,0:16:13.39,JP,,0000,0000,0000,,我是事后才知道那女生未成年\N.
+Dialogue: 0,0:16:13.47,0:16:15.95,JP,,0000,0000,0000,,有人向政风室通报
+Dialogue: 0,0:16:16.03,0:16:18.79,JP,,0000,0000,0000,,我否认之后，就此结案
+Dialogue: 0,0:16:18.87,0:16:20.83,JP,,0000,0000,0000,,但是户泽他却…
+Dialogue: 0,0:16:21.47,0:16:24.43,JP,,0000,0000,0000,,拿我和女方在床上照片威胁我
+Dialogue: 0,0:16:25.91,0:16:28.07,JP,,0000,0000,0000,,他设局陷害你
+Dialogue: 0,0:16:28.95,0:16:31.11,JP,,0000,0000,0000,,要让我知道他的厉害
+Dialogue: 0,0:16:32.39,0:16:35.47,JP,,0000,0000,0000,,他威胁要告诉我妻女和媒体\N.
+Dialogue: 0,0:16:35.91,0:16:38.23,JP,,0000,0000,0000,,除非我用情报交换
+Dialogue: 0,0:16:39.59,0:16:42.43,JP,,0000,0000,0000,,于是你向他透露行车路线
+Dialogue: 0,0:16:42.95,0:16:46.03,JP,,0000,0000,0000,,害重要的证人因此丧命
+Dialogue: 0,0:16:47.55,0:16:50.15,JP,,0000,0000,0000,,不过就是杀人凶手被杀了
+Dialogue: 0,0:16:50.23,0:16:52.95,JP,,0000,0000,0000,,你认真这么想吗？\N.
+Dialogue: 0,0:16:53.03,0:16:54.39,JP,,0000,0000,0000,,船木…
+Dialogue: 0,0:16:54.47,0:16:56.71,JP,,0000,0000,0000,,你虽不是最精明的警察
+Dialogue: 0,0:16:58.11,0:17:01.23,JP,,0000,0000,0000,,没想到居然腐败成这样\N.
+Dialogue: 0,0:17:02.95,0:17:05.67,JP,,0000,0000,0000,,我也是为了保护你
+Dialogue: 0,0:17:05.75,0:17:07.31,JP,,0000,0000,0000,,还有你家人的性命
+Dialogue: 0,0:17:08.27,0:17:12.95,JP,,0000,0000,0000,,他们要我交出你家人的下落\N.
+Dialogue: 0,0:17:13.79,0:17:15.99,JP,,0000,0000,0000,,我没告诉他们
+Dialogue: 0,0:17:16.07,0:17:18.31,JP,,0000,0000,0000,,我绝不会出卖你
+Dialogue: 0,0:17:19.03,0:17:23.71,JP,,0000,0000,0000,,我没像你想的那么不堪
+Dialogue: 0,0:17:33.63,0:17:36.07,JP,,0000,0000,0000,,你去联络他们
+Dialogue: 0,0:17:37.15,0:17:40.15,JP,,0000,0000,0000,,告诉他们我家人的下落\N.
+Dialogue: 0,0:18:06.07,0:18:08.11,JP,,0000,0000,0000,,千原会怎么样了？
+Dialogue: 0,0:18:08.19,0:18:10.63,JP,,0000,0000,0000,,只剩他们一组还没屈服\N.
+Dialogue: 0,0:18:10.71,0:18:13.11,JP,,0000,0000,0000,,市川已遵照你吩咐
+Dialogue: 0,0:18:13.19,0:18:15.95,JP,,0000,0000,0000,,试图利诱千原会新组长\N.
+Dialogue: 0,0:18:16.03,0:18:18.91,JP,,0000,0000,0000,,新组长就是那小子吗？
+Dialogue: 0,0:18:19.39,0:18:21.51,JP,,0000,0000,0000,,反正只是迟早的事
+Dialogue: 0,0:18:21.59,0:18:24.39,JP,,0000,0000,0000,,他没有选择余地，我们只需要等待\N.
+Dialogue: 0,0:18:24.47,0:18:26.07,JP,,0000,0000,0000,,我不想再等了
+Dialogue: 0,0:18:27.19,0:18:28.99,JP,,0000,0000,0000,,给我立刻解决
+Dialogue: 0,0:18:40.39,0:18:41.63,JP,,0000,0000,0000,,什么事？
+Dialogue: 0,0:18:42.30,0:18:44.20,JP,,0000,0000,0000,,在哪里？
+Dialogue: 0,0:18:45.63,0:18:48.63,JP,,0000,0000,0000,,是吗…知道了
+Dialogue: 0,0:18:50.51,0:18:52.95,JP,,0000,0000,0000,,那个条子线人打来的
+Dialogue: 0,0:18:53.03,0:18:55.43,JP,,0000,0000,0000,,给了一条有趣的情报
+Dialogue: 0,0:18:58.23,0:19:02.07,JP,,0000,0000,0000,,帝国大厦\N.
+Dialogue: 0,0:19:15.11,0:19:16.55,JP,,0000,0000,0000,,堂本先生
+Dialogue: 0,0:19:16.63,0:19:18.07,JP,,0000,0000,0000,,是我
+Dialogue: 0,0:19:18.15,0:19:19.23,JP,,0000,0000,0000,,这边请
+Dialogue: 0,0:19:22.99,0:19:25.99,JP,,0000,0000,0000,,先量体温和血压
+Dialogue: 0,0:19:29.95,0:19:32.99,JP,,0000,0000,0000,,我只要见富永医师5分钟就好\N.
+Dialogue: 0,0:19:33.07,0:19:34.59,JP,,0000,0000,0000,,你说你是哪个单位？
+Dialogue: 0,0:19:34.67,0:19:36.19,JP,,0000,0000,0000,,明调新闻
+Dialogue: 0,0:19:37.83,0:19:41.27,JP,,0000,0000,0000,,请稍坐一下，我看看谁有空见你\N.
+Dialogue: 0,0:19:50.07,0:19:52.15,JP,,0000,0000,0000,,请进来诊疗间
+Dialogue: 0,0:19:59.03,0:20:00.63,JP,,0000,0000,0000,,上下小学
+Dialogue: 0,0:20:31.47,0:20:32.43,JP,,0000,0000,0000,,喂？
+Dialogue: 0,0:20:32.55,0:20:34.03,Ch,,0000,0000,0000,,我是杰森\N{\rEn}Hey, it's Jason.{\r}
+Dialogue: 0,0:20:34.40,0:20:39.08,Ch,,0000,0000,0000,,我请华府的朋友去打听你说的人\N{\rEn}I spoke to a friend in D.C., had him poke around about your guy.{\r}
+Dialogue: 0,0:20:39.08,0:20:40.32,Ch,,0000,0000,0000,,结果呢？\N{\rEn}And?{\r}
+Dialogue: 0,0:20:40.35,0:20:44.67,Ch,,0000,0000,0000,,户泽信三一年半前成为联调局线人\N{\rEn}Shinzo Tozawa's been a criminal informant for the FBI for the last year and a half.{\r}
+Dialogue: 0,0:20:45.08,0:20:49.42,Ch,,0000,0000,0000,,他的情报让美方发起，几起大规模逮捕\N{\rEn}His information has led to a few major busts in the U.S.{\r}
+Dialogue: 0,0:20:49.95,0:20:51.15,Ch,,0000,0000,0000,,谢谢你\N{\rEn}Thank you.{\r}
+Dialogue: 0,0:20:52.19,0:20:54.39,Ch,,0000,0000,0000,,你的线人可以具名吗？\N{\rEn}Will your source go on record?{\r}
+Dialogue: 0,0:20:54.83,0:20:56.23,Ch,,0000,0000,0000,,不可以\N{\rEn}No.{\r}
+Dialogue: 0,0:20:56.31,0:20:59.79,Ch,,0000,0000,0000,,但确实有份双方签署的合约\N{\rEn}But there is a contract signed by both parties.{\r}
+Dialogue: 0,0:20:59.87,0:21:01.99,Ch,,0000,0000,0000,,他在美国的同事曾看过\N{\rEn}His colleague in the States has seen it.{\r}
+Dialogue: 0,0:21:02.07,0:21:04.47,Ch,,0000,0000,0000,,户泽此举冒了很大风险\N{\rEn}It's a risky move on Tozawa's part.{\r}
+Dialogue: 0,0:21:04.55,0:21:07.91,Ch,,0000,0000,0000,,要是黑帮知道他串通联调局\N{\rEn}If it came out in his world that he was dealing with the FBI,{\r}
+Dialogue: 0,0:21:07.98,0:21:10.77,Ch,,0000,0000,0000,,绝对不可能轻易放过他\N{\rEn}who knows what kind of reprisal there would be?{\r}
+Dialogue: 0,0:21:10.77,0:21:13.61,Ch,,0000,0000,0000,,他宁可冒险也不想病死\N{\rEn}Yeah, but better face the risks than die of liver disease.{\r}
+Dialogue: 0,0:21:13.61,0:21:14.74,Ch,,0000,0000,0000,,这是唯一活路\N{\rEn}It's his only move.{\r}
+Dialogue: 0,0:21:16.15,0:21:17.23,Ch,,0000,0000,0000,,有办法取得副本吗？\N{\rEn}Can you get a copy?{\r}
+Dialogue: 0,0:21:17.31,0:21:20.47,Ch,,0000,0000,0000,,你说美国政府极机密文件吗？\N{\rEn}Of a top-secret United States government agreement?{\r}
+Dialogue: 0,0:21:20.53,0:21:23.20,Ch,,0000,0000,0000,,必须取得实质证据\N{\rEn}We need on-the-record confirmation.{\r}
+Dialogue: 0,0:21:23.20,0:21:26.41,Ch,,0000,0000,0000,,你去找那位联调局使馆专员\N{\rEn}Get an appointment with the FBI Legat there.{\r}
+Dialogue: 0,0:21:26.41,0:21:28.00,Ch,,0000,0000,0000,,我去吧\N{\rEn}I'll do it.{\r}
+Dialogue: 0,0:21:28.00,0:21:29.25,Ch,,0000,0000,0000,,我会负责问到\N{\rEn}I'll get the quote.{\r}
+Dialogue: 0,0:21:29.25,0:21:30.96,Ch,,0000,0000,0000,,你去太危险了\N{\rEn}You can't be seen pursuing this.{\r}
+Dialogue: 0,0:21:30.96,0:21:33.37,Ch,,0000,0000,0000,,丸山小姐，那可是美国大使馆\N{\rEn}Yeah, Maruyama-san, it's the American embassy.{\r}
+Dialogue: 0,0:21:33.46,0:21:36.13,Ch,,0000,0000,0000,,户泽难道敢在我母国领地杀我？\N{\rEn}What's Tozawa gonna do, shoot me on my home soil?{\r}
+Dialogue: 0,0:22:01.51,0:22:03.03,JP,,0000,0000,0000,,小谅…
+Dialogue: 0,0:22:03.87,0:22:05.51,JP,,0000,0000,0000,,这里
+Dialogue: 0,0:22:07.03,0:22:11.15,JP,,0000,0000,0000,,你好，初次见面，你爸要我来接你
+Dialogue: 0,0:22:11.23,0:22:13.91,JP,,0000,0000,0000,,我爸快要到了
+Dialogue: 0,0:22:13.99,0:22:15.71,JP,,0000,0000,0000,,他工作有事走不开
+Dialogue: 0,0:22:15.79,0:22:17.83,JP,,0000,0000,0000,,他叫我带你过去
+Dialogue: 0,0:22:17.91,0:22:19.87,JP,,0000,0000,0000,,走吧，我带你去
+Dialogue: 0,0:22:19.95,0:22:21.67,JP,,0000,0000,0000,,我不能跟不认识的人走
+Dialogue: 0,0:22:22.51,0:22:24.91,JP,,0000,0000,0000,,没关系，我是他朋友，走吧
+Dialogue: 0,0:22:25.79,0:22:27.99,JP,,0000,0000,0000,,-不要，住手，快放手 -快过来
+Dialogue: 0,0:22:28.07,0:22:29.07,JP,,0000,0000,0000,,少废话
+Dialogue: 0,0:22:35.03,0:22:36.27,JP,,0000,0000,0000,,救命啊
+Dialogue: 0,0:22:38.67,0:22:39.67,JP,,0000,0000,0000,,过来
+Dialogue: 0,0:22:40.51,0:22:42.19,JP,,0000,0000,0000,,是我儿子，这里…
+Dialogue: 0,0:22:42.27,0:22:43.27,JP,,0000,0000,0000,,-小谅 -校警
+Dialogue: 0,0:22:43.35,0:22:44.35,JP,,0000,0000,0000,,韩语过来
+Dialogue: 0,0:22:44.43,0:22:45.75,JP,,0000,0000,0000,,放开我
+Dialogue: 0,0:22:45.83,0:22:46.87,JP,,0000,0000,0000,,救命啊
+Dialogue: 0,0:22:48.15,0:22:49.15,JP,,0000,0000,0000,,小谅
+Dialogue: 0,0:22:49.31,0:22:50.79,JP,,0000,0000,0000,,原来是你
+Dialogue: 0,0:22:51.31,0:22:53.11,JP,,0000,0000,0000,,小谅，别怕
+Dialogue: 0,0:23:06.07,0:23:08.99,JP,,0000,0000,0000,,好球，越智先生
+Dialogue: 0,0:23:09.07,0:23:11.03,JP,,0000,0000,0000,,-太厉害了 -换你\N.
+Dialogue: 0,0:23:11.11,0:23:16.19,JP,,0000,0000,0000,,当务之急是进入监督委员会\N.
+Dialogue: 0,0:23:16.75,0:23:18.63,JP,,0000,0000,0000,,等重松部长成为总理后
+Dialogue: 0,0:23:18.71,0:23:21.11,JP,,0000,0000,0000,,我保证你们的愿望都能达成\N.
+Dialogue: 0,0:23:21.19,0:23:26.27,JP,,0000,0000,0000,,越智夫人的零花钱就靠它了\N.
+Dialogue: 0,0:23:33.31,0:23:34.83,JP,,0000,0000,0000,,好球
+Dialogue: 0,0:23:36.75,0:23:39.03,JP,,0000,0000,0000,,你的夫人呢，户泽先生？
+Dialogue: 0,0:23:39.11,0:23:40.27,JP,,0000,0000,0000,,她怎么了？
+Dialogue: 0,0:23:40.35,0:23:42.19,JP,,0000,0000,0000,,据我们调查结果\N.
+Dialogue: 0,0:23:42.27,0:23:47.28,JP,,0000,0000,0000,,你靠夫人娘家金援才得以起步\N.
+Dialogue: 0,0:23:47.48,0:23:50.98,JP,,0000,0000,0000,,目前财产仍在她名下
+Dialogue: 0,0:23:51.11,0:23:55.55,JP,,0000,0000,0000,,谈生意时究竟谁说了算？\N.
+Dialogue: 0,0:23:55.99,0:23:58.91,JP,,0000,0000,0000,,我太太自己知道分寸
+Dialogue: 0,0:24:01.15,0:24:06.55,JP,,0000,0000,0000,,你希望朱雀金融提供那些待遇？\N.
+Dialogue: 0,0:24:07.31,0:24:11.11,JP,,0000,0000,0000,,进入董事会，持股百分之5\N.
+Dialogue: 0,0:24:11.19,0:24:14.35,JP,,0000,0000,0000,,相信你会获得等值回报\N.
+Dialogue: 0,0:24:14.43,0:24:16.67,JP,,0000,0000,0000,,透过我对总理的影响\N.
+Dialogue: 0,0:24:16.75,0:24:18.27,JP,,0000,0000,0000,,原来如此
+Dialogue: 0,0:24:18.35,0:24:22.75,JP,,0000,0000,0000,,你会与过往事业完全脱钩吗？\N.
+Dialogue: 0,0:24:22.83,0:24:25.27,JP,,0000,0000,0000,,欢迎随时来查账
+Dialogue: 0,0:24:25.87,0:24:28.71,JP,,0000,0000,0000,,以确保达到贵公司高标准\N.
+Dialogue: 0,0:24:33.99,0:24:35.71,JP,,0000,0000,0000,,能不能教我几招？
+Dialogue: 0,0:24:36.39,0:24:39.95,JP,,0000,0000,0000,,开球前得先释放所有压力\N.
+Dialogue: 0,0:24:40.03,0:24:43.51,JP,,0000,0000,0000,,推荐找位密友一杆进洞\N.
+Dialogue: 0,0:24:47.91,0:24:51.43,JP,,0000,0000,0000,,对了，我一个月前见过你那位密友\N.
+Dialogue: 0,0:24:51.51,0:24:54.11,JP,,0000,0000,0000,,在美国使馆派对上
+Dialogue: 0,0:24:54.19,0:24:57.15,JP,,0000,0000,0000,,以前在聚会上看过你带着她
+Dialogue: 0,0:24:57.23,0:24:59.71,JP,,0000,0000,0000,,好像叫做美咲吧？
+Dialogue: 0,0:24:59.79,0:25:03.03,JP,,0000,0000,0000,,美国使馆派对，不可能吧？\N.
+Dialogue: 0,0:25:03.11,0:25:06.95,JP,,0000,0000,0000,,我很肯定是她，长得非常漂亮
+Dialogue: 0,0:25:07.91,0:25:10.27,JP,,0000,0000,0000,,跟很高的外国人在一起
+Dialogue: 0,0:25:10.35,0:25:12.47,JP,,0000,0000,0000,,好像是记者
+Dialogue: 0,0:25:14.27,0:25:17.55,JP,,0000,0000,0000,,你看错了，藤本先生
+Dialogue: 0,0:25:19.55,0:25:24.03,JP,,0000,0000,0000,,对…是我看错，那天喝多了\N.
+Dialogue: 0,0:25:36.99,0:25:38.03,Ch,,0000,0000,0000,,请进\N{\rEn}Come in.{\r}
+Dialogue: 0,0:25:38.42,0:25:41.71,Ch,,0000,0000,0000,,抱歉我不请自来\N{\rEn}Hey.I'm sorry for the unannounced visit.{\r}
+Dialogue: 0,0:25:41.71,0:25:44.59,Ch,,0000,0000,0000,,没关系，但我时间不多 有什么事？\N{\rEn}It's fine. But I just have a minute. What's on your mind?{\r}
+Dialogue: 0,0:25:44.59,0:25:47.55,Ch,,0000,0000,0000,,我想好好地谢谢你\N{\rEn}I just wanted to thank you properly.{\r}
+Dialogue: 0,0:25:48.71,0:25:50.67,Ch,,0000,0000,0000,,你知道我不能收礼物\N{\rEn}You know I'm not supposed to accept gifts.{\r}
+Dialogue: 0,0:25:51.10,0:25:54.43,Ch,,0000,0000,0000,,你不说出去，我就不说\N{\rEn}Oh, well...I won't tell anyone if you don't.{\r}
+Dialogue: 0,0:25:55.27,0:25:57.87,Ch,,0000,0000,0000,,有件事我想追问后续\N{\rEn}There was just one little thing I wanted to follow up on.{\r}
+Dialogue: 0,0:25:58.99,0:26:01.03,Ch,,0000,0000,0000,,那位接受移植的人\N{\rEn}This guy you said got the transplant,{\r}
+Dialogue: 0,0:26:01.71,0:26:03.19,Ch,,0000,0000,0000,,叫田中史丹利？\N{\rEn}Stanley Tanaka?{\r}
+Dialogue: 0,0:26:03.27,0:26:04.59,Ch,,0000,0000,0000,,是田中史宾塞\N{\rEn}- Yes, Spencer Tanaka.{\r}
+Dialogue: 0,0:26:04.67,0:26:05.67,Ch,,0000,0000,0000,,田中史宾塞\N{\rEn}- Spencer Tanaka.{\r}
+Dialogue: 0,0:26:05.75,0:26:07.67,Ch,,0000,0000,0000,,你说他是高中英文老师？\N{\rEn}And he's a high-school English teacher, yeah?{\r}
+Dialogue: 0,0:26:07.75,0:26:09.99,Ch,,0000,0000,0000,,-没错 -原来如此\N{\rEn}- Yeah, that's right. - Got it.{\r}
+Dialogue: 0,0:26:10.51,0:26:12.07,Ch,,0000,0000,0000,,我想问的是…\N{\rEn}I guess my question is,{\r}
+Dialogue: 0,0:26:12.15,0:26:16.83,Ch,,0000,0000,0000,,高中英文老师，怎买得起25万元名表？\N{\rEn}how does a high school English teacher afford a quarter-of-a-million-dollar watch?{\r}
+Dialogue: 0,0:26:17.99,0:26:23.27,Ch,,0000,0000,0000,,田中史宾塞给沃克医师，一只名表做为谢礼\N{\rEn}Because that's what Spencer Tanaka gave Dr. Walker as a thank-you gift for his new liver.{\r}
+Dialogue: 0,0:26:25.76,0:26:28.38,Ch,,0000,0000,0000,,我知道户泽信三是联调局线人\N{\rEn}I know Shinzo Tozawa is an informant for the FBI.{\r}
+Dialogue: 0,0:26:28.38,0:26:31.39,Ch,,0000,0000,0000,,我看过他和贵局签署的合约副本\N{\rEn}I've seen a copy of the agreement between the Bureau and Tozawa.{\r}
+Dialogue: 0,0:26:31.39,0:26:33.18,Ch,,0000,0000,0000,,-线人给我的\N{\rEn}My source gave me a copy.{\r}
+Dialogue: 0,0:26:33.18,0:26:35.14,Ch,,0000,0000,0000,,-鬼扯 -他不是第一人\N{\rEn}- Bullshit. - It's not the only one.{\r}
+Dialogue: 0,0:26:35.14,0:26:37.56,Ch,,0000,0000,0000,,原田勇这名字很耳熟吧？\N{\rEn}Does Isamu Harada ring a bell?{\r}
+Dialogue: 0,0:26:37.56,0:26:42.19,Ch,,0000,0000,0000,,明调将刊出联调局和黑道的合作历史\N{\rEn}The "Meicho" is gonna publish all of the FBI's yakuza asset agreements.{\r}
+Dialogue: 0,0:26:42.87,0:26:46.19,Ch,,0000,0000,0000,,我想给你机会在出刊前回应\N{\rEn}I wanted to give you an opportunity to respond beforehand.{\r}
+Dialogue: 0,0:26:49.32,0:26:52.49,Ch,,0000,0000,0000,,那些名字一旦见报\N{\rEn}If those names go public, it will compromise a number{\r}
+Dialogue: 0,0:26:52.49,0:26:54.69,Ch,,0000,0000,0000,,不但损及几个极机密行动\N{\rEn}of extremely sensitive operations,{\r}
+Dialogue: 0,0:26:54.78,0:26:57.33,Ch,,0000,0000,0000,,还会危及干员生命安全\N{\rEn}not to mention put agents' lives at risk.{\r}
+Dialogue: 0,0:26:57.33,0:27:01.29,Ch,,0000,0000,0000,,我是记者，人民有知情的权利\N{\rEn}Well, I'm a reporter. The people have a right to know.{\r}
+Dialogue: 0,0:27:01.29,0:27:04.13,Ch,,0000,0000,0000,,你还是美国公民，这意味着刻意妨碍国内调查\N{\rEn}You're also a U.S. citizen, which means by knowingly disrupting domestic investigations.{\r}
+Dialogue: 0,0:27:04.13,0:27:06.71,Ch,,0000,0000,0000,,将会被起诉\N{\rEn}You could be brought up on charges.{\r}
+Dialogue: 0,0:27:06.75,0:27:09.11,Ch,,0000,0000,0000,,听过宪法第一修正案吧？\N{\rEn}You've heard of the First Amendment, right?{\r}
+Dialogue: 0,0:27:09.71,0:27:13.07,Ch,,0000,0000,0000,,你们就职时不是领了一小本宪法？\N{\rEn}Didn't they give you one of those tiny Constitutions when you took the oath?{\r}
+Dialogue: 0,0:27:13.15,0:27:14.75,Ch,,0000,0000,0000,,听好了，你这混蛋…\N{\rEn}You listen to me, you little shit.{\r}
+Dialogue: 0,0:27:14.83,0:27:19.87,Ch,,0000,0000,0000,,让我刊出联调局不具名官员确认\N{\rEn}You give me an on-background quote attributed to the FBI confirming the operation,{\r}
+Dialogue: 0,0:27:19.93,0:27:21.19,Ch,,0000,0000,0000,,我就不把合约公诸于世\N{\rEn}I won't print any contracts.{\r}
+Dialogue: 0,0:27:22.19,0:27:23.35,Ch,,0000,0000,0000,,除了户泽的\N{\rEn}Except Tozawa.{\r}
+Dialogue: 0,0:27:23.65,0:27:25.23,Ch,,0000,0000,0000,,他完了\N{\rEn}He's done.{\r}
+Dialogue: 0,0:27:30.31,0:27:32.19,Ch,,0000,0000,0000,,告诉我你线人的名字\N{\rEn}I want the name of your source.{\r}
+Dialogue: 0,0:27:32.27,0:27:36.11,Ch,,0000,0000,0000,,你身为执法人员，怎会不懂机密的意思？\N{\rEn}What is it with you law-enforcement types not understanding the meaning of the word "confidential"?{\r}
+Dialogue: 0,0:27:36.19,0:27:39.43,Ch,,0000,0000,0000,,交出名字，就准你刊登\N{\rEn}Give me the name of your source, you get your confirmation.{\r}
+Dialogue: 0,0:27:40.27,0:27:41.71,Ch,,0000,0000,0000,,这是我的条件\N{\rEn}That's the deal.{\r}
+Dialogue: 0,0:27:44.42,0:27:47.30,Ch,,0000,0000,0000,,-到手了 -联调局确认了？\N{\rEn}- We got it. - The FBI confirmed?{\r}
+Dialogue: 0,0:27:47.30,0:27:48.92,Ch,,0000,0000,0000,,户泽是联调局线人\N{\rEn}Tozawa is an FBI asset.{\r}
+Dialogue: 0,0:27:48.92,0:27:50.17,Ch,,0000,0000,0000,,怎么办到的？\N{\rEn}How did you get that?{\r}
+Dialogue: 0,0:27:50.17,0:27:54.64,Ch,,0000,0000,0000,,骗她说我有联调局，跟线人签署的合约影本\N{\rEn}I may have bluffed and told her I had copies of a bunch of their CI agreements.{\r}
+Dialogue: 0,0:27:54.64,0:27:56.43,Ch,,0000,0000,0000,,我会尽速写好报道\N{\rEn}I'll get you the finished piece as soon as I can.{\r}
+Dialogue: 0,0:27:56.43,0:27:59.81,Ch,,0000,0000,0000,,杰克，这会让你更成为对方眼中钉\N{\rEn}Jake, this puts an even bigger target on your back.{\r}
+Dialogue: 0,0:27:59.81,0:28:03.39,Ch,,0000,0000,0000,,我不确定你待在明调是否安全\N{\rEn}I'm not sure how safe you'll be, even here at the "Meicho."{\r}
+Dialogue: 0,0:28:03.39,0:28:06.06,Ch,,0000,0000,0000,,别担心，我知道要去哪里\N{\rEn}Don't worry. I have an idea of where I can go.{\r}
+Dialogue: 0,0:28:13.19,0:28:15.99,Mark,,0000,0000,0000,,帝国大厦
+Dialogue: 0,0:28:28.35,0:28:30.03,JP,,0000,0000,0000,,你不能进去
+Dialogue: 0,0:28:31.19,0:28:32.19,JP,,0000,0000,0000,,富永医师
+Dialogue: 0,0:28:32.27,0:28:33.83,JP,,0000,0000,0000,,-医生对不起 -你哪位？\N.
+Dialogue: 0,0:28:33.91,0:28:34.99,JP,,0000,0000,0000,,来这里干吗？
+Dialogue: 0,0:28:35.07,0:28:37.51,JP,,0000,0000,0000,,我来请教关于户泽信三的事\N.
+Dialogue: 0,0:28:38.11,0:28:42.79,JP,,0000,0000,0000,,否则明调新闻将公布贵所诊疗纪录\N.
+Dialogue: 0,0:28:44.59,0:28:47.23,JP,,0000,0000,0000,,您医治黑道分子大小病痛\N.
+Dialogue: 0,0:28:47.31,0:28:49.71,JP,,0000,0000,0000,,从肝癌到深夜刀伤都来找你\N.
+Dialogue: 0,0:28:51.55,0:28:53.19,JP,,0000,0000,0000,,你先出去
+Dialogue: 0,0:28:58.03,0:29:01.79,JP,,0000,0000,0000,,一旦见报，这家诊所就不用开了\N.
+Dialogue: 0,0:29:02.47,0:29:06.67,JP,,0000,0000,0000,,老百姓不想让黑道医生看病\N.
+Dialogue: 0,0:29:08.23,0:29:13.83,JP,,0000,0000,0000,,给我你跟美国某家医院的联络内容\N.
+Dialogue: 0,0:29:14.51,0:29:16.59,JP,,0000,0000,0000,,我就不揭发贵诊所
+Dialogue: 0,0:29:19.59,0:29:21.43,JP,,0000,0000,0000,,尸体丢在哪里？
+Dialogue: 0,0:29:23.51,0:29:25.27,JP,,0000,0000,0000,,你还是别知道的好
+Dialogue: 0,0:29:28.03,0:29:30.55,JP,,0000,0000,0000,,为何对我忠心耿耿？
+Dialogue: 0,0:29:34.67,0:29:37.27,JP,,0000,0000,0000,,我这条命是你留下的
+Dialogue: 0,0:29:37.35,0:29:39.19,JP,,0000,0000,0000,,感谢当初不杀之恩
+Dialogue: 0,0:29:40.11,0:29:42.31,JP,,0000,0000,0000,,就连石田老大…
+Dialogue: 0,0:29:43.35,0:29:45.67,JP,,0000,0000,0000,,也很少展现怜悯
+Dialogue: 0,0:29:48.19,0:29:49.63,JP,,0000,0000,0000,,慈悲吗？
+Dialogue: 0,0:29:51.55,0:29:53.95,JP,,0000,0000,0000,,在我们这行不见得是好事\N.
+Dialogue: 0,0:29:55.11,0:29:56.31,JP,,0000,0000,0000,,坐吧
+Dialogue: 0,0:30:00.15,0:30:02.31,JP,,0000,0000,0000,,户泽已在向千原会招手\N.
+Dialogue: 0,0:30:02.39,0:30:03.95,JP,,0000,0000,0000,,要我们加入他
+Dialogue: 0,0:30:07.83,0:30:09.27,JP,,0000,0000,0000,,要是不愿意呢？
+Dialogue: 0,0:30:11.11,0:30:12.83,JP,,0000,0000,0000,,你会怎么做？
+Dialogue: 0,0:30:13.39,0:30:16.15,JP,,0000,0000,0000,,我没资格说什么
+Dialogue: 0,0:30:16.23,0:30:17.39,JP,,0000,0000,0000,,但是…
+Dialogue: 0,0:30:21.03,0:30:22.91,JP,,0000,0000,0000,,我会跟随您
+Dialogue: 0,0:30:23.95,0:30:25.55,JP,,0000,0000,0000,,不论您如何决定
+Dialogue: 0,0:30:28.55,0:30:29.55,JP,,0000,0000,0000,,什么事？
+Dialogue: 0,0:30:29.63,0:30:30.63,JP,,0000,0000,0000,,打扰了
+Dialogue: 0,0:30:31.27,0:30:32.27,JP,,0000,0000,0000,,抱歉，二少
+Dialogue: 0,0:30:32.35,0:30:34.63,Ch,,0000,0000,0000,,这个外国人说非得立刻见你不可
+Dialogue: 0,0:30:37.84,0:30:39.38,Ch,,0000,0000,0000,,什么事，明调仔？\N{\rEn}What's going on, Meicho-san?{\r}
+Dialogue: 0,0:30:40.79,0:30:42.39,Ch,,0000,0000,0000,,可以单独谈谈吗？\N{\rEn}Can we talk just the two of us?{\r}
+Dialogue: 0,0:30:43.19,0:30:44.83,JP,,0000,0000,0000,,-先出去吧 -遵命
+Dialogue: 0,0:30:45.59,0:30:46.83,JP,,0000,0000,0000,,他留下来
+Dialogue: 0,0:30:47.67,0:30:48.71,JP,,0000,0000,0000,,坐吧
+Dialogue: 0,0:30:52.11,0:30:53.51,JP,,0000,0000,0000,,你想干吗？
+Dialogue: 0,0:30:55.47,0:30:59.11,JP,,0000,0000,0000,,我手里有可打倒户泽的证据
+Dialogue: 0,0:31:00.15,0:31:02.43,JP,,0000,0000,0000,,请你保护我的安全
+Dialogue: 0,0:31:28.95,0:31:30.39,Ch,,0000,0000,0000,,不好意思\N{\rEn}Excuse me.{\r}
+Dialogue: 0,0:31:30.47,0:31:32.11,Ch,,0000,0000,0000,,你是莎曼珊吗？\N{\rEn}Are you Samantha?{\r}
+Dialogue: 0,0:31:32.60,0:31:33.81,Ch,,0000,0000,0000,,我是\N{\rEn}Yeah.{\r}
+Dialogue: 0,0:31:34.47,0:31:35.79,Ch,,0000,0000,0000,,我是美咲\N{\rEn}I'm Misaki.{\r}
+Dialogue: 0,0:31:36.59,0:31:38.31,Ch,,0000,0000,0000,,我们有共同的朋友\N{\rEn}We have a friend in common.{\r}
+Dialogue: 0,0:31:38.99,0:31:40.11,Ch,,0000,0000,0000,,杰克\N{\rEn}Jake.{\r}
+Dialogue: 0,0:31:40.63,0:31:41.87,Ch,,0000,0000,0000,,这样啊…\N{\rEn}Yeah.{\r}
+Dialogue: 0,0:31:43.71,0:31:44.95,Ch,,0000,0000,0000,,他提过你\N{\rEn}Yeah, he's mentioned you.{\r}
+Dialogue: 0,0:31:45.03,0:31:49.35,Ch,,0000,0000,0000,,我一直联络不上他 我有要事找他\N{\rEn}I have not been able to contact him. It is very important I find him.{\r}
+Dialogue: 0,0:31:49.43,0:31:51.07,Ch,,0000,0000,0000,,去他家找过了吗？\N{\rEn}Have you tried his apartment?{\r}
+Dialogue: 0,0:31:51.15,0:31:53.71,Ch,,0000,0000,0000,,-他迟早会回去的 -我不能去那里\N{\rEn}-He's got to show up sooner or later. -I cannot go there{\r}
+Dialogue: 0,0:31:53.79,0:31:55.83,Ch,,0000,0000,0000,,也不能被人看到跟他在一起\N{\rEn} or be seen with him{\r}
+Dialogue: 0,0:31:55.91,0:31:58.47,Ch,,0000,0000,0000,,因为我的男友是…\N{\rEn}because of who I'm seeing.{\r}
+Dialogue: 0,0:32:00.15,0:32:02.07,Ch,,0000,0000,0000,,户泽信三\N{\rEn}Shinzo Tozawa.{\r}
+Dialogue: 0,0:32:03.07,0:32:04.27,Ch,,0000,0000,0000,,天啊\N{\rEn}Jesus.{\r}
+Dialogue: 0,0:32:04.95,0:32:07.91,Ch,,0000,0000,0000,,请帮帮我，好吗？\N{\rEn}Please, can you help me?{\r}
+Dialogue: 0,0:32:12.43,0:32:13.47,JP,,0000,0000,0000,,这里是明调新闻
+Dialogue: 0,0:32:13.55,0:32:16.83,JP,,0000,0000,0000,,-我跟户泽的医生谈了-他怎么说？
+Dialogue: 0,0:32:16.91,0:32:19.03,JP,,0000,0000,0000,,他坦承替户泽治疗过肝病\N.
+Dialogue: 0,0:32:19.11,0:32:22.55,JP,,0000,0000,0000,,以及联络美国的移植手术医生\N.
+Dialogue: 0,0:32:22.63,0:32:23.71,JP,,0000,0000,0000,,干得好
+Dialogue: 0,0:32:24.15,0:32:27.03,JP,,0000,0000,0000,,我要回去了，请杰克放心\N.
+Dialogue: 0,0:32:27.11,0:32:28.63,JP,,0000,0000,0000,,一切都很顺利…
+Dialogue: 0,0:32:28.71,0:32:29.83,JP,,0000,0000,0000,,这是…怎么回事？
+Dialogue: 0,0:32:46.23,0:32:48.03,JP,,0000,0000,0000,,-丁丁？-没事吧？
+Dialogue: 0,0:32:48.11,0:32:49.95,JP,,0000,0000,0000,,喂，丁丁？
+Dialogue: 0,0:32:50.03,0:32:51.11,JP,,0000,0000,0000,,快叫救护车
+Dialogue: 0,0:32:51.19,0:32:52.87,JP,,0000,0000,0000,,-说话啊 -快叫救护车\N.
+Dialogue: 0,0:32:52.95,0:32:54.43,JP,,0000,0000,0000,,-喂？-快来人\N.
+Dialogue: 0,0:32:54.99,0:32:56.19,Ch,,0000,0000,0000,,丁丁？\N{\rEn}Tin-Tin!{\r}
+Dialogue: 0,0:33:02.71,0:33:05.15,JP,,0000,0000,0000,,报道多久可以写完？\N.
+Dialogue: 0,0:33:05.63,0:33:07.51,JP,,0000,0000,0000,,不会太久，怎么了？
+Dialogue: 0,0:33:08.83,0:33:11.79,JP,,0000,0000,0000,,你的报道对我们的计划有利
+Dialogue: 0,0:33:11.87,0:33:13.67,JP,,0000,0000,0000,,只是会让我更难保护你\N.
+Dialogue: 0,0:33:14.35,0:33:15.43,JP,,0000,0000,0000,,我想也是
+Dialogue: 0,0:33:18.63,0:33:19.95,JP,,0000,0000,0000,,接下来怎么办？
+Dialogue: 0,0:33:20.03,0:33:21.79,JP,,0000,0000,0000,,谁知道
+Dialogue: 0,0:33:25.23,0:33:28.15,JP,,0000,0000,0000,,你们想怎样？
+Dialogue: 0,0:33:32.75,0:33:33.99,Ch,,0000,0000,0000,,怎么回事？\N{\rEn}What the fuck was that?{\r}
+Dialogue: 0,0:33:46.83,0:33:47.83,JP,,0000,0000,0000,,你们是谁？
+Dialogue: 0,0:33:49.51,0:33:50.99,JP,,0000,0000,0000,,-怎么回事？-搞屁啊？\N.
+Dialogue: 0,0:33:57.59,0:33:58.59,JP,,0000,0000,0000,,快走
+Dialogue: 0,0:33:58.67,0:33:59.75,JP,,0000,0000,0000,,想干吗？
+Dialogue: 0,0:34:01.59,0:34:02.59,JP,,0000,0000,0000,,二少
+Dialogue: 0,0:34:12.15,0:34:13.75,JP,,0000,0000,0000,,佐藤人呢？
+Dialogue: 0,0:34:17.39,0:34:19.43,JP,,0000,0000,0000,,-二少 -怎么回事？
+Dialogue: 0,0:34:19.51,0:34:20.51,JP,,0000,0000,0000,,有人打过来了
+Dialogue: 0,0:34:20.59,0:34:22.47,JP,,0000,0000,0000,,我们赶快出去
+Dialogue: 0,0:34:22.55,0:34:24.15,JP,,0000,0000,0000,,保护好他，千万别让他死了
+Dialogue: 0,0:34:24.23,0:34:25.75,JP,,0000,0000,0000,,-动作快 -快走
+Dialogue: 0,0:34:26.43,0:34:27.55,JP,,0000,0000,0000,,搞什么鬼
+Dialogue: 0,0:34:43.15,0:34:44.95,JP,,0000,0000,0000,,快说佐藤在哪里
+Dialogue: 0,0:34:49.55,0:34:52.11,JP,,0000,0000,0000,,别让我问第二次
+Dialogue: 0,0:34:52.19,0:34:54.67,JP,,0000,0000,0000,,给你最后一次机会，快回答
+Dialogue: 0,0:34:57.18,0:34:58.39,Ch,,0000,0000,0000,,\N{\rEn}Kora!{\r}
+Dialogue: 0,0:35:01.31,0:35:02.59,JP,,0000,0000,0000,,快走
+Dialogue: 0,0:35:04.35,0:35:05.55,JP,,0000,0000,0000,,快点出去
+Dialogue: 0,0:35:06.59,0:35:08.55,JP,,0000,0000,0000,,悦夫，快跟我们走\N.
+Dialogue: 0,0:35:08.63,0:35:09.87,JP,,0000,0000,0000,,你们快走
+Dialogue: 0,0:35:10.35,0:35:11.43,JP,,0000,0000,0000,,悦夫
+Dialogue: 0,0:35:12.11,0:35:13.27,JP,,0000,0000,0000,,我们快走
+Dialogue: 0,0:35:18.83,0:35:20.37,Ch,,0000,0000,0000,,该死 快走\N{\rEn}Kuso!{\r}
+Dialogue: 0,0:35:23.67,0:35:26.95,JP,,0000,0000,0000,,-快上车 -快点，趁他们还没追来
+Dialogue: 0,0:35:46.79,0:35:49.47,JP,,0000,0000,0000,,[韩语]你知道这事有多严重吗？\N.\N.
+Dialogue: 0,0:35:50.31,0:35:52.43,JP,,0000,0000,0000,,你打算把他带去哪里？
+Dialogue: 0,0:35:52.95,0:35:56.35,JP,,0000,0000,0000,,不知道，去网咖打电动吧\N.
+Dialogue: 0,0:35:56.43,0:35:57.71,JP,,0000,0000,0000,,为什么？
+Dialogue: 0,0:35:57.79,0:36:01.23,JP,,0000,0000,0000,,为了惩罚我跟他姐交往
+Dialogue: 0,0:36:01.31,0:36:03.67,JP,,0000,0000,0000,,-我要让她看清真相
+Dialogue: 0,0:36:03.75,0:36:07.31,JP,,0000,0000,0000,,-自己的儿子都顾不好 -慧…\N.
+Dialogue: 0,0:36:07.39,0:36:09.79,JP,,0000,0000,0000,,要怎么照顾你？\N.
+Dialogue: 0,0:36:09.87,0:36:12.59,JP,,0000,0000,0000,,我们不需要你
+Dialogue: 0,0:36:19.35,0:36:21.23,JP,,0000,0000,0000,,我不知该拿他怎么办\N.
+Dialogue: 0,0:36:22.27,0:36:25.71,JP,,0000,0000,0000,,等你想清楚了再联络我\N.
+Dialogue: 0,0:36:34.51,0:36:35.63,JP,,0000,0000,0000,,什么意思？
+Dialogue: 0,0:36:37.19,0:36:39.83,JP,,0000,0000,0000,,你可以一辈子照顾他
+Dialogue: 0,0:36:40.55,0:36:42.83,JP,,0000,0000,0000,,或拥有自己的人生
+Dialogue: 0,0:36:45.79,0:36:48.91,JP,,0000,0000,0000,,其中只有一种情况容得下我\N.
+Dialogue: 0,0:36:51.83,0:36:52.91,JP,,0000,0000,0000,,真吾
+Dialogue: 0,0:36:59.79,0:37:01.07,JP,,0000,0000,0000,,[韩语]对不起\N.
+Dialogue: 0,0:37:02.95,0:37:06.23,JP,,0000,0000,0000,,我懂，我也很遗憾
+Dialogue: 0,0:37:21.99,0:37:23.07,JP,,0000,0000,0000,,喂？
+Dialogue: 0,0:37:23.15,0:37:26.23,JP,,0000,0000,0000,,丸山小姐，丁丁遇刺了，目前人在重症监护室\N.
+Dialogue: 0,0:37:27.59,0:37:29.03,JP,,0000,0000,0000,,在哪家医院？
+Dialogue: 0,0:37:29.87,0:37:34.71,JP,,0000,0000,0000,,血液内科古河医生请到…
+Dialogue: 0,0:37:37.91,0:37:40.15,JP,,0000,0000,0000,,山田先生请到1楼接待柜台
+Dialogue: 0,0:37:40.23,0:37:42.03,JP,,0000,0000,0000,,目前稳定下来了
+Dialogue: 0,0:37:43.15,0:37:45.07,JP,,0000,0000,0000,,他母亲在陪他
+Dialogue: 0,0:37:49.79,0:37:51.83,JP,,0000,0000,0000,,他能活着已经是奇迹了
+Dialogue: 0,0:37:57.19,0:37:58.35,JP,,0000,0000,0000,,丸山
+Dialogue: 0,0:38:09.43,0:38:11.43,JP,,0000,0000,0000,,公司接获匿名威胁电话
+Dialogue: 0,0:38:16.71,0:38:22.35,JP,,0000,0000,0000,,说若是不想更多记者丧命，就不要刊登报道\N.
+Dialogue: 0,0:38:28.35,0:38:31.03,JP,,0000,0000,0000,,对方指的是哪篇报道？
+Dialogue: 0,0:38:31.99,0:38:36.23,JP,,0000,0000,0000,,是关于户泽和联调局的协议
+Dialogue: 0,0:38:36.31,0:38:38.51,JP,,0000,0000,0000,,这篇报道没经过我同意
+Dialogue: 0,0:38:38.59,0:38:40.75,JP,,0000,0000,0000,,现在马上停笔
+Dialogue: 0,0:38:41.95,0:38:43.55,JP,,0000,0000,0000,,你打算禁掉？
+Dialogue: 0,0:38:43.63,0:38:47.51,JP,,0000,0000,0000,,至少先评估过风险，再采取对策\N.
+Dialogue: 0,0:38:47.59,0:38:49.95,JP,,0000,0000,0000,,这样会给户泽机会湮灭所有证据\N.
+Dialogue: 0,0:38:50.03,0:38:52.47,JP,,0000,0000,0000,,这全都要怪你
+Dialogue: 0,0:38:52.96,0:38:53.96,Ch,,0000,0000,0000,,哈？\N{\rEn}Huh?{\r}
+Dialogue: 0,0:38:56.95,0:38:58.43,JP,,0000,0000,0000,,要怪我？
+Dialogue: 0,0:39:00.27,0:39:04.83,JP,,0000,0000,0000,,该怪你才对吧，你一直在从中作梗\N.
+Dialogue: 0,0:39:07.75,0:39:10.39,JP,,0000,0000,0000,,说话小心点，丸山\N.
+Dialogue: 0,0:39:12.55,0:39:14.43,JP,,0000,0000,0000,,你暗中保护户泽
+Dialogue: 0,0:39:15.43,0:39:17.95,JP,,0000,0000,0000,,烧毁录像带的人就是你
+Dialogue: 0,0:39:18.03,0:39:19.79,JP,,0000,0000,0000,,我说错了吗？
+Dialogue: 0,0:39:27.71,0:39:31.03,JP,,0000,0000,0000,,我虽然不完美
+Dialogue: 0,0:39:31.51,0:39:34.79,JP,,0000,0000,0000,,却也不至贪腐堕落
+Dialogue: 0,0:39:36.71,0:39:39.87,JP,,0000,0000,0000,,你居然把我想成那种人
+Dialogue: 0,0:40:12.11,0:40:14.11,JP,,0000,0000,0000,,还有谁逃出来吗？
+Dialogue: 0,0:40:16.31,0:40:17.71,JP,,0000,0000,0000,,往这边
+Dialogue: 0,0:40:48.03,0:40:49.45,Ch,,0000,0000,0000,,这里安全吗？\N{\rEn}This place safe?{\r}
+Dialogue: 0,0:40:49.99,0:40:51.31,Ch,,0000,0000,0000,,只能试试看了\N{\rEn}We'll find out.{\r}
+Dialogue: 0,0:41:14.39,0:41:16.95,Ch,,0000,0000,0000,,杰克，是我，快开门\N{\rEn}Jake. Jake, it's me. Open up.{\r}
+Dialogue: 0,0:41:17.87,0:41:19.15,Ch,,0000,0000,0000,,杰克，开门\N{\rEn}Jake, come on.{\r}
+Dialogue: 0,0:41:22.95,0:41:24.11,Ch,,0000,0000,0000,,杰克\N{\rEn}Jake!{\r}
+Dialogue: 0,0:41:31.70,0:41:33.50,Ch,,0000,0000,0000,,去明调找找看\N{\rEn}We can try the{\r}
+Dialogue: 0,0:41:50.31,0:41:51.31,Ch,,0000,0000,0000,,美咲？
+Dialogue: 0,0:41:52.35,0:41:53.35,JP,,0000,0000,0000,,美咲
+Dialogue: 0,0:42:19.27,0:42:20.35,Ch,,0000,0000,0000,,跟你借个电话\N{\rEn}- Can I use your phone?{\r}
+Dialogue: 0,0:42:20.43,0:42:21.47,Ch,,0000,0000,0000,,不准打电话\N{\rEn}- No phones.{\r}
+Dialogue: 0,0:42:21.50,0:42:23.80,Ch,,0000,0000,0000,,我要打给老板报告经过\N{\rEn}I have to call my boss and tell her what's going on.{\r}
+Dialogue: 0,0:42:23.80,0:42:25.13,Ch,,0000,0000,0000,,不准打电话\N{\rEn}No phones!{\r}
+Dialogue: 0,0:42:35.19,0:42:36.51,Ch,,0000,0000,0000,,这是最后一通\N{\rEn}This is the last one.{\r}
+Dialogue: 0,0:42:38.47,0:42:40.67,Ch,,0000,0000,0000,,-喂？-我去公司找你\N{\rEn}Hai.{\r}
+Dialogue: 0,0:42:40.75,0:42:43.03,Ch,,0000,0000,0000,,不要去，有人杀过去了\N{\rEn}No, you cannot go there. We were attacked.{\r}
+Dialogue: 0,0:42:43.11,0:42:44.39,JP,,0000,0000,0000,,你在哪里？
+Dialogue: 0,0:42:44.47,0:42:47.43,Ch,,0000,0000,0000,,-这里也不安全 -快告诉我地址\N{\rEn}It is not safe here either.- We-- - Right now!{\r}
+Dialogue: 0,0:42:48.31,0:42:50.43,Ch,,0000,0000,0000,,-好啦… -我不管\N{\rEn}Okay. Okay!{\r}
+Dialogue: 0,0:43:18.07,0:43:21.63,JP,,0000,0000,0000,,东京都稻城市向阳台8之16服务至上饭店2510号房\N.
+Dialogue: 0,0:44:18.31,0:44:19.63,JP,,0000,0000,0000,,刀放下
+Dialogue: 0,0:44:22.95,0:44:24.31,JP,,0000,0000,0000,,快放下
+Dialogue: 0,0:44:29.99,0:44:31.07,JP,,0000,0000,0000,,坐下
+Dialogue: 0,0:44:39.67,0:44:43.15,JP,,0000,0000,0000,,想威胁警察？会被判刑哦\N.
+Dialogue: 0,0:44:46.47,0:44:48.03,JP,,0000,0000,0000,,看来不怎么精明嘛
+Dialogue: 0,0:44:50.27,0:44:51.63,JP,,0000,0000,0000,,我喜欢这种犯人
+Dialogue: 0,0:44:58.75,0:44:59.83,JP,,0000,0000,0000,,安分点
+Dialogue: 0,0:45:00.76,0:45:02.07,JP,,0000,0000,0000,,矢吹将宗
+Dialogue: 0,0:45:02.15,0:45:05.27,JP,,0000,0000,0000,,涉嫌于4月3日在赤坂波丽娜酒店\N.
+Dialogue: 0,0:45:05.35,0:45:08.47,JP,,0000,0000,0000,,谋杀建筑师大野雅弘，现予以逮捕\N.
+Dialogue: 0,0:45:08.60,0:45:12.71,JP,,0000,0000,0000,,你们明知不是我干的
+Dialogue: 0,0:45:12.79,0:45:16.19,JP,,0000,0000,0000,,作案凶器上都是你的指纹呢\N.
+Dialogue: 0,0:45:16.27,0:45:18.19,JP,,0000,0000,0000,,-走吧 -起来
+Dialogue: 0,0:45:19.39,0:45:22.35,JP,,0000,0000,0000,,我从没杀过一般民众
+Dialogue: 0,0:45:23.47,0:45:25.75,JP,,0000,0000,0000,,所以你只杀警察？
+Dialogue: 0,0:45:26.67,0:45:28.79,JP,,0000,0000,0000,,这下你得坐很久的牢了
+Dialogue: 0,0:45:28.87,0:45:33.03,JP,,0000,0000,0000,,不过，你若给我们户泽的情报
+Dialogue: 0,0:45:33.11,0:45:35.67,JP,,0000,0000,0000,,酌情减轻刑责也不是不行\N.
+Dialogue: 0,0:45:35.75,0:45:38.59,JP,,0000,0000,0000,,他很快就会变成你老板
+Dialogue: 0,0:45:39.31,0:45:41.87,JP,,0000,0000,0000,,要不了多久我就会被放出来
+Dialogue: 0,0:45:43.11,0:45:48.83,JP,,0000,0000,0000,,第一个就去找你家人打招呼
+Dialogue: 0,0:45:51.19,0:45:52.83,JP,,0000,0000,0000,,好啊
+Dialogue: 0,0:45:53.59,0:45:57.39,JP,,0000,0000,0000,,那我就去监狱大门堵你\N.
+Dialogue: 0,0:45:57.47,0:45:59.79,JP,,0000,0000,0000,,然后亲手把你杀了
+Dialogue: 0,0:46:03.99,0:46:05.11,JP,,0000,0000,0000,,走快点
+Dialogue: 0,0:46:18.67,0:46:19.79,JP,,0000,0000,0000,,二少
+Dialogue: 0,0:46:24.58,0:46:26.37,Ch,,0000,0000,0000,,谢谢你让我们来\N{\rEn}Thanks for letting us come.{\r}
+Dialogue: 0,0:46:27.31,0:46:28.47,Ch,,0000,0000,0000,,我们？\N{\rEn}"Us"?{\r}
+Dialogue: 0,0:46:28.55,0:46:29.71,Ch,,0000,0000,0000,,莎曼珊\N{\rEn}Hey, Sam.{\r}
+Dialogue: 0,0:46:32.55,0:46:33.87,Ch,,0000,0000,0000,,美咲？\N{\rEn}Misaki.{\r}
+Dialogue: 0,0:46:45.99,0:46:47.15,Ch,,0000,0000,0000,,快走\NWalk.
+Dialogue: 0,0:46:49.35,0:46:52.35,JP,,0000,0000,0000,,船木信守承诺帮了忙
+Dialogue: 0,0:46:52.43,0:46:55.19,JP,,0000,0000,0000,,之后便去自首
+Dialogue: 0,0:46:55.27,0:46:57.55,JP,,0000,0000,0000,,黑心警察良心发现了
+Dialogue: 0,0:46:57.63,0:46:59.19,JP,,0000,0000,0000,,这世界无奇不有
+Dialogue: 0,0:47:01.67,0:47:03.67,JP,,0000,0000,0000,,请你押他到案好吗？
+Dialogue: 0,0:47:04.75,0:47:06.39,JP,,0000,0000,0000,,我得去看看杰克
+Dialogue: 0,0:47:08.03,0:47:12.15,JP,,0000,0000,0000,,这样结束我在东京的工作挺不错的\N.
+Dialogue: 0,0:47:55.07,0:47:56.67,JP,,0000,0000,0000,,晚安
+Dialogue: 0,0:47:56.75,0:47:59.55,JP,,0000,0000,0000,,你朋友才刚被带走
+Dialogue: 0,0:47:59.63,0:48:02.43,JP,,0000,0000,0000,,若不想跟他一样就快滚吧\N.
+Dialogue: 0,0:48:12.63,0:48:14.11,JP,,0000,0000,0000,,片桐刑警
+Dialogue: 0,0:48:15.15,0:48:17.51,JP,,0000,0000,0000,,很荣幸终于见到你
+Dialogue: 0,0:48:19.23,0:48:22.15,JP,,0000,0000,0000,,我有情报要给你
+Dialogue: 0,0:48:24.07,0:48:27.83,JP,,0000,0000,0000,,足以令户泽定罪的情报
+Dialogue: 0,0:48:46.35,0:48:48.11,JP,,0000,0000,0000,,为何要告诉我？
+Dialogue: 0,0:48:48.19,0:48:49.91,JP,,0000,0000,0000,,我自有理由
+Dialogue: 0,0:48:51.27,0:48:53.79,JP,,0000,0000,0000,,你自有理由？
+Dialogue: 0,0:48:54.59,0:48:57.95,JP,,0000,0000,0000,,那要我怎么相信你提供的情报？
+Dialogue: 0,0:49:01.19,0:49:04.99,JP,,0000,0000,0000,,我知道你已查出外子和联调局合作\N.
+Dialogue: 0,0:49:05.71,0:49:08.39,JP,,0000,0000,0000,,双方还签署了合约
+Dialogue: 0,0:49:09.47,0:49:10.75,JP,,0000,0000,0000,,没错
+Dialogue: 0,0:49:11.71,0:49:14.79,JP,,0000,0000,0000,,我跟他一位密友谈过了\N.
+Dialogue: 0,0:49:15.23,0:49:19.35,JP,,0000,0000,0000,,他把最重要的文件放在2个地方\N.
+Dialogue: 0,0:49:19.43,0:49:23.31,JP,,0000,0000,0000,,搜索饭店保险箱还算容易\N.
+Dialogue: 0,0:49:24.35,0:49:28.23,JP,,0000,0000,0000,,不过那艘船呢…
+Dialogue: 0,0:49:32.23,0:49:33.95,JP,,0000,0000,0000,,吉野号？
+Dialogue: 0,0:49:35.43,0:49:39.83,JP,,0000,0000,0000,,可能就要多费点心思了\N.
+Dialogue: 0,0:50:18.75,0:50:20.47,JP,,0000,0000,0000,,本剧为真人真事改编
+Dialogue: 0,0:50:20.55,0:50:22.95,JP,,0000,0000,0000,,部分人物及事件为戏剧效果虚设
+Dialogue: 0,0:50:23.03,0:50:25.67,JP,,0000,0000,0000,,无意影射任何个人，团体或历史事件
+Dialogue: 0,0:50:25.75,0:50:26.75,Mark,,0000,0000,0000,,待续
+Dialogue: 0,0:50:26.83,0:50:27.83,Mark,,0000,0000,0000,,谢谢观赏

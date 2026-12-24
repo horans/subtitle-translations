@@ -1,0 +1,959 @@
+﻿[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 384
+PlayResY: 288
+Timer: 100.0000
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: ChsText,Microsoft YaHei Light,20,&H00ffffff,&Hf0000000,&H00000000,&H32000000,0,0,0,0,100.00,100.00,0.00,0.00,1,0.50,0.50,2,5,5,15,1
+Style: EngText,Microsoft YaHei Light,12,&H00b4dcfc,&Hf0000000,&H00000000,&H32000000,0,0,0,0,100.00,100.00,0.00,0.00,1,0.50,0.50,2,5,5,2,1
+Style: Default,Microsoft YaHei Light,20,&H00ffffff,&Hf0000000,&H00000000,&H31400000,0,0,0,0,100.00,100.00,0.00,0.00,1,0.50,0.50,2,5,5,15,1
+Style: SongText,Microsoft YaHei Light,12,&H000055ff,&Hf0000000,&H00000000,&H32000000,0,0,0,0,100.00,100.00,0.00,0.00,1,0.50,0.00,2,5,5,2,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:01:08.35,0:01:11.60,Default,,0000,0000,0000,,{\an8\bord1\fs30\b1\pos(192,95)}东 京 罪 恶\N\N\N\N{\fs18}第一季 第六集
+Dialogue: 0,0:01:19.79,0:01:23.12,EngText,,0000,0000,0000,,Hey, it's me. Why were you not at work last night?
+Dialogue: 0,0:01:19.79,0:01:23.12,Default,,0000,0000,0000,,喂 是我 你昨晚怎么没去上班
+Dialogue: 0,0:01:23.21,0:01:25.17,EngText,,0000,0000,0000,,Why are you not calling me back?
+Dialogue: 0,0:01:23.21,0:01:25.17,Default,,0000,0000,0000,,你为什么不回电
+Dialogue: 0,0:01:25.25,0:01:27.17,EngText,,0000,0000,0000,,I'm starting to freak, okay?
+Dialogue: 0,0:01:25.25,0:01:27.17,Default,,0000,0000,0000,,我快吓死了
+Dialogue: 0,0:01:27.25,0:01:29.29,EngText,,0000,0000,0000,,So call me, now.
+Dialogue: 0,0:01:27.25,0:01:29.29,Default,,0000,0000,0000,,现在马上打给我
+Dialogue: 0,0:02:12.00,0:02:13.46,EngText,,0000,0000,0000,,No.
+Dialogue: 0,0:02:12.00,0:02:13.46,Default,,0000,0000,0000,,不行
+Dialogue: 0,0:02:14.30,0:02:15.92,EngText,,0000,0000,0000,,What are you doing here?
+Dialogue: 0,0:02:14.30,0:02:15.92,Default,,0000,0000,0000,,你跑来做什么
+Dialogue: 0,0:02:16.80,0:02:19.76,EngText,,0000,0000,0000,,Hey, hey, uh, sorry. I dropped by the club last night, but you weren't there.
+Dialogue: 0,0:02:16.80,0:02:19.76,Default,,0000,0000,0000,,我很抱歉 我昨晚去了酒店 但你不在
+Dialogue: 0,0:02:20.51,0:02:21.97,EngText,,0000,0000,0000,,Who told you where I live?
+Dialogue: 0,0:02:20.51,0:02:21.97,Default,,0000,0000,0000,,谁告诉你我住在这里的
+Dialogue: 0,0:02:22.06,0:02:24.89,EngText,,0000,0000,0000,,You told me at dinner the other night.
+Dialogue: 0,0:02:22.06,0:02:24.89,Default,,0000,0000,0000,,你那天晚餐告诉我的
+Dialogue: 0,0:02:24.98,0:02:26.64,EngText,,0000,0000,0000,,Okay, well, it's not a great time.
+Dialogue: 0,0:02:24.98,0:02:26.64,Default,,0000,0000,0000,,现在很不是时候
+Dialogue: 0,0:02:27.14,0:02:29.69,EngText,,0000,0000,0000,,Okay, I just wanted to...
+Dialogue: 0,0:02:27.14,0:02:29.69,Default,,0000,0000,0000,,来 我只想拿这些来
+Dialogue: 0,0:02:33.65,0:02:36.70,EngText,,0000,0000,0000,,-They're apology sweets. -I know what kashiori are for.
+Dialogue: 0,0:02:33.65,0:02:36.70,Default,,0000,0000,0000,,-我想跟你道歉 -我知道点心盒是什么意思
+Dialogue: 0,0:02:36.78,0:02:38.61,EngText,,0000,0000,0000,,The other night at the club,
+Dialogue: 0,0:02:36.78,0:02:38.61,Default,,0000,0000,0000,,那天晚上在店里
+Dialogue: 0,0:02:38.70,0:02:39.78,EngText,,0000,0000,0000,,I, um, had a really shit day,
+Dialogue: 0,0:02:38.70,0:02:39.78,Default,,0000,0000,0000,,我那天过得很不好
+Dialogue: 0,0:02:39.87,0:02:43.74,EngText,,0000,0000,0000,,but that's not an excuse for me to be an asshole to you,
+Dialogue: 0,0:02:39.87,0:02:43.74,Default,,0000,0000,0000,,但并不是那样对待你的理由
+Dialogue: 0,0:02:44.29,0:02:45.33,EngText,,0000,0000,0000,,so I'm sorry.
+Dialogue: 0,0:02:44.29,0:02:45.33,Default,,0000,0000,0000,,对不起
+Dialogue: 0,0:02:45.41,0:02:46.71,EngText,,0000,0000,0000,,Yeah, you were,
+Dialogue: 0,0:02:45.41,0:02:46.71,Default,,0000,0000,0000,,你的确很糟
+Dialogue: 0,0:02:47.62,0:02:50.21,EngText,,0000,0000,0000,,but you brought me "I'm an asshole" sweets, so thank you.
+Dialogue: 0,0:02:47.62,0:02:50.21,Default,,0000,0000,0000,,但你带了点心来赔罪 谢谢你
+Dialogue: 0,0:02:52.17,0:02:54.17,EngText,,0000,0000,0000,,Thanks for taking them.
+Dialogue: 0,0:02:52.17,0:02:54.17,Default,,0000,0000,0000,,谢谢你接受
+Dialogue: 0,0:02:55.46,0:02:56.76,EngText,,0000,0000,0000,,It's good to see you.
+Dialogue: 0,0:02:55.46,0:02:56.76,Default,,0000,0000,0000,,能见到你真好
+Dialogue: 0,0:02:57.30,0:02:58.43,EngText,,0000,0000,0000,,You too.
+Dialogue: 0,0:02:57.30,0:02:58.43,Default,,0000,0000,0000,,我也是
+Dialogue: 0,0:03:04.93,0:03:07.18,EngText,,0000,0000,0000,,-Can I say one thing? Sure.
+Dialogue: 0,0:03:04.93,0:03:07.18,Default,,0000,0000,0000,,-我可以说一件事吗 -好啊
+Dialogue: 0,0:03:08.14,0:03:09.31,EngText,,0000,0000,0000,,You and Sato.
+Dialogue: 0,0:03:08.14,0:03:09.31,Default,,0000,0000,0000,,你和佐藤
+Dialogue: 0,0:03:09.39,0:03:11.40,EngText,,0000,0000,0000,,-Yeah? -Be careful.
+Dialogue: 0,0:03:09.39,0:03:11.40,Default,,0000,0000,0000,,-怎么样 -小心点
+Dialogue: 0,0:03:11.48,0:03:12.86,EngText,,0000,0000,0000,,Excuse me?
+Dialogue: 0,0:03:11.48,0:03:12.86,Default,,0000,0000,0000,,你说什么
+Dialogue: 0,0:03:12.94,0:03:15.73,EngText,,0000,0000,0000,,I know a lot about those people
+Dialogue: 0,0:03:12.94,0:03:15.73,Default,,0000,0000,0000,,我很了解那些人
+Dialogue: 0,0:03:15.82,0:03:17.69,EngText,,0000,0000,0000,,-and how they live their lives...-Don't talk to me about this.
+Dialogue: 0,0:03:15.82,0:03:17.69,Default,,0000,0000,0000,,-以及他们的生活 -别那样跟我说话
+Dialogue: 0,0:03:17.78,0:03:20.57,EngText,,0000,0000,0000,,And I don't want you to get in too deep and to get hurt.
+Dialogue: 0,0:03:17.78,0:03:20.57,Default,,0000,0000,0000,,我不希望你太投入而受伤
+Dialogue: 0,0:03:21.37,0:03:23.16,EngText,,0000,0000,0000,,Go home and fuck yourself, Jake.
+Dialogue: 0,0:03:21.37,0:03:23.16,Default,,0000,0000,0000,,死回家去吧 杰克
+Dialogue: 0,0:03:23.24,0:03:25.70,EngText,,0000,0000,0000,,-Take 'em. -Please listen to me. I'm just...
+Dialogue: 0,0:03:23.24,0:03:25.70,Default,,0000,0000,0000,,-拿去 -拜托 听我说
+Dialogue: 0,0:03:28.08,0:03:29.29,EngText,,0000,0000,0000,,Fuck.
+Dialogue: 0,0:03:28.08,0:03:29.29,Default,,0000,0000,0000,,该死
+Dialogue: 0,0:03:59.65,0:04:03.28,Default,,0000,0000,0000,,整备员
+Dialogue: 0,0:04:05.95,0:04:08.00,Default,,0000,0000,0000,,你都吃这些没营养的东西
+Dialogue: 0,0:04:09.41,0:04:10.83,Default,,0000,0000,0000,,是不想招待我了是不是
+Dialogue: 0,0:04:22.43,0:04:24.68,Default,,0000,0000,0000,,我知道你不想告密
+Dialogue: 0,0:04:29.60,0:04:32.06,Default,,0000,0000,0000,,但你如果不回答我的问题
+Dialogue: 0,0:04:36.73,0:04:40.03,Default,,0000,0000,0000,,我这边这位朋友
+Dialogue: 0,0:04:41.25,0:04:43.24,Default,,0000,0000,0000,,就会砸烂你的脸
+Dialogue: 0,0:05:05.80,0:05:07.65,Default,,0000,0000,0000,,大哥 你需要什么吗
+Dialogue: 0,0:05:08.18,0:05:09.56,Default,,0000,0000,0000,,不用
+Dialogue: 0,0:05:45.13,0:05:46.13,Default,,0000,0000,0000,,是 老大
+Dialogue: 0,0:05:46.51,0:05:47.84,Default,,0000,0000,0000,,怎么样
+Dialogue: 0,0:05:48.35,0:05:49.93,Default,,0000,0000,0000,,整备员开口了
+Dialogue: 0,0:05:50.01,0:05:51.82,Default,,0000,0000,0000,,货都从机场进来
+Dialogue: 0,0:05:52.10,0:05:53.63,Default,,0000,0000,0000,,我也掌握了下一批货的情报
+Dialogue: 0,0:05:55.35,0:05:56.77,Default,,0000,0000,0000,,这样啊
+Dialogue: 0,0:05:58.73,0:06:00.07,Default,,0000,0000,0000,,痛死了 浑蛋
+Dialogue: 0,0:06:00.15,0:06:01.32,Default,,0000,0000,0000,,-对不起 -小心点
+Dialogue: 0,0:06:01.40,0:06:02.30,Default,,0000,0000,0000,,是
+Dialogue: 0,0:06:05.40,0:06:06.16,Default,,0000,0000,0000,,佐藤
+Dialogue: 0,0:06:06.75,0:06:07.64,Default,,0000,0000,0000,,干得好
+Dialogue: 0,0:06:09.16,0:06:10.05,Default,,0000,0000,0000,,是
+Dialogue: 0,0:06:17.75,0:06:20.21,Default,,0000,0000,0000,,我一直回想 根本睡不着
+Dialogue: 0,0:06:21.34,0:06:23.59,Default,,0000,0000,0000,,杉田皮肤焦烂的味道
+Dialogue: 0,0:06:24.72,0:06:26.30,Default,,0000,0000,0000,,那具尸体就坐在那里
+Dialogue: 0,0:06:26.38,0:06:31.40,Default,,0000,0000,0000,,户泽又脱身了 那家伙总是有办法
+Dialogue: 0,0:06:30.89,0:06:32.56,EngText,,0000,0000,0000,,Fucking bullshit is what it is.
+Dialogue: 0,0:06:30.89,0:06:32.56,Default,,0000,0000,0000,,根本就是狗屁
+Dialogue: 0,0:06:33.47,0:06:35.16,Default,,0000,0000,0000,,你就算继续纠结也没有意义
+Dialogue: 0,0:06:35.39,0:06:36.82,Default,,0000,0000,0000,,我不是在纠结
+Dialogue: 0,0:06:37.10,0:06:38.77,Default,,0000,0000,0000,,我是买来调查的
+Dialogue: 0,0:06:39.48,0:06:43.44,Default,,0000,0000,0000,,你们知道这些杂志的记者和黑道关系多密切吗
+Dialogue: 0,0:06:43.53,0:06:45.36,Default,,0000,0000,0000,,你去当他们的记者就好啦
+Dialogue: 0,0:06:46.11,0:06:48.51,Default,,0000,0000,0000,,从明调辞职 去当他们的记者
+Dialogue: 0,0:06:48.74,0:06:51.99,Default,,0000,0000,0000,,这样就能遇到一堆 你最爱的黑道份子了
+Dialogue: 0,0:07:21.69,0:07:25.44,Default,,0000,0000,0000,,"作者 鹈饲遥希"
+Dialogue: 0,0:07:27.15,0:07:28.36,EngText,,0000,0000,0000,,Hey, handsome.
+Dialogue: 0,0:07:27.15,0:07:28.36,Default,,0000,0000,0000,,帅哥
+Dialogue: 0,0:07:32.32,0:07:33.53,EngText,,0000,0000,0000,,What?
+Dialogue: 0,0:07:32.32,0:07:33.53,Default,,0000,0000,0000,,抱歉打扰
+Dialogue: 0,0:07:34.20,0:07:36.45,EngText,,0000,0000,0000,,Three different Tozawa profiles,
+Dialogue: 0,0:07:34.20,0:07:36.45,Default,,0000,0000,0000,,三篇户泽的资料
+Dialogue: 0,0:07:36.54,0:07:38.50,EngText,,0000,0000,0000,,three different Yakuza fan magazines...
+Dialogue: 0,0:07:36.54,0:07:38.50,Default,,0000,0000,0000,,在三本不同的黑道杂志中
+Dialogue: 0,0:07:38.58,0:07:41.00,EngText,,0000,0000,0000,,it's all written by the same guy, Ukai Haruki.
+Dialogue: 0,0:07:38.58,0:07:41.00,Default,,0000,0000,0000,,作者是同一个人 鹈饲遥希
+Dialogue: 0,0:07:42.88,0:07:47.55,EngText,,0000,0000,0000,,So this guy is, like, Tozawa's publicist.
+Dialogue: 0,0:07:42.88,0:07:47.55,Default,,0000,0000,0000,,这家伙根本是户泽的公关
+Dialogue: 0,0:07:48.17,0:07:49.38,EngText,,0000,0000,0000,,So?
+Dialogue: 0,0:07:48.17,0:07:49.38,Default,,0000,0000,0000,,所以呢
+Dialogue: 0,0:07:49.84,0:07:51.39,EngText,,0000,0000,0000,,Can you help me find the listing?
+Dialogue: 0,0:07:49.84,0:07:51.39,Default,,0000,0000,0000,,能帮我找到他吗
+Dialogue: 0,0:07:54.18,0:07:55.47,EngText,,0000,0000,0000,,Okay.
+Dialogue: 0,0:07:54.18,0:07:55.47,Default,,0000,0000,0000,,好吧
+Dialogue: 0,0:08:18.91,0:08:20.71,EngText,,0000,0000,0000,,Holy shit, Ukai Haruki.
+Dialogue: 0,0:08:18.91,0:08:20.71,Default,,0000,0000,0000,,天啊 鹈饲遥希
+Dialogue: 0,0:08:20.79,0:08:22.75,EngText,,0000,0000,0000,,I mean, you're Ukai Haruki, right?
+Dialogue: 0,0:08:20.79,0:08:22.75,Default,,0000,0000,0000,,你是鹈饲遥希吧
+Dialogue: 0,0:08:22.83,0:08:24.28,Default,,0000,0000,0000,,你谁啊
+Dialogue: 0,0:08:24.46,0:08:26.46,EngText,,0000,0000,0000,,I'm sorry. Do you speak English?
+Dialogue: 0,0:08:24.46,0:08:26.46,Default,,0000,0000,0000,,抱歉 你会说英语吗
+Dialogue: 0,0:08:27.05,0:08:28.76,EngText,,0000,0000,0000,,How you find me?
+Dialogue: 0,0:08:27.05,0:08:28.76,Default,,0000,0000,0000,,你怎么找到我的
+Dialogue: 0,0:08:29.30,0:08:30.42,EngText,,0000,0000,0000,,H-how you get this address?
+Dialogue: 0,0:08:29.30,0:08:30.42,Default,,0000,0000,0000,,你怎么有我的地址
+Dialogue: 0,0:08:30.51,0:08:35.72,EngText,,0000,0000,0000,,I got it from, uh, Tejima-san, the writer of the Crazy Boys fanzine.
+Dialogue: 0,0:08:30.51,0:08:35.72,Default,,0000,0000,0000,,疯狂男孩杂志的作家 手岛先生给我的
+Dialogue: 0,0:08:35.80,0:08:38.06,EngText,,0000,0000,0000,,I don't know Crazy Boys or Tejima-san.
+Dialogue: 0,0:08:35.80,0:08:38.06,Default,,0000,0000,0000,,我不认识什么疯狂男孩或是手岛
+Dialogue: 0,0:08:38.14,0:08:40.73,EngText,,0000,0000,0000,,Yeah, well, he knows you. We all know you.
+Dialogue: 0,0:08:38.14,0:08:40.73,Default,,0000,0000,0000,,不过他认识你 我们都认识你
+Dialogue: 0,0:08:40.81,0:08:42.52,EngText,,0000,0000,0000,,You're a rock star, dude,
+Dialogue: 0,0:08:40.81,0:08:42.52,Default,,0000,0000,0000,,老兄 你根本是超级巨星
+Dialogue: 0,0:08:42.60,0:08:44.77,EngText,,0000,0000,0000,,you know, especially with Tozawa on the rise.
+Dialogue: 0,0:08:42.60,0:08:44.77,Default,,0000,0000,0000,,尤其是户泽正在抬头
+Dialogue: 0,0:08:45.69,0:08:48.82,EngText,,0000,0000,0000,,This is the first thing that I ever bought when I came to Japan,
+Dialogue: 0,0:08:45.69,0:08:48.82,Default,,0000,0000,0000,,这是我来日本买的第一样东西
+Dialogue: 0,0:08:48.90,0:08:52.99,EngText,,0000,0000,0000,,and I'm obsessed with what you do, and...
+Dialogue: 0,0:08:48.90,0:08:52.99,Default,,0000,0000,0000,,你写的文章让我欲罢不能
+Dialogue: 0,0:08:53.07,0:08:55.87,EngText,,0000,0000,0000,,-Good profile. -Yeah.
+Dialogue: 0,0:08:53.07,0:08:55.87,Default,,0000,0000,0000,,-正面印象 -对啊
+Dialogue: 0,0:08:55.95,0:08:58.58,EngText,,0000,0000,0000,,-Tozawa-san was pleased. -Really?
+Dialogue: 0,0:08:55.95,0:08:58.58,Default,,0000,0000,0000,,-户泽一定会很高兴 -真的吗
+Dialogue: 0,0:09:00.29,0:09:01.75,EngText,,0000,0000,0000,,Would you mind? Could you?
+Dialogue: 0,0:09:00.29,0:09:01.75,Default,,0000,0000,0000,,可以帮我签名吗
+Dialogue: 0,0:09:04.33,0:09:07.75,EngText,,0000,0000,0000,,-You want sign? -Please.
+Dialogue: 0,0:09:04.33,0:09:07.75,Default,,0000,0000,0000,,-你要签名 -拜托
+Dialogue: 0,0:09:10.30,0:09:12.55,EngText,,0000,0000,0000,,Look, I-I-I brought this for you, too.
+Dialogue: 0,0:09:10.30,0:09:12.55,Default,,0000,0000,0000,,我还买了这个给你
+Dialogue: 0,0:09:13.30,0:09:15.01,EngText,,0000,0000,0000,,-What's this? -Uh, sweets.
+Dialogue: 0,0:09:13.30,0:09:15.01,Default,,0000,0000,0000,,-什么东西 -甜点
+Dialogue: 0,0:09:16.05,0:09:17.72,EngText,,0000,0000,0000,,-You bring for me? -Yes.
+Dialogue: 0,0:09:16.05,0:09:17.72,Default,,0000,0000,0000,,-送给我的 -对
+Dialogue: 0,0:09:21.89,0:09:27.31,EngText,,0000,0000,0000,,Um, but if you...I have these, too, if you please would sign.
+Dialogue: 0,0:09:21.89,0:09:27.31,Default,,0000,0000,0000,,我还有这几本 希望你能签名
+Dialogue: 0,0:09:27.40,0:09:28.94,EngText,,0000,0000,0000,,Yeah, yeah, you...you come.
+Dialogue: 0,0:09:27.40,0:09:28.94,Default,,0000,0000,0000,,好啊 进来
+Dialogue: 0,0:09:29.02,0:09:31.61,EngText,,0000,0000,0000,,-I come in? Oh, thank you. -Yeah, you come.
+Dialogue: 0,0:09:29.02,0:09:31.61,Default,,0000,0000,0000,,-我可以进去吗 谢谢 -对 进来
+Dialogue: 0,0:09:32.74,0:09:34.86,EngText,,0000,0000,0000,,-Close the door. -Okay.
+Dialogue: 0,0:09:32.74,0:09:34.86,Default,,0000,0000,0000,,-麻烦把门带上 -好
+Dialogue: 0,0:09:36.57,0:09:37.74,EngText,,0000,0000,0000,,Come.
+Dialogue: 0,0:09:36.57,0:09:37.74,Default,,0000,0000,0000,,过来
+Dialogue: 0,0:09:43.91,0:09:45.37,EngText,,0000,0000,0000,,This is incredible.
+Dialogue: 0,0:09:43.91,0:09:45.37,Default,,0000,0000,0000,,太厉害了
+Dialogue: 0,0:09:46.96,0:09:50.75,EngText,,0000,0000,0000,,You probably know things about the big man that nobody does, huh?
+Dialogue: 0,0:09:46.96,0:09:50.75,Default,,0000,0000,0000,,你八成知道老大 不为人知的秘密吧
+Dialogue: 0,0:09:51.51,0:09:56.59,EngText,,0000,0000,0000,,I mean, you know, I hear stories, but probably nothing that you don't already know.
+Dialogue: 0,0:09:51.51,0:09:56.59,Default,,0000,0000,0000,,我听过一些谣言 但你应该都知道了
+Dialogue: 0,0:09:57.14,0:10:00.31,EngText,,0000,0000,0000,,You hear? What you hear?
+Dialogue: 0,0:09:57.14,0:10:00.31,Default,,0000,0000,0000,,谣言 什么谣言
+Dialogue: 0,0:10:02.06,0:10:05.14,EngText,,0000,0000,0000,,That suicide that was written up in the paper the other day, the banker?
+Dialogue: 0,0:10:02.06,0:10:05.14,Default,,0000,0000,0000,,前几天新闻上自杀的银行家
+Dialogue: 0,0:10:05.94,0:10:10.44,EngText,,0000,0000,0000,,The word is, is that Tozawa is controlling that insurance scam.
+Dialogue: 0,0:10:05.94,0:10:10.44,Default,,0000,0000,0000,,听说户泽是诈保的幕后黑手
+Dialogue: 0,0:10:10.94,0:10:13.57,EngText,,0000,0000,0000,,-I know nothing. -Come on, you can tell me.
+Dialogue: 0,0:10:10.94,0:10:13.57,Default,,0000,0000,0000,,-我什么都不知道 -拜托 说一点有什么关系
+Dialogue: 0,0:10:13.65,0:10:15.65,EngText,,0000,0000,0000,,You know, as a fan. Just a little tidbit.
+Dialogue: 0,0:10:13.65,0:10:15.65,Default,,0000,0000,0000,,当作给书迷的一点福利
+Dialogue: 0,0:10:15.74,0:10:19.07,EngText,,0000,0000,0000,,Anything not in magazine, I write in my book.
+Dialogue: 0,0:10:15.74,0:10:19.07,Default,,0000,0000,0000,,不在杂志里的 我都写在书里
+Dialogue: 0,0:10:19.16,0:10:21.33,EngText,,0000,0000,0000,,A book, really?
+Dialogue: 0,0:10:19.16,0:10:21.33,Default,,0000,0000,0000,,你在写书 真的吗
+Dialogue: 0,0:10:25.08,0:10:26.62,EngText,,0000,0000,0000,,I go piss now.
+Dialogue: 0,0:10:25.08,0:10:26.62,Default,,0000,0000,0000,,我要去尿尿
+Dialogue: 0,0:10:55.40,0:10:58.07,EngText,,0000,0000,0000,,Sorry, I didn't mean to...
+Dialogue: 0,0:10:55.40,0:10:58.07,Default,,0000,0000,0000,,抱歉 我不是故意
+Dialogue: 0,0:10:59.61,0:11:01.12,EngText,,0000,0000,0000,,You smoke shabu?
+Dialogue: 0,0:10:59.61,0:11:01.12,Default,,0000,0000,0000,,你吸毒吗
+Dialogue: 0,0:11:02.03,0:11:03.29,EngText,,0000,0000,0000,,No.
+Dialogue: 0,0:11:02.03,0:11:03.29,Default,,0000,0000,0000,,不吸
+Dialogue: 0,0:11:05.08,0:11:07.12,EngText,,0000,0000,0000,,But I'm cool with it.
+Dialogue: 0,0:11:05.08,0:11:07.12,Default,,0000,0000,0000,,但我不介意
+Dialogue: 0,0:11:09.46,0:11:15.96,EngText,,0000,0000,0000,,You know, most people in Japan, they ps-ps-ps. So stupid.
+Dialogue: 0,0:11:09.46,0:11:15.96,Default,,0000,0000,0000,,日本大多数人都用注射的 很蠢
+Dialogue: 0,0:11:16.05,0:11:19.80,EngText,,0000,0000,0000,,Smoke is better, clean.
+Dialogue: 0,0:11:16.05,0:11:19.80,Default,,0000,0000,0000,,用抽的好多了 比较干净
+Dialogue: 0,0:11:20.72,0:11:21.93,EngText,,0000,0000,0000,,Good to know.
+Dialogue: 0,0:11:20.72,0:11:21.93,Default,,0000,0000,0000,,太好了
+Dialogue: 0,0:11:26.56,0:11:28.27,EngText,,0000,0000,0000,,Ah, yeah, his girlfriends.
+Dialogue: 0,0:11:26.56,0:11:28.27,Default,,0000,0000,0000,,对啊 他的女朋友
+Dialogue: 0,0:11:29.06,0:11:30.60,EngText,,0000,0000,0000,,Many, many girlfriends.
+Dialogue: 0,0:11:29.06,0:11:30.60,Default,,0000,0000,0000,,他有很多女朋友
+Dialogue: 0,0:11:30.69,0:11:32.27,EngText,,0000,0000,0000,,You took these photos?
+Dialogue: 0,0:11:30.69,0:11:32.27,Default,,0000,0000,0000,,这些是你拍的吗
+Dialogue: 0,0:11:32.73,0:11:36.19,EngText,,0000,0000,0000,,Mistresses...no, no, taboo.
+Dialogue: 0,0:11:32.73,0:11:36.19,Default,,0000,0000,0000,,他的情妇 不对 是禁忌
+Dialogue: 0,0:11:37.36,0:11:41.28,EngText,,0000,0000,0000,,This one, she talk to reporter once.
+Dialogue: 0,0:11:37.36,0:11:41.28,Default,,0000,0000,0000,,这个接受过采访
+Dialogue: 0,0:11:51.33,0:11:52.63,EngText,,0000,0000,0000,,And how about her?
+Dialogue: 0,0:11:51.33,0:11:52.63,Default,,0000,0000,0000,,那她呢
+Dialogue: 0,0:11:53.13,0:11:54.46,EngText,,0000,0000,0000,,Oh, you like her?
+Dialogue: 0,0:11:53.13,0:11:54.46,Default,,0000,0000,0000,,你喜欢她
+Dialogue: 0,0:11:55.00,0:11:56.67,EngText,,0000,0000,0000,,She's pretty, right?
+Dialogue: 0,0:11:55.00,0:11:56.67,Default,,0000,0000,0000,,她很漂亮吧
+Dialogue: 0,0:11:58.17,0:11:59.88,EngText,,0000,0000,0000,,Don't touch her, okay?
+Dialogue: 0,0:11:58.17,0:11:59.88,Default,,0000,0000,0000,,别碰她 知道吗
+Dialogue: 0,0:12:09.27,0:12:10.73,Default,,0000,0000,0000,,欢迎光临
+Dialogue: 0,0:12:34.46,0:12:35.59,Default,,0000,0000,0000,,开车
+Dialogue: 0,0:14:13.95,0:14:17.81,Default,,0000,0000,0000,,你迟到了 快坐下
+Dialogue: 0,0:14:30.58,0:14:32.04,Default,,0000,0000,0000,,好了
+Dialogue: 0,0:14:33.54,0:14:35.08,Default,,0000,0000,0000,,开始吧
+Dialogue: 0,0:14:36.33,0:14:40.04,Default,,0000,0000,0000,,今天欢迎中原会长
+Dialogue: 0,0:14:41.60,0:14:45.05,Default,,0000,0000,0000,,自关西远道而来
+Dialogue: 0,0:14:46.44,0:14:47.43,Default,,0000,0000,0000,,此外
+Dialogue: 0,0:14:48.26,0:14:53.77,Default,,0000,0000,0000,,各位在百忙之中前来
+Dialogue: 0,0:14:55.10,0:14:59.94,Default,,0000,0000,0000,,容我表达由衷的感谢
+Dialogue: 0,0:15:01.82,0:15:04.82,Default,,0000,0000,0000,,今天这场会议
+Dialogue: 0,0:15:06.36,0:15:13.20,Default,,0000,0000,0000,,是为了解决
+Dialogue: 0,0:15:14.54,0:15:17.62,Default,,0000,0000,0000,,我们与户泽组之间的争议
+Dialogue: 0,0:15:25.46,0:15:27.76,Default,,0000,0000,0000,,刚才那支比较好
+Dialogue: 0,0:15:28.38,0:15:29.68,Default,,0000,0000,0000,,去买刚才那支
+Dialogue: 0,0:15:29.76,0:15:31.09,Default,,0000,0000,0000,,好的
+Dialogue: 0,0:15:54.79,0:15:56.20,EngText,,0000,0000,0000,,Nice watch.
+Dialogue: 0,0:15:54.79,0:15:56.20,Default,,0000,0000,0000,,那支表不错
+Dialogue: 0,0:15:57.87,0:15:59.33,EngText,,0000,0000,0000,,Are you following me?
+Dialogue: 0,0:15:57.87,0:15:59.33,Default,,0000,0000,0000,,你在跟踪我吗
+Dialogue: 0,0:16:01.12,0:16:04.04,EngText,,0000,0000,0000,,Or perhaps you like to watch women put on makeup.
+Dialogue: 0,0:16:01.12,0:16:04.04,Default,,0000,0000,0000,,还是你喜欢看女人化妆
+Dialogue: 0,0:16:08.38,0:16:10.43,EngText,,0000,0000,0000,,I'm a reporter for the "Meicho."
+Dialogue: 0,0:16:08.38,0:16:10.43,Default,,0000,0000,0000,,我是明调新闻的记者
+Dialogue: 0,0:16:11.64,0:16:13.10,EngText,,0000,0000,0000,,I remember.
+Dialogue: 0,0:16:11.64,0:16:13.10,Default,,0000,0000,0000,,我记得
+Dialogue: 0,0:16:17.68,0:16:21.77,EngText,,0000,0000,0000,,My paper has a few questions they'd like to ask you.
+Dialogue: 0,0:16:17.68,0:16:21.77,Default,,0000,0000,0000,,我的报社有些问题想问你
+Dialogue: 0,0:16:22.23,0:16:24.56,EngText,,0000,0000,0000,,And what would those be about?
+Dialogue: 0,0:16:22.23,0:16:24.56,Default,,0000,0000,0000,,是什么样的问题
+Dialogue: 0,0:16:26.23,0:16:27.53,EngText,,0000,0000,0000,,Well, one of...
+Dialogue: 0,0:16:26.23,0:16:27.53,Default,,0000,0000,0000,,这个嘛
+Dialogue: 0,0:16:28.03,0:16:33.66,EngText,,0000,0000,0000,,Tozawa's mistresses went missing
+Dialogue: 0,0:16:28.03,0:16:33.66,Default,,0000,0000,0000,,某个户泽的情妇失踪了
+Dialogue: 0,0:16:33.74,0:16:35.53,EngText,,0000,0000,0000,,because she spoke to the press.
+Dialogue: 0,0:16:33.74,0:16:35.53,Default,,0000,0000,0000,,因为她和记者告密
+Dialogue: 0,0:16:35.62,0:16:37.04,EngText,,0000,0000,0000,,Would you care to comment?
+Dialogue: 0,0:16:35.62,0:16:37.04,Default,,0000,0000,0000,,你有任何意见吗
+Dialogue: 0,0:16:37.12,0:16:39.75,EngText,,0000,0000,0000,,If I did have something to say,
+Dialogue: 0,0:16:37.12,0:16:39.75,Default,,0000,0000,0000,,就算我真的有意见
+Dialogue: 0,0:16:39.83,0:16:43.21,EngText,,0000,0000,0000,,do you think I'd be foolish enough to say it to you?
+Dialogue: 0,0:16:39.83,0:16:43.21,Default,,0000,0000,0000,,你以为我会笨到跟你说吗
+Dialogue: 0,0:16:43.29,0:16:45.67,EngText,,0000,0000,0000,,We could get lunch or a drink.
+Dialogue: 0,0:16:43.29,0:16:45.67,Default,,0000,0000,0000,,我们可以一起吃午餐或喝一杯
+Dialogue: 0,0:16:46.42,0:16:47.88,EngText,,0000,0000,0000,,I'm a very good listener.
+Dialogue: 0,0:16:46.42,0:16:47.88,Default,,0000,0000,0000,,我是个很好的听众
+Dialogue: 0,0:16:48.34,0:16:52.26,EngText,,0000,0000,0000,,Hmm, that may be true, but you're also clearly insane.
+Dialogue: 0,0:16:48.34,0:16:52.26,Default,,0000,0000,0000,,或许真是如此 不过你显然是个疯子
+Dialogue: 0,0:16:54.43,0:16:56.05,EngText,,0000,0000,0000,,I get that you're afraid of him.
+Dialogue: 0,0:16:54.43,0:16:56.05,Default,,0000,0000,0000,,我知道你怕他
+Dialogue: 0,0:16:56.14,0:17:01.35,EngText,,0000,0000,0000,,No. It is you who should be afraid, "Meicho"-san.
+Dialogue: 0,0:16:56.14,0:17:01.35,Default,,0000,0000,0000,,不对 该害怕的是你 明调的
+Dialogue: 0,0:17:04.40,0:17:06.40,Default,,0000,0000,0000,,-让您久等了 -谢谢
+Dialogue: 0,0:17:07.48,0:17:08.98,Default,,0000,0000,0000,,买到了吗
+Dialogue: 0,0:17:13.74,0:17:17.12,Default,,0000,0000,0000,,东京是我们的地盘
+Dialogue: 0,0:17:18.34,0:17:20.46,Default,,0000,0000,0000,,你们的地盘在关西吧
+Dialogue: 0,0:17:20.75,0:17:23.87,Default,,0000,0000,0000,,是当没有互不侵犯的协定吗
+Dialogue: 0,0:17:25.08,0:17:34.26,Default,,0000,0000,0000,,这句话我原样奉还 户泽何时侵犯你的地盘了
+Dialogue: 0,0:17:37.80,0:17:40.22,Default,,0000,0000,0000,,侵犯一人就等于侵犯我们全部
+Dialogue: 0,0:17:40.77,0:17:43.48,Default,,0000,0000,0000,,别说你忘了约定
+Dialogue: 0,0:17:45.15,0:17:50.61,Default,,0000,0000,0000,,我们不是把酒发誓 不对彼此出手了吗
+Dialogue: 0,0:17:52.74,0:17:57.22,Default,,0000,0000,0000,,要不是石田组长忍下这口气
+Dialogue: 0,0:17:57.36,0:17:59.83,Default,,0000,0000,0000,,警察早就来敲门了
+Dialogue: 0,0:18:00.01,0:18:02.50,Default,,0000,0000,0000,,媒体大肆报导黑道互相残杀
+Dialogue: 0,0:18:02.58,0:18:04.96,Default,,0000,0000,0000,,扫黑的声浪也会高涨
+Dialogue: 0,0:18:24.18,0:18:28.36,Default,,0000,0000,0000,,这次我们想大事化小
+Dialogue: 0,0:18:29.27,0:18:34.03,Default,,0000,0000,0000,,这点诚意算是补偿
+Dialogue: 0,0:18:34.36,0:18:35.90,Default,,0000,0000,0000,,这里有一亿日圆
+Dialogue: 0,0:18:38.66,0:18:40.49,Default,,0000,0000,0000,,给各位添麻烦了
+Dialogue: 0,0:19:17.74,0:19:23.16,Default,,0000,0000,0000,,有些事是无法靠钱解决的
+Dialogue: 0,0:19:24.45,0:19:25.79,Default,,0000,0000,0000,,中原老大
+Dialogue: 0,0:19:34.63,0:19:36.26,Default,,0000,0000,0000,,你在等什么
+Dialogue: 0,0:19:38.59,0:19:41.18,Default,,0000,0000,0000,,还不快下跪道歉
+Dialogue: 0,0:19:44.47,0:19:46.56,Default,,0000,0000,0000,,快跪
+Dialogue: 0,0:20:24.30,0:20:25.76,Default,,0000,0000,0000,,万分
+Dialogue: 0,0:20:27.35,0:20:28.98,Default,,0000,0000,0000,,抱歉
+Dialogue: 0,0:20:38.74,0:20:40.32,Default,,0000,0000,0000,,很好
+Dialogue: 0,0:21:25.24,0:21:27.99,EngText,,0000,0000,0000,,-You know how many messages I left for you? -Okay,
+Dialogue: 0,0:21:25.24,0:21:27.99,Default,,0000,0000,0000,,-你知道我留了几通留言吗 -好啦
+Dialogue: 0,0:21:28.08,0:21:29.91,EngText,,0000,0000,0000,,I got it. I'm sorry.
+Dialogue: 0,0:21:28.08,0:21:29.91,Default,,0000,0000,0000,,我知道 对不起
+Dialogue: 0,0:21:31.71,0:21:34.46,EngText,,0000,0000,0000,,Matsuo came in last night looking for you.
+Dialogue: 0,0:21:31.71,0:21:34.46,Default,,0000,0000,0000,,松尾昨晚来找你
+Dialogue: 0,0:21:34.54,0:21:36.59,EngText,,0000,0000,0000,,Did your money offer not work?
+Dialogue: 0,0:21:34.54,0:21:36.59,Default,,0000,0000,0000,,你出的价没用吗
+Dialogue: 0,0:21:39.59,0:21:42.34,EngText,,0000,0000,0000,,When you did not show, I thought for a second
+Dialogue: 0,0:21:39.59,0:21:42.34,Default,,0000,0000,0000,,看到你没出现 我有一瞬间
+Dialogue: 0,0:21:42.80,0:21:45.09,EngText,,0000,0000,0000,,maybe you decide it's better to run.
+Dialogue: 0,0:21:42.80,0:21:45.09,Default,,0000,0000,0000,,以为你觉得逃跑比较好
+Dialogue: 0,0:21:45.64,0:21:47.26,EngText,,0000,0000,0000,,Then I think, no,
+Dialogue: 0,0:21:45.64,0:21:47.26,Default,,0000,0000,0000,,然后我想 不对
+Dialogue: 0,0:21:47.35,0:21:50.39,EngText,,0000,0000,0000,,'cause Samantha would call her best friend first, right?
+Dialogue: 0,0:21:47.35,0:21:50.39,Default,,0000,0000,0000,,莎曼珊会先打给 她最好的朋友才对
+Dialogue: 0,0:21:50.47,0:21:53.44,EngText,,0000,0000,0000,,Pol, I would never disappear on you. I promise.
+Dialogue: 0,0:21:50.47,0:21:53.44,Default,,0000,0000,0000,,我不会消失 波丽娜 我保证
+Dialogue: 0,0:21:53.52,0:21:54.77,EngText,,0000,0000,0000,,I almost confront him.
+Dialogue: 0,0:21:53.52,0:21:54.77,Default,,0000,0000,0000,,我差点去质问他
+Dialogue: 0,0:21:54.85,0:21:57.27,EngText,,0000,0000,0000,,Then I think maybe I make it worse for you.
+Dialogue: 0,0:21:54.85,0:21:57.27,Default,,0000,0000,0000,,可是我怕会把事情变糟
+Dialogue: 0,0:21:57.36,0:21:58.98,EngText,,0000,0000,0000,,I've done that before.
+Dialogue: 0,0:21:57.36,0:21:58.98,Default,,0000,0000,0000,,我犯过那种错
+Dialogue: 0,0:21:59.07,0:22:00.69,EngText,,0000,0000,0000,,I know, listen, we'll talk about this later.
+Dialogue: 0,0:21:59.07,0:22:00.69,Default,,0000,0000,0000,,我知道 听着 晚点再说
+Dialogue: 0,0:22:00.78,0:22:02.61,EngText,,0000,0000,0000,,Right now we have clients.
+Dialogue: 0,0:22:00.78,0:22:02.61,Default,,0000,0000,0000,,现在我们有客人要招待
+Dialogue: 0,0:22:17.08,0:22:20.17,EngText,,0000,0000,0000,,Table five. He's been asking for you.
+Dialogue: 0,0:22:17.08,0:22:20.17,Default,,0000,0000,0000,,第五桌在找你
+Dialogue: 0,0:22:20.25,0:22:21.59,EngText,,0000,0000,0000,,Wakatta.
+Dialogue: 0,0:22:20.25,0:22:21.59,Default,,0000,0000,0000,,知道了
+Dialogue: 0,0:22:59.13,0:23:00.75,EngText,,0000,0000,0000,,I'm gonna ask you some things.
+Dialogue: 0,0:22:59.13,0:23:00.75,Default,,0000,0000,0000,,我有问题要问你
+Dialogue: 0,0:23:01.34,0:23:03.17,EngText,,0000,0000,0000,,-Be my guest. -Why?
+Dialogue: 0,0:23:01.34,0:23:03.17,Default,,0000,0000,0000,,-请说 -为什么
+Dialogue: 0,0:23:05.05,0:23:07.05,EngText,,0000,0000,0000,,Your charms are to my liking.
+Dialogue: 0,0:23:05.05,0:23:07.05,Default,,0000,0000,0000,,你是我的菜
+Dialogue: 0,0:23:07.76,0:23:09.72,EngText,,0000,0000,0000,,How many sessions will it take?
+Dialogue: 0,0:23:07.76,0:23:09.72,Default,,0000,0000,0000,,我要跟你进行几次交易
+Dialogue: 0,0:23:10.97,0:23:13.10,EngText,,0000,0000,0000,,12 is my lucky number.
+Dialogue: 0,0:23:10.97,0:23:13.10,Default,,0000,0000,0000,,我的幸运数字是十二
+Dialogue: 0,0:23:13.18,0:23:15.60,EngText,,0000,0000,0000,,-Seven's mine. -Then ten it is.
+Dialogue: 0,0:23:13.18,0:23:15.60,Default,,0000,0000,0000,,-我的是七 -那就十次吧
+Dialogue: 0,0:23:20.98,0:23:24.15,EngText,,0000,0000,0000,,-Are you a Mormon? -No.
+Dialogue: 0,0:23:20.98,0:23:24.15,Default,,0000,0000,0000,,-你是摩门教徒吗 -不是
+Dialogue: 0,0:23:24.23,0:23:26.65,EngText,,0000,0000,0000,,No, the church wouldn't work with a man like you.
+Dialogue: 0,0:23:24.23,0:23:26.65,Default,,0000,0000,0000,,没有教会会跟你这种人合作
+Dialogue: 0,0:23:27.82,0:23:29.16,EngText,,0000,0000,0000,,Who hired you?
+Dialogue: 0,0:23:27.82,0:23:29.16,Default,,0000,0000,0000,,你的雇主是谁
+Dialogue: 0,0:23:33.70,0:23:35.08,EngText,,0000,0000,0000,,Your father.
+Dialogue: 0,0:23:33.70,0:23:35.08,Default,,0000,0000,0000,,令尊
+Dialogue: 0,0:23:35.54,0:23:40.00,EngText,,0000,0000,0000,,He made it clear how much it wounded him that you abandoned the family
+Dialogue: 0,0:23:35.54,0:23:40.00,Default,,0000,0000,0000,,他清楚表达你背弃家族 让他多么受伤
+Dialogue: 0,0:23:40.08,0:23:42.67,EngText,,0000,0000,0000,,and what he was willing to do to get you back.
+Dialogue: 0,0:23:40.08,0:23:42.67,Default,,0000,0000,0000,,以及他愿意付出多少代价 把你带回来
+Dialogue: 0,0:23:43.71,0:23:45.67,EngText,,0000,0000,0000,,It's very simple, Samantha.
+Dialogue: 0,0:23:43.71,0:23:45.67,Default,,0000,0000,0000,,没那么复杂 莎曼珊
+Dialogue: 0,0:23:45.76,0:23:47.34,EngText,,0000,0000,0000,,You can take my offer,
+Dialogue: 0,0:23:45.76,0:23:47.34,Default,,0000,0000,0000,,你可以接受我的提案
+Dialogue: 0,0:23:47.42,0:23:49.47,EngText,,0000,0000,0000,,or you can go home and face him.
+Dialogue: 0,0:23:47.42,0:23:49.47,Default,,0000,0000,0000,,或者回去面对他
+Dialogue: 0,0:23:50.55,0:23:52.05,EngText,,0000,0000,0000,,See you tomorrow at 7:00.
+Dialogue: 0,0:23:50.55,0:23:52.05,Default,,0000,0000,0000,,明晚七点见
+Dialogue: 0,0:23:56.68,0:24:01.61,Default,,0000,0000,0000,,逼我付钱已经够气人了 居然还要我下跪
+Dialogue: 0,0:24:02.73,0:24:04.98,Default,,0000,0000,0000,,根本害我丢脸到家
+Dialogue: 0,0:24:05.61,0:24:07.07,Default,,0000,0000,0000,,丢脸
+Dialogue: 0,0:24:08.78,0:24:13.03,Default,,0000,0000,0000,,搞砸暗杀的人是你又不是我
+Dialogue: 0,0:24:15.72,0:24:21.11,Default,,0000,0000,0000,,我特地派你来东京
+Dialogue: 0,0:24:21.39,0:24:24.16,Default,,0000,0000,0000,,在这里打下我们的江山
+Dialogue: 0,0:24:27.21,0:24:30.80,Default,,0000,0000,0000,,我以为你是不二人选
+Dialogue: 0,0:24:32.39,0:24:34.35,Default,,0000,0000,0000,,但你让我失望透顶
+Dialogue: 0,0:24:37.50,0:24:39.94,Default,,0000,0000,0000,,下次失败可无法赔钱了事
+Dialogue: 0,0:24:44.82,0:24:48.36,Default,,0000,0000,0000,,佐藤的情报可以用来打击户泽
+Dialogue: 0,0:24:48.44,0:24:51.91,Default,,0000,0000,0000,,但是现在是不是停手比较好
+Dialogue: 0,0:24:51.99,0:24:55.53,Default,,0000,0000,0000,,打破协议户泽就有进攻的正当性
+Dialogue: 0,0:24:55.62,0:24:57.04,Default,,0000,0000,0000,,还有理事会在背后撑腰
+Dialogue: 0,0:24:58.12,0:25:02.46,Default,,0000,0000,0000,,佐藤 你也这么想吗
+Dialogue: 0,0:25:08.09,0:25:09.72,Default,,0000,0000,0000,,小林大哥说的没错
+Dialogue: 0,0:25:12.53,0:25:15.76,Default,,0000,0000,0000,,知道了 退下
+Dialogue: 0,0:25:18.35,0:25:19.77,Default,,0000,0000,0000,,打扰了
+Dialogue: 0,0:25:21.77,0:25:22.81,Default,,0000,0000,0000,,佐藤
+Dialogue: 0,0:25:24.27,0:25:25.31,Default,,0000,0000,0000,,你留下来
+Dialogue: 0,0:25:27.82,0:25:29.28,EngText,,0000,0000,0000,,Hai.
+Dialogue: 0,0:25:27.82,0:25:29.28,Default,,0000,0000,0000,,是
+Dialogue: 0,0:25:39.45,0:25:40.87,Default,,0000,0000,0000,,坐下
+Dialogue: 0,0:25:42.62,0:25:44.08,Default,,0000,0000,0000,,失礼了
+Dialogue: 0,0:25:51.17,0:25:55.01,Default,,0000,0000,0000,,你第一次杀人
+Dialogue: 0,0:25:58.60,0:25:59.97,EngText,,0000,0000,0000,,Hai.
+Dialogue: 0,0:25:58.60,0:25:59.97,Default,,0000,0000,0000,,是
+Dialogue: 0,0:26:06.19,0:26:09.73,Default,,0000,0000,0000,,第一次下手总是特别难受
+Dialogue: 0,0:26:11.84,0:26:13.65,Default,,0000,0000,0000,,我也是这样
+Dialogue: 0,0:26:16.14,0:26:17.32,Default,,0000,0000,0000,,但是
+Dialogue: 0,0:26:19.18,0:26:23.16,Default,,0000,0000,0000,,以后就不会了
+Dialogue: 0,0:26:31.34,0:26:33.88,Default,,0000,0000,0000,,你取得的情报
+Dialogue: 0,0:26:33.97,0:26:35.55,Default,,0000,0000,0000,,听过小林那么说后
+Dialogue: 0,0:26:35.63,0:26:37.14,Default,,0000,0000,0000,,你实际上怎么想
+Dialogue: 0,0:26:41.56,0:26:45.64,Default,,0000,0000,0000,,我认为重要的不是用不用情报
+Dialogue: 0,0:26:46.40,0:26:49.11,Default,,0000,0000,0000,,而是该怎么用了而不被发现
+Dialogue: 0,0:26:50.77,0:26:52.32,Default,,0000,0000,0000,,这样吗
+Dialogue: 0,0:27:08.96,0:27:09.80,Default,,0000,0000,0000,,跟我来
+Dialogue: 0,0:27:40.16,0:27:41.20,Default,,0000,0000,0000,,上车
+Dialogue: 0,0:27:48.92,0:27:51.21,Default,,0000,0000,0000,,我一直想见你
+Dialogue: 0,0:27:56.42,0:28:00.09,Default,,0000,0000,0000,,我们很像吧 兄弟
+Dialogue: 0,0:28:02.72,0:28:06.89,Default,,0000,0000,0000,,你的工作是收集情报写成新闻
+Dialogue: 0,0:28:08.44,0:28:12.19,Default,,0000,0000,0000,,我则是靠情报赚钱
+Dialogue: 0,0:28:16.65,0:28:17.90,Default,,0000,0000,0000,,的确
+Dialogue: 0,0:28:22.37,0:28:31.38,Default,,0000,0000,0000,,户泽走私的大批毒品 明天早上就会抵达东京
+Dialogue: 0,0:28:33.25,0:28:34.42,Default,,0000,0000,0000,,毒品
+Dialogue: 0,0:28:36.25,0:28:38.04,Default,,0000,0000,0000,,没错
+Dialogue: 0,0:28:42.89,0:28:50.56,Default,,0000,0000,0000,,为了继续维持我们的好关系 我免费提供这个情报给你
+Dialogue: 0,0:28:53.69,0:28:57.11,Default,,0000,0000,0000,,我不写帮助黑道斗争的报导
+Dialogue: 0,0:28:58.15,0:28:59.57,Default,,0000,0000,0000,,无论是不是免费的
+Dialogue: 0,0:29:02.07,0:29:06.20,Default,,0000,0000,0000,,的确 我们都是黑道
+Dialogue: 0,0:29:07.54,0:29:12.12,Default,,0000,0000,0000,,但户泽是病毒
+Dialogue: 0,0:29:13.58,0:29:17.46,Default,,0000,0000,0000,,随便你怎么看我
+Dialogue: 0,0:29:18.92,0:29:24.72,Default,,0000,0000,0000,,但你应该清楚我比他好多了
+Dialogue: 0,0:29:31.06,0:29:38.86,Default,,0000,0000,0000,,不论如何 没有人能知道情报来源是我
+Dialogue: 0,0:30:01.38,0:30:05.39,Default,,0000,0000,0000,,这里的厨师又做坏了吧
+Dialogue: 0,0:30:09.89,0:30:14.98,Default,,0000,0000,0000,,打扰了 这是本店招待的加侬加佛利堡
+Dialogue: 0,0:30:17.98,0:30:19.78,Default,,0000,0000,0000,,不用了 谢谢
+Dialogue: 0,0:30:20.32,0:30:23.03,Default,,0000,0000,0000,,户泽先生说我不能喝太多
+Dialogue: 0,0:30:33.29,0:30:35.33,Default,,0000,0000,0000,,绝对会好起来的
+Dialogue: 0,0:30:36.75,0:30:38.42,Default,,0000,0000,0000,,我会让你好起来
+Dialogue: 0,0:30:41.42,0:30:45.63,Default,,0000,0000,0000,,你想过未来的事情吗
+Dialogue: 0,0:30:45.99,0:30:48.74,Default,,0000,0000,0000,,我明天要去修脚
+Dialogue: 0,0:30:53.93,0:30:58.34,Default,,0000,0000,0000,,你一定想象过不少吧 我离开以后的事情
+Dialogue: 0,0:30:58.52,0:31:00.52,Default,,0000,0000,0000,,别说那种话
+Dialogue: 0,0:31:01.53,0:31:05.03,Default,,0000,0000,0000,,那可能比你想象得还快
+Dialogue: 0,0:31:06.82,0:31:07.78,Default,,0000,0000,0000,,美咲
+Dialogue: 0,0:31:08.12,0:31:11.83,Default,,0000,0000,0000,,你有没有想要什么 告诉我 我想知道
+Dialogue: 0,0:31:15.04,0:31:21.00,Default,,0000,0000,0000,,一间房子吧 总有一天 我想要一间自己的家
+Dialogue: 0,0:31:25.97,0:31:31.36,Default,,0000,0000,0000,,你果然想过摆脱我
+Dialogue: 0,0:31:32.24,0:31:34.09,Default,,0000,0000,0000,,我没有那么说
+Dialogue: 0,0:31:34.27,0:31:37.85,Default,,0000,0000,0000,,你这种美女不可能单身太久
+Dialogue: 0,0:31:39.90,0:31:41.96,Default,,0000,0000,0000,,尤其是你这种贪婪的女人
+Dialogue: 0,0:31:43.45,0:31:45.65,Default,,0000,0000,0000,,下一个男人是谁
+Dialogue: 0,0:31:45.74,0:31:46.86,Default,,0000,0000,0000,,我连想都没想过
+Dialogue: 0,0:31:46.90,0:31:49.32,Default,,0000,0000,0000,,床上你眼神涣散时
+Dialogue: 0,0:31:49.41,0:31:50.82,Default,,0000,0000,0000,,都在想象谁的脸
+Dialogue: 0,0:31:50.93,0:31:53.54,Default,,0000,0000,0000,,我才不会想象别人
+Dialogue: 0,0:31:54.62,0:31:55.60,Default,,0000,0000,0000,,给我发誓
+Dialogue: 0,0:31:58.08,0:32:00.25,Default,,0000,0000,0000,,在我死前别跟他上床
+Dialogue: 0,0:32:01.84,0:32:03.84,Default,,0000,0000,0000,,你说谎我马上就会知道
+Dialogue: 0,0:32:05.21,0:32:08.72,Default,,0000,0000,0000,,到时候我会宰了你
+Dialogue: 0,0:32:16.34,0:32:17.23,Default,,0000,0000,0000,,吃吧
+Dialogue: 0,0:32:17.52,0:32:20.04,Default,,0000,0000,0000,,这么好吃的肉剩下来就太可惜了
+Dialogue: 0,0:32:44.25,0:32:46.55,Default,,0000,0000,0000,,轮流帮靠垫换位子
+Dialogue: 0,0:32:48.42,0:32:53.01,Default,,0000,0000,0000,,美国的房子都这么大吗
+Dialogue: 0,0:32:54.01,0:32:55.14,Default,,0000,0000,0000,,我有个好主意
+Dialogue: 0,0:32:55.22,0:32:58.43,Default,,0000,0000,0000,,只要坐两万五千次 换一次位置 靠垫就不会坏
+Dialogue: 0,0:32:59.56,0:33:01.35,Default,,0000,0000,0000,,我有事要跟你说
+Dialogue: 0,0:33:02.81,0:33:04.90,Default,,0000,0000,0000,,爸爸的魅力是什么
+Dialogue: 0,0:33:04.98,0:33:06.15,Default,,0000,0000,0000,,幽默跟长相吧
+Dialogue: 0,0:33:06.23,0:33:07.86,Default,,0000,0000,0000,,不知道会是谁
+Dialogue: 0,0:33:18.66,0:33:19.71,Default,,0000,0000,0000,,怎么了
+Dialogue: 0,0:33:20.37,0:33:21.87,Default,,0000,0000,0000,,我有一个有趣的消息
+Dialogue: 0,0:33:25.71,0:33:27.84,EngText,,0000,0000,0000,,Who gave you this information?
+Dialogue: 0,0:33:25.71,0:33:27.84,Default,,0000,0000,0000,,这情报是谁给你的
+Dialogue: 0,0:33:27.92,0:33:29.09,Default,,0000,0000,0000,,石田吗
+Dialogue: 0,0:33:31.47,0:33:33.51,EngText,,0000,0000,0000,,Yes. And I know what you're gonna say.
+Dialogue: 0,0:33:31.47,0:33:33.51,Default,,0000,0000,0000,,对 我知道你想说什么
+Dialogue: 0,0:33:33.59,0:33:36.68,EngText,,0000,0000,0000,,He's clearly using me to hit back at Tozawa, but who cares?
+Dialogue: 0,0:33:33.59,0:33:36.68,Default,,0000,0000,0000,,他显然是在利用我报复户泽 但是谁在乎
+Dialogue: 0,0:33:36.76,0:33:41.39,EngText,,0000,0000,0000,,Because we're talking about stopping a plane full of meth from entering Tokyo.
+Dialogue: 0,0:33:36.76,0:33:41.39,Default,,0000,0000,0000,,我们可以阻止 一整架飞机的毒品进入东京
+Dialogue: 0,0:33:41.48,0:33:44.15,EngText,,0000,0000,0000,,How do you know Ishida is telling you the truth?
+Dialogue: 0,0:33:41.48,0:33:44.15,Default,,0000,0000,0000,,你怎么知道石田说的是实话
+Dialogue: 0,0:33:45.48,0:33:47.19,EngText,,0000,0000,0000,,He has no reason to lie.
+Dialogue: 0,0:33:45.48,0:33:47.19,Default,,0000,0000,0000,,他没有理由说谎
+Dialogue: 0,0:33:53.28,0:33:55.28,EngText,,0000,0000,0000,,So the plane's getting in tomorrow morning.
+Dialogue: 0,0:33:53.28,0:33:55.28,Default,,0000,0000,0000,,飞机明天早上抵达
+Dialogue: 0,0:33:56.20,0:33:57.66,EngText,,0000,0000,0000,,We're gonna have to move fast.
+Dialogue: 0,0:33:56.20,0:33:57.66,Default,,0000,0000,0000,,我们得赶紧行动
+Dialogue: 0,0:34:02.54,0:34:04.21,EngText,,0000,0000,0000,,We do not have to move.
+Dialogue: 0,0:34:02.54,0:34:04.21,Default,,0000,0000,0000,,我们不用行动
+Dialogue: 0,0:34:04.29,0:34:07.71,EngText,,0000,0000,0000,,I will investigate when the time is right.
+Dialogue: 0,0:34:04.29,0:34:07.71,Default,,0000,0000,0000,,我会在正确的时机调查
+Dialogue: 0,0:34:09.09,0:34:10.55,EngText,,0000,0000,0000,,The time...
+Dialogue: 0,0:34:09.09,0:34:10.55,Default,,0000,0000,0000,,时机
+Dialogue: 0,0:34:12.13,0:34:14.72,EngText,,0000,0000,0000,,I don't understand. I bring you this information.
+Dialogue: 0,0:34:12.13,0:34:14.72,Default,,0000,0000,0000,,我不懂 我给你这个情报
+Dialogue: 0,0:34:14.80,0:34:17.51,EngText,,0000,0000,0000,,I-it's tomorrow morning. We have to move on it.
+Dialogue: 0,0:34:14.80,0:34:17.51,Default,,0000,0000,0000,,就在明天早上 我们必须采取行动
+Dialogue: 0,0:34:18.31,0:34:19.72,EngText,,0000,0000,0000,,You just want to wait?
+Dialogue: 0,0:34:18.31,0:34:19.72,Default,,0000,0000,0000,,你只想等吗
+Dialogue: 0,0:34:21.64,0:34:26.98,EngText,,0000,0000,0000,,A man was just killed when he fell from the roof of the headquarters of Chihara-Kai.
+Dialogue: 0,0:34:21.64,0:34:26.98,Default,,0000,0000,0000,,一名男子从千原会的屋顶 坠楼身亡
+Dialogue: 0,0:34:27.06,0:34:28.82,EngText,,0000,0000,0000,,-When? -Two days ago.
+Dialogue: 0,0:34:27.06,0:34:28.82,Default,,0000,0000,0000,,-什么时候 -两天前
+Dialogue: 0,0:34:28.90,0:34:31.36,EngText,,0000,0000,0000,,It was kept quiet to keep the peace.
+Dialogue: 0,0:34:28.90,0:34:31.36,Default,,0000,0000,0000,,为了和平 消息都压下来了
+Dialogue: 0,0:34:31.44,0:34:35.49,EngText,,0000,0000,0000,,-Who was it? -The traitor whose name you gave to Ishida.
+Dialogue: 0,0:34:31.44,0:34:35.49,Default,,0000,0000,0000,,-他是谁 -你告诉石田的那个叛徒
+Dialogue: 0,0:34:36.91,0:34:37.95,Default,,0000,0000,0000,,听着 杰克
+Dialogue: 0,0:34:39.28,0:34:41.37,EngText,,0000,0000,0000,,Everything you do has consequences.
+Dialogue: 0,0:34:39.28,0:34:41.37,Default,,0000,0000,0000,,你的每一个行动都有后果
+Dialogue: 0,0:34:41.45,0:34:45.17,EngText,,0000,0000,0000,,With information, there is always a cost.
+Dialogue: 0,0:34:41.45,0:34:45.17,Default,,0000,0000,0000,,每一则情报都有代价
+Dialogue: 0,0:34:46.12,0:34:49.25,EngText,,0000,0000,0000,,If there is a story here, it will be yours to write.
+Dialogue: 0,0:34:46.12,0:34:49.25,Default,,0000,0000,0000,,如果有新闻 你就可以写
+Dialogue: 0,0:34:50.50,0:34:52.55,EngText,,0000,0000,0000,,But you must have patience.
+Dialogue: 0,0:34:50.50,0:34:52.55,Default,,0000,0000,0000,,但是你必须有耐心
+Dialogue: 0,0:34:52.63,0:34:57.05,EngText,,0000,0000,0000,,Trust me when I say that acting rashly could jeopardize many things.
+Dialogue: 0,0:34:52.63,0:34:57.05,Default,,0000,0000,0000,,贸然行动可能会造成不少危害
+Dialogue: 0,0:35:05.89,0:35:07.52,EngText,,0000,0000,0000,,Do you trust me?
+Dialogue: 0,0:35:05.89,0:35:07.52,Default,,0000,0000,0000,,你相信我吗
+Dialogue: 0,0:35:58.32,0:36:00.28,EngText,,0000,0000,0000,,No way, baby.
+Dialogue: 0,0:35:58.32,0:36:00.28,Default,,0000,0000,0000,,不会吧 宝贝
+Dialogue: 0,0:36:01.99,0:36:04.12,EngText,,0000,0000,0000,,Happy anniversary, baby!
+Dialogue: 0,0:36:01.99,0:36:04.12,Default,,0000,0000,0000,,三个月纪念日快乐
+Dialogue: 0,0:36:06.83,0:36:08.83,EngText,,0000,0000,0000,,Three months. -No way.
+Dialogue: 0,0:36:06.83,0:36:08.83,Default,,0000,0000,0000,,-三个月了 -不可能
+Dialogue: 0,0:36:08.92,0:36:10.38,EngText,,0000,0000,0000,,Party time.
+Dialogue: 0,0:36:08.92,0:36:10.38,Default,,0000,0000,0000,,开派对啰
+Dialogue: 0,0:36:11.21,0:36:14.21,EngText,,0000,0000,0000,,I thought maybe we could do something different tonight,
+Dialogue: 0,0:36:11.21,0:36:14.21,Default,,0000,0000,0000,,我今晚想来点不一样的
+Dialogue: 0,0:36:14.30,0:36:15.34,EngText,,0000,0000,0000,,the two of us.
+Dialogue: 0,0:36:14.30,0:36:15.34,Default,,0000,0000,0000,,就我们两个
+Dialogue: 0,0:36:15.42,0:36:17.47,EngText,,0000,0000,0000,,No, baby, tonight's a party.
+Dialogue: 0,0:36:15.42,0:36:17.47,Default,,0000,0000,0000,,不行 宝贝 今晚是派对夜
+Dialogue: 0,0:36:17.55,0:36:20.51,EngText,,0000,0000,0000,,Everyone wants to celebrate you. Let's go.
+Dialogue: 0,0:36:17.55,0:36:20.51,Default,,0000,0000,0000,,大家都想帮你庆祝 我们走
+Dialogue: 0,0:36:21.26,0:36:22.64,EngText,,0000,0000,0000,,Get in. -All right.
+Dialogue: 0,0:36:21.26,0:36:22.64,Default,,0000,0000,0000,,-上车吧 -好吧
+Dialogue: 0,0:36:24.10,0:36:26.89,EngText,,0000,0000,0000,,-It's gonna be fun. -You always get me.
+Dialogue: 0,0:36:24.10,0:36:26.89,Default,,0000,0000,0000,,-一定会很好玩 -你总是懂我
+Dialogue: 0,0:37:12.77,0:37:14.23,EngText,,0000,0000,0000,,These are new.
+Dialogue: 0,0:37:12.77,0:37:14.23,Default,,0000,0000,0000,,这些是新伤口
+Dialogue: 0,0:37:23.37,0:37:24.74,EngText,,0000,0000,0000,,What happened?
+Dialogue: 0,0:37:23.37,0:37:24.74,Default,,0000,0000,0000,,怎么了
+Dialogue: 0,0:37:26.83,0:37:28.37,EngText,,0000,0000,0000,,Did they hurt you?
+Dialogue: 0,0:37:26.83,0:37:28.37,Default,,0000,0000,0000,,他们伤害你吗
+Dialogue: 0,0:37:31.62,0:37:32.79,EngText,,0000,0000,0000,,No.
+Dialogue: 0,0:37:31.62,0:37:32.79,Default,,0000,0000,0000,,不是
+Dialogue: 0,0:37:37.71,0:37:40.09,EngText,,0000,0000,0000,,It's okay. You don't have to explain.
+Dialogue: 0,0:37:37.71,0:37:40.09,Default,,0000,0000,0000,,没关系 你不用解释
+Dialogue: 0,0:37:56.98,0:38:01.53,EngText,,0000,0000,0000,,There is my work...and there is you.
+Dialogue: 0,0:37:56.98,0:38:01.53,Default,,0000,0000,0000,,我的工作和你是两回事
+Dialogue: 0,0:38:02.74,0:38:04.82,EngText,,0000,0000,0000,,I will keep them separate.
+Dialogue: 0,0:38:02.74,0:38:04.82,Default,,0000,0000,0000,,我会确保你们毫无瓜葛
+Dialogue: 0,0:38:06.99,0:38:08.49,EngText,,0000,0000,0000,,Me too.
+Dialogue: 0,0:38:06.99,0:38:08.49,Default,,0000,0000,0000,,我也是
+Dialogue: 0,0:38:22.92,0:38:24.26,EngText,,0000,0000,0000,,Are you hungry?
+Dialogue: 0,0:38:22.92,0:38:24.26,Default,,0000,0000,0000,,你会饿吗
+Dialogue: 0,0:38:25.05,0:38:26.26,EngText,,0000,0000,0000,,Yeah.
+Dialogue: 0,0:38:25.05,0:38:26.26,Default,,0000,0000,0000,,会
+Dialogue: 0,0:38:28.68,0:38:29.89,EngText,,0000,0000,0000,,Ten minutes.
+Dialogue: 0,0:38:28.68,0:38:29.89,Default,,0000,0000,0000,,十分钟
+Dialogue: 0,0:38:43.57,0:38:44.61,Default,,0000,0000,0000,,一起入镜吧
+Dialogue: 0,0:38:48.70,0:38:50.58,EngText,,0000,0000,0000,,Polina, don't worry about him.
+Dialogue: 0,0:38:48.70,0:38:50.58,Default,,0000,0000,0000,,波丽娜 别担心他
+Dialogue: 0,0:38:50.66,0:38:53.91,EngText,,0000,0000,0000,,He'll be here soon and then with you for the rest of the night.
+Dialogue: 0,0:38:50.66,0:38:53.91,Default,,0000,0000,0000,,他很快就会来整晚陪着你
+Dialogue: 0,0:38:54.00,0:38:55.27,Default,,0000,0000,0000,,你剪了头发
+Dialogue: 0,0:38:55.46,0:38:56.58,Default,,0000,0000,0000,,你发现了
+Dialogue: 0,0:38:58.04,0:39:03.13,EngText,,0000,0000,0000,,Come on. You know you're Akira's favorite, right?
+Dialogue: 0,0:38:58.04,0:39:03.13,Default,,0000,0000,0000,,别这样 大家都知道明罗最爱你
+Dialogue: 0,0:39:03.72,0:39:05.13,EngText,,0000,0000,0000,,Yeah, I can see that.
+Dialogue: 0,0:39:03.72,0:39:05.13,Default,,0000,0000,0000,,我看得出来
+Dialogue: 0,0:39:22.86,0:39:24.95,EngText,,0000,0000,0000,,You do not have much to cook with.
+Dialogue: 0,0:39:22.86,0:39:24.95,Default,,0000,0000,0000,,你的材料不多
+Dialogue: 0,0:39:25.86,0:39:28.37,EngText,,0000,0000,0000,,I know. I'd make a terrible housewife.
+Dialogue: 0,0:39:25.86,0:39:28.37,Default,,0000,0000,0000,,我知道 我会是糟糕的家庭主妇
+Dialogue: 0,0:39:34.79,0:39:36.37,EngText,,0000,0000,0000,,Who taught you to cook?
+Dialogue: 0,0:39:34.79,0:39:36.37,Default,,0000,0000,0000,,谁教你做菜的
+Dialogue: 0,0:39:38.75,0:39:39.96,EngText,,0000,0000,0000,,My father.
+Dialogue: 0,0:39:38.75,0:39:39.96,Default,,0000,0000,0000,,我爸
+Dialogue: 0,0:39:48.26,0:39:54.18,EngText,,0000,0000,0000,,He wanted to be a chef...but needed money to support new family.
+Dialogue: 0,0:39:48.26,0:39:54.18,Default,,0000,0000,0000,,他想当厨师却需要钱养家
+Dialogue: 0,0:39:55.68,0:39:58.94,EngText,,0000,0000,0000,,-Life got in the way. -Yeah, it does that.
+Dialogue: 0,0:39:55.68,0:39:58.94,Default,,0000,0000,0000,,-人生不如意 -十之八九
+Dialogue: 0,0:40:00.31,0:40:01.73,EngText,,0000,0000,0000,,When I was a boy...
+Dialogue: 0,0:40:00.31,0:40:01.73,Default,,0000,0000,0000,,我小时候
+Dialogue: 0,0:40:03.19,0:40:05.36,EngText,,0000,0000,0000,,he showed me everything he knows.
+Dialogue: 0,0:40:03.19,0:40:05.36,Default,,0000,0000,0000,,他教了我他会的一切
+Dialogue: 0,0:40:07.36,0:40:09.28,EngText,,0000,0000,0000,,He was very hard on me.
+Dialogue: 0,0:40:07.36,0:40:09.28,Default,,0000,0000,0000,,他对我很严格
+Dialogue: 0,0:40:09.36,0:40:11.66,EngText,,0000,0000,0000,,It was too much, the pressure.
+Dialogue: 0,0:40:09.36,0:40:11.66,Default,,0000,0000,0000,,压力太大了
+Dialogue: 0,0:40:18.17,0:40:20.21,EngText,,0000,0000,0000,,But I can still do this.
+Dialogue: 0,0:40:18.17,0:40:20.21,Default,,0000,0000,0000,,但我还是会做这个
+Dialogue: 0,0:40:40.65,0:40:41.69,EngText,,0000,0000,0000,,Itadakimasu.
+Dialogue: 0,0:40:40.65,0:40:41.69,Default,,0000,0000,0000,,我开动了
+Dialogue: 0,0:40:41.77,0:40:44.61,EngText,,0000,0000,0000,,Itadakimasu. Thank you.
+Dialogue: 0,0:40:41.77,0:40:44.61,Default,,0000,0000,0000,,我开动了 谢谢
+Dialogue: 0,0:41:02.08,0:41:04.84,EngText,,0000,0000,0000,,-Good? -Yeah, really good.
+Dialogue: 0,0:41:02.08,0:41:04.84,Default,,0000,0000,0000,,-好吃吗 -非常好吃
+Dialogue: 0,0:41:16.47,0:41:17.77,EngText,,0000,0000,0000,,What?
+Dialogue: 0,0:41:16.47,0:41:17.77,Default,,0000,0000,0000,,怎么了
+Dialogue: 0,0:41:26.32,0:41:28.28,EngText,,0000,0000,0000,,"Choose the right."
+Dialogue: 0,0:41:26.32,0:41:28.28,Default,,0000,0000,0000,,"做对的选择"
+Dialogue: 0,0:41:32.03,0:41:34.37,EngText,,0000,0000,0000,,-The right what? -Path.
+Dialogue: 0,0:41:32.03,0:41:34.37,Default,,0000,0000,0000,,-什么选择 -道路的选择
+Dialogue: 0,0:41:37.12,0:41:39.79,EngText,,0000,0000,0000,,And your father, he gave you this?
+Dialogue: 0,0:41:37.12,0:41:39.79,Default,,0000,0000,0000,,这是你爸给你的
+Dialogue: 0,0:41:40.75,0:41:43.33,EngText,,0000,0000,0000,,Right before I left, to remind me of my duty.
+Dialogue: 0,0:41:40.75,0:41:43.33,Default,,0000,0000,0000,,就在我离家前 提醒我别忘了自己的责任
+Dialogue: 0,0:41:44.58,0:41:46.67,EngText,,0000,0000,0000,,-To God? -To him.
+Dialogue: 0,0:41:44.58,0:41:46.67,Default,,0000,0000,0000,,-对上帝的责任 -对他
+Dialogue: 0,0:41:51.72,0:41:54.51,EngText,,0000,0000,0000,,And your father sent the man who found you?
+Dialogue: 0,0:41:51.72,0:41:54.51,Default,,0000,0000,0000,,找到你的人是你爸派来的
+Dialogue: 0,0:41:56.93,0:41:58.72,EngText,,0000,0000,0000,,Who is this man?
+Dialogue: 0,0:41:56.93,0:41:58.72,Default,,0000,0000,0000,,他是什么人
+Dialogue: 0,0:41:58.81,0:42:00.10,EngText,,0000,0000,0000,,I don't know.
+Dialogue: 0,0:41:58.81,0:42:00.10,Default,,0000,0000,0000,,我不知道
+Dialogue: 0,0:42:01.23,0:42:02.98,EngText,,0000,0000,0000,,Baby, I really don't know.
+Dialogue: 0,0:42:01.23,0:42:02.98,Default,,0000,0000,0000,,宝贝 我真的不知道
+Dialogue: 0,0:42:04.35,0:42:06.19,EngText,,0000,0000,0000,,What does he want from you?
+Dialogue: 0,0:42:04.35,0:42:06.19,Default,,0000,0000,0000,,他要你做什么
+Dialogue: 0,0:42:16.12,0:42:18.04,EngText,,0000,0000,0000,,Who have you told about this?
+Dialogue: 0,0:42:16.12,0:42:18.04,Default,,0000,0000,0000,,你还跟谁说
+Dialogue: 0,0:42:18.74,0:42:20.04,EngText,,0000,0000,0000,,No one.
+Dialogue: 0,0:42:18.74,0:42:20.04,Default,,0000,0000,0000,,没有人
+Dialogue: 0,0:42:24.33,0:42:26.04,EngText,,0000,0000,0000,,No one...you.
+Dialogue: 0,0:42:24.33,0:42:26.04,Default,,0000,0000,0000,,我只告诉你
+Dialogue: 0,0:42:28.88,0:42:31.05,EngText,,0000,0000,0000,,I told you. I trust you.
+Dialogue: 0,0:42:28.88,0:42:31.05,Default,,0000,0000,0000,,我相信你
+Dialogue: 0,0:42:32.92,0:42:36.89,EngText,,0000,0000,0000,,Baby...I'm scared.
+Dialogue: 0,0:42:32.92,0:42:36.89,Default,,0000,0000,0000,,宝贝 我很害怕
+Dialogue: 0,0:43:01.75,0:43:05.17,Default,,0000,0000,0000,,请问这里是丸山咏美的家吗
+Dialogue: 0,0:43:05.25,0:43:06.16,Default,,0000,0000,0000,,有什么事
+Dialogue: 0,0:43:06.54,0:43:09.38,Default,,0000,0000,0000,,我是咏美小姐的同事
+Dialogue: 0,0:43:09.46,0:43:10.75,Default,,0000,0000,0000,,她的同事
+Dialogue: 0,0:43:12.13,0:43:13.17,Default,,0000,0000,0000,,（韩语）回房间
+Dialogue: 0,0:43:13.80,0:43:14.88,Default,,0000,0000,0000,,去你房间
+Dialogue: 0,0:43:15.72,0:43:16.93,EngText,,0000,0000,0000,,What are you doing here?
+Dialogue: 0,0:43:15.72,0:43:16.93,Default,,0000,0000,0000,,你来这里干嘛
+Dialogue: 0,0:43:17.01,0:43:19.72,EngText,,0000,0000,0000,,I'm sorry. I have a tip. It could be a massive scoop. And it's time-sensitive.
+Dialogue: 0,0:43:17.01,0:43:19.72,Default,,0000,0000,0000,,对不起 我收到独家新闻的线报
+Dialogue: 0,0:43:19.81,0:43:20.85,Default,,0000,0000,0000,,滚回去
+Dialogue: 0,0:43:20.93,0:43:22.43,Default,,0000,0000,0000,,（韩语）够了
+Dialogue: 0,0:43:22.52,0:43:23.55,Default,,0000,0000,0000,,居然敢跑来
+Dialogue: 0,0:43:23.93,0:43:25.85,Default,,0000,0000,0000,,你们对她那么差
+Dialogue: 0,0:43:27.10,0:43:31.19,Default,,0000,0000,0000,,（韩语）-他不能半夜跑来 -回房里去
+Dialogue: 0,0:43:31.27,0:43:33.24,Default,,0000,0000,0000,,（韩语）快点回房里去
+Dialogue: 0,0:43:33.86,0:43:35.28,EngText,,0000,0000,0000,,Fuck you!
+Dialogue: 0,0:43:33.86,0:43:35.28,Default,,0000,0000,0000,,去你的
+Dialogue: 0,0:43:42.12,0:43:43.33,EngText,,0000,0000,0000,,Sorry.
+Dialogue: 0,0:43:42.12,0:43:43.33,Default,,0000,0000,0000,,抱歉
+Dialogue: 0,0:43:48.79,0:43:52.50,Default,,0000,0000,0000,,少瞧不起人了 开什么玩笑
+Dialogue: 0,0:43:57.09,0:43:59.39,EngText,,0000,0000,0000,,-My brother. -Lot of spirit.
+Dialogue: 0,0:43:57.09,0:43:59.39,Default,,0000,0000,0000,,-我兄弟 -他很有精神
+Dialogue: 0,0:43:59.47,0:44:01.01,EngText,,0000,0000,0000,,He...he's not well.
+Dialogue: 0,0:43:59.47,0:44:01.01,Default,,0000,0000,0000,,他状况不太好
+Dialogue: 0,0:44:01.72,0:44:05.39,EngText,,0000,0000,0000,,He has...he sees conspiracies.
+Dialogue: 0,0:44:01.72,0:44:05.39,Default,,0000,0000,0000,,总是以为有阴谋
+Dialogue: 0,0:44:07.39,0:44:09.19,EngText,,0000,0000,0000,,He doesn't go outside.
+Dialogue: 0,0:44:07.39,0:44:09.19,Default,,0000,0000,0000,,他不出门
+Dialogue: 0,0:44:10.73,0:44:14.11,EngText,,0000,0000,0000,,Listen, uh, I have a reliable source that says
+Dialogue: 0,0:44:10.73,0:44:14.11,Default,,0000,0000,0000,,听着 我获得可信的情报
+Dialogue: 0,0:44:14.19,0:44:18.36,EngText,,0000,0000,0000,,a large shipment of meth is being smuggled into the country tomorrow.
+Dialogue: 0,0:44:14.19,0:44:18.36,Default,,0000,0000,0000,,一大批冰毒明天会被送来日本
+Dialogue: 0,0:44:18.45,0:44:21.32,EngText,,0000,0000,0000,,-Whose is it? -Tozawa's,
+Dialogue: 0,0:44:18.45,0:44:21.32,Default,,0000,0000,0000,,-谁的毒品 -户泽的
+Dialogue: 0,0:44:21.41,0:44:24.29,EngText,,0000,0000,0000,,and I know the airport. I know the plane it's coming in on.
+Dialogue: 0,0:44:21.41,0:44:24.29,Default,,0000,0000,0000,,我知道机场跟班机
+Dialogue: 0,0:44:24.37,0:44:26.79,EngText,,0000,0000,0000,,All I need is a cop to authorize the search.
+Dialogue: 0,0:44:24.37,0:44:26.79,Default,,0000,0000,0000,,只需要警察批准搜索
+Dialogue: 0,0:44:26.87,0:44:28.50,EngText,,0000,0000,0000,,I went to Katagiri,
+Dialogue: 0,0:44:26.87,0:44:28.50,Default,,0000,0000,0000,,我去找片桐
+Dialogue: 0,0:44:28.58,0:44:30.75,EngText,,0000,0000,0000,,and he told me that I couldn't pursue it.
+Dialogue: 0,0:44:28.58,0:44:30.75,Default,,0000,0000,0000,,但他说我不能追
+Dialogue: 0,0:44:30.83,0:44:34.34,EngText,,0000,0000,0000,,You don't work for Katagiri. He can't tell you what to do.
+Dialogue: 0,0:44:30.83,0:44:34.34,Default,,0000,0000,0000,,你不是片桐的手下 他不能告诉你怎么做
+Dialogue: 0,0:44:34.80,0:44:36.30,EngText,,0000,0000,0000,,Find someone else.
+Dialogue: 0,0:44:34.80,0:44:36.30,Default,,0000,0000,0000,,去找别人
+Dialogue: 0,0:44:38.97,0:44:40.93,EngText,,0000,0000,0000,,-Go. -Okay.
+Dialogue: 0,0:44:38.97,0:44:40.93,Default,,0000,0000,0000,,-去吧 -好
+Dialogue: 0,0:44:42.97,0:44:44.26,EngText,,0000,0000,0000,,Jake, Jake.
+Dialogue: 0,0:44:42.97,0:44:44.26,Default,,0000,0000,0000,,杰克
+Dialogue: 0,0:44:45.06,0:44:47.64,EngText,,0000,0000,0000,,No one at the office knows about my brother.
+Dialogue: 0,0:44:45.06,0:44:47.64,Default,,0000,0000,0000,,报社没有人知道我兄弟的事情
+Dialogue: 0,0:44:48.85,0:44:50.35,EngText,,0000,0000,0000,,Please don't mention him.
+Dialogue: 0,0:44:48.85,0:44:50.35,Default,,0000,0000,0000,,拜托你不要提到他
+Dialogue: 0,0:44:50.44,0:44:51.69,EngText,,0000,0000,0000,,Mention who?
+Dialogue: 0,0:44:50.44,0:44:51.69,Default,,0000,0000,0000,,提到谁
+Dialogue: 0,0:45:09.96,0:45:11.33,EngText,,0000,0000,0000,,My one true love.
+Dialogue: 0,0:45:09.96,0:45:11.33,Default,,0000,0000,0000,,我唯一的真爱
+Dialogue: 0,0:45:11.42,0:45:13.42,EngText,,0000,0000,0000,,Don't blow smoke up my ass.
+Dialogue: 0,0:45:11.42,0:45:13.42,Default,,0000,0000,0000,,别拍马屁了
+Dialogue: 0,0:45:13.92,0:45:15.59,EngText,,0000,0000,0000,,I would do it.
+Dialogue: 0,0:45:13.92,0:45:15.59,Default,,0000,0000,0000,,我很愿意拍你屁屁
+Dialogue: 0,0:45:15.67,0:45:17.05,Default,,0000,0000,0000,,真可爱
+Dialogue: 0,0:45:18.30,0:45:19.59,EngText,,0000,0000,0000,,Come here.
+Dialogue: 0,0:45:18.30,0:45:19.59,Default,,0000,0000,0000,,过来
+Dialogue: 0,0:45:20.63,0:45:21.72,EngText,,0000,0000,0000,,Baby.
+Dialogue: 0,0:45:20.63,0:45:21.72,Default,,0000,0000,0000,,宝贝
+Dialogue: 0,0:45:22.68,0:45:24.93,EngText,,0000,0000,0000,,Guys, uh, three months, right?
+Dialogue: 0,0:45:22.68,0:45:24.93,Default,,0000,0000,0000,,两位 你们交往三个月了
+Dialogue: 0,0:45:25.01,0:45:26.22,EngText,,0000,0000,0000,,You're right.
+Dialogue: 0,0:45:25.01,0:45:26.22,Default,,0000,0000,0000,,没错
+Dialogue: 0,0:45:26.31,0:45:28.77,EngText,,0000,0000,0000,,I just told her that you should get some of the good stuff.
+Dialogue: 0,0:45:26.31,0:45:28.77,Default,,0000,0000,0000,,我告诉她应该点些好料的
+Dialogue: 0,0:45:28.85,0:45:31.65,EngText,,0000,0000,0000,,A magnum would be super nice, but, no, no, no, no.
+Dialogue: 0,0:45:28.85,0:45:31.65,Default,,0000,0000,0000,,一瓶香槟不错 可是不行
+Dialogue: 0,0:45:31.73,0:45:34.44,EngText,,0000,0000,0000,,You shouldn't waste any more money on me.
+Dialogue: 0,0:45:31.73,0:45:34.44,Default,,0000,0000,0000,,你不该继续在我身上浪费钱了
+Dialogue: 0,0:45:35.86,0:45:39.24,EngText,,0000,0000,0000,,I don't know. Maybe I get you drunk enough, you behave yourself.
+Dialogue: 0,0:45:35.86,0:45:39.24,Default,,0000,0000,0000,,不知道 如果我把你灌醉 你可能会安分一点
+Dialogue: 0,0:45:39.99,0:45:44.28,EngText,,0000,0000,0000,,Anything you want, baby. It's your night.
+Dialogue: 0,0:45:39.99,0:45:44.28,Default,,0000,0000,0000,,随你高兴 宝贝 今晚你是主角
+Dialogue: 0,0:45:47.16,0:45:48.66,EngText,,0000,0000,0000,,Ray-chan!
+Dialogue: 0,0:45:47.16,0:45:48.66,Default,,0000,0000,0000,,小雷
+Dialogue: 0,0:45:48.75,0:45:52.08,EngText,,0000,0000,0000,,Hai, Polina. Would you like something to drink?
+Dialogue: 0,0:45:48.75,0:45:52.08,Default,,0000,0000,0000,,波丽娜 请问需要什么
+Dialogue: 0,0:45:53.25,0:45:55.00,Default,,0000,0000,0000,,一杯唐培里侬
+Dialogue: 0,0:45:55.96,0:46:00.13,Default,,0000,0000,0000,,不对 给我一瓶
+Dialogue: 0,0:46:00.22,0:46:05.35,Default,,0000,0000,0000,,各位 波丽娜帮明罗点了一瓶
+Dialogue: 0,0:46:07.72,0:46:11.18,EngText,,0000,0000,0000,,Polina-san, Polina!
+Dialogue: 0,0:46:07.72,0:46:11.18,Default,,0000,0000,0000,,波丽娜
+Dialogue: 0,0:46:27.24,0:46:30.33,Default,,0000,0000,0000,,干杯
+Dialogue: 0,0:46:34.04,0:46:35.42,Default,,0000,0000,0000,,干了
+Dialogue: 0,0:46:51.14,0:46:53.60,Default,,0000,0000,0000,,再来一瓶
+Dialogue: 0,0:46:54.44,0:46:56.69,Default,,0000,0000,0000,,波丽娜点了第二瓶
+Dialogue: 0,0:47:12.70,0:47:14.54,Default,,0000,0000,0000,,路易十三世
+Dialogue: 0,0:47:17.29,0:47:20.30,Default,,0000,0000,0000,,波丽娜点了路易十三世
+Dialogue: 0,0:47:57.75,0:48:00.33,Default,,0000,0000,0000,,宫本先生 早安
+Dialogue: 0,0:48:00.71,0:48:04.92,Default,,0000,0000,0000,,可以跟我聊一下吗 拜托了
+Dialogue: 0,0:48:09.09,0:48:10.97,Default,,0000,0000,0000,,什么事
+Dialogue: 0,0:48:11.05,0:48:12.60,EngText,,0000,0000,0000,,There's a drug shipment
+Dialogue: 0,0:48:11.05,0:48:12.60,Default,,0000,0000,0000,,有一批毒品
+Dialogue: 0,0:48:12.68,0:48:15.89,EngText,,0000,0000,0000,,coming into Tokyo in a few hours by plane.
+Dialogue: 0,0:48:12.68,0:48:15.89,Default,,0000,0000,0000,,几小时候会飞抵东京
+Dialogue: 0,0:48:15.98,0:48:17.31,EngText,,0000,0000,0000,,Yes.
+Dialogue: 0,0:48:15.98,0:48:17.31,Default,,0000,0000,0000,,没错
+Dialogue: 0,0:48:18.35,0:48:21.57,EngText,,0000,0000,0000,,You promise me the exclusive, I'll give you the details.
+Dialogue: 0,0:48:18.35,0:48:21.57,Default,,0000,0000,0000,,你保证给我独家新闻 我就给你细节
+Dialogue: 0,0:48:23.82,0:48:26.15,EngText,,0000,0000,0000,,Where did this information come from?
+Dialogue: 0,0:48:23.82,0:48:26.15,Default,,0000,0000,0000,,这条消息从哪里来的
+Dialogue: 0,0:48:26.65,0:48:29.03,EngText,,0000,0000,0000,,A very good source that I cannot reveal.
+Dialogue: 0,0:48:26.65,0:48:29.03,Default,,0000,0000,0000,,我不能公开的可信来源
+Dialogue: 0,0:48:29.11,0:48:30.78,EngText,,0000,0000,0000,,You tell Katagiri about this?
+Dialogue: 0,0:48:29.11,0:48:30.78,Default,,0000,0000,0000,,你告诉过片桐了吗
+Dialogue: 0,0:48:32.53,0:48:35.41,EngText,,0000,0000,0000,,Why would I tell Katagiri about it? Everyone knows you're the better detective.
+Dialogue: 0,0:48:32.53,0:48:35.41,Default,,0000,0000,0000,,我干嘛告诉片桐 你才是这里的王牌警察
+Dialogue: 0,0:48:35.50,0:48:39.25,EngText,,0000,0000,0000,,-Don't bullshit. I know you guys have a thing. -We have a thing, too.
+Dialogue: 0,0:48:35.50,0:48:39.25,Default,,0000,0000,0000,,-少说谎 我知道你们有一腿 -我们也有一腿
+Dialogue: 0,0:48:39.33,0:48:42.67,EngText,,0000,0000,0000,,-What did he say? -He said he wanted to look into it more, but we don't have time.
+Dialogue: 0,0:48:39.33,0:48:42.67,Default,,0000,0000,0000,,-他说什么 -他说要再调查 但没时间了
+Dialogue: 0,0:48:42.75,0:48:44.34,EngText,,0000,0000,0000,,It's coming in a few hours.
+Dialogue: 0,0:48:42.75,0:48:44.34,Default,,0000,0000,0000,,飞机几小时后就要到了
+Dialogue: 0,0:48:45.26,0:48:46.97,EngText,,0000,0000,0000,,Listen, this source...
+Dialogue: 0,0:48:45.26,0:48:46.97,Default,,0000,0000,0000,,听着 我的线人
+Dialogue: 0,0:48:48.09,0:48:50.76,EngText,,0000,0000,0000,,-they're in the world. You know what I mean? -Got it.
+Dialogue: 0,0:48:48.09,0:48:50.76,Default,,0000,0000,0000,,-来自那个领域 你懂吗 -懂
+Dialogue: 0,0:48:50.84,0:48:52.31,EngText,,0000,0000,0000,,They've been right about this kind of thing before.
+Dialogue: 0,0:48:50.84,0:48:52.31,Default,,0000,0000,0000,,他们以前没错
+Dialogue: 0,0:48:52.31,0:48:54.47,EngText,,0000,0000,0000,,If they say this is happening, it's a good bet.
+Dialogue: 0,0:48:52.31,0:48:54.47,Default,,0000,0000,0000,,如果说是真的 就值得一试
+Dialogue: 0,0:48:57.52,0:49:00.90,EngText,,0000,0000,0000,,Tell me more on the way. So let's go.
+Dialogue: 0,0:48:57.52,0:49:00.90,Default,,0000,0000,0000,,剩下的路上说 我们走
+Dialogue: 0,0:49:36.10,0:49:37.18,EngText,,0000,0000,0000,,Yosh.
+Dialogue: 0,0:49:36.10,0:49:37.18,Default,,0000,0000,0000,,好
+Dialogue: 0,0:49:40.64,0:49:42.10,Default,,0000,0000,0000,,我们来搜索
+Dialogue: 0,0:49:42.48,0:49:44.11,Default,,0000,0000,0000,,去搜货物
+Dialogue: 0,0:49:44.19,0:49:45.82,Default,,0000,0000,0000,,-能进去吗 -可以 请跟我来
+Dialogue: 0,0:49:45.90,0:49:48.12,Default,,0000,0000,0000,,漥田 阪口 古谷跟我来
+Dialogue: 0,0:49:48.40,0:49:49.70,Default,,0000,0000,0000,,麻烦了
+Dialogue: 0,0:49:51.86,0:49:52.71,Default,,0000,0000,0000,,漥田 阪口你们去后面
+Dialogue: 0,0:49:55.24,0:49:56.74,Default,,0000,0000,0000,,古谷检查驾驶舱
+Dialogue: 0,0:50:07.92,0:50:09.63,Default,,0000,0000,0000,,每个角落都不要放过
+Dialogue: 0,0:50:35.18,0:50:36.68,Default,,0000,0000,0000,,认真一点
+Dialogue: 0,0:50:38.89,0:50:40.02,Default,,0000,0000,0000,,那边状况如何
+Dialogue: 0,0:50:40.10,0:50:41.14,Default,,0000,0000,0000,,没有东西
+Dialogue: 0,0:50:42.48,0:50:44.27,Default,,0000,0000,0000,,来检查这个行李
+Dialogue: 0,0:50:45.56,0:50:47.69,Default,,0000,0000,0000,,那边开过了吗
+Dialogue: 0,0:50:59.89,0:51:02.64,EngText,,0000,0000,0000,,There are no fucking drugs on the plane.
+Dialogue: 0,0:50:59.89,0:51:02.64,Default,,0000,0000,0000,,飞机上没有毒品
+Dialogue: 0,0:51:03.10,0:51:05.65,EngText,,0000,0000,0000,,-Who gave you this tip? -I can't tell you.
+Dialogue: 0,0:51:03.10,0:51:05.65,Default,,0000,0000,0000,,-线报谁给你的 -我不能说
+Dialogue: 0,0:51:05.73,0:51:08.65,EngText,,0000,0000,0000,,You realize they fucked both of us?
+Dialogue: 0,0:51:05.73,0:51:08.65,Default,,0000,0000,0000,,你知道他们整了我们两个吗
+Dialogue: 0,0:51:09.36,0:51:13.28,EngText,,0000,0000,0000,,I will make it so no cop will talk to you ever again.
+Dialogue: 0,0:51:09.36,0:51:13.28,Default,,0000,0000,0000,,我保证没有警察敢跟你说话了
+Dialogue: 0,0:51:13.36,0:51:15.86,EngText,,0000,0000,0000,,-No, no, don't do that. -Ever. It's not my fault.
+Dialogue: 0,0:51:13.36,0:51:15.86,Default,,0000,0000,0000,,-别这样 不是我的错 -永远别想
+Dialogue: 0,0:51:15.95,0:51:18.45,EngText,,0000,0000,0000,,Fuck you, and fuck your paper.
+Dialogue: 0,0:51:15.95,0:51:18.45,Default,,0000,0000,0000,,去你的 去你的报纸
+Dialogue: 0,0:51:22.37,0:51:25.28,Default,,0000,0000,0000,,宫本 你在搞什么
+Dialogue: 0,0:51:25.67,0:51:27.67,Default,,0000,0000,0000,,我在工作
+Dialogue: 0,0:51:28.46,0:51:32.26,Default,,0000,0000,0000,,你滚一边去 片桐 这是保安课的管辖范围
+Dialogue: 0,0:51:32.34,0:51:37.34,Default,,0000,0000,0000,,没有犯罪哪来管辖 所以说 你们找到什么
+Dialogue: 0,0:51:39.55,0:51:40.89,Default,,0000,0000,0000,,你问他
+Dialogue: 0,0:51:49.11,0:51:50.40,Default,,0000,0000,0000,,我们回去了
+Dialogue: 0,0:51:59.07,0:52:02.33,EngText,,0000,0000,0000,,We could have interviewed every employee quietly,
+Dialogue: 0,0:51:59.07,0:52:02.33,Default,,0000,0000,0000,,我们本可悄悄访问每一个员工
+Dialogue: 0,0:52:02.83,0:52:06.79,EngText,,0000,0000,0000,,built our case strong enough to prevent any way for Tozawa to escape.
+Dialogue: 0,0:52:02.83,0:52:06.79,Default,,0000,0000,0000,,避免任何户泽逃脱的机会
+Dialogue: 0,0:52:07.92,0:52:10.67,EngText,,0000,0000,0000,,Now he'll change everything...
+Dialogue: 0,0:52:07.92,0:52:10.67,Default,,0000,0000,0000,,现在他能改变一切
+Dialogue: 0,0:52:10.75,0:52:14.17,EngText,,0000,0000,0000,,his location, his method, double his protection.
+Dialogue: 0,0:52:10.75,0:52:14.17,Default,,0000,0000,0000,,他的地点 他的手法 加强保护
+Dialogue: 0,0:52:14.88,0:52:18.97,EngText,,0000,0000,0000,,Because of you, we start from nothing.
+Dialogue: 0,0:52:14.88,0:52:18.97,Default,,0000,0000,0000,,你害我们得从头来过
+Dialogue: 0,0:52:20.89,0:52:22.51,EngText,,0000,0000,0000,,I'm sorry. I...
+Dialogue: 0,0:52:20.89,0:52:22.51,Default,,0000,0000,0000,,对不起 我只是
+Dialogue: 0,0:52:23.85,0:52:26.89,EngText,,0000,0000,0000,,I-I needed a story. I don't know what happened.
+Dialogue: 0,0:52:23.85,0:52:26.89,Default,,0000,0000,0000,,我只是需要新闻 我不知道怎么会这样
+Dialogue: 0,0:52:26.98,0:52:28.02,EngText,,0000,0000,0000,,My source has been good...
+Dialogue: 0,0:52:26.98,0:52:28.02,Default,,0000,0000,0000,,我的情报很正确
+Dialogue: 0,0:52:28.10,0:52:32.90,EngText,,0000,0000,0000,,Such entitlement. Such a disappointment.
+Dialogue: 0,0:52:28.10,0:52:32.90,Default,,0000,0000,0000,,自以为全世界欠你 真令人失望
+Dialogue: 0,0:53:15.36,0:53:17.69,Default,,0000,0000,0000,,我带着千原会的传话来
+Dialogue: 0,0:53:29.83,0:53:32.04,Default,,0000,0000,0000,,我们跟玛瑙说好了
+Dialogue: 0,0:53:32.92,0:53:35.46,Default,,0000,0000,0000,,那女的是金鸡母
+Dialogue: 0,0:53:36.59,0:53:39.76,Default,,0000,0000,0000,,我要你明白她受千原会保护
+Dialogue: 0,0:53:40.38,0:53:42.83,Default,,0000,0000,0000,,你是想说她受你保护吧
+Dialogue: 0,0:53:43.01,0:53:46.47,Default,,0000,0000,0000,,我看过你进出她的公寓
+Dialogue: 0,0:53:47.56,0:53:50.18,Default,,0000,0000,0000,,她跟千原会无关
+Dialogue: 0,0:53:50.56,0:53:52.19,Default,,0000,0000,0000,,她也同意跟我交易了
+Dialogue: 0,0:53:53.15,0:53:55.32,Default,,0000,0000,0000,,不许对她出手也不准进出那家店
+Dialogue: 0,0:53:55.40,0:53:59.27,Default,,0000,0000,0000,,你如果去了 或者她出事 组不会默不吭声 知道了吗
+Dialogue: 0,0:53:59.65,0:54:01.07,Default,,0000,0000,0000,,千原会啊
+Dialogue: 0,0:54:05.12,0:54:07.54,Default,,0000,0000,0000,,你认识北海道的德丸组长吗
+Dialogue: 0,0:54:08.12,0:54:10.16,Default,,0000,0000,0000,,他是你们老大的兄弟吧
+Dialogue: 0,0:54:16.00,0:54:17.81,Default,,0000,0000,0000,,德丸老大怎么了
+Dialogue: 0,0:54:18.09,0:54:25.43,Default,,0000,0000,0000,,几年前我受他所托 处理了一件非常敏感的案子 他非常高兴
+Dialogue: 0,0:54:28.14,0:54:29.27,Default,,0000,0000,0000,,就请他来处理吧
+Dialogue: 0,0:54:33.65,0:54:35.16,Default,,0000,0000,0000,,我在打电话了
+Dialogue: 0,0:54:35.44,0:54:36.52,Default,,0000,0000,0000,,你叫佐藤是吧
+Dialogue: 0,0:54:39.44,0:54:40.44,Default,,0000,0000,0000,,挂电话
+Dialogue: 0,0:54:42.20,0:54:43.32,Default,,0000,0000,0000,,拜托了
+Dialogue: 0,0:54:51.33,0:54:55.96,Default,,0000,0000,0000,,青涩小混混的初恋吗 真感人
+Dialogue: 0,0:54:56.67,0:54:57.95,Default,,0000,0000,0000,,我付钱
+Dialogue: 0,0:54:58.34,0:55:01.17,Default,,0000,0000,0000,,你付不起
+Dialogue: 0,0:55:05.93,0:55:09.23,Default,,0000,0000,0000,,拜托 请别对她出手
+Dialogue: 0,0:55:11.10,0:55:12.68,Default,,0000,0000,0000,,取而代之
+Dialogue: 0,0:55:18.23,0:55:19.52,Default,,0000,0000,0000,,取而代之
+Dialogue: 0,0:55:26.03,0:55:27.41,Default,,0000,0000,0000,,此恩此德我永生难忘
+Dialogue: 0,0:55:27.49,0:55:30.16,Default,,0000,0000,0000,,有意思 我会记清楚
+Dialogue: 0,0:55:31.04,0:55:34.71,Default,,0000,0000,0000,,在低头看她含我老二的时候
+Dialogue: 0,0:56:50.78,0:56:53.74,EngText,,0000,0000,0000,,Why would your source give you bad information?
+Dialogue: 0,0:56:50.78,0:56:53.74,Default,,0000,0000,0000,,你的网民为什么给你假线索
+Dialogue: 0,0:56:53.83,0:56:55.16,EngText,,0000,0000,0000,,I don't know. They wouldn't.
+Dialogue: 0,0:56:53.83,0:56:55.16,Default,,0000,0000,0000,,不可能
+Dialogue: 0,0:56:55.75,0:57:00.00,EngText,,0000,0000,0000,,It must have been...uh, just a mistake.
+Dialogue: 0,0:56:55.75,0:57:00.00,Default,,0000,0000,0000,,一定出了什么差错
+Dialogue: 0,0:57:00.08,0:57:00.93,Default,,0000,0000,0000,,怎么样
+Dialogue: 0,0:57:02.59,0:57:03.63,Default,,0000,0000,0000,,有能用的东西吗
+Dialogue: 0,0:57:09.54,0:57:11.50,Default,,0000,0000,0000,,看起来不错 找到毒品了吗
+Dialogue: 0,0:57:11.85,0:57:15.56,Default,,0000,0000,0000,,没有找到 线报有误
+Dialogue: 0,0:57:16.52,0:57:18.52,Default,,0000,0000,0000,,警察失态
+Dialogue: 0,0:57:19.31,0:57:20.60,Default,,0000,0000,0000,,可以写了
+Dialogue: 0,0:57:21.19,0:57:22.18,Default,,0000,0000,0000,,可是
+Dialogue: 0,0:57:22.73,0:57:26.84,Default,,0000,0000,0000,,宫本先生只是听我给的消息行动
+Dialogue: 0,0:57:27.94,0:57:29.06,Default,,0000,0000,0000,,不是他的错
+Dialogue: 0,0:57:30.21,0:57:31.99,Default,,0000,0000,0000,,我才不管
+Dialogue: 0,0:57:32.02,0:57:34.23,Default,,0000,0000,0000,,这就是问题
+Dialogue: 0,0:57:34.66,0:57:37.48,Default,,0000,0000,0000,,警察不该因我的错而受惩罚
+Dialogue: 0,0:57:37.71,0:57:40.54,Default,,0000,0000,0000,,我们不是警察请的 有新闻就写 知道了吗
+Dialogue: 0,0:57:40.62,0:57:42.33,Default,,0000,0000,0000,,请不要报这则新闻
+Dialogue: 0,0:57:42.42,0:57:44.00,Default,,0000,0000,0000,,是新闻就写 杰克
+Dialogue: 0,0:57:44.09,0:57:46.21,EngText,,0000,0000,0000,,-It's not that great of a story anyway, -No,
+Dialogue: 0,0:57:44.09,0:57:46.21,Default,,0000,0000,0000,,-反正这则新闻又不好 -不对
+Dialogue: 0,0:57:46.30,0:57:47.67,EngText,,0000,0000,0000,,-and if we publish it, -Jake!
+Dialogue: 0,0:57:46.30,0:57:47.67,Default,,0000,0000,0000,,-如果报了 我就 -杰克
+Dialogue: 0,0:57:47.76,0:57:50.01,EngText,,0000,0000,0000,,I burn two different sources
+Dialogue: 0,0:57:47.76,0:57:50.01,Default,,0000,0000,0000,,我毁了两条管道
+Dialogue: 0,0:57:50.09,0:57:51.43,EngText,,0000,0000,0000,,for this one average-ass story.
+Dialogue: 0,0:57:50.09,0:57:51.43,Default,,0000,0000,0000,,不是为了写这篇普通报导
+Dialogue: 0,0:57:49.69,0:57:51.08,Default,,0000,0000,0000,,回你的座位
+Dialogue: 0,0:57:51.51,0:57:52.97,Default,,0000,0000,0000,,现在就回座位
+Dialogue: 0,0:57:54.81,0:57:56.10,Default,,0000,0000,0000,,开始写
+Dialogue: 0,0:58:26.17,0:58:27.25,Default,,0000,0000,0000,,再来一杯
+Dialogue: 0,0:58:35.51,0:58:37.22,Default,,0000,0000,0000,,失陪一下
+Dialogue: 0,0:58:53.99,0:58:55.78,EngText,,0000,0000,0000,,You don't need to worry anymore.
+Dialogue: 0,0:58:53.99,0:58:55.78,Default,,0000,0000,0000,,你不用再担心了
+Dialogue: 0,0:58:58.58,0:58:59.87,EngText,,0000,0000,0000,,Are you sure?
+Dialogue: 0,0:58:58.58,0:58:59.87,Default,,0000,0000,0000,,你确定吗
+Dialogue: 0,0:59:03.50,0:59:05.13,EngText,,0000,0000,0000,,Did you talk to him?
+Dialogue: 0,0:59:03.50,0:59:05.13,Default,,0000,0000,0000,,你跟他谈过了吗
+Dialogue: 0,0:59:06.92,0:59:08.67,EngText,,0000,0000,0000,,It's over. You're safe.
+Dialogue: 0,0:59:06.92,0:59:08.67,Default,,0000,0000,0000,,结束了 你安全了
+Dialogue: 0,0:59:08.75,0:59:10.42,EngText,,0000,0000,0000,,That's what matters, right?
+Dialogue: 0,0:59:08.75,0:59:10.42,Default,,0000,0000,0000,,这才重要 不是吗
+Dialogue: 0,0:59:12.55,0:59:13.97,EngText,,0000,0000,0000,,What did you do?
+Dialogue: 0,0:59:12.55,0:59:13.97,Default,,0000,0000,0000,,你做了什么
+Dialogue: 0,0:59:15.43,0:59:17.22,EngText,,0000,0000,0000,,What did you think I would do?
+Dialogue: 0,0:59:15.43,0:59:17.22,Default,,0000,0000,0000,,你觉得我做了什么
+Dialogue: 0,0:59:23.19,0:59:24.44,Default,,0000,0000,0000,,给我一杯威士忌
+Dialogue: 0,0:59:29.64,0:59:30.81,Default,,0000,0000,0000,,干嘛
+Dialogue: 0,0:59:31.19,0:59:32.74,EngText,,0000,0000,0000,,Use the American.
+Dialogue: 0,0:59:31.19,0:59:32.74,Default,,0000,0000,0000,,利用那个美国人
+Dialogue: 0,0:59:34.57,0:59:35.82,EngText,,0000,0000,0000,,Is that all I am to you?
+Dialogue: 0,0:59:34.57,0:59:35.82,Default,,0000,0000,0000,,我就只是这样吗
+Dialogue: 0,0:59:35.91,0:59:39.49,EngText,,0000,0000,0000,,Just an American you could use. Give me bad information.
+Dialogue: 0,0:59:35.91,0:59:39.49,Default,,0000,0000,0000,,给假消息利用的美国人
+Dialogue: 0,0:59:39.58,0:59:41.62,EngText,,0000,0000,0000,,-Huh? -Huh?
+Dialogue: 0,0:59:39.58,0:59:41.62,Default,,0000,0000,0000,,-什么 -什么
+Dialogue: 0,0:59:43.41,0:59:44.75,EngText,,0000,0000,0000,,Don't look at me like that.
+Dialogue: 0,0:59:43.41,0:59:44.75,Default,,0000,0000,0000,,别那样看我
+Dialogue: 0,0:59:45.62,0:59:47.67,EngText,,0000,0000,0000,,Give me a piece-of-shit tip, huh?
+Dialogue: 0,0:59:45.62,0:59:47.67,Default,,0000,0000,0000,,给我假消息是吧
+Dialogue: 0,0:59:47.75,0:59:50.59,EngText,,0000,0000,0000,,-Keep your voice down. -There were no drugs on the plane.
+Dialogue: 0,0:59:47.75,0:59:50.59,Default,,0000,0000,0000,,-小声一点 -飞机上没有毒品
+Dialogue: 0,0:59:51.51,0:59:52.55,EngText,,0000,0000,0000,,That cannot be.
+Dialogue: 0,0:59:51.51,0:59:52.55,Default,,0000,0000,0000,,不可能
+Dialogue: 0,0:59:52.63,0:59:54.26,EngText,,0000,0000,0000,,Can't be? What, were they invisible?
+Dialogue: 0,0:59:52.63,0:59:54.26,Default,,0000,0000,0000,,不可能 难道毒品会隐形
+Dialogue: 0,0:59:54.34,0:59:56.13,EngText,,0000,0000,0000,,-Hey, cool down. -Cool down? No.
+Dialogue: 0,0:59:54.34,0:59:56.13,Default,,0000,0000,0000,,-冷静一点 -我不要冷静
+Dialogue: 0,0:59:56.22,0:59:58.55,EngText,,0000,0000,0000,,He fucked me. You fucked me!
+Dialogue: 0,0:59:56.22,0:59:58.55,Default,,0000,0000,0000,,他搞我 你搞我
+Dialogue: 0,0:59:59.68,1:00:01.39,EngText,,0000,0000,0000,,You really fucked me over.
+Dialogue: 0,0:59:59.68,1:00:01.39,Default,,0000,0000,0000,,我这次真的被你整惨了
+Dialogue: 0,1:00:02.31,1:00:04.39,EngText,,0000,0000,0000,,Or are you just such a dumb fucking Yak
+Dialogue: 0,1:00:02.31,1:00:04.39,Default,,0000,0000,0000,,还是你只是个蠢黑道
+Dialogue: 0,1:00:04.48,1:00:07.19,EngText,,0000,0000,0000,,you didn't know the tip you gave me was bad?
+Dialogue: 0,1:00:04.48,1:00:07.19,Default,,0000,0000,0000,,你不知道消息是错的吗
+Dialogue: 0,1:00:07.27,1:00:09.69,EngText,,0000,0000,0000,,-Is that it? You want to fucking go? -Don't. Please don't!
+Dialogue: 0,1:00:07.27,1:00:09.69,Default,,0000,0000,0000,,-你想打架吗 -不要这样 拜托不要
+Dialogue: 0,1:00:09.77,1:00:12.23,EngText,,0000,0000,0000,,You want to go? Let's fucking go! You fucked my career!
+Dialogue: 0,1:00:09.77,1:00:12.23,Default,,0000,0000,0000,,想打就来啊 你毁了我的工作
+Dialogue: 0,1:00:12.32,1:00:14.70,EngText,,0000,0000,0000,,-Jake, go home! -No cop will ever talk to me again...
+Dialogue: 0,1:00:12.32,1:00:14.70,Default,,0000,0000,0000,,-杰克 回家 -你害警察不再跟我说话
+Dialogue: 0,1:00:14.78,1:00:15.82,EngText,,0000,0000,0000,,-Go home! -Because of you!
+Dialogue: 0,1:00:14.78,1:00:15.82,Default,,0000,0000,0000,,-回家 -去你的
+Dialogue: 0,1:00:15.90,1:00:17.99,EngText,,0000,0000,0000,,-Fuck you! I'll never trust a fucking source again! -You're gonna hurt yourself!
+Dialogue: 0,1:00:15.90,1:00:17.99,Default,,0000,0000,0000,,-我再也不信你的消息了 -你会伤到自己
+Dialogue: 0,1:00:18.07,1:00:19.16,EngText,,0000,0000,0000,,Please go home!
+Dialogue: 0,1:00:18.07,1:00:19.16,Default,,0000,0000,0000,,拜托你快点回家
+Dialogue: 0,1:00:19.24,1:00:20.74,EngText,,0000,0000,0000,,Wow, you guys are made for each other, you know that?
+Dialogue: 0,1:00:19.24,1:00:20.74,Default,,0000,0000,0000,,你们两个真是天造地设
+Dialogue: 0,1:00:20.83,1:00:23.75,EngText,,0000,0000,0000,,You make a great fucking couple. Fuck you!
+Dialogue: 0,1:00:20.83,1:00:23.75,Default,,0000,0000,0000,,郎才女貌 去你们的
+Dialogue: 0,1:00:25.71,1:00:26.92,EngText,,0000,0000,0000,,Oh, God.
+Dialogue: 0,1:00:25.71,1:00:26.92,Default,,0000,0000,0000,,天啊
+Dialogue: 0,1:00:36.38,1:00:39.66,Default,,0000,0000,0000,,我开拓那条管道好几年了 现在再也不能用了
+Dialogue: 0,1:00:41.14,1:00:42.18,Default,,0000,0000,0000,,我付钱请你保护我
+Dialogue: 0,1:00:42.76,1:00:44.31,Default,,0000,0000,0000,,可不是要你害我赔钱
+Dialogue: 0,1:00:44.39,1:00:46.18,Default,,0000,0000,0000,,我不是保护你了吗
+Dialogue: 0,1:00:47.31,1:00:51.31,Default,,0000,0000,0000,,我亲自叫他们仔细搜了
+Dialogue: 0,1:00:52.23,1:00:54.11,Default,,0000,0000,0000,,刻意避开你的宝贝
+Dialogue: 0,1:00:55.11,1:00:56.91,Default,,0000,0000,0000,,那条线报是对的
+Dialogue: 0,1:00:57.18,1:00:59.66,Default,,0000,0000,0000,,反正你的管道早就毁了
+Dialogue: 0,1:01:02.28,1:01:04.91,Default,,0000,0000,0000,,你只能去找新的
+Dialogue: 0,1:01:34.86,1:01:36.69,Default,,0000,0000,0000,,我保住了你的货
+Dialogue: 0,1:01:38.24,1:01:39.62,Default,,0000,0000,0000,,你就该感激涕零了
+Dialogue: 0,1:01:39.91,1:01:41.49,Default,,0000,0000,0000,,消息是从哪里来的
+Dialogue: 0,1:01:42.32,1:01:43.99,Default,,0000,0000,0000,,明调的外国人记者
+Dialogue: 0,1:01:45.33,1:01:47.33,Default,,0000,0000,0000,,他直接来找我
+Dialogue: 0,1:01:49.00,1:01:51.33,Default,,0000,0000,0000,,还把整件事写在报纸上
+Dialogue: 0,1:01:52.71,1:01:55.05,Default,,0000,0000,0000,,害我们警察颜面尽失
+Dialogue: 0,1:01:57.05,1:01:58.26,Default,,0000,0000,0000,,他叫什么名字
+Dialogue: 0,1:02:00.30,1:02:01.76,Default,,0000,0000,0000,,艾道斯汀
+Dialogue: 0,1:02:06.18,1:02:07.89,Default,,0000,0000,0000,,杰克艾道斯汀

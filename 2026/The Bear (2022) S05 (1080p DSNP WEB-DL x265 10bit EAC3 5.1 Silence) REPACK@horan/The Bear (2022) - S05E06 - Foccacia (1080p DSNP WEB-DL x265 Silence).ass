@@ -1,0 +1,545 @@
+﻿[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+ScaledBorderAndShadow: No
+PlayResX: 384
+PlayResY: 288
+Timer: 100.0000
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Microsoft YaHei,18,&H00ffffff,&H0000ffff,&H00000000,&H00000000,0,0,0,0,100.00,100.00,0.00,0.00,1,1.00,1.00,2,5,5,2,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:09.68,0:00:11.22,Default,,0000,0000,0000,,拜托 主厨们 要沟通\N{\fs12\Arial\i1}Please, chefs, I need communication.
+Dialogue: 0,0:00:11.31,0:00:12.93,Default,,0000,0000,0000,,-进度呢？ -10 20 30桌\N{\fs12\Arial\i1}- Where we at? - Ten. Twenty. Thirty.
+Dialogue: 0,0:00:13.03,0:00:14.36,Default,,0000,0000,0000,,-严重落后 -我们得换做法\N{\fs12\Arial\i1}- Dragging hard. - Gotta pivot.
+Dialogue: 0,0:00:14.45,0:00:15.58,Default,,0000,0000,0000,,-出菜 -小卡\N{\fs12\Arial\i1}- Hands. - Carm.
+Dialogue: 0,0:00:15.66,0:00:16.79,Default,,0000,0000,0000,,{\i1}我他妈得尽快弄好
+Dialogue: 0,0:00:17.29,0:00:18.29,Default,,0000,0000,0000,,-停 -干\N{\fs12\Arial\i1}Fuck.
+Dialogue: 0,0:00:18.38,0:00:19.75,Default,,0000,0000,0000,,拜托快出菜\N{\fs12\Arial\i1}Hands, please.
+Dialogue: 0,0:00:19.84,0:00:21.92,Default,,0000,0000,0000,,{\i1}干 我完蛋了
+Dialogue: 0,0:00:22.01,0:00:23.39,Default,,0000,0000,0000,,我准备出这三份香蕉了\N{\fs12\Arial\i1}I'm ready to walk these three bananas.
+Dialogue: 0,0:00:23.47,0:00:25.47,Default,,0000,0000,0000,,-等等 我们忙不过来 -还要多久？\N{\fs12\Arial\i1}- Hold. We got backed up, Chef. - How long?
+Dialogue: 0,0:00:25.57,0:00:26.57,Default,,0000,0000,0000,,-一分钟 -好\N{\fs12\Arial\i1}- A minute. - All right.
+Dialogue: 0,0:00:26.65,0:00:28.15,Default,,0000,0000,0000,,提娜 再划掉三份香蕉\N{\fs12\Arial\i1}Tina, scratch three more bananas.
+Dialogue: 0,0:00:28.23,0:00:29.90,Default,,0000,0000,0000,,-请出菜 -够了 够了\N{\fs12\Arial\i1}- Hands, please. - Enough, enough, enough.
+Dialogue: 0,0:00:29.99,0:00:31.58,Default,,0000,0000,0000,,-出菜 这里要出菜 -天啊\N{\fs12\Arial\i1}- Hands! Hands over here! - God.
+Dialogue: 0,0:00:32.17,0:00:34.34,Default,,0000,0000,0000,,-大伙 和牛的用量是多少？ -13桌\N{\fs12\Arial\i1}- Guys, how are we doing on the Wagyu? - Table 13.
+Dialogue: 0,0:00:34.42,0:00:36.13,Default,,0000,0000,0000,,我们快撑不住了\N{\fs12\Arial\i1}We are getting killed.
+Dialogue: 0,0:00:36.85,0:00:39.89,Default,,0000,0000,0000,,-和牛的用量是多少？ -有人要回答吗？\N{\fs12\Arial\i1}- How are we doing on Wagyu? - Is someone gonna answer that?
+Dialogue: 0,0:00:39.98,0:00:41.81,Default,,0000,0000,0000,,小娜 我要做几份？\N{\fs12\Arial\i1}Nat, Nat, what's my count?
+Dialogue: 0,0:00:41.90,0:00:44.31,Default,,0000,0000,0000,,-主厨 我需要答案 -五份 主厨 五份\N{\fs12\Arial\i1}- Chefs, I need an answer. - Five all day, Chef. Five.
+Dialogue: 0,0:00:44.41,0:00:46.49,Default,,0000,0000,0000,,-和牛需要六份 -五份？六份？六份\N{\fs12\Arial\i1}- We need six on Wag. Six. - Yeah? Five? Six? Six.
+Dialogue: 0,0:00:46.58,0:00:51.54,Default,,0000,0000,0000,,小提 扣掉六份和牛跟一块帕玛森 可以帮我出菜吗？\N{\fs12\Arial\i1}T, we're down six Wagyu and also a Parm brick. Can I get hands, please?
+Dialogue: 0,0:00:51.64,0:00:52.64,Default,,0000,0000,0000,,谢谢 主厨\N{\fs12\Arial\i1}Thanks, Chef.
+Dialogue: 0,0:00:52.72,0:00:55.76,Default,,0000,0000,0000,,好 大伙 请注意音量好吗？\N{\fs12\Arial\i1}Okay, guys, please, can we watch our volume?
+Dialogue: 0,0:00:55.86,0:00:58.32,Default,,0000,0000,0000,,我发现我现在也在大吼\N{\fs12\Arial\i1}I-I-I realize that I'm also yelling right now.
+Dialogue: 0,0:00:58.41,0:01:00.20,Default,,0000,0000,0000,,-主厨 -但小声一点\N{\fs12\Arial\i1}- Chef! - But quieter.
+Dialogue: 0,0:01:00.29,0:01:01.29,Default,,0000,0000,0000,,-主厨 -谢谢\N{\fs12\Arial\i1}- Chef. - Thank you.
+Dialogue: 0,0:01:01.37,0:01:02.37,Default,,0000,0000,0000,,主厨 35桌\N{\fs12\Arial\i1}Chef, table 35.
+Dialogue: 0,0:01:02.46,0:01:04.00,Default,,0000,0000,0000,,-什么？这是什么？ -35桌\N{\fs12\Arial\i1}- What? What is this? - It's table 35.
+Dialogue: 0,0:01:04.09,0:01:05.09,Default,,0000,0000,0000,,为什么？\N{\fs12\Arial\i1}Uh, for what?
+Dialogue: 0,0:01:05.18,0:01:06.68,Default,,0000,0000,0000,,-洁丝 你知道吗？ -不知道\N{\fs12\Arial\i1}- Jess, are you aware of this? - No, Chef.
+Dialogue: 0,0:01:06.77,0:01:08.23,Default,,0000,0000,0000,,-里奇给的惊喜 -什么？\N{\fs12\Arial\i1}- A surprise from Richie. - What?
+Dialogue: 0,0:01:08.31,0:01:10.06,Default,,0000,0000,0000,,我们都不知道 你得先问我们\N{\fs12\Arial\i1}We weren't aware of this. You have to go through us.
+Dialogue: 0,0:01:10.15,0:01:11.15,Default,,0000,0000,0000,,里奇要求的\N{\fs12\Arial\i1}Richie asked for it.
+Dialogue: 0,0:01:11.24,0:01:13.36,Default,,0000,0000,0000,,好 但我们不知道 所以你得告诉我们\N{\fs12\Arial\i1}Okay, but we didn't know, so you have to tell us.
+Dialogue: 0,0:01:13.46,0:01:14.50,Default,,0000,0000,0000,,-好 -老兄\N{\fs12\Arial\i1}- Okay. - Dude.
+Dialogue: 0,0:01:14.58,0:01:15.62,Default,,0000,0000,0000,,我明白 好\N{\fs12\Arial\i1}I understand. Yes, okay.
+Dialogue: 0,0:01:15.71,0:01:17.62,Default,,0000,0000,0000,,-小提 再扣一份和牛 和牛？ -后面\N{\fs12\Arial\i1}- T, we're down another Wagyu. - Wagyu.
+Dialogue: 0,0:01:17.72,0:01:19.92,Default,,0000,0000,0000,,-靠 不要 -对\N{\fs12\Arial\i1}- Oh, shit. No. - Yes.
+Dialogue: 0,0:01:20.02,0:01:22.18,Default,,0000,0000,0000,,路卡 你能过来帮小娜吗？\N{\fs12\Arial\i1}Luca, can you please come over and help Nat?
+Dialogue: 0,0:01:22.27,0:01:23.27,Default,,0000,0000,0000,,-是 主厨 -谢谢\N{\fs12\Arial\i1}- Yes, Chef. - Thank you.
+Dialogue: 0,0:01:23.35,0:01:24.98,Default,,0000,0000,0000,,谢谢 路卡 这些得赶快出菜\N{\fs12\Arial\i1}Thank you, Luca. These gotta walk soon.
+Dialogue: 0,0:01:25.07,0:01:27.28,Default,,0000,0000,0000,,主厨 我先说一声 我会开始少倒酒\N{\fs12\Arial\i1}Chef, just so you're aware, I'm gonna start pouring a little less
+Dialogue: 0,0:01:27.37,0:01:28.79,Default,,0000,0000,0000,,因为客人都在闲聊\N{\fs12\Arial\i1}because people are hanging out over there,
+Dialogue: 0,0:01:28.87,0:01:31.08,Default,,0000,0000,0000,,-我需要那些桌子 -很好 我喜欢 谢谢\N{\fs12\Arial\i1}- and I need those tables. - Great, I love that. Thank you.
+Dialogue: 0,0:01:31.17,0:01:33.26,Default,,0000,0000,0000,,我五分钟前就需要三张桌子了\N{\fs12\Arial\i1}I need three tables, like, five minutes ago!
+Dialogue: 0,0:01:33.34,0:01:34.71,Default,,0000,0000,0000,,音量 音量\N{\fs12\Arial\i1}Volume, volume, volume, volume.
+Dialogue: 0,0:01:34.81,0:01:36.22,Default,,0000,0000,0000,,我们得快点 冲刺模式\N{\fs12\Arial\i1}Yo, we gotta go. Sprint mode, sprint mode…
+Dialogue: 0,0:01:36.31,0:01:38.39,Default,,0000,0000,0000,,-好 小声点 -好 我知道 好\N{\fs12\Arial\i1}- Yeah, okay. Volume down. - Yeah, yeah, I got you. Okay.
+Dialogue: 0,0:01:38.48,0:01:40.98,Default,,0000,0000,0000,,-进度如何？ -完全赶不上 主厨\N{\fs12\Arial\i1}- Uh, where are we at? - Nowhere close to being caught up, Chef.
+Dialogue: 0,0:01:41.08,0:01:44.16,Default,,0000,0000,0000,,-好极了 很好 -六点半的客人也会迟到\N{\fs12\Arial\i1}- Great. Good. - And the 6:30s are gonna be late too.
+Dialogue: 0,0:01:44.25,0:01:45.96,Default,,0000,0000,0000,,-我不想拐弯抹角 -很好\N{\fs12\Arial\i1}- I'm not gonna pull any punches. - Perfect.
+Dialogue: 0,0:01:46.05,0:01:48.67,Default,,0000,0000,0000,,外头开始有火气了 但我们没事\N{\fs12\Arial\i1}It's getting spicy out there. We're good, though. We're good.
+Dialogue: 0,0:01:48.76,0:01:50.89,Default,,0000,0000,0000,,-表弟 和牛好了没？ -快好了\N{\fs12\Arial\i1}- Yo, cousin, what's up with the Wagyu? - Almost there.
+Dialogue: 0,0:01:50.98,0:01:54.86,Default,,0000,0000,0000,,小声点 口头交办 不行 你得按流程来 我们要知道状况\N{\fs12\Arial\i1}Hey, volume down. And the verbals… can't. You gotta go through us. We need to know.
+Dialogue: 0,0:01:54.95,0:01:57.12,Default,,0000,0000,0000,,-我只是想快点 辛妮 -好 谢谢\N{\fs12\Arial\i1}- I'm just trying to hurry, Sydney. - Okay, I appreciate it.
+Dialogue: 0,0:01:57.20,0:01:58.91,Default,,0000,0000,0000,,-我也想快点 -我落后了 好吗？\N{\fs12\Arial\i1}- I'm also trying to hurry. - I'm behind, all right?
+Dialogue: 0,0:01:59.00,0:02:01.25,Default,,0000,0000,0000,,-我不知道该说什么 -老兄 我们都落后\N{\fs12\Arial\i1}- I don't know what to tell you. - Dude, all of us are behind.
+Dialogue: 0,0:02:01.35,0:02:02.89,Default,,0000,0000,0000,,我在带领厨房 你得帮忙\N{\fs12\Arial\i1}I'm leading this kitchen. I need your help.
+Dialogue: 0,0:02:02.97,0:02:05.43,Default,,0000,0000,0000,,-我不想跟你争面子 -跟面子无关\N{\fs12\Arial\i1}- I don't wanna get into an ego thing. - It's not an ego thing.
+Dialogue: 0,0:02:05.52,0:02:08.44,Default,,0000,0000,0000,,老兄 很抱歉打断你说话 请别打断我说话\N{\fs12\Arial\i1}Dude, I'm sorry that I spoke over you. Please don't speak over me. Dude.
+Dialogue: 0,0:02:08.53,0:02:10.12,Default,,0000,0000,0000,,好 这是吵架吗？这样好吗？\N{\fs12\Arial\i1}Okay. Is this fighting? Is this nice? What are we--
+Dialogue: 0,0:02:10.20,0:02:12.37,Default,,0000,0000,0000,,这就是组织 沟通\N{\fs12\Arial\i1}I think this is organization. Communication.
+Dialogue: 0,0:02:12.46,0:02:16.50,Default,,0000,0000,0000,,好 收到 主厨 很抱歉 七桌落后了\N{\fs12\Arial\i1}Okay. Heard, heard, Chef, I'm sorry. Uh, seven is dragging.
+Dialogue: 0,0:02:16.59,0:02:18.05,Default,,0000,0000,0000,,-七桌落后了 -七桌是和牛\N{\fs12\Arial\i1}- Seven is dragging, Chef. - Seven is Wagyu.
+Dialogue: 0,0:02:18.14,0:02:20.59,Default,,0000,0000,0000,,我们会尽力为你把和牛做得更好 好吗？\N{\fs12\Arial\i1}We will do our best to be better at Wagyu for you, okay?
+Dialogue: 0,0:02:20.69,0:02:22.19,Default,,0000,0000,0000,,-谢谢 -很抱歉\N{\fs12\Arial\i1}- Thank you. - I'm sorry.
+Dialogue: 0,0:02:22.82,0:02:24.95,Default,,0000,0000,0000,,-姐妹 谢谢主厨 -谢谢\N{\fs12\Arial\i1}- Homey. Thank you, Chef. - Thank you.
+Dialogue: 0,0:02:25.46,0:02:26.46,Default,,0000,0000,0000,,谢谢\N{\fs12\Arial\i1}Thank you.
+Dialogue: 0,0:02:26.54,0:02:27.62,Default,,0000,0000,0000,,好 要死了\N{\fs12\Arial\i1}All right. Fuck me.
+Dialogue: 0,0:02:27.71,0:02:31.33,Default,,0000,0000,0000,,好 你们还好吗？你们有勃根地吧？\N{\fs12\Arial\i1}Okay. Are you guys good? You got Burgundy, right?
+Dialogue: 0,0:02:31.43,0:02:33.09,Default,,0000,0000,0000,,你们还好吗？大家都到了？\N{\fs12\Arial\i1}You guys good, good, good? Everyone's all right here?
+Dialogue: 0,0:02:33.19,0:02:34.98,Default,,0000,0000,0000,,很好 谢谢\N{\fs12\Arial\i1}Oh, yes. Thank you.
+Dialogue: 0,0:02:36.40,0:02:38.57,Default,,0000,0000,0000,,好 要死了 要死了\N{\fs12\Arial\i1}Okay, fuck me, fuck me, fuck me.
+Dialogue: 0,0:02:38.65,0:02:40.45,Default,,0000,0000,0000,,要死了\N{\fs12\Arial\i1}Fuck me.
+Dialogue: 0,0:02:40.54,0:02:41.83,Default,,0000,0000,0000,,-还好吗 盖瑞特？ -很好\N{\fs12\Arial\i1}- How are we doing, Garrett? - Hey, good.
+Dialogue: 0,0:02:41.91,0:02:43.04,Default,,0000,0000,0000,,我在跟这些好客人说\N{\fs12\Arial\i1}I was talking to these lovely guests.
+Dialogue: 0,0:02:43.13,0:02:45.42,Default,,0000,0000,0000,,很感谢你们的耐心 还要再等一下\N{\fs12\Arial\i1}And I'm so appreciative of your time. It's gonna be a little bit longer.
+Dialogue: 0,0:02:45.51,0:02:48.17,Default,,0000,0000,0000,,-真的很感谢 -对 非常感谢\N{\fs12\Arial\i1}- I'm so appreciative of it. - Yes, yes, tremendous.
+Dialogue: 0,0:02:48.27,0:02:51.31,Default,,0000,0000,0000,,卡希尔医师 我们很快就会让你们入座\N{\fs12\Arial\i1}Dr. Cahill, we are gonna get you seated
+Dialogue: 0,0:02:51.40,0:02:54.24,Default,,0000,0000,0000,,享用这顿特别的纪念日晚餐\N{\fs12\Arial\i1}for this special anniversary dinner very, very soon.
+Dialogue: 0,0:02:54.33,0:02:56.45,Default,,0000,0000,0000,,你怎么知道我们的名字？\N{\fs12\Arial\i1}How'd you… How'd know our name?
+Dialogue: 0,0:02:56.55,0:02:58.34,Default,,0000,0000,0000,,告诉我25年婚姻的秘诀\N{\fs12\Arial\i1}Well, tell me the secret to 25 years of marriage,
+Dialogue: 0,0:02:58.42,0:02:59.71,Default,,0000,0000,0000,,我就分享我的秘诀\N{\fs12\Arial\i1}and I'll tell you my secrets.
+Dialogue: 0,0:02:59.80,0:03:01.63,Default,,0000,0000,0000,,-再等我们一下 -好\N{\fs12\Arial\i1}- Just bear with us one more second. - Okay.
+Dialogue: 0,0:03:01.72,0:03:02.72,Default,,0000,0000,0000,,-盖瑞特 -是\N{\fs12\Arial\i1}- Yo, Garrett. - Yes.
+Dialogue: 0,0:03:02.81,0:03:05.64,Default,,0000,0000,0000,,-这场雨是怎样？ -听说还要下三 四\N{\fs12\Arial\i1}- What the fuck is up with the rain? - They said three or four more--
+Dialogue: 0,0:03:05.73,0:03:07.78,Default,,0000,0000,0000,,-分钟？几吋？好吧 -几分钟\N{\fs12\Arial\i1}- Minutes? Inches? Okay, all right. - Minutes, minutes, minutes.
+Dialogue: 0,0:03:07.87,0:03:09.45,Default,,0000,0000,0000,,要怎么处理这个？\N{\fs12\Arial\i1}Hey, hey, well, what are we gonna do about this?
+Dialogue: 0,0:03:09.54,0:03:10.54,Default,,0000,0000,0000,,我们要创造一张桌子\N{\fs12\Arial\i1}We're gonna create a table.
+Dialogue: 0,0:03:10.63,0:03:12.71,Default,,0000,0000,0000,,-怎么做？说啊 怎么做？ -魔法 宝贝 魔法\N{\fs12\Arial\i1}- How? Tell me how. How? How? - Magic, baby. Magic. Magic.
+Dialogue: 0,0:03:12.80,0:03:14.71,Default,,0000,0000,0000,,-尼尔 -我完全忙不过来\N{\fs12\Arial\i1}- Yo, Neil. - I am getting dusted right now,
+Dialogue: 0,0:03:14.81,0:03:17.18,Default,,0000,0000,0000,,-进度严重落后 -你很棒 你很完美\N{\fs12\Arial\i1}- and I'm so behind. - You're great. You're perfect.
+Dialogue: 0,0:03:17.27,0:03:19.48,Default,,0000,0000,0000,,去楼下 把牌桌搬上来\N{\fs12\Arial\i1}Go downstairs, get the card table, bring it upstairs.
+Dialogue: 0,0:03:19.57,0:03:20.57,Default,,0000,0000,0000,,-快去 -什么？哪里？\N{\fs12\Arial\i1}- Go. - What? Where?
+Dialogue: 0,0:03:20.66,0:03:22.37,Default,,0000,0000,0000,,楼下的牌桌 搬到楼上来\N{\fs12\Arial\i1}Card table downstairs. Make it happen upstairs.
+Dialogue: 0,0:03:22.45,0:03:23.45,Default,,0000,0000,0000,,-快走 -主厨\N{\fs12\Arial\i1}- Go. Go. - Chef.
+Dialogue: 0,0:03:24.63,0:03:27.25,Default,,0000,0000,0000,,-走错边了 好 -要死了 干\N{\fs12\Arial\i1}- Wrong way. Okay. - Fuck me. Fuck me.
+Dialogue: 0,0:03:27.89,0:03:31.97,Default,,0000,0000,0000,,狄先生 你们好吗？ 期待即将上桌的新菜色吗？\N{\fs12\Arial\i1}Oh! Mr. D, how are you guys doing? You psyched for this new course coming up?
+Dialogue: 0,0:03:32.06,0:03:33.15,Default,,0000,0000,0000,,-对 应该吧 -好\N{\fs12\Arial\i1}- Yeah, I think so. I mean… - Yeah.
+Dialogue: 0,0:03:33.23,0:03:36.19,Default,,0000,0000,0000,,- 我们等了一阵子 -不 我知道 是我不好\N{\fs12\Arial\i1}- …we've been waiting for a little bit. - No, I'm aware. That's my fault.
+Dialogue: 0,0:03:36.28,0:03:38.45,Default,,0000,0000,0000,,我道歉 但我想你们会很兴奋\N{\fs12\Arial\i1}I apologize. Uh, but I think you're gonna be psyched.
+Dialogue: 0,0:03:38.54,0:03:40.92,Default,,0000,0000,0000,,他们今晚为你们做了特别的东西\N{\fs12\Arial\i1}They're making genius… you know, something pretty special for you tonight.
+Dialogue: 0,0:03:41.00,0:03:43.33,Default,,0000,0000,0000,,-真的吗？是什么？ -好 我不能说\N{\fs12\Arial\i1}- Really? What are you making? - All right, well, I can't tell.
+Dialogue: 0,0:03:43.43,0:03:45.43,Default,,0000,0000,0000,,但别走开 你们会知道的\N{\fs12\Arial\i1}- But just stick around. You'll find out. - Special?
+Dialogue: 0,0:03:45.52,0:03:47.94,Default,,0000,0000,0000,,那款阿里哥蝶怎么样？超好喝\N{\fs12\Arial\i1}How's that Aligoté, hmm? Banger.
+Dialogue: 0,0:03:49.70,0:03:51.11,Default,,0000,0000,0000,,全部都得出菜\N{\fs12\Arial\i1}Anything and everything. We gotta walk,
+Dialogue: 0,0:03:51.20,0:03:52.36,Default,,0000,0000,0000,,-而且要快 -是 主厨\N{\fs12\Arial\i1}- and we gotta walk fast. - Yes, Chef!
+Dialogue: 0,0:03:52.46,0:03:56.08,Default,,0000,0000,0000,,35桌的第六道菜已经等了15分钟\N{\fs12\Arial\i1}Yo, table 35's been waiting fifteen minutes for six.
+Dialogue: 0,0:03:56.18,0:03:58.63,Default,,0000,0000,0000,,-拜托快出菜 我求求你 -里奇\N{\fs12\Arial\i1}- Please, bump it. I'm begging you. - Richie…
+Dialogue: 0,0:03:58.73,0:04:00.81,Default,,0000,0000,0000,,好吧 你听到了 谢谢 你很棒\N{\fs12\Arial\i1}Yeah, okay. You heard him. Thank you. You're great.
+Dialogue: 0,0:04:00.89,0:04:02.89,Default,,0000,0000,0000,,-还有 我们需要惊喜 -你会害死我\N{\fs12\Arial\i1}- Also, we need a surprise. - You're killing me.
+Dialogue: 0,0:04:02.99,0:04:05.11,Default,,0000,0000,0000,,两口 好嘛 两口惊喜\N{\fs12\Arial\i1}Two bites. Come on. Two bites. Surprise.
+Dialogue: 0,0:04:05.20,0:04:08.07,Default,,0000,0000,0000,,-小卡 两口 由你决定 -主厨\N{\fs12\Arial\i1}- Carm, uh, two bites. Dealer's choice. - Chef.
+Dialogue: 0,0:04:08.16,0:04:10.33,Default,,0000,0000,0000,,-好耶 我爱死了 -安静\N{\fs12\Arial\i1}- Yes! I love this shit. - Get down.
+Dialogue: 0,0:04:10.42,0:04:11.42,Default,,0000,0000,0000,,-马可斯主厨 -在\N{\fs12\Arial\i1}- Chef Marcus. - Yo.
+Dialogue: 0,0:04:11.51,0:04:13.76,Default,,0000,0000,0000,,-你有瓦片酥吗？ -也许有 你需要什么？\N{\fs12\Arial\i1}- Tuile, do you have any? - Uh, maybe. What you need?
+Dialogue: 0,0:04:13.85,0:04:16.60,Default,,0000,0000,0000,,我想想 两口\N{\fs12\Arial\i1}Uh, let me think, two bites.
+Dialogue: 0,0:04:16.69,0:04:19.94,Default,,0000,0000,0000,,诺玛笔记本 纳帕笔记本 70页\N{\fs12\Arial\i1}Uh, Noma Journal, Napa Journal, uh, page 70.
+Dialogue: 0,0:04:20.50,0:04:22.37,Default,,0000,0000,0000,,-知道了 小提主厨 -在\N{\fs12\Arial\i1}- Got you. Yo, Chef T. - Yes.
+Dialogue: 0,0:04:22.45,0:04:23.79,Default,,0000,0000,0000,,我们还剩什么鱼？\N{\fs12\Arial\i1}What kind of fish we got left?
+Dialogue: 0,0:04:23.88,0:04:26.59,Default,,0000,0000,0000,,昨天员工餐的烟熏鲑鱼\N{\fs12\Arial\i1}Uh, smoked salmon from yesterday's family.
+Dialogue: 0,0:04:27.14,0:04:28.97,Default,,0000,0000,0000,,-我们接受 -好 主厨\N{\fs12\Arial\i1}- We accept. - Okay, Chef.
+Dialogue: 0,0:04:29.06,0:04:30.60,Default,,0000,0000,0000,,怎么回事？我看到你了\N{\fs12\Arial\i1}What's happening? What's happening? I see you.
+Dialogue: 0,0:04:30.69,0:04:32.82,Default,,0000,0000,0000,,我老是看到你 你在干嘛？为什么？\N{\fs12\Arial\i1}I always see you. What are you doing? Why?
+Dialogue: 0,0:04:33.58,0:04:36.12,Default,,0000,0000,0000,,我晚点再解释 我发誓 大伙 听好 集合\N{\fs12\Arial\i1}I'll explain later, I swear to God. Guys, listen up, huddle up.
+Dialogue: 0,0:04:36.21,0:04:38.30,Default,,0000,0000,0000,,好 盖瑞特 里奇 查克都就位了\N{\fs12\Arial\i1}Okay. Garrett, Richie, and Chuckie are all in position.
+Dialogue: 0,0:04:38.38,0:04:39.55,Default,,0000,0000,0000,,他们在等我的信号\N{\fs12\Arial\i1}They're waiting for my signal.
+Dialogue: 0,0:04:39.64,0:04:41.64,Default,,0000,0000,0000,,我们这次动作要很快\N{\fs12\Arial\i1}Okay, we're gonna move very quickly on this one.
+Dialogue: 0,0:04:41.72,0:04:44.89,Default,,0000,0000,0000,,我穿过门 你们跟紧 我拍肩膀 东西就放下\N{\fs12\Arial\i1}I move through the door, you stay close. I tap my shoulder, you drop it.
+Dialogue: 0,0:04:44.98,0:04:46.02,Default,,0000,0000,0000,,-明白吗？ -主厨\N{\fs12\Arial\i1}- Understood? - Chef.
+Dialogue: 0,0:04:46.11,0:04:47.27,Default,,0000,0000,0000,,-走吧 -天啊\N{\fs12\Arial\i1}- Let's go. - Oh, boy.
+Dialogue: 0,0:04:51.42,0:04:52.50,Default,,0000,0000,0000,,很好\N{\fs12\Arial\i1}Got you, got you.
+Dialogue: 0,0:04:56.73,0:04:58.69,Default,,0000,0000,0000,,慢慢来 等一下\N{\fs12\Arial\i1}Slowly. Wait a little while.
+Dialogue: 0,0:04:58.77,0:04:59.77,Default,,0000,0000,0000,,注意后面\N{\fs12\Arial\i1}Behind you.
+Dialogue: 0,0:05:01.03,0:05:02.45,Default,,0000,0000,0000,,看看这个\N{\fs12\Arial\i1}Check this out.
+Dialogue: 0,0:05:03.49,0:05:06.07,Default,,0000,0000,0000,,好 从这边绕过来\N{\fs12\Arial\i1}All right, you just come around this way here.
+Dialogue: 0,0:05:07.47,0:05:12.22,Default,,0000,0000,0000,,来吧 全场最棒的座位 请坐\N{\fs12\Arial\i1}Here we go. Best seat in the house. There you are.
+Dialogue: 0,0:05:13.48,0:05:17.73,Default,,0000,0000,0000,,好 盖瑞马上就来 他会帮两位点饮料\N{\fs12\Arial\i1}Okay. Now Gary's gonna be right over. He's gonna get you started on some drinks.
+Dialogue: 0,0:05:18.42,0:05:21.33,Default,,0000,0000,0000,,那么 感谢你们耐心等候\N{\fs12\Arial\i1}In the meantime, thank you so much for your patience.
+Dialogue: 0,0:05:21.43,0:05:23.55,Default,,0000,0000,0000,,感激不尽 失陪\N{\fs12\Arial\i1}Really appreciate you guys. Salut.
+Dialogue: 0,0:05:23.63,0:05:25.26,Default,,0000,0000,0000,,-谢谢 -好 很好\N{\fs12\Arial\i1}- Thank you. - All right. Good.
+Dialogue: 0,0:05:27.60,0:05:29.10,Default,,0000,0000,0000,,好\N{\fs12\Arial\i1}Okay. Okay.
+Dialogue: 0,0:05:37.85,0:05:39.27,Default,,0000,0000,0000,,两分钟 主厨\N{\fs12\Arial\i1}Two minutes, chefs.
+Dialogue: 0,0:05:39.35,0:05:40.56,Default,,0000,0000,0000,,-雷尼 好了吗？ -好了 主厨\N{\fs12\Arial\i1}- Rene, we good? - We're good, Chef.
+Dialogue: 0,0:05:40.64,0:05:42.68,Default,,0000,0000,0000,,-出菜到10 20 30桌 -请给我餐巾纸\N{\fs12\Arial\i1}- Walking 10, 20, 30. - Napkin, please.
+Dialogue: 0,0:05:42.78,0:05:44.86,Default,,0000,0000,0000,,小提 你能来这里帮忙吗？\N{\fs12\Arial\i1}T, can you come out and help over here, please?
+Dialogue: 0,0:05:44.94,0:05:47.15,Default,,0000,0000,0000,,-雷尼 有桌面要摆设 -马上来\N{\fs12\Arial\i1}- Rene, I need fresh setups. - Yeah, I'm on it.
+Dialogue: 0,0:05:47.25,0:05:49.29,Default,,0000,0000,0000,,-小卡 要帮你出菜吗？ -我来\N{\fs12\Arial\i1}- Carm, you need hands? - I got it. I got it.
+Dialogue: 0,0:05:49.38,0:05:51.46,Default,,0000,0000,0000,,-主厨 -该死 表弟\N{\fs12\Arial\i1}- Chef. - Goddamn, cousin.
+Dialogue: 0,0:05:51.55,0:05:54.71,Default,,0000,0000,0000,,-这是法式 -不用 我知道它是什么\N{\fs12\Arial\i1}- This is a play on the French-- - Oh, no, no, no, I know what it is.
+Dialogue: 0,0:05:57.44,0:05:59.07,Default,,0000,0000,0000,,好 出菜\N{\fs12\Arial\i1}Okay. Hands.
+Dialogue: 0,0:06:00.95,0:06:03.37,Default,,0000,0000,0000,,加油\N{\fs12\Arial\i1}Let's go!
+Dialogue: 0,0:06:06.22,0:06:10.85,Default,,0000,0000,0000,,好 各位朋友与家人 很抱歉让你们久等\N{\fs12\Arial\i1}Okay, friends and famiglia, you guys, I'm so sorry about the wait.
+Dialogue: 0,0:06:10.94,0:06:13.36,Default,,0000,0000,0000,,我想 我希望会值得\N{\fs12\Arial\i1}I think… I hope it's gonna be worthwhile.
+Dialogue: 0,0:06:13.45,0:06:17.20,Default,,0000,0000,0000,,这是向纳帕的兄弟致意之作 史上最强的汤凯\N{\fs12\Arial\i1}This right here, this is a nod to the homey in Napa, the GOAT, TK.
+Dialogue: 0,0:06:17.29,0:06:19.92,Default,,0000,0000,0000,,这是鲑鱼脆卷 搭配莳萝点缀\N{\fs12\Arial\i1}This is a salmon coronet finished with dill.
+Dialogue: 0,0:06:20.01,0:06:22.39,Default,,0000,0000,0000,,一口吃下去 就像咸的冰淇淋\N{\fs12\Arial\i1}You eat it in one bite. It's like a savory ice cream.
+Dialogue: 0,0:06:22.47,0:06:25.14,Default,,0000,0000,0000,,还有 这件事别张扬\N{\fs12\Arial\i1}Also, keeping on the QT here,
+Dialogue: 0,0:06:25.23,0:06:27.44,Default,,0000,0000,0000,,今晚只有你们能享用它 好吗？\N{\fs12\Arial\i1}you guys are the only ones enjoying this tonight, okay?
+Dialogue: 0,0:06:27.99,0:06:28.99,Default,,0000,0000,0000,,吃吧 宝贝\N{\fs12\Arial\i1}Mangia, baby.
+Dialogue: 0,0:06:29.07,0:06:30.37,Default,,0000,0000,0000,,-谢谢 -谢谢\N{\fs12\Arial\i1}Thank you.
+Dialogue: 0,0:06:31.67,0:06:33.63,Default,,0000,0000,0000,,好 搞定一桌了 还需要两桌\N{\fs12\Arial\i1}All right, I got one table down. I still need two.
+Dialogue: 0,0:06:33.72,0:06:36.14,Default,,0000,0000,0000,,-新的那桌叫什么？ -22桌\N{\fs12\Arial\i1}- What are we calling the new table? - Twenty-two.
+Dialogue: 0,0:06:36.22,0:06:39.34,Default,,0000,0000,0000,,-那22桌要叫什么？ -22号半\N{\fs12\Arial\i1}- Then what are we calling table 22? - Twenty-two and a half.
+Dialogue: 0,0:06:39.44,0:06:41.60,Default,,0000,0000,0000,,-你没取消任何订位吧？ -盖瑞\N{\fs12\Arial\i1}- You didn't cancel anyone, did you? - Gary.
+Dialogue: 0,0:06:42.32,0:06:43.86,Default,,0000,0000,0000,,-拜托 -收到\N{\fs12\Arial\i1}- Please. - Heard.
+Dialogue: 0,0:06:44.62,0:06:48.17,Default,,0000,0000,0000,,-现在不是时候 吉米 -我要去办公室见汤玛斯先生\N{\fs12\Arial\i1}- Not the best time, Jimmy. - I'm meeting Mr. Thomas in the office.
+Dialogue: 0,0:06:48.26,0:06:50.43,Default,,0000,0000,0000,,-谁？好 好啊 -吉米叔叔\N{\fs12\Arial\i1}- Who? Okay, sure. - Hey, Uncle J.
+Dialogue: 0,0:06:51.94,0:06:54.23,Default,,0000,0000,0000,,真奇怪 它们刚刚还在的\N{\fs12\Arial\i1}So weird. They were right here.
+Dialogue: 0,0:06:54.32,0:06:56.15,Default,,0000,0000,0000,,-几根？ -五根 五根汤匙\N{\fs12\Arial\i1}- How many? - Five. Five spoons.
+Dialogue: 0,0:06:56.24,0:06:57.70,Default,,0000,0000,0000,,-现在都不见了 -好\N{\fs12\Arial\i1}- And now they're just, like, gone. - Okay.
+Dialogue: 0,0:06:57.79,0:07:00.12,Default,,0000,0000,0000,,我们得在半小时内 为订七点的客人清出桌子\N{\fs12\Arial\i1}We have a half hour to clear the tables for the 7:00 reservations.
+Dialogue: 0,0:07:00.21,0:07:01.25,Default,,0000,0000,0000,,对 我知道\N{\fs12\Arial\i1}Yeah, I'm aware.
+Dialogue: 0,0:07:01.34,0:07:05.72,Default,,0000,0000,0000,,我可以把分量做得比现在更小\N{\fs12\Arial\i1}I-I mean, I can make portions even smaller than they are already.
+Dialogue: 0,0:07:05.81,0:07:07.77,Default,,0000,0000,0000,,-好 -需要什么吗 主厨？\N{\fs12\Arial\i1}- Yeah, okay. - You need anything, Chef?
+Dialogue: 0,0:07:07.86,0:07:09.49,Default,,0000,0000,0000,,-对 拜托你\N{\fs12\Arial\i1}Oh, uh… Yes, please,
+Dialogue: 0,0:07:09.57,0:07:12.36,Default,,0000,0000,0000,,-垃圾有点... -对 很恶心\N{\fs12\Arial\i1}- the garbage, it's kind of… - Oh, yeah. It's disgusting, yeah.
+Dialogue: 0,0:07:12.45,0:07:13.70,Default,,0000,0000,0000,,-主厨 -谢谢\N{\fs12\Arial\i1}- Chef. - Thank you.
+Dialogue: 0,0:07:13.79,0:07:15.20,Default,,0000,0000,0000,,请出菜\N{\fs12\Arial\i1}Hands, please.
+Dialogue: 0,0:07:19.10,0:07:22.47,Default,,0000,0000,0000,,你在外面还好吗？对\N{\fs12\Arial\i1}- You okay out here? - Oh, hey.
+Dialogue: 0,0:07:22.57,0:07:25.40,Default,,0000,0000,0000,,我爱垃圾 所以还好\N{\fs12\Arial\i1}Yeah. You know, I love garbage, so yeah.
+Dialogue: 0,0:07:26.41,0:07:30.12,Default,,0000,0000,0000,,而且里奇说雨停了要通知他\N{\fs12\Arial\i1}And, uh, Richie told me, uh, to come tell him when it stops raining,
+Dialogue: 0,0:07:30.21,0:07:32.88,Default,,0000,0000,0000,,所以我还有那项任务 还不错\N{\fs12\Arial\i1}so I got that going for me which is nice, so.
+Dialogue: 0,0:07:32.97,0:07:34.10,Default,,0000,0000,0000,,很好\N{\fs12\Arial\i1}Cool.
+Dialogue: 0,0:07:34.60,0:07:36.85,Default,,0000,0000,0000,,-出菜 -感觉怎么样？\N{\fs12\Arial\i1}- Hands. - So what's the vibe?
+Dialogue: 0,0:07:36.94,0:07:39.02,Default,,0000,0000,0000,,-什么感觉？ -就是感觉啊\N{\fs12\Arial\i1}- What vibe? - You know, the vibe.
+Dialogue: 0,0:07:39.83,0:07:41.37,Default,,0000,0000,0000,,-什么感觉？ -里奇\N{\fs12\Arial\i1}- What vibe? - Richie.
+Dialogue: 0,0:07:42.96,0:07:45.75,Default,,0000,0000,0000,,-我 什么意思？ -好\N{\fs12\Arial\i1}- Oh, um… I… What do you mean? - Okay.
+Dialogue: 0,0:07:45.85,0:07:47.18,Default,,0000,0000,0000,,你觉得有感觉吗？\N{\fs12\Arial\i1}Was there, like, a vibe?
+Dialogue: 0,0:07:48.35,0:07:49.97,Default,,0000,0000,0000,,因为有时候会有感觉\N{\fs12\Arial\i1}'Cause, like, sometimes, like, there is a vibe,
+Dialogue: 0,0:07:50.06,0:07:51.77,Default,,0000,0000,0000,,但我不知道是不是真的有感觉\N{\fs12\Arial\i1}but, like, I don't know if it actually is a vibe.
+Dialogue: 0,0:07:51.86,0:07:52.86,Default,,0000,0000,0000,,你们会交往吗？\N{\fs12\Arial\i1}Is that gonna be, like, a thing?
+Dialogue: 0,0:07:52.95,0:07:54.57,Default,,0000,0000,0000,,-好 我只是 -帮我出菜好吗？\N{\fs12\Arial\i1}- Yeah, I just… - Can I get hands, please?
+Dialogue: 0,0:07:54.66,0:07:57.07,Default,,0000,0000,0000,,-我专注在订七点的客人上 -你才没有\N{\fs12\Arial\i1}- I am focused on the 7:00 p.m.s coming in. - No, you're not.
+Dialogue: 0,0:07:58.00,0:08:00.96,Default,,0000,0000,0000,,我刚刚跟叔叔 查克\N{\fs12\Arial\i1}I just, uh, went to Crazy Mary's house
+Dialogue: 0,0:08:01.05,0:08:03.89,Default,,0000,0000,0000,,和一个叫芝士的人去了神经玛丽家\N{\fs12\Arial\i1}with Unc and Chuckie and somebody named Cheese.
+Dialogue: 0,0:08:04.52,0:08:06.31,Default,,0000,0000,0000,,-为什么？ -空权\N{\fs12\Arial\i1}- For what? - Air rights.
+Dialogue: 0,0:08:07.99,0:08:10.41,Default,,0000,0000,0000,,-我敢说你们空手而归 -没错\N{\fs12\Arial\i1}- Bet you came up empty. - Correct.
+Dialogue: 0,0:08:11.83,0:08:13.17,Default,,0000,0000,0000,,叔叔没钱了 小娜\N{\fs12\Arial\i1}Unc's out of money, Nat.
+Dialogue: 0,0:08:15.22,0:08:16.30,Default,,0000,0000,0000,,我知道\N{\fs12\Arial\i1}I know.
+Dialogue: 0,0:08:19.31,0:08:20.98,Default,,0000,0000,0000,,我还没准备要说再见\N{\fs12\Arial\i1}I'm not ready to say goodbye.
+Dialogue: 0,0:08:23.54,0:08:24.71,Default,,0000,0000,0000,,还有时间\N{\fs12\Arial\i1}I mean, there's time.
+Dialogue: 0,0:08:27.55,0:08:32.51,Default,,0000,0000,0000,,来吧 别害羞 这就是我们的大本营\N{\fs12\Arial\i1}Here we go. Don't be shy. This is where it all happens.
+Dialogue: 0,0:08:32.60,0:08:33.98,Default,,0000,0000,0000,,大家打声招呼\N{\fs12\Arial\i1}Say hi everybody.
+Dialogue: 0,0:08:34.07,0:08:36.15,Default,,0000,0000,0000,,-你们好 -你们好\N{\fs12\Arial\i1}- Hi. - Hi.
+Dialogue: 0,0:08:36.24,0:08:38.32,Default,,0000,0000,0000,,他们是我朋友 来自俄亥俄州的米契尔夫妇\N{\fs12\Arial\i1}These are my buddies, the Mitchells, from Ohio.
+Dialogue: 0,0:08:38.41,0:08:40.00,Default,,0000,0000,0000,,-你们好 -你们好\N{\fs12\Arial\i1}- Hello. - Hello.
+Dialogue: 0,0:08:40.08,0:08:42.29,Default,,0000,0000,0000,,卓越非凡 令人难忘\N{\fs12\Arial\i1}- Exceptional. Indelible. - Aw.
+Dialogue: 0,0:08:42.38,0:08:44.59,Default,,0000,0000,0000,,-我有点激动 -天啊 艾伦\N{\fs12\Arial\i1}- A-A little emotional. - Oh, Jesus Christ, Allan.
+Dialogue: 0,0:08:44.68,0:08:46.52,Default,,0000,0000,0000,,-主厨 -谢谢你们 太棒了\N{\fs12\Arial\i1}- Chef. - Thank you. It was fantastic.
+Dialogue: 0,0:08:46.60,0:08:49.47,Default,,0000,0000,0000,,对 他们今晚特地飞过来 完全不想离开餐桌\N{\fs12\Arial\i1}Yeah, they flew in for the night and they just could not leave their table,
+Dialogue: 0,0:08:49.57,0:08:52.61,Default,,0000,0000,0000,,所以我想让他们看看香肠的做法\N{\fs12\Arial\i1}so I just thought I would, you know, show them how the sausage gets made.
+Dialogue: 0,0:08:52.70,0:08:54.99,Default,,0000,0000,0000,,-原来如此 -好 欢迎\N{\fs12\Arial\i1}- I see. - Yeah, well, welcome.
+Dialogue: 0,0:08:55.09,0:08:59.09,Default,,0000,0000,0000,,很感谢你们来用餐 米契尔夫妇\N{\fs12\Arial\i1}Thank you so much for joining us, Mitchells.
+Dialogue: 0,0:08:59.18,0:09:01.56,Default,,0000,0000,0000,,你们能来真是太棒了\N{\fs12\Arial\i1}That's amazing that you're here.
+Dialogue: 0,0:09:01.65,0:09:03.61,Default,,0000,0000,0000,,-卡门 -主厨\N{\fs12\Arial\i1}- Um, Carmen… - Chef.
+Dialogue: 0,0:09:03.69,0:09:06.15,Default,,0000,0000,0000,,会带你们参观 如果你们不介意的话\N{\fs12\Arial\i1}…i-i-is gonna show you around, if you don't mind.
+Dialogue: 0,0:09:06.24,0:09:09.08,Default,,0000,0000,0000,,-什么？ -跟他们聊聊 教他们一些东西\N{\fs12\Arial\i1}- What? - Just talk to them. Show them some things.
+Dialogue: 0,0:09:09.17,0:09:11.50,Default,,0000,0000,0000,,对 因为那是我的技能\N{\fs12\Arial\i1}Yeah, no, 'cause that's a skill that I have.
+Dialogue: 0,0:09:11.60,0:09:13.30,Default,,0000,0000,0000,,没错 而且\N{\fs12\Arial\i1}It is. And, uh…
+Dialogue: 0,0:09:13.39,0:09:15.10,Default,,0000,0000,0000,,-卡门 -对\N{\fs12\Arial\i1}- Carmen… - Yep.
+Dialogue: 0,0:09:15.19,0:09:18.31,Default,,0000,0000,0000,,贝札托 你们可能听过这个名字\N{\fs12\Arial\i1}…Berzatto, you might be familiar with that name,
+Dialogue: 0,0:09:18.41,0:09:21.87,Default,,0000,0000,0000,,他是世界级的主厨\N{\fs12\Arial\i1}is a chef, worldwide,
+Dialogue: 0,0:09:21.96,0:09:25.42,Default,,0000,0000,0000,,-待过一些非常知名的餐厅 -对\N{\fs12\Arial\i1}- in some very famous restaurants. - Oh, yeah.
+Dialogue: 0,0:09:25.51,0:09:28.72,Default,,0000,0000,0000,,他会为你们介绍我们的小世界\N{\fs12\Arial\i1}And he's gonna tell you about our little world.
+Dialogue: 0,0:09:29.31,0:09:31.60,Default,,0000,0000,0000,,对 欢迎来到我们的小世界\N{\fs12\Arial\i1}Yeah, welcome to our little world. Um…
+Dialogue: 0,0:09:32.57,0:09:35.61,Default,,0000,0000,0000,,看看这个 这是成功之路\N{\fs12\Arial\i1}Let's see here, this is, um, Paths to Success.
+Dialogue: 0,0:09:35.71,0:09:38.96,Default,,0000,0000,0000,,你们可以自己安静地看一下\N{\fs12\Arial\i1}You guys can read that quietly and to yourselves.
+Dialogue: 0,0:09:40.01,0:09:42.80,Default,,0000,0000,0000,,-绿胶带 凯勒 -天啊\N{\fs12\Arial\i1}- Green tape. Keller. - Oh, Jesus Christ.
+Dialogue: 0,0:09:50.66,0:09:52.79,Default,,0000,0000,0000,,我们上次享受宁静是什么时候？\N{\fs12\Arial\i1}When was the last time we had this much quiet?
+Dialogue: 0,0:09:52.87,0:09:55.75,Default,,0000,0000,0000,,天啊 好几年了\N{\fs12\Arial\i1}Oh, God. Years.
+Dialogue: 0,0:09:55.84,0:09:56.92,Default,,0000,0000,0000,,-好几年 -对\N{\fs12\Arial\i1}- Years. - Yeah.
+Dialogue: 0,0:10:06.08,0:10:07.25,Default,,0000,0000,0000,,你穿这件衬衫很帅\N{\fs12\Arial\i1}You look cute in that shirt.
+Dialogue: 0,0:10:07.34,0:10:09.59,Default,,0000,0000,0000,,-真的吗？是吗？ -对\N{\fs12\Arial\i1}- Oh, really? Do I? Yeah? - Yeah.
+Dialogue: 0,0:10:09.67,0:10:12.51,Default,,0000,0000,0000,,这是收藏品 所以\N{\fs12\Arial\i1}You know, it's a, uh… it's a collector's item, so.
+Dialogue: 0,0:10:12.60,0:10:14.68,Default,,0000,0000,0000,,-对 我知道 对 -对\N{\fs12\Arial\i1}- Yeah, I-I know. Yeah. - Yeah, yeah.
+Dialogue: 0,0:10:15.90,0:10:17.40,Default,,0000,0000,0000,,你穿这件很可爱\N{\fs12\Arial\i1}You look cute in your, uh…
+Dialogue: 0,0:10:17.99,0:10:19.45,Default,,0000,0000,0000,,这是什么 垃圾袋？\N{\fs12\Arial\i1}what is this, a garbage bag?
+Dialogue: 0,0:10:20.12,0:10:21.12,Default,,0000,0000,0000,,是吗？\N{\fs12\Arial\i1}Yeah?
+Dialogue: 0,0:10:54.65,0:10:57.52,Default,,0000,0000,0000,,我要卖掉我哥的手表\N{\fs12\Arial\i1}I am selling my brother's watch.
+Dialogue: 0,0:10:58.99,0:11:02.41,Default,,0000,0000,0000,,我变成烂人了 难以置信\N{\fs12\Arial\i1}I have become a bitch. Unbelievable.
+Dialogue: 0,0:11:02.50,0:11:05.25,Default,,0000,0000,0000,,你是变得有点心软 没关系\N{\fs12\Arial\i1}You've gotten a little bit soft. It's okay.
+Dialogue: 0,0:11:05.34,0:11:07.34,Default,,0000,0000,0000,,心软没什么不好\N{\fs12\Arial\i1}Yeah, well, there's nothing wrong with being soft.
+Dialogue: 0,0:11:07.43,0:11:09.93,Default,,0000,0000,0000,,那其实比狠心难多了\N{\fs12\Arial\i1}It's actually a lot harder than being hard.
+Dialogue: 0,0:11:11.77,0:11:13.77,Default,,0000,0000,0000,,不 并没有\N{\fs12\Arial\i1}No. No, it isn't.
+Dialogue: 0,0:11:15.50,0:11:17.21,Default,,0000,0000,0000,,你怎么还在这里？\N{\fs12\Arial\i1}Why are you still here?
+Dialogue: 0,0:11:17.29,0:11:18.83,Default,,0000,0000,0000,,对 那是个好问题\N{\fs12\Arial\i1}Yeah, that's a good question.
+Dialogue: 0,0:11:18.92,0:11:21.34,Default,,0000,0000,0000,,她在弥补之前给我的烂情报\N{\fs12\Arial\i1}She's working off a bad trade tip she gave me.
+Dialogue: 0,0:11:21.42,0:11:23.05,Default,,0000,0000,0000,,但你看过《真情快译通》？\N{\fs12\Arial\i1}But you've seen Spanglish?
+Dialogue: 0,0:11:23.14,0:11:26.64,Default,,0000,0000,0000,,山德勒会做那个三明治 是凯勒教他做法的\N{\fs12\Arial\i1}Sandler makes that sandwich. Keller actually showed him how to do it.
+Dialogue: 0,0:11:26.74,0:11:28.36,Default,,0000,0000,0000,,我没看过那部 我应该会喜欢\N{\fs12\Arial\i1}I didn't see that one. I'm sure I would love that one.
+Dialogue: 0,0:11:28.44,0:11:30.32,Default,,0000,0000,0000,,詹姆斯布鲁克斯写的 超好看\N{\fs12\Arial\i1}Jim Brooks. No, it's so, so, so good.
+Dialogue: 0,0:11:30.41,0:11:32.66,Default,,0000,0000,0000,,对 《真情快译通》 就像这样\N{\fs12\Arial\i1}Yeah, it-it's Spanglish. It's just like this.
+Dialogue: 0,0:11:34.13,0:11:37.34,Default,,0000,0000,0000,,-你还好吗？很好 -很好 你还好吗？\N{\fs12\Arial\i1}- Hi. How are you? Good, good. - Hey. Good, same. You good?
+Dialogue: 0,0:11:37.43,0:11:39.81,Default,,0000,0000,0000,,-我很好 -好吧\N{\fs12\Arial\i1}- I'm good, yeah. I'm fine. - Okay.
+Dialogue: 0,0:11:40.44,0:11:43.94,Default,,0000,0000,0000,,-我刚才在帮彼得弄垃圾 -我知道 我叫你做的\N{\fs12\Arial\i1}- I was helping Pete with the-the trash. - I know. I asked you to do that.
+Dialogue: 0,0:11:44.04,0:11:46.83,Default,,0000,0000,0000,,对 很好\N{\fs12\Arial\i1}Yeah. Good.
+Dialogue: 0,0:11:46.92,0:11:49.30,Default,,0000,0000,0000,,-我该回工作台了 -我的天啊\N{\fs12\Arial\i1}- I should get back to my station. - Oh, my God.
+Dialogue: 0,0:11:49.38,0:11:50.92,Default,,0000,0000,0000,,下贝壳面 22号半桌\N{\fs12\Arial\i1}Fire cavatelli, 22 and a half.
+Dialogue: 0,0:11:51.01,0:11:52.39,Default,,0000,0000,0000,,-主厨 -22号半桌？\N{\fs12\Arial\i1}- Chef. - Twenty-two and a half?
+Dialogue: 0,0:11:52.47,0:11:53.60,Default,,0000,0000,0000,,等等 22号半桌？\N{\fs12\Arial\i1}Wait, 22 and a half?
+Dialogue: 0,0:11:53.69,0:11:56.23,Default,,0000,0000,0000,,我完了 我完了\N{\fs12\Arial\i1}I'm fucked. I'm fucked. I'm fucked. I'm fucked. I'm fucked.
+Dialogue: 0,0:11:56.32,0:11:58.40,Default,,0000,0000,0000,,其实 只要服务完最后一桌\N{\fs12\Arial\i1}You know, actually, though, if we flip this one last table,
+Dialogue: 0,0:11:58.49,0:12:00.58,Default,,0000,0000,0000,,-我们就重回正轨了 -老兄\N{\fs12\Arial\i1}- we're gonna be back on track here. - No, dude, dude, dude, dude.
+Dialogue: 0,0:12:00.67,0:12:02.63,Default,,0000,0000,0000,,不 七点的客人20分钟后到 这很糟糕\N{\fs12\Arial\i1}The 7:00s are arriving in 20 minutes. This is bad, okay?
+Dialogue: 0,0:12:02.71,0:12:05.09,Default,,0000,0000,0000,,-我们得赶人走了 -兄弟 没事的\N{\fs12\Arial\i1}- We have to physically remove someone. - Homey, we are good.
+Dialogue: 0,0:12:05.18,0:12:07.68,Default,,0000,0000,0000,,-我爱你 老兄 没事的 -老兄\N{\fs12\Arial\i1}- I love you, bro. I love you. We're good. - Dude, dude.
+Dialogue: 0,0:12:07.77,0:12:10.86,Default,,0000,0000,0000,,好 你们这些性感的混蛋很快就会入座了\N{\fs12\Arial\i1}All right, you sexy motherfuckers, we're gonna get you seated soon.
+Dialogue: 0,0:12:10.95,0:12:12.91,Default,,0000,0000,0000,,我只是想让帅哥美女站窗边\N{\fs12\Arial\i1}I'd just like to keep the good looking people in the window…
+Dialogue: 0,0:12:12.99,0:12:14.20,Default,,0000,0000,0000,,-我不是来用餐的 - 比较赏心悦目\N{\fs12\Arial\i1}- I'm not dining. - …a little eye candy.
+Dialogue: 0,0:12:14.29,0:12:15.67,Default,,0000,0000,0000,,是 先生 有什么事？\N{\fs12\Arial\i1}Yes, sir. How can I help you?
+Dialogue: 0,0:12:15.75,0:12:18.04,Default,,0000,0000,0000,,我是汤玛斯 不是来用餐 是来找詹姆士的\N{\fs12\Arial\i1}I'm Thomas. I'm not dining. I'm just here to see James.
+Dialogue: 0,0:12:18.14,0:12:19.76,Default,,0000,0000,0000,,-卡利诺夫斯基？什么事？\N{\fs12\Arial\i1}Kalinowski? What about?
+Dialogue: 0,0:12:19.84,0:12:21.22,Default,,0000,0000,0000,,-他要卖一支表给我\N{\fs12\Arial\i1}He's selling me a watch.
+Dialogue: 0,0:12:23.40,0:12:28.19,Default,,0000,0000,0000,,汤玛斯先生 对 干 抱歉 是我不好\N{\fs12\Arial\i1}Oh. Mr. Thomas, yes. Fuck, I'm so sorry. That's my bad.
+Dialogue: 0,0:12:28.29,0:12:31.46,Default,,0000,0000,0000,,我应该打给你的 詹姆士塞在肯尼迪高架上\N{\fs12\Arial\i1}I was supposed to call you. James, he got stuck on the Kennedy.
+Dialogue: 0,0:12:31.55,0:12:34.01,Default,,0000,0000,0000,,他要我联络你 改约别的时间\N{\fs12\Arial\i1}He asked me to reach out to you and set up a new appointment.
+Dialogue: 0,0:12:34.09,0:12:35.18,Default,,0000,0000,0000,,我很抱歉\N{\fs12\Arial\i1}I am so sorry.
+Dialogue: 0,0:12:35.27,0:12:37.52,Default,,0000,0000,0000,,-我开了很久的车 -我知道\N{\fs12\Arial\i1}- This was a long ride. - I know, I know.
+Dialogue: 0,0:12:37.60,0:12:39.39,Default,,0000,0000,0000,,是我的错 我会补偿你\N{\fs12\Arial\i1}That's my bad, and I will make that up to you.
+Dialogue: 0,0:12:39.49,0:12:42.36,Default,,0000,0000,0000,,-没关系 请他打给我 -万分抱歉 先生\N{\fs12\Arial\i1}- All good, all good. Have him call me. - A million apologies, sir.
+Dialogue: 0,0:12:42.46,0:12:46.37,Default,,0000,0000,0000,,对了 其实路卡主厨在哥本哈根待了很久\N{\fs12\Arial\i1}You know what? Actually, uh, Chef Luca has spent a lot of time in Copenhagen.
+Dialogue: 0,0:12:46.47,0:12:47.97,Default,,0000,0000,0000,,-路卡主厨 -主厨\N{\fs12\Arial\i1}- Chef Luca. - Chef.
+Dialogue: 0,0:12:48.05,0:12:49.42,Default,,0000,0000,0000,,他们是米契尔夫妇\N{\fs12\Arial\i1}Uh, these are the Mitchells.
+Dialogue: 0,0:12:49.52,0:12:50.98,Default,,0000,0000,0000,,-主厨 -主厨\N{\fs12\Arial\i1}- Chef. - Chef.
+Dialogue: 0,0:12:51.06,0:12:54.56,Default,,0000,0000,0000,,我刚跟他们说你在哥本哈根待了多久\N{\fs12\Arial\i1}I was just telling them about, uh, how much time you spent in Copenhagen.
+Dialogue: 0,0:12:54.65,0:12:58.24,Default,,0000,0000,0000,,在哥本 对 我去过 住过哥本哈根\N{\fs12\Arial\i1}In Copen-- Yes. Yes. I've been-- I've lived in Copenhagen.
+Dialogue: 0,0:12:58.33,0:12:59.75,Default,,0000,0000,0000,,后面\N{\fs12\Arial\i1}Behind, behind.
+Dialogue: 0,0:12:59.84,0:13:00.96,Default,,0000,0000,0000,,对\N{\fs12\Arial\i1}- Oh, yeah. - Yo.
+Dialogue: 0,0:13:01.05,0:13:03.59,Default,,0000,0000,0000,,-22号半桌？ -对 我知道\N{\fs12\Arial\i1}- Twenty-two and a half? - Oh, yeah. I know.
+Dialogue: 0,0:13:03.68,0:13:05.81,Default,,0000,0000,0000,,老兄 你取消几个订位？\N{\fs12\Arial\i1}Dude, how many did you cancel?
+Dialogue: 0,0:13:08.28,0:13:09.53,Default,,0000,0000,0000,,零个\N{\fs12\Arial\i1}None.
+Dialogue: 0,0:13:10.99,0:13:12.91,Default,,0000,0000,0000,,为什么？\N{\fs12\Arial\i1}- Why? - Um…
+Dialogue: 0,0:13:14.17,0:13:16.84,Default,,0000,0000,0000,,我以前讨厌人群 现在很热爱人群\N{\fs12\Arial\i1}I used to be a people-hater, and now I'm a people-lover.
+Dialogue: 0,0:13:16.93,0:13:19.39,Default,,0000,0000,0000,,辛妮 抱歉 我没办法拒绝\N{\fs12\Arial\i1}- Um… - Sydney, I'm sorry. I couldn't say no.
+Dialogue: 0,0:13:19.48,0:13:23.82,Default,,0000,0000,0000,,你违抗直接命令 决定\N{\fs12\Arial\i1}You disobeyed a direct order, a decision.
+Dialogue: 0,0:13:23.91,0:13:25.70,Default,,0000,0000,0000,,我知道 抱歉 我搞砸了\N{\fs12\Arial\i1}I know. I'm sorry. I fucked up.
+Dialogue: 0,0:13:25.78,0:13:29.03,Default,,0000,0000,0000,,但我过去15年都待在这里\N{\fs12\Arial\i1}But I've spent the last 15 years right here,
+Dialogue: 0,0:13:29.13,0:13:31.92,Default,,0000,0000,0000,,我跟你说 这栋楼有魔法 好吗？\N{\fs12\Arial\i1}and I'm telling you there is magic in this building, okay?
+Dialogue: 0,0:13:32.01,0:13:34.64,Default,,0000,0000,0000,,我在这栋楼里看过人们的\N{\fs12\Arial\i1}In this building, I have seen people love and laugh
+Dialogue: 0,0:13:34.73,0:13:38.56,Default,,0000,0000,0000,,爱恨生死和喜怒哀乐 这里凝聚了某种精神力量\N{\fs12\Arial\i1}and live and cry and die, and there are metaphysical concepts at play here.
+Dialogue: 0,0:13:38.66,0:13:40.91,Default,,0000,0000,0000,,我觉得这样很不尊重人\N{\fs12\Arial\i1}I find this so disrespectful.
+Dialogue: 0,0:13:41.00,0:13:42.33,Default,,0000,0000,0000,,-外面在下雨 -我知道\N{\fs12\Arial\i1}- Sydney, it's raining outside. - I'm aware.
+Dialogue: 0,0:13:42.42,0:13:44.83,Default,,0000,0000,0000,,那是净化 那是重生\N{\fs12\Arial\i1}That is a cleansing. That is a renewal.
+Dialogue: 0,0:13:44.93,0:13:48.34,Default,,0000,0000,0000,,我们现在正在开创新的历史\N{\fs12\Arial\i1}We are beginning a new history right now…
+Dialogue: 0,0:13:48.44,0:13:52.23,Default,,0000,0000,0000,,在这个房间发生过的一切 都成就了这一刻\N{\fs12\Arial\i1}…and everything that has ever happened in this room is informing this very moment.
+Dialogue: 0,0:13:52.32,0:13:54.91,Default,,0000,0000,0000,,这个房间里所有的人 过去的前人\N{\fs12\Arial\i1}And all the people in this room and all the people that have been here before us
+Dialogue: 0,0:13:55.00,0:13:56.12,Default,,0000,0000,0000,,未来的后代\N{\fs12\Arial\i1}and all the people coming after us
+Dialogue: 0,0:13:56.21,0:13:57.92,Default,,0000,0000,0000,,-还有所有的历史 -请安静\N{\fs12\Arial\i1}- and all the history… - Please be quiet.
+Dialogue: 0,0:13:58.01,0:13:59.30,Default,,0000,0000,0000,,还有所有的爱\N{\fs12\Arial\i1}…and all that love…
+Dialogue: 0,0:14:01.06,0:14:02.44,Default,,0000,0000,0000,,都不会让我们失败的\N{\fs12\Arial\i1}they're not gonna let us fail.
+Dialogue: 0,0:14:04.36,0:14:05.61,Default,,0000,0000,0000,,进度如何？\N{\fs12\Arial\i1}Where we at?
+Dialogue: 0,0:14:09.71,0:14:16.41,Default,,0000,0000,0000,,好 主厨们 下11桌 下33桌 下45桌\N{\fs12\Arial\i1}Uh… Yeah, chefs, fire 11, fire 33, fire 45.
+Dialogue: 0,0:14:17.86,0:14:22.99,Default,,0000,0000,0000,,下21桌 下22号半桌\N{\fs12\Arial\i1}Fire 21, fire 22 and a half.
+Dialogue: 0,0:14:23.08,0:14:24.66,Default,,0000,0000,0000,,-主厨 -谢谢\N{\fs12\Arial\i1}- Chef. - Thank you.
+Dialogue: 0,0:14:28.10,0:14:29.47,Default,,0000,0000,0000,,我要揍死你\N{\fs12\Arial\i1}I'm gonna beat your ass.
+Dialogue: 0,0:14:30.97,0:14:32.10,Default,,0000,0000,0000,,-收到 -不对\N{\fs12\Arial\i1}- Heard. - No.
+Dialogue: 0,0:14:32.82,0:14:34.78,Default,,0000,0000,0000,,那不是比喻\N{\fs12\Arial\i1}Not, um, metaphorically.
+Dialogue: 0,0:14:35.70,0:14:37.41,Default,,0000,0000,0000,,是发自内心的肢体动作\N{\fs12\Arial\i1}Physically, genuinely.
+Dialogue: 0,0:14:37.49,0:14:39.99,Default,,0000,0000,0000,,收到 再弄出两桌就搞定了\N{\fs12\Arial\i1}Heard. We got two more tables and we're in the clear.
+Dialogue: 0,0:14:40.55,0:14:41.71,Default,,0000,0000,0000,,我发誓\N{\fs12\Arial\i1}I swear.
+Dialogue: 0,0:14:42.51,0:14:43.72,Default,,0000,0000,0000,,表哥\N{\fs12\Arial\i1}Cousin.
+Dialogue: 0,0:14:44.39,0:14:45.72,Default,,0000,0000,0000,,他们要坐在哪里？\N{\fs12\Arial\i1}Where we gonna put 'em?
+Dialogue: 0,0:14:47.44,0:14:51.19,Default,,0000,0000,0000,,好 各位 请热烈欢迎安奈与保罗\N{\fs12\Arial\i1}All right, everybody, let's give a big Bear welcome to Annette and Paul.
+Dialogue: 0,0:14:51.28,0:14:52.58,Default,,0000,0000,0000,,他们来自香堡\N{\fs12\Arial\i1}They're here from Schaumburg.
+Dialogue: 0,0:14:52.67,0:14:54.79,Default,,0000,0000,0000,,今晚坐了全场最好的位子\N{\fs12\Arial\i1}These guys got the best seat in the house tonight.
+Dialogue: 0,0:14:54.88,0:14:56.46,Default,,0000,0000,0000,,你们认识薇儿和艾伦米契尔吗？\N{\fs12\Arial\i1}Do you know, uh, Val and Allan Mitchell?
+Dialogue: 0,0:14:56.55,0:14:57.55,Default,,0000,0000,0000,,-不认识 -你们好\N{\fs12\Arial\i1}- No. - Hi.
+Dialogue: 0,0:14:57.64,0:14:58.80,Default,,0000,0000,0000,,薇儿 保罗 安奈 薇儿 艾伦\N{\fs12\Arial\i1}Val, Paul. Annette, Val, Allan.
+Dialogue: 0,0:14:58.89,0:15:00.64,Default,,0000,0000,0000,,-幸会 保罗 -对 好\N{\fs12\Arial\i1}- Nice to meet you, Paul. Allan. - Yes. Okay.
+Dialogue: 0,0:15:00.73,0:15:01.73,Default,,0000,0000,0000,,这位是主厨\N{\fs12\Arial\i1}And this is Chef.
+Dialogue: 0,0:15:01.81,0:15:03.86,Default,,0000,0000,0000,,他对哥本哈根了若指掌 是那里的大咖\N{\fs12\Arial\i1}Knows everything about Copenhagen, and kind of drives the scene there.
+Dialogue: 0,0:15:03.95,0:15:05.66,Default,,0000,0000,0000,,-路卡 -在\N{\fs12\Arial\i1}- Luca. - Yeah.
+Dialogue: 0,0:15:07.46,0:15:10.17,Default,,0000,0000,0000,,我正在招待客人 主厨\N{\fs12\Arial\i1}Uh, I'm with guests right now, Chef.
+Dialogue: 0,0:15:10.26,0:15:12.76,Default,,0000,0000,0000,,天啊 哥本哈根？太棒了\N{\fs12\Arial\i1}Wow. Copenhagen? Well, that's great.
+Dialogue: 0,0:15:12.85,0:15:15.06,Default,,0000,0000,0000,,不可思议 食物非常美味\N{\fs12\Arial\i1}It's incredible. And the food has been fantastic.
+Dialogue: 0,0:15:15.15,0:15:17.44,Default,,0000,0000,0000,,然后这是成功之路\N{\fs12\Arial\i1}And then this is Paths to Success here.
+Dialogue: 0,0:15:17.53,0:15:20.41,Default,,0000,0000,0000,,{\an8}（牛肉餐厅）
+Dialogue: 0,0:15:41.60,0:15:43.56,Default,,0000,0000,0000,,-情况不妙 -怎么了？\N{\fs12\Arial\i1}- Yo, this is bad, man. - What happened?
+Dialogue: 0,0:15:43.64,0:15:46.31,Default,,0000,0000,0000,,七点的人提早到了 这下需要15张桌子\N{\fs12\Arial\i1}7:00s are here early. Now we gotta flip 15 damn tables.
+Dialogue: 0,0:15:46.40,0:15:47.90,Default,,0000,0000,0000,,干 他们只能等了\N{\fs12\Arial\i1}Fuck. They're just gonna have to wait.
+Dialogue: 0,0:15:48.00,0:15:49.25,Default,,0000,0000,0000,,-我们得送一些人回家\N{\fs12\Arial\i1}I think we gotta send some people home.
+Dialogue: 0,0:15:49.33,0:15:50.33,Default,,0000,0000,0000,,-不行 没有人要回家\N{\fs12\Arial\i1}No, nobody gets sent home.
+Dialogue: 0,0:15:50.41,0:15:52.29,Default,,0000,0000,0000,,-没有人要回家 雷尼 -那要怎么办？\N{\fs12\Arial\i1}- Nobody gets fucking sent home, Rene. - Then what's the move?
+Dialogue: 0,0:15:52.38,0:15:54.92,Default,,0000,0000,0000,,里奇 记得雨停了要通知你吗？\N{\fs12\Arial\i1}Hey, Richie. Remember how you wanted me to tell you when it stopped raining?
+Dialogue: 0,0:15:55.02,0:15:56.02,Default,,0000,0000,0000,,-对 -你猜怎么了？\N{\fs12\Arial\i1}- Yeah. - Guess what?
+Dialogue: 0,0:15:56.10,0:15:57.85,Default,,0000,0000,0000,,-我爱你 彼得 -老兄 我也爱你\N{\fs12\Arial\i1}- I love you, Pete. - Dude, I love you too.
+Dialogue: 0,0:15:57.94,0:15:59.15,Default,,0000,0000,0000,,-滚开 -滚开\N{\fs12\Arial\i1}- Fuck off. - Fuck off!
+Dialogue: 0,0:15:59.23,0:16:00.44,Default,,0000,0000,0000,,-滚开 -盖瑞特\N{\fs12\Arial\i1}- Fuck off! - Garrett.
+Dialogue: 0,0:16:00.53,0:16:03.11,Default,,0000,0000,0000,,你带奇奇 查克去把露台弄干\N{\fs12\Arial\i1}You go outside, you take Chi-Chi and Chuckie, you dry off that patio,
+Dialogue: 0,0:16:03.20,0:16:04.83,Default,,0000,0000,0000,,弄得舒适又温暖\N{\fs12\Arial\i1}you make it nice and you make it warm.
+Dialogue: 0,0:16:04.92,0:16:07.67,Default,,0000,0000,0000,,拿一个空垃圾桶 装满冰块\N{\fs12\Arial\i1}Get one of those empty garbage cans, you fill it up with ice,
+Dialogue: 0,0:16:07.75,0:16:09.13,Default,,0000,0000,0000,,把免费啤酒放进去\N{\fs12\Arial\i1}you put all that free beer inside the ice.
+Dialogue: 0,0:16:09.22,0:16:11.72,Default,,0000,0000,0000,,把排队的人带到外面 帮他们开趴\N{\fs12\Arial\i1}You take all those people on the line outside, you throw them a fucking party.
+Dialogue: 0,0:16:11.82,0:16:13.73,Default,,0000,0000,0000,,别放可乐 我说真的 泰德会帮你\N{\fs12\Arial\i1}No fucking coke. I mean it. Ted's gonna help you.
+Dialogue: 0,0:16:13.82,0:16:16.90,Default,,0000,0000,0000,,雷尼 帮32 33和21桌保留露台桌\N{\fs12\Arial\i1}Rene, you reserve the patio tables for 32, 33 and 21.
+Dialogue: 0,0:16:16.99,0:16:20.45,Default,,0000,0000,0000,,邀请他们出去参加派对 吃特制甜点\N{\fs12\Arial\i1}You invite 'em outside for a party for a special dessert course.
+Dialogue: 0,0:16:20.54,0:16:23.13,Default,,0000,0000,0000,,盖瑞 你得请马可斯准备特制甜点\N{\fs12\Arial\i1}Gary, I need you to ask Marcus for a special dessert course.
+Dialogue: 0,0:16:23.22,0:16:25.26,Default,,0000,0000,0000,,就算用碗装士力架也无所谓\N{\fs12\Arial\i1}I don't care if it's a fucking Snickers in a bowl.
+Dialogue: 0,0:16:25.36,0:16:28.86,Default,,0000,0000,0000,,我们要快速翻桌 又不让任何人觉得赶\N{\fs12\Arial\i1}We turn these tables fast, and nobody, nobody feels the rush.
+Dialogue: 0,0:16:28.95,0:16:30.99,Default,,0000,0000,0000,,我喜欢这个计划 我们得加速出菜\N{\fs12\Arial\i1}I like this plan, man. We gotta speed up the food.
+Dialogue: 0,0:16:31.07,0:16:33.12,Default,,0000,0000,0000,,有五桌客人要来 大家族\N{\fs12\Arial\i1}We got, like, five tables coming, big families.
+Dialogue: 0,0:16:33.21,0:16:35.46,Default,,0000,0000,0000,,-极大化？ -极大化\N{\fs12\Arial\i1}- Maximize? - Maximize.
+Dialogue: 0,0:16:36.93,0:16:39.14,Default,,0000,0000,0000,,吉米叔叔 你在哪里？\N{\fs12\Arial\i1}Uncle J, where you at?
+Dialogue: 0,0:16:40.40,0:16:41.48,Default,,0000,0000,0000,,吉老大？\N{\fs12\Arial\i1}J-Dawg?
+Dialogue: 0,0:16:46.96,0:16:48.33,Default,,0000,0000,0000,,-汤匙小偷\N{\fs12\Arial\i1}Spoon thief!
+Dialogue: 0,0:16:48.42,0:16:50.33,Default,,0000,0000,0000,,-我不是汤匙小偷 我只是芝士\N{\fs12\Arial\i1}I'm not a spoon thief. I'm just Cheese.
+Dialogue: 0,0:16:50.43,0:16:53.59,Default,,0000,0000,0000,,-我是正义的化身 -哪一种正义？\N{\fs12\Arial\i1}- I'm a representative of justice. - What kind of justice?
+Dialogue: 0,0:16:53.69,0:16:55.27,Default,,0000,0000,0000,,餐具 汤匙\N{\fs12\Arial\i1}Cutlery. Spoon.
+Dialogue: 0,0:16:55.35,0:16:58.44,Default,,0000,0000,0000,,不 我不会偷汤匙 我家有一堆汤匙\N{\fs12\Arial\i1}Um, no, I wouldn't have stole your spoon. I have a ton of spoons at home.
+Dialogue: 0,0:16:58.53,0:16:59.82,Default,,0000,0000,0000,,你有什么毛病 老兄？\N{\fs12\Arial\i1}What's your fucking deal, dude?
+Dialogue: 0,0:16:59.91,0:17:01.66,Default,,0000,0000,0000,,你一直在那里等汤匙小偷\N{\fs12\Arial\i1}Were you just waiting there for a spoon thief to--
+Dialogue: 0,0:17:01.75,0:17:03.54,Default,,0000,0000,0000,,你干嘛拿我的计划书？\N{\fs12\Arial\i1}Why are you holding my prospectus?
+Dialogue: 0,0:17:04.55,0:17:05.97,Default,,0000,0000,0000,,这是你的计划书？\N{\fs12\Arial\i1}This is your prospectus?
+Dialogue: 0,0:17:07.85,0:17:09.43,Default,,0000,0000,0000,,-我有个主意 -说吧\N{\fs12\Arial\i1}- I have an idea. - Go.
+Dialogue: 0,0:17:09.52,0:17:12.43,Default,,0000,0000,0000,,第四和第五道菜 大盘分食 我得让人离开这里\N{\fs12\Arial\i1}Courses four and five, family style. I gotta need some people out of here.
+Dialogue: 0,0:17:12.53,0:17:13.69,Default,,0000,0000,0000,,-很好 去吧 -好\N{\fs12\Arial\i1}- Good. Go. - Okay.
+Dialogue: 0,0:17:13.79,0:17:14.79,Default,,0000,0000,0000,,里奇\N{\fs12\Arial\i1}- Yo, Richie. - Yo.
+Dialogue: 0,0:17:14.87,0:17:17.45,Default,,0000,0000,0000,,-我七点半的订位没问题吧？ -没问题 宝贝\N{\fs12\Arial\i1}- My 7:30's all good, right? - I got you, baby.
+Dialogue: 0,0:17:17.55,0:17:19.17,Default,,0000,0000,0000,,干\N{\fs12\Arial\i1}Fuck. Fuck!
+Dialogue: 0,0:17:19.96,0:17:21.88,Default,,0000,0000,0000,,-好 这里有什么？ -有电池\N{\fs12\Arial\i1}- What do we got laying around? - We got batteries.
+Dialogue: 0,0:17:21.97,0:17:23.64,Default,,0000,0000,0000,,-磁铁 -手套箱有两根大麻烟\N{\fs12\Arial\i1}- Magnets. - Two joints in the glove box.
+Dialogue: 0,0:17:23.73,0:17:24.94,Default,,0000,0000,0000,,-一个大喇叭 -铅笔\N{\fs12\Arial\i1}- I got a big fucking speaker. - Pencils.
+Dialogue: 0,0:17:25.03,0:17:26.44,Default,,0000,0000,0000,,-椒盐脆饼 -陶瓷娃娃\N{\fs12\Arial\i1}- I got pretzels. - I got a porcelain doll.
+Dialogue: 0,0:17:26.53,0:17:29.61,Default,,0000,0000,0000,,-我有三盒止痛药 -我有罗马烛 一些药丸\N{\fs12\Arial\i1}- I got three boxes of Advil. - I got Roman candles. I got loose pills.
+Dialogue: 0,0:17:29.70,0:17:30.99,Default,,0000,0000,0000,,-我有古柯碱 -不准嗑古柯碱\N{\fs12\Arial\i1}- I have cocaine. - No cocaine.
+Dialogue: 0,0:17:31.09,0:17:32.75,Default,,0000,0000,0000,,-为什么？ -记得上次的事吗？\N{\fs12\Arial\i1}- Why no cocaine? - Remember what happened last time?
+Dialogue: 0,0:17:32.84,0:17:34.55,Default,,0000,0000,0000,,-我记得上次的事 -我们不嗑那个\N{\fs12\Arial\i1}- I do remember what happened. - We're not doing that.
+Dialogue: 0,0:17:34.64,0:17:36.51,Default,,0000,0000,0000,,-我有三个皮纳塔 -有没有内容物？\N{\fs12\Arial\i1}- All right, I got three piñatas. - Stuffed or not stuffed?
+Dialogue: 0,0:17:36.60,0:17:37.89,Default,,0000,0000,0000,,-我不知道 -有没有内容物？\N{\fs12\Arial\i1}- I don't know. - Stuffed or not stuffed?
+Dialogue: 0,0:17:37.98,0:17:40.11,Default,,0000,0000,0000,,-我觉得有 -到底有没有内容物？\N{\fs12\Arial\i1}- I think they're stuffed. - Is it fucking stuffed or not stuffed?
+Dialogue: 0,0:17:40.19,0:17:42.36,Default,,0000,0000,0000,,-要用什么敲它们？ -我车上有球棒\N{\fs12\Arial\i1}- What do we break 'em with? - I have a fucking bat in my car.
+Dialogue: 0,0:17:42.45,0:17:44.78,Default,,0000,0000,0000,,-我们有球棒 -我有一千包薯片\N{\fs12\Arial\i1}- We got bats. - I have a thousand bags of chips.
+Dialogue: 0,0:17:44.88,0:17:46.46,Default,,0000,0000,0000,,-那很有帮助 -没错\N{\fs12\Arial\i1}- That's actually helpful. - It is.
+Dialogue: 0,0:17:49.64,0:17:50.76,Default,,0000,0000,0000,,-进度如何？ -小卡？\N{\fs12\Arial\i1}- Chef, where we at? - Carm?
+Dialogue: 0,0:17:50.85,0:17:52.26,Default,,0000,0000,0000,,主厨\N{\fs12\Arial\i1}Chef.
+Dialogue: 0,0:17:52.36,0:17:54.31,Default,,0000,0000,0000,,-主厨 -你又在乎了\N{\fs12\Arial\i1}- Chef. - What the fuck do you care?
+Dialogue: 0,0:17:55.37,0:17:57.37,Default,,0000,0000,0000,,-什么？ -我他妈的整天都在忙\N{\fs12\Arial\i1}- Excuse me? - I've been getting fucking worked all day,
+Dialogue: 0,0:17:57.45,0:17:58.70,Default,,0000,0000,0000,,你却把我丢包\N{\fs12\Arial\i1}and you left me fucking hanging.
+Dialogue: 0,0:17:59.29,0:18:01.33,Default,,0000,0000,0000,,等等 我不喜欢你现在的口气\N{\fs12\Arial\i1}Hold on. I don't appreciate how you're talking to me right now.
+Dialogue: 0,0:18:01.43,0:18:02.80,Default,,0000,0000,0000,,我不喜欢你偷懒\N{\fs12\Arial\i1}I don't like the way you've been slacking off.
+Dialogue: 0,0:18:02.89,0:18:04.55,Default,,0000,0000,0000,,-快走了就要做不做 -偷懒？\N{\fs12\Arial\i1}- Half-assing it 'cause you're leaving… - Slacking off?
+Dialogue: 0,0:18:04.64,0:18:06.22,Default,,0000,0000,0000,,- 我很清楚 -我是机动厨师\N{\fs12\Arial\i1}- …and I know it. - I'm tournant.
+Dialogue: 0,0:18:06.31,0:18:07.90,Default,,0000,0000,0000,,我一直在两个工作台来回跑\N{\fs12\Arial\i1}I've been moving between two fucking stations.
+Dialogue: 0,0:18:07.98,0:18:09.44,Default,,0000,0000,0000,,你他妈在想什么？\N{\fs12\Arial\i1}What the fuck has gotten into your head?
+Dialogue: 0,0:18:09.53,0:18:11.66,Default,,0000,0000,0000,,-出菜 -你疯了吗？老兄\N{\fs12\Arial\i1}- Hands. - Are you fucked? Bro.
+Dialogue: 0,0:18:11.75,0:18:14.33,Default,,0000,0000,0000,,我他妈 我没疯 我在努力工作 你呢？\N{\fs12\Arial\i1}I'm fuck… I'm not fucked. I'm working hard. How about you?
+Dialogue: 0,0:18:14.42,0:18:16.75,Default,,0000,0000,0000,,-你要叫我努力工作？ -你呢？\N{\fs12\Arial\i1}- You're talking to me about hard work? - How about you?
+Dialogue: 0,0:18:16.84,0:18:18.63,Default,,0000,0000,0000,,好吧 好了\N{\fs12\Arial\i1}- All right. Okay. All right. - Whoa.
+Dialogue: 0,0:18:18.73,0:18:19.89,Default,,0000,0000,0000,,住口 别说了\N{\fs12\Arial\i1}Stop. Yo, stop.
+Dialogue: 0,0:18:19.98,0:18:21.23,Default,,0000,0000,0000,,你的手别碰我\N{\fs12\Arial\i1}Keep your hands off me!
+Dialogue: 0,0:18:23.82,0:18:25.70,Default,,0000,0000,0000,,外面的人都听得见\N{\fs12\Arial\i1}- They can hear you out there. - Hey, hey, hey!
+Dialogue: 0,0:18:27.29,0:18:30.41,Default,,0000,0000,0000,,大伙 别吵了\N{\fs12\Arial\i1}Guys, stop! Shut up! Shut up!
+Dialogue: 0,0:18:30.51,0:18:32.55,Default,,0000,0000,0000,,你他妈给我滚回哥本哈根\N{\fs12\Arial\i1}Yeah. So run your fucking ass back to Copenhagen!
+Dialogue: 0,0:18:32.64,0:18:33.64,Default,,0000,0000,0000,,-乐意之至 -到外面去\N{\fs12\Arial\i1}- Gladly! - Outside, yeah?
+Dialogue: 0,0:18:33.73,0:18:36.68,Default,,0000,0000,0000,,我就是想远离这种破事才跑掉 不然我就变成小卡了\N{\fs12\Arial\i1}I fucking ran away to get away from shit like this so I didn't become Carmy!
+Dialogue: 0,0:18:36.78,0:18:40.49,Default,,0000,0000,0000,,-我是想他妈的帮你耶 -大家都小声点\N{\fs12\Arial\i1}- I was trying to fucking help you. - Hey! Shh. Everybody, volume down.
+Dialogue: 0,0:18:40.58,0:18:42.41,Default,,0000,0000,0000,,小提？帮我收拾一下好吗？\N{\fs12\Arial\i1}T? Help me clean this up, please?
+Dialogue: 0,0:18:42.51,0:18:43.67,Default,,0000,0000,0000,,没问题 主厨\N{\fs12\Arial\i1}You got it, Chef.
+Dialogue: 0,0:18:44.26,0:18:45.92,Default,,0000,0000,0000,,这不好笑\N{\fs12\Arial\i1}This is not funny.
+Dialogue: 0,0:18:47.39,0:18:49.52,Default,,0000,0000,0000,,主厨 抱歉 是我不好\N{\fs12\Arial\i1}Chef, sorry. It was my bad.
+Dialogue: 0,0:18:49.61,0:18:51.15,Default,,0000,0000,0000,,-没关系 你还好吗？ -还好\N{\fs12\Arial\i1}- It's fine. Are you good? - Yeah.
+Dialogue: 0,0:18:51.23,0:18:53.61,Default,,0000,0000,0000,,还好吗？回去工作吧\N{\fs12\Arial\i1}Good? You all right? Get back to work.
+Dialogue: 0,0:18:54.24,0:18:56.99,Default,,0000,0000,0000,,-抱歉 主厨 -好 专心一点\N{\fs12\Arial\i1}- Sorry, Chef. - Okay. Get your head back in the game.
+Dialogue: 0,0:18:58.09,0:18:59.09,Default,,0000,0000,0000,,加油\N{\fs12\Arial\i1}Let's go.
+Dialogue: 0,0:19:01.89,0:19:03.06,Default,,0000,0000,0000,,有人揍人了吗？\N{\fs12\Arial\i1}Somebody swing on someone's ass?
+Dialogue: 0,0:19:03.15,0:19:06.23,Default,,0000,0000,0000,,别管了 专心供餐吧 快点\N{\fs12\Arial\i1}Just forget it. Lock in and drive service. Let's go.
+Dialogue: 0,0:19:07.20,0:19:08.41,Default,,0000,0000,0000,,没事的\N{\fs12\Arial\i1}It's all good.
+Dialogue: 0,0:19:08.49,0:19:10.12,Default,,0000,0000,0000,,请出菜 谢谢\N{\fs12\Arial\i1}Hands, please. Thank you.
+Dialogue: 0,0:19:10.20,0:19:12.41,Default,,0000,0000,0000,,我有开对讲机 保持联络\N{\fs12\Arial\i1}I'm on walkies. Stay close.
+Dialogue: 0,0:19:24.92,0:19:25.92,Default,,0000,0000,0000,,呃\N{\fs12\Arial\i1}Ugh.
+Dialogue: 0,0:19:29.55,0:19:32.76,Default,,0000,0000,0000,,听着 我知道我不该那样对你 我知道\N{\fs12\Arial\i1}Look, I know I shouldn't have done that to you. I know.
+Dialogue: 0,0:19:32.85,0:19:33.98,Default,,0000,0000,0000,,你不是那样对我\N{\fs12\Arial\i1}You didn't do it to me.
+Dialogue: 0,0:19:34.06,0:19:36.15,Default,,0000,0000,0000,,是对里面所有人 还有你自己\N{\fs12\Arial\i1}You did it to everybody in there and yourself.
+Dialogue: 0,0:19:36.24,0:19:38.78,Default,,0000,0000,0000,,今天没时间搞这个 马可斯\N{\fs12\Arial\i1}We don't have time for this today, Marcus.
+Dialogue: 0,0:19:38.87,0:19:40.04,Default,,0000,0000,0000,,对不起\N{\fs12\Arial\i1}I'm sorry.
+Dialogue: 0,0:19:41.43,0:19:44.72,Default,,0000,0000,0000,,妈死了俱乐部的秘书不能这样做事\N{\fs12\Arial\i1}The secretary of the Dead Moms Club cannot act this way.
+Dialogue: 0,0:19:48.49,0:19:50.90,Default,,0000,0000,0000,,我知道我不该邀我爸今晚过来\N{\fs12\Arial\i1}I know I shouldn't have invited my dad tonight.
+Dialogue: 0,0:19:51.75,0:19:52.75,Default,,0000,0000,0000,,但是\N{\fs12\Arial\i1}But…
+Dialogue: 0,0:19:53.91,0:19:57.29,Default,,0000,0000,0000,,我邀请他了 因为我得到这个奖\N{\fs12\Arial\i1}I did, because, I don't know, I got this award.
+Dialogue: 0,0:19:57.80,0:20:00.88,Default,,0000,0000,0000,,我得奖是因为你和餐厅里的每个人\N{\fs12\Arial\i1}I got it because of you and everyone in this restaurant.
+Dialogue: 0,0:20:01.64,0:20:04.56,Default,,0000,0000,0000,,如果这个地方消失了\N{\fs12\Arial\i1}And if this place goes away.
+Dialogue: 0,0:20:05.15,0:20:06.32,Default,,0000,0000,0000,,我就一无所有了\N{\fs12\Arial\i1}I don't know. I don't have anything.
+Dialogue: 0,0:20:06.41,0:20:10.83,Default,,0000,0000,0000,,如果我得靠自己 我不知道要怎么撑到明天\N{\fs12\Arial\i1}I don't know how I will get to tomorrow if I have to do it on my own.
+Dialogue: 0,0:20:12.43,0:20:15.68,Default,,0000,0000,0000,,好 首先 你不是因为我们才得奖的\N{\fs12\Arial\i1}Okay, first of all, you did not get that award because of us.
+Dialogue: 0,0:20:15.78,0:20:19.90,Default,,0000,0000,0000,,你得奖是因为 你有天分 有创意 而且非常努力\N{\fs12\Arial\i1}You got it because you are talented and creative and so hardworking.
+Dialogue: 0,0:20:20.99,0:20:23.99,Default,,0000,0000,0000,,再来 你确实不用邀请你爸\N{\fs12\Arial\i1}And second, yeah, you didn't have to invite your dad.
+Dialogue: 0,0:20:24.09,0:20:25.84,Default,,0000,0000,0000,,不邀也没差 但你当然邀了\N{\fs12\Arial\i1}You didn't have to do anything, but of course you did.
+Dialogue: 0,0:20:25.92,0:20:28.21,Default,,0000,0000,0000,,这是人之常情\N{\fs12\Arial\i1}You are a person.
+Dialogue: 0,0:20:30.48,0:20:32.77,Default,,0000,0000,0000,,我邀请他是因为我不能邀请我妈\N{\fs12\Arial\i1}I did it because I couldn't invite my mom.
+Dialogue: 0,0:20:42.89,0:20:47.43,Default,,0000,0000,0000,,听着 没人梦想在这里工作 好吗？\N{\fs12\Arial\i1}Listen, nobody's dream was working in this place, okay?
+Dialogue: 0,0:20:48.12,0:20:51.82,Default,,0000,0000,0000,,有无数个地方有无数间不同的餐厅\N{\fs12\Arial\i1}There are a million different restaurants in a million places
+Dialogue: 0,0:20:51.92,0:20:54.88,Default,,0000,0000,0000,,烂摊子至少比这里少2%\N{\fs12\Arial\i1}at least 2% less of a shit show than this place.
+Dialogue: 0,0:20:55.51,0:20:59.05,Default,,0000,0000,0000,,这里的墙壁真的快垮了\N{\fs12\Arial\i1}I mean, the walls are literally falling apart.
+Dialogue: 0,0:20:59.15,0:21:02.69,Default,,0000,0000,0000,,有成年男子从屋顶掉下来\N{\fs12\Arial\i1}There are grown men falling through them.
+Dialogue: 0,0:21:04.00,0:21:05.25,Default,,0000,0000,0000,,但我们都在这里\N{\fs12\Arial\i1}But we're here together.
+Dialogue: 0,0:21:06.12,0:21:09.92,Default,,0000,0000,0000,,这栋楼不是这里的根基\N{\fs12\Arial\i1}This building is not the foundation.
+Dialogue: 0,0:21:11.48,0:21:12.60,Default,,0000,0000,0000,,我们才是\N{\fs12\Arial\i1}It's us.
+Dialogue: 0,0:21:13.39,0:21:15.06,Default,,0000,0000,0000,,我向你保证\N{\fs12\Arial\i1}And I promise you…
+Dialogue: 0,0:21:17.66,0:21:21.62,Default,,0000,0000,0000,,我们明天还会在这里 我们明天会见面\N{\fs12\Arial\i1}we will be here tomorrow. I will see you tomorrow.
+Dialogue: 0,0:21:25.98,0:21:26.98,Default,,0000,0000,0000,,收到\N{\fs12\Arial\i1}Heard.
+Dialogue: 0,0:21:29.57,0:21:31.44,Default,,0000,0000,0000,,无论如何\N{\fs12\Arial\i1}And for what it's worth…
+Dialogue: 0,0:21:33.75,0:21:36.45,Default,,0000,0000,0000,,你妈一定会非常以你为荣\N{\fs12\Arial\i1}I think your mom would be incredibly proud of you.
+Dialogue: 0,0:21:42.40,0:21:43.98,Default,,0000,0000,0000,,为我回工作台吧？\N{\fs12\Arial\i1}You wanna go back to your station for me?
+Dialogue: 0,0:21:45.24,0:21:46.33,Default,,0000,0000,0000,,主厨\N{\fs12\Arial\i1}Chef.
+Dialogue: 0,0:22:23.40,0:22:24.48,Default,,0000,0000,0000,,干\N{\fs12\Arial\i1}Fuck.
+Dialogue: 0,0:22:29.49,0:22:32.32,Default,,0000,0000,0000,,30桌 七点半有一位客人\N{\fs12\Arial\i1}Table 30, one guest 7:30.
+Dialogue: 0,0:22:32.42,0:22:34.33,Default,,0000,0000,0000,,-老兄 不行啦 -可以\N{\fs12\Arial\i1}- No, dude, we can't. - We can.
+Dialogue: 0,0:22:34.43,0:22:37.34,Default,,0000,0000,0000,,马可斯的客人 七点半 给我搞定\N{\fs12\Arial\i1}Guest of Marcus's, 7:30. Lock that shit down.
+Dialogue: 0,0:22:37.44,0:22:39.89,Default,,0000,0000,0000,,送5点45分进来的两个人去吃甜点\N{\fs12\Arial\i1}Take the two top from 5:45. Send them out for dessert.
+Dialogue: 0,0:22:39.98,0:22:41.60,Default,,0000,0000,0000,,-什么？ -帮他们叫车\N{\fs12\Arial\i1}- What? - Get 'em a car.
+Dialogue: 0,0:22:41.70,0:22:45.74,Default,,0000,0000,0000,,送他们去玛姬小铺 找彼得点巨无霸海龟香蕉船\N{\fs12\Arial\i1}Send them to Margie's. Ask for Peter. Order the jumbo turtle split.
+Dialogue: 0,0:22:45.83,0:22:47.54,Default,,0000,0000,0000,,-我们付钱 -什么钱？\N{\fs12\Arial\i1}- We pay. - What money?
+Dialogue: 0,0:22:48.42,0:22:50.76,Default,,0000,0000,0000,,-我们没有钱 -刷我的卡\N{\fs12\Arial\i1}- We have no money. - Put it on my card.
+Dialogue: 0,0:22:52.10,0:22:54.43,Default,,0000,0000,0000,,老兄 我跟你对分\N{\fs12\Arial\i1}Dude, I'll split it with you.
+Dialogue: 0,0:22:54.53,0:22:56.15,Default,,0000,0000,0000,,-主厨 -主厨\N{\fs12\Arial\i1}- Chef. - Chef.
+Dialogue: 0,0:22:56.24,0:22:57.40,Default,,0000,0000,0000,,快点\N{\fs12\Arial\i1}Hustle.
+Dialogue: 0,0:22:57.50,0:22:58.50,Default,,0000,0000,0000,,{\an8}（店内不存放现金）
+Dialogue: 0,0:22:58.25,0:22:59.79,Default,,0000,0000,0000,,你还好吗？\N{\fs12\Arial\i1}Yo, you okay?
+Dialogue: 0,0:23:01.17,0:23:03.71,Default,,0000,0000,0000,,对 我还好\N{\fs12\Arial\i1}Yeah, yeah, I'm good. Yeah.
+Dialogue: 0,0:23:06.31,0:23:07.72,Default,,0000,0000,0000,,我好像听到尖叫声\N{\fs12\Arial\i1}I thought I heard a scream.
+Dialogue: 0,0:23:13.20,0:23:14.24,Default,,0000,0000,0000,,没有吗？\N{\fs12\Arial\i1}No?
+Dialogue: 0,0:23:17.17,0:23:21.05,Default,,0000,0000,0000,,好 我五小时前就该发泄出来了 但\N{\fs12\Arial\i1}Yeah, I needed to let that out, like, five hours ago, but…
+Dialogue: 0,0:23:21.98,0:23:23.69,Default,,0000,0000,0000,,没事 我 我没事\N{\fs12\Arial\i1}It's good. I've… I'm good.
+Dialogue: 0,0:23:24.91,0:23:26.53,Default,,0000,0000,0000,,-好 你确定？ -对\N{\fs12\Arial\i1}- Okay. You sure? - Yeah.
+Dialogue: 0,0:23:27.33,0:23:29.08,Default,,0000,0000,0000,,我已经尽量省食材了\N{\fs12\Arial\i1}Stretching everything as far as it can go.
+Dialogue: 0,0:23:29.17,0:23:34.38,Default,,0000,0000,0000,,减半的再减半 然后甚至再继续减半\N{\fs12\Arial\i1}The halves are being cut in half, which are being cut into even more halves.
+Dialogue: 0,0:23:34.47,0:23:37.93,Default,,0000,0000,0000,,我们快没料了 但没事 抱歉 我\N{\fs12\Arial\i1}We're running on empty, but it is, uh, good. Sorry, I, um…
+Dialogue: 0,0:23:39.32,0:23:41.99,Default,,0000,0000,0000,,不是压力 我只是\N{\fs12\Arial\i1}It's not stress. I just…
+Dialogue: 0,0:23:42.88,0:23:44.38,Default,,0000,0000,0000,,不是 是挫折感\N{\fs12\Arial\i1}No, it's frustration.
+Dialogue: 0,0:23:46.09,0:23:48.43,Default,,0000,0000,0000,,-糟透了 -对\N{\fs12\Arial\i1}- Sucks. - Yeah.
+Dialogue: 0,0:23:52.02,0:23:53.60,Default,,0000,0000,0000,,而且\N{\fs12\Arial\i1}And it's, like,
+Dialogue: 0,0:23:53.70,0:23:59.03,Default,,0000,0000,0000,,感到这么挫折真的很令人挫折 就像\N{\fs12\Arial\i1}frustrating to feel this frustrated. Like…
+Dialogue: 0,0:24:00.30,0:24:03.09,Default,,0000,0000,0000,,我不喜欢 我不想这样做事\N{\fs12\Arial\i1}I don't like it. I don't want to be this way.
+Dialogue: 0,0:24:04.56,0:24:06.10,Default,,0000,0000,0000,,你不用担心那一点\N{\fs12\Arial\i1}I don't think you have to worry about that.
+Dialogue: 0,0:24:06.20,0:24:09.32,Default,,0000,0000,0000,,你不用想办法安慰我\N{\fs12\Arial\i1}You don't have to, like, try to make me feel better.
+Dialogue: 0,0:24:10.66,0:24:11.66,Default,,0000,0000,0000,,好\N{\fs12\Arial\i1}Okay.
+Dialogue: 0,0:24:15.63,0:24:17.55,Default,,0000,0000,0000,,但你真的听到我的声音？\N{\fs12\Arial\i1}You heard me for real though?
+Dialogue: 0,0:24:17.64,0:24:19.81,Default,,0000,0000,0000,,你觉得其他人有听到我尖叫吗？\N{\fs12\Arial\i1}Like, do you think other people heard me scream?
+Dialogue: 0,0:24:19.89,0:24:21.73,Default,,0000,0000,0000,,-有 密歇根州的人都听到了 -很好\N{\fs12\Arial\i1}- Yeah, I think they heard you in Michigan. - Good.
+Dialogue: 0,0:24:22.40,0:24:24.24,Default,,0000,0000,0000,,很好\N{\fs12\Arial\i1}Good.
+Dialogue: 0,0:24:28.67,0:24:30.09,Default,,0000,0000,0000,,我尽量独自尖叫\N{\fs12\Arial\i1}I try to scream alone.
+Dialogue: 0,0:24:34.73,0:24:36.57,Default,,0000,0000,0000,,对 差别就在这 我\N{\fs12\Arial\i1}Yeah, that's the thing. I, um…
+Dialogue: 0,0:24:38.41,0:24:40.58,Default,,0000,0000,0000,,我应该会选择对大家大叫\N{\fs12\Arial\i1}I would have chosen to scream at everyone.
+Dialogue: 0,0:24:43.46,0:24:44.50,Default,,0000,0000,0000,,我们不一样\N{\fs12\Arial\i1}We're different.
+Dialogue: 0,0:24:48.11,0:24:49.11,Default,,0000,0000,0000,,里面见\N{\fs12\Arial\i1}See you in there.
+Dialogue: 0,0:25:07.45,0:25:08.45,Default,,0000,0000,0000,,对\N{\fs12\Arial\i1}Yo.
+Dialogue: 0,0:25:11.89,0:25:12.97,Default,,0000,0000,0000,,抱歉\N{\fs12\Arial\i1}Sorry.
+Dialogue: 0,0:25:16.02,0:25:17.23,Default,,0000,0000,0000,,我也很抱歉\N{\fs12\Arial\i1}I'm sorry too, man.
+Dialogue: 0,0:25:17.31,0:25:19.48,Default,,0000,0000,0000,,不 那都是我的错\N{\fs12\Arial\i1}No. No, that was all me.
+Dialogue: 0,0:25:20.16,0:25:21.99,Default,,0000,0000,0000,,你整天都躺着也中枪\N{\fs12\Arial\i1}You've been catching strays all day.
+Dialogue: 0,0:25:26.09,0:25:27.09,Default,,0000,0000,0000,,我失控了\N{\fs12\Arial\i1}I acted crazy.
+Dialogue: 0,0:25:27.76,0:25:29.51,Default,,0000,0000,0000,,不 这整件事才失控\N{\fs12\Arial\i1}No, the whole shit was crazy.
+Dialogue: 0,0:25:31.44,0:25:33.27,Default,,0000,0000,0000,,-整件事都很失控 -对\N{\fs12\Arial\i1}- The whole shit was crazy. - Yeah.
+Dialogue: 0,0:25:35.20,0:25:37.61,Default,,0000,0000,0000,,-提娜很坚强 -坚强到不行\N{\fs12\Arial\i1}- And Tina is strong. - Strong as fuck.
+Dialogue: 0,0:25:41.38,0:25:43.05,Default,,0000,0000,0000,,还有 我\N{\fs12\Arial\i1}Also, I, uh…
+Dialogue: 0,0:25:44.27,0:25:45.64,Default,,0000,0000,0000,,我骗了你 老兄\N{\fs12\Arial\i1}I lied to you, man.
+Dialogue: 0,0:25:48.57,0:25:50.90,Default,,0000,0000,0000,,在丹佛机场等转机时\N{\fs12\Arial\i1}Denver Airport during a layover.
+Dialogue: 0,0:25:52.54,0:25:54.45,Default,,0000,0000,0000,,那是我第一次吃厚松饼堡\N{\fs12\Arial\i1}That's when I had my first McGriddle.
+Dialogue: 0,0:26:00.23,0:26:02.78,Default,,0000,0000,0000,,这下你真的得滚出我的工作台了\N{\fs12\Arial\i1}Now you really gotta get the fuck off my station.
+Dialogue: 0,0:26:12.22,0:26:14.10,Default,,0000,0000,0000,,大家集合\N{\fs12\Arial\i1}Bring it in. Bring it in.
+Dialogue: 0,0:26:16.86,0:26:19.61,Default,,0000,0000,0000,,-时候到了 -接着是星星人\N{\fs12\Arial\i1}- It's time. - Starman's next.
+Dialogue: 0,0:26:20.50,0:26:21.67,Default,,0000,0000,0000,,好\N{\fs12\Arial\i1}Okay.
+Dialogue: 0,0:26:21.75,0:26:24.13,Default,,0000,0000,0000,,-好 得好好表现了 -对 我们准备好了\N{\fs12\Arial\i1}- Okay, and we gotta get out there. - Yeah, we're dialed.
+Dialogue: 0,0:26:24.22,0:26:26.80,Default,,0000,0000,0000,,-最后一波了 大伙 -还有好几轮\N{\fs12\Arial\i1}- Last run, you guys. - Lot more turns.
+Dialogue: 0,0:26:26.89,0:26:28.18,Default,,0000,0000,0000,,没多少食物了\N{\fs12\Arial\i1}A lot less food.
+Dialogue: 0,0:26:28.27,0:26:29.69,Default,,0000,0000,0000,,继续做就对了\N{\fs12\Arial\i1}Just keep going.
+Dialogue: 0,0:26:29.77,0:26:31.36,Default,,0000,0000,0000,,有任何点子吗？\N{\fs12\Arial\i1}We have any ideas?
+Dialogue: 0,0:26:37.33,0:26:38.63,Default,,0000,0000,0000,,一个\N{\fs12\Arial\i1}One.
+Dialogue: 0,0:27:00.07,0:27:01.45,Default,,0000,0000,0000,,{\i1}大熊餐厅
+Dialogue: 0,0:27:05.76,0:27:08.76,Default,,0000,0000,0000,,{\i1}字幕翻译：宋梅君 合轨调轴：fpakui，使用自编自动化脚本完成
