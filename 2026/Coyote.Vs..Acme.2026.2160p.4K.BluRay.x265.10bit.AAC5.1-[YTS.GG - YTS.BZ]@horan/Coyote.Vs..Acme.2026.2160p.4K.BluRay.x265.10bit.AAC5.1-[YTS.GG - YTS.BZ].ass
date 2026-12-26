@@ -1,0 +1,1503 @@
+﻿[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+ScaledBorderAndShadow: No
+PlayResX: 384
+PlayResY: 288
+Timer: 100.0000
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Microsoft YaHei,18,&H00ffffff,&H0000ffff,&H00000000,&H00000000,0,0,0,0,100.00,100.00,0.00,0.00,1,1.00,1.00,2,5,5,2,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:01:07.49,0:01:10.09,Default,,0000,0000,0000,,请稍候 测试123\N{\fs12\Arial\i1}Please stand by for test 123
+Dialogue: 0,0:01:10.26,0:01:11.72,Default,,0000,0000,0000,,倒计时十秒\N{\fs12\Arial\i1}in T-minus ten.
+Dialogue: 0,0:01:11.89,0:01:14.83,Default,,0000,0000,0000,,重复 倒计时十秒\N{\fs12\Arial\i1}I repeat, T-minus ten.
+Dialogue: 0,0:01:14.99,0:01:17.83,Default,,0000,0000,0000,,洛尔博士 你在干什么？\N{\fs12\Arial\i1}Dr. Lorre, what are you doing?
+Dialogue: 0,0:01:20.03,0:01:21.83,Default,,0000,0000,0000,,我需要发出一个消息\N{\fs12\Arial\i1}I need to get a message out.
+Dialogue: 0,0:01:23.84,0:01:25.10,Default,,0000,0000,0000,,我知道得太多了\N{\fs12\Arial\i1}I know too much.
+Dialogue: 0,0:01:25.27,0:01:27.54,Default,,0000,0000,0000,,他们不会让我们离开的\N{\fs12\Arial\i1}They're not going to let us leave.
+Dialogue: 0,0:01:27.71,0:01:29.21,Default,,0000,0000,0000,,我在求救\N{\fs12\Arial\i1}I'm sending for help.
+Dialogue: 0,0:01:29.38,0:01:32.68,Default,,0000,0000,0000,,一切都会好起来的 我的小翠儿\N{\fs12\Arial\i1}Everything is going to be okay, my little Tweety.
+Dialogue: 0,0:01:32.84,0:01:34.51,Default,,0000,0000,0000,,我保证\N{\fs12\Arial\i1}I promise.
+Dialogue: 0,0:01:48.89,0:01:50.43,Default,,0000,0000,0000,,呼\N{\fs12\Arial\i1}Phew.
+Dialogue: 0,0:01:52.13,0:01:54.70,Default,,0000,0000,0000,,嗯？\N{\fs12\Arial\i1}Huh?
+Dialogue: 0,0:02:01.44,0:02:03.61,Default,,0000,0000,0000,,他在那儿！上！\N{\fs12\Arial\i1}There he is! Go!
+Dialogue: 0,0:02:41.25,0:02:43.78,Default,,0000,0000,0000,,你可以自己跳 或者我们推你下去\N{\fs12\Arial\i1}You can jump, or we can push you.
+Dialogue: 0,0:02:45.32,0:02:48.69,Default,,0000,0000,0000,,总有一天真相会大白\N{\fs12\Arial\i1}Someday the truth will be known.
+Dialogue: 0,0:03:30.36,0:03:31.56,Default,,0000,0000,0000,,哔哔\N{\fs12\Arial\i1}Beep beep.
+Dialogue: 0,0:04:01.03,0:04:02.23,Default,,0000,0000,0000,,哔哔\N{\fs12\Arial\i1}Beep beep.
+Dialogue: 0,0:04:13.61,0:04:14.94,Default,,0000,0000,0000,,哔哔\N{\fs12\Arial\i1}Beep beep.
+Dialogue: 0,0:05:02.79,0:05:04.32,Default,,0000,0000,0000,,哔哔\N{\fs12\Arial\i1}Beep beep.
+Dialogue: 0,0:05:47.77,0:05:49.77,Default,,0000,0000,0000,,大家看 天上那个东西是什么？\N{\fs12\Arial\i1}Everyone, what's that thing in the sky?
+Dialogue: 0,0:05:49.93,0:05:51.27,Default,,0000,0000,0000,,我不知道 我直接把它打下来\N{\fs12\Arial\i1}I don't know. I'll just shoot it down.
+Dialogue: 0,0:05:51.44,0:05:54.37,Default,,0000,0000,0000,,锁定目标 可以开火\N{\fs12\Arial\i1}Lock on target. Clear to engage.
+Dialogue: 0,0:06:04.72,0:06:05.78,Default,,0000,0000,0000,,$#@！！！！\N{\fs12\Arial\i1}Oh $#@!!!!
+Dialogue: 0,0:06:26.14,0:06:27.47,Default,,0000,0000,0000,,哔哔\N{\fs12\Arial\i1}Beep beep.
+Dialogue: 0,0:07:36.91,0:07:38.21,Default,,0000,0000,0000,,哔哔\N{\fs12\Arial\i1}Beep beep.
+Dialogue: 0,0:07:43.95,0:07:45.65,Default,,0000,0000,0000,,你是否曾经坐上弹射器\N{\fs12\Arial\i1}Have you gotten into a catapult
+Dialogue: 0,0:07:45.82,0:07:47.95,Default,,0000,0000,0000,,希望被温柔而理智地送往\N{\fs12\Arial\i1}hoping to be gently and sensibly flown
+Dialogue: 0,0:07:48.12,0:07:49.79,Default,,0000,0000,0000,,你选择的目的地\N{\fs12\Arial\i1}to a destination of your choosing,
+Dialogue: 0,0:07:49.95,0:07:52.09,Default,,0000,0000,0000,,结果却被猛烈地桩击\N{\fs12\Arial\i1}only to be violently pile-drived
+Dialogue: 0,0:07:52.26,0:07:53.79,Default,,0000,0000,0000,,脸朝下砸进地里？\N{\fs12\Arial\i1}face-first into the ground?
+Dialogue: 0,0:07:54.89,0:07:57.90,Default,,0000,0000,0000,,你是否曾经在路上放了一大堆TNT\N{\fs12\Arial\i1}Have you ever set a big stack of TNT on the road
+Dialogue: 0,0:07:58.06,0:07:59.93,Default,,0000,0000,0000,,希望炸飞你的死对头\N{\fs12\Arial\i1}hoping to blow up your nemesis,
+Dialogue: 0,0:08:00.10,0:08:01.63,Default,,0000,0000,0000,,但当你按下引爆器时\N{\fs12\Arial\i1}but when you press the detonator,
+Dialogue: 0,0:08:01.80,0:08:04.00,Default,,0000,0000,0000,,引爆器自己爆炸了？\N{\fs12\Arial\i1}the detonator itself explodes?
+Dialogue: 0,0:08:04.17,0:08:07.07,Default,,0000,0000,0000,,你是否曾经拉下降落伞的拉绳\N{\fs12\Arial\i1}Have you ever pulled the ripcord of your parachute
+Dialogue: 0,0:08:07.24,0:08:10.11,Default,,0000,0000,0000,,结果只掉出一堆银器？\N{\fs12\Arial\i1}and only a bunch of silverware comes out?
+Dialogue: 0,0:08:11.68,0:08:13.68,Default,,0000,0000,0000,,这不是你的错\N{\fs12\Arial\i1}It's not your fault.
+Dialogue: 0,0:08:13.85,0:08:16.25,Default,,0000,0000,0000,,大概该怪某个人\N{\fs12\Arial\i1}There's probably someone to blame.
+Dialogue: 0,0:08:23.49,0:08:25.79,Default,,0000,0000,0000,,我们会为你发声\N{\fs12\Arial\i1}We'll be your voice.
+Dialogue: 0,0:08:25.96,0:08:27.59,Default,,0000,0000,0000,,- 艾弗里 - 琼斯\N{\fs12\Arial\i1}- Avery. - Jones.
+Dialogue: 0,0:08:27.76,0:08:29.83,Default,,0000,0000,0000,,- 马耳他 - 正义！\N{\fs12\Arial\i1}- Maltese. - Justice!
+Dialogue: 0,0:08:29.99,0:08:32.00,Default,,0000,0000,0000,,周二双份\N{\fs12\Arial\i1}Two for Tuesdays.
+Dialogue: 0,0:09:14.11,0:09:16.58,Default,,0000,0000,0000,,好的 谢谢 我想点一些\N{\fs12\Arial\i1}Yes, thank you. I'd like to order some...
+Dialogue: 0,0:09:16.74,0:09:18.61,Default,,0000,0000,0000,,紫 紫\N{\fs12\Arial\i1}...fli-- fl--
+Dialogue: 0,0:09:21.71,0:09:23.22,Default,,0000,0000,0000,,紫丁香\N{\fs12\Arial\i1}Lilacs.
+Dialogue: 0,0:09:25.68,0:09:27.35,Default,,0000,0000,0000,,嘿 破坏球砸\N{\fs12\Arial\i1}Hey, wrecking ball smash.
+Dialogue: 0,0:09:27.52,0:09:29.99,Default,,0000,0000,0000,,那个我大概能给你卖250块\N{\fs12\Arial\i1}I could probably get you 250 bucks for that.
+Dialogue: 0,0:09:30.16,0:09:31.72,Default,,0000,0000,0000,,下周见\N{\fs12\Arial\i1}See you next week.
+Dialogue: 0,0:09:33.99,0:09:35.39,Default,,0000,0000,0000,,感谢致电\N{\fs12\Arial\i1}Thank you for calling
+Dialogue: 0,0:09:35.56,0:09:36.93,Default,,0000,0000,0000,,艾弗里 琼斯与马耳他律师事务所\N{\fs12\Arial\i1}Avery, Jones & Maltese.
+Dialogue: 0,0:09:37.10,0:09:38.66,Default,,0000,0000,0000,,如果你被铁砧砸过 请按1\N{\fs12\Arial\i1}If you've been hit by an anvil, press one.
+Dialogue: 0,0:09:38.83,0:09:40.93,Default,,0000,0000,0000,,如果你被电击过 请按2\N{\fs12\Arial\i1}If you've been electrocuted, press two.
+Dialogue: 0,0:09:41.10,0:09:43.77,Default,,0000,0000,0000,,如果你被掉落的钢琴压过 请按3\N{\fs12\Arial\i1}If you've been crushed by a falling piano, press three.
+Dialogue: 0,0:09:43.94,0:09:45.94,Default,,0000,0000,0000,,- 早上好 - 都快3点了\N{\fs12\Arial\i1}- Good morning. - It's almost 3:00.
+Dialogue: 0,0:09:48.01,0:09:49.61,Default,,0000,0000,0000,,- 早上好 多蒂 - 现在不行\N{\fs12\Arial\i1}- Good morning, Dottie. - Not now.
+Dialogue: 0,0:09:49.78,0:09:51.88,Default,,0000,0000,0000,,- 他们有文件吗 - 萨尔？\N{\fs12\Arial\i1}- Do they have the paperwork-- - Sal?
+Dialogue: 0,0:09:52.05,0:09:53.78,Default,,0000,0000,0000,,嘿 凯夫 你又穿着那套西装睡了？\N{\fs12\Arial\i1}Hey, Kev. You sleep in that suit again?
+Dialogue: 0,0:09:53.95,0:09:55.05,Default,,0000,0000,0000,,好眼力\N{\fs12\Arial\i1}Good eye.
+Dialogue: 0,0:09:55.21,0:09:56.72,Default,,0000,0000,0000,,我一直在等你\N{\fs12\Arial\i1}I've been waiting for you.
+Dialogue: 0,0:09:56.88,0:09:59.05,Default,,0000,0000,0000,,嗨 我发现了一些灾难性火灾\N{\fs12\Arial\i1}Hi. I have found some catastrophic fires,
+Dialogue: 0,0:09:59.22,0:10:01.19,Default,,0000,0000,0000,,巧合的是都在火柴厂附近\N{\fs12\Arial\i1}coincidentally all near match factories,
+Dialogue: 0,0:10:01.35,0:10:03.29,Default,,0000,0000,0000,,我真的觉得这是一个很好的机会\N{\fs12\Arial\i1}and I really think it's a great opportunity to help
+Dialogue: 0,0:10:03.46,0:10:05.12,Default,,0000,0000,0000,,用一个案子帮助很多人\N{\fs12\Arial\i1}a lot of people with one case.
+Dialogue: 0,0:10:05.29,0:10:06.96,Default,,0000,0000,0000,,这个实习还有多久？\N{\fs12\Arial\i1}How long is this internship again?
+Dialogue: 0,0:10:07.13,0:10:08.86,Default,,0000,0000,0000,,还有三个月 刚好够时间真正\N{\fs12\Arial\i1}Three more months, just enough time to really
+Dialogue: 0,0:10:09.03,0:10:10.10,Default,,0000,0000,0000,,深入进去并有所作为\N{\fs12\Arial\i1}dig in and make a difference.
+Dialogue: 0,0:10:10.26,0:10:12.07,Default,,0000,0000,0000,,你知道吗 你真的让我想起\N{\fs12\Arial\i1}You know, you really remind me
+Dialogue: 0,0:10:12.23,0:10:14.03,Default,,0000,0000,0000,,我刚从法学院毕业的时候\N{\fs12\Arial\i1}of when I was fresh out of law school.
+Dialogue: 0,0:10:14.20,0:10:15.73,Default,,0000,0000,0000,,我是说最糟糕的那种意思\N{\fs12\Arial\i1}And I mean that in the worst possible way.
+Dialogue: 0,0:10:15.90,0:10:17.54,Default,,0000,0000,0000,,我就当这是夸奖了\N{\fs12\Arial\i1}And I will take that as a compliment--
+Dialogue: 0,0:10:17.70,0:10:19.24,Default,,0000,0000,0000,,不 你看 你能行的\N{\fs12\Arial\i1}Oh, no, look, you got this.
+Dialogue: 0,0:10:19.40,0:10:21.54,Default,,0000,0000,0000,,我帮你个忙 因为你是我侄女\N{\fs12\Arial\i1}I'm gonna do you a favor, because you're my niece
+Dialogue: 0,0:10:21.71,0:10:23.78,Default,,0000,0000,0000,,我希望你过得幸福\N{\fs12\Arial\i1}and I want you to have a happy life.
+Dialogue: 0,0:10:23.94,0:10:25.64,Default,,0000,0000,0000,,别说了\N{\fs12\Arial\i1}Stop.
+Dialogue: 0,0:10:26.95,0:10:28.61,Default,,0000,0000,0000,,- 在牛津 - 我有种感觉\N{\fs12\Arial\i1}- At Oxford... - I have a feeling
+Dialogue: 0,0:10:28.78,0:10:30.45,Default,,0000,0000,0000,,我会经常听到这句话\N{\fs12\Arial\i1}I'm gonna be hearing that phrase a lot.
+Dialogue: 0,0:10:30.62,0:10:33.72,Default,,0000,0000,0000,,在牛津 他们真的强调法律的重要性\N{\fs12\Arial\i1}At Oxford, they really stress the importance of the law
+Dialogue: 0,0:10:33.89,0:10:35.39,Default,,0000,0000,0000,,对日常生活的影响 而你现在真正\N{\fs12\Arial\i1}on everyday lives, and all you're really
+Dialogue: 0,0:10:35.55,0:10:36.89,Default,,0000,0000,0000,,让我做的只是为你的广告牌\N{\fs12\Arial\i1}having me do right now is brainstorm ideas
+Dialogue: 0,0:10:37.06,0:10:38.59,Default,,0000,0000,0000,,- 头脑风暴 - 是啊\N{\fs12\Arial\i1}- for your billboards. - Yeah.
+Dialogue: 0,0:10:38.76,0:10:40.29,Default,,0000,0000,0000,,你是新来的 所以你不知道\N{\fs12\Arial\i1}You're new here, so you don't know that
+Dialogue: 0,0:10:40.46,0:10:42.10,Default,,0000,0000,0000,,这个文件就放这儿\N{\fs12\Arial\i1}this file goes right over here.
+Dialogue: 0,0:10:43.06,0:10:45.00,Default,,0000,0000,0000,,那就是 我的朋友 自由\N{\fs12\Arial\i1}And that, my friend, is freedom.
+Dialogue: 0,0:10:45.16,0:10:47.40,Default,,0000,0000,0000,,- 我真的很想把它捡起来 - 不不不不不\N{\fs12\Arial\i1}- I really wanna pick it up. - No, no, no, no, no.
+Dialogue: 0,0:10:47.57,0:10:49.10,Default,,0000,0000,0000,,我真的很想按字母顺序归档\N{\fs12\Arial\i1}And I really wanna file it alphabetically.
+Dialogue: 0,0:10:49.27,0:10:50.67,Default,,0000,0000,0000,,不 你不会的 拜托\N{\fs12\Arial\i1}No, you will not. Please.
+Dialogue: 0,0:10:50.84,0:10:52.84,Default,,0000,0000,0000,,会议室里有个新客户\N{\fs12\Arial\i1}You've got a new client in the conference room.
+Dialogue: 0,0:10:53.01,0:10:55.47,Default,,0000,0000,0000,,他看起来精神不太正常 祝你好运\N{\fs12\Arial\i1}He seems unhinged. Good luck.
+Dialogue: 0,0:10:59.78,0:11:01.78,Default,,0000,0000,0000,,郊狼先生？\N{\fs12\Arial\i1}Mr. Coyote?
+Dialogue: 0,0:11:01.95,0:11:05.08,Default,,0000,0000,0000,,K-Yote Ca-yote？\N{\fs12\Arial\i1}K-Yote-- Ca-yote?
+Dialogue: 0,0:11:05.25,0:11:08.42,Default,,0000,0000,0000,,好吧 我能怎么帮你？\N{\fs12\Arial\i1}All right, well, How can I help you?
+Dialogue: 0,0:11:10.02,0:11:12.29,Default,,0000,0000,0000,,我的一块广告牌\N{\fs12\Arial\i1}Oh, one of my billboards.
+Dialogue: 0,0:11:12.46,0:11:14.46,Default,,0000,0000,0000,,立那些花了不少钱\N{\fs12\Arial\i1}Cost a lot of money to put those up.
+Dialogue: 0,0:11:14.63,0:11:16.60,Default,,0000,0000,0000,,所以你出事故了？\N{\fs12\Arial\i1}So you've been in an accident?
+Dialogue: 0,0:11:18.63,0:11:19.87,Default,,0000,0000,0000,,你不说话吗？\N{\fs12\Arial\i1}Do you not talk?
+Dialogue: 0,0:11:20.80,0:11:22.47,Default,,0000,0000,0000,,但你有牌子\N{\fs12\Arial\i1}Oh, but you have signs.
+Dialogue: 0,0:11:22.63,0:11:25.00,Default,,0000,0000,0000,,我不 明白\N{\fs12\Arial\i1}I don't, uh, understand.
+Dialogue: 0,0:11:27.27,0:11:28.84,Default,,0000,0000,0000,,好吧\N{\fs12\Arial\i1}All right.
+Dialogue: 0,0:11:35.11,0:11:38.35,Default,,0000,0000,0000,,那个应该是你吗？还有 那是谁？\N{\fs12\Arial\i1}Is that supposed to be you? And, uh, who's that?
+Dialogue: 0,0:11:50.13,0:11:51.46,Default,,0000,0000,0000,,好吧 你想\N{\fs12\Arial\i1}Uh, okay. What do you--
+Dialogue: 0,0:11:57.40,0:12:01.71,Default,,0000,0000,0000,,没必要做那些 但好吧\N{\fs12\Arial\i1}Not entirely necessary to do all that, but okay.
+Dialogue: 0,0:12:01.87,0:12:03.51,Default,,0000,0000,0000,,所以 看起来我们在说的是\N{\fs12\Arial\i1}So, seems like we're talking about
+Dialogue: 0,0:12:03.68,0:12:06.68,Default,,0000,0000,0000,,一些有问题的火箭溜冰鞋 在你\N{\fs12\Arial\i1}some faulty rocket skates that backfired when you were
+Dialogue: 0,0:12:06.85,0:12:08.15,Default,,0000,0000,0000,,试图抓住一只鸟时反噬了\N{\fs12\Arial\i1}trying to capture a bird that you have
+Dialogue: 0,0:12:08.31,0:12:10.52,Default,,0000,0000,0000,,你和那只鸟有什么不清不楚的历史？\N{\fs12\Arial\i1}some sort of sordid history with?
+Dialogue: 0,0:12:11.65,0:12:14.19,Default,,0000,0000,0000,,那你有火箭溜冰鞋吗？\N{\fs12\Arial\i1}So do you have the rocket skates?
+Dialogue: 0,0:12:14.35,0:12:15.85,Default,,0000,0000,0000,,好 太好了\N{\fs12\Arial\i1}Okay, great.
+Dialogue: 0,0:12:16.02,0:12:18.22,Default,,0000,0000,0000,,那我们把你的名字写成原告\N{\fs12\Arial\i1}So we're gonna write in your name as the plaintiff.
+Dialogue: 0,0:12:18.39,0:12:21.73,Default,,0000,0000,0000,,然后我们说我们要求 我不知道 300块？\N{\fs12\Arial\i1}Then we'll say we're asking for, I don't know, $300?
+Dialogue: 0,0:12:21.89,0:12:24.66,Default,,0000,0000,0000,,300 这里我们写上公司的名字\N{\fs12\Arial\i1}300 and here we'll write in the name of the company
+Dialogue: 0,0:12:24.83,0:12:26.26,Default,,0000,0000,0000,,制造溜冰鞋的那家\N{\fs12\Arial\i1}that made the skates.
+Dialogue: 0,0:12:26.43,0:12:28.27,Default,,0000,0000,0000,,让我猜猜 Acme？\N{\fs12\Arial\i1}Let me guess. Acme?
+Dialogue: 0,0:12:28.43,0:12:31.20,Default,,0000,0000,0000,,但处理这种小事他们很好打交道\N{\fs12\Arial\i1}But they're great to deal with for little stuff like this.
+Dialogue: 0,0:12:31.37,0:12:35.54,Default,,0000,0000,0000,,我们只要把你的溜冰鞋放进盒子 打一份诉状\N{\fs12\Arial\i1}We just drop your skates in a box, type up a complaint,
+Dialogue: 0,0:12:35.71,0:12:37.84,Default,,0000,0000,0000,,然后砰 你就成了全国最富的郊狼\N{\fs12\Arial\i1}and boom, you're the richest Coyote in the country.
+Dialogue: 0,0:12:38.01,0:12:40.71,Default,,0000,0000,0000,,我只需要一个签名 或者你想舔一下\N{\fs12\Arial\i1}All I need is a signature. Or you just wanna lick it,
+Dialogue: 0,0:12:40.88,0:12:43.72,Default,,0000,0000,0000,,那大概也行 好了\N{\fs12\Arial\i1}that's probably fine, too. There we go.
+Dialogue: 0,0:12:45.05,0:12:47.45,Default,,0000,0000,0000,,什么\N{\fs12\Arial\i1}Uh, what, uh...
+Dialogue: 0,0:12:47.62,0:12:50.46,Default,,0000,0000,0000,,等等 郊狼先生 嘿 有人抓住那家伙\N{\fs12\Arial\i1}Wait. Mr. Coyote. Hey, somebody grab that guy.
+Dialogue: 0,0:12:51.86,0:12:55.23,Default,,0000,0000,0000,,郊狼先生 你看 我只需要你签字\N{\fs12\Arial\i1}Mr. Coyote. Look, I just need you to sign.
+Dialogue: 0,0:13:01.27,0:13:02.90,Default,,0000,0000,0000,,这是Acme订书机？\N{\fs12\Arial\i1}It's an Acme stapler?
+Dialogue: 0,0:13:04.70,0:13:06.87,Default,,0000,0000,0000,,是的 订书机就是这么用的\N{\fs12\Arial\i1}Yes, that is how staplers work.
+Dialogue: 0,0:13:08.21,0:13:09.44,Default,,0000,0000,0000,,天哪\N{\fs12\Arial\i1}Oh, God.
+Dialogue: 0,0:13:12.91,0:13:14.41,Default,,0000,0000,0000,,好吧 我明白了 有问题\N{\fs12\Arial\i1}Okay, I get it, there are problems
+Dialogue: 0,0:13:14.58,0:13:16.22,Default,,0000,0000,0000,,还有Acme的卡通产品\N{\fs12\Arial\i1}with Acme's cartoon products.
+Dialogue: 0,0:13:16.38,0:13:17.92,Default,,0000,0000,0000,,我经常看到这种情况\N{\fs12\Arial\i1}I see it all the time.
+Dialogue: 0,0:13:18.08,0:13:20.55,Default,,0000,0000,0000,,我是说 我很惊讶Acme在我车里制造了我的手机\N{\fs12\Arial\i1}I mean, I'm surprised Acme makes my phone in my car.
+Dialogue: 0,0:13:20.72,0:13:21.99,Default,,0000,0000,0000,,他们为什么还要制造这个？\N{\fs12\Arial\i1}Why would they also make this?
+Dialogue: 0,0:13:22.16,0:13:24.22,Default,,0000,0000,0000,,这只是卡通里的愚蠢东西\N{\fs12\Arial\i1}This is just silly stuff for cartoons.
+Dialogue: 0,0:13:24.39,0:13:26.06,Default,,0000,0000,0000,,你知道 最坏能发生什么？\N{\fs12\Arial\i1}You know, what's the worst that could really happen?
+Dialogue: 0,0:13:26.23,0:13:28.26,Default,,0000,0000,0000,,他们看到一些鸟在头上盘旋\N{\fs12\Arial\i1}They see some birds whipping around their heads.
+Dialogue: 0,0:13:31.93,0:13:33.40,Default,,0000,0000,0000,,嗯 对我来说这并不那么愚蠢\N{\fs12\Arial\i1}Well, it doesn't seem that silly to me.
+Dialogue: 0,0:13:33.57,0:13:35.17,Default,,0000,0000,0000,,佩奇 这是一个普通的\N{\fs12\Arial\i1}Paige, this is a run-of-the-mill
+Dialogue: 0,0:13:35.33,0:13:38.17,Default,,0000,0000,0000,,300美元的火箭滑板箱 相信我\N{\fs12\Arial\i1}$300 rocket skate case, trust me.
+Dialogue: 0,0:13:38.34,0:13:41.01,Default,,0000,0000,0000,,那不就意味着那是一堆300美元的箱子吗？\N{\fs12\Arial\i1}And doesn't that mean that's a pile of $300 cases?
+Dialogue: 0,0:13:41.17,0:13:43.44,Default,,0000,0000,0000,,佩奇 拜托 你知道如果我们把所有这些\N{\fs12\Arial\i1}Paige, come on. Do you know what would happen
+Dialogue: 0,0:13:43.61,0:13:46.11,Default,,0000,0000,0000,,东西一起作为证据提交会发生什么吗？\N{\fs12\Arial\i1}if we submitted all this stuff as evidence together?
+Dialogue: 0,0:13:46.28,0:13:48.18,Default,,0000,0000,0000,,我们会面临一场巨大的诉讼\N{\fs12\Arial\i1}We'd have a giant lawsuit on our hands.
+Dialogue: 0,0:13:48.35,0:13:50.48,Default,,0000,0000,0000,,那会 那会很棒\N{\fs12\Arial\i1}That would-- that would be amazing.
+Dialogue: 0,0:13:51.92,0:13:53.82,Default,,0000,0000,0000,,如果你能证明因果关系\N{\fs12\Arial\i1}And if you could prove a causal connection,
+Dialogue: 0,0:13:53.99,0:13:55.29,Default,,0000,0000,0000,,那么真的 天空才是极限\N{\fs12\Arial\i1}then really, the sky's the limit.
+Dialogue: 0,0:13:55.45,0:13:57.59,Default,,0000,0000,0000,,天空不是极限 好吗？\N{\fs12\Arial\i1}The sky is not the limit, all right?
+Dialogue: 0,0:13:57.76,0:13:59.52,Default,,0000,0000,0000,,极限就像 就在这里\N{\fs12\Arial\i1}The limit is, like, right here.
+Dialogue: 0,0:13:59.69,0:14:04.76,Default,,0000,0000,0000,,我们不做大案子 我们做快速简单的 对吧？\N{\fs12\Arial\i1}We don't do massive cases. We do quick and easy. Right?
+Dialogue: 0,0:14:05.70,0:14:08.03,Default,,0000,0000,0000,,嗯？所有东西都去哪儿了？\N{\fs12\Arial\i1}Huh? Where'd all the stuff go?
+Dialogue: 0,0:14:08.20,0:14:10.54,Default,,0000,0000,0000,,所以 科约特先生 我的专业意见\N{\fs12\Arial\i1}So, Mr. Coyote, my professional opinion
+Dialogue: 0,0:14:10.70,0:14:11.87,Default,,0000,0000,0000,,是这个案子值\N{\fs12\Arial\i1}is that this case is worth,
+Dialogue: 0,0:14:12.04,0:14:13.21,Default,,0000,0000,0000,,你知道 几百美元\N{\fs12\Arial\i1}you know, a few hundred dollars.
+Dialogue: 0,0:14:13.37,0:14:14.84,Default,,0000,0000,0000,,我可以看看他们是否会更换\N{\fs12\Arial\i1}And I can see if they'll replace
+Dialogue: 0,0:14:15.01,0:14:18.81,Default,,0000,0000,0000,,火箭滑板 所以我需要你签这个\N{\fs12\Arial\i1}the rocket skates, so I need you to sign this.
+Dialogue: 0,0:14:20.21,0:14:23.28,Default,,0000,0000,0000,,真没礼貌 好吧 很高兴见到你\N{\fs12\Arial\i1}Rude. All right, well, it was nice meeting you.
+Dialogue: 0,0:14:23.45,0:14:25.45,Default,,0000,0000,0000,,你介意把证据箱放进系统吗？\N{\fs12\Arial\i1}Do you mind putting the evidence box into the system?
+Dialogue: 0,0:14:25.62,0:14:27.15,Default,,0000,0000,0000,,我要去吃午饭了\N{\fs12\Arial\i1}I'm going to lunch.
+Dialogue: 0,0:14:29.49,0:14:32.16,Default,,0000,0000,0000,,给你 请放入证据\N{\fs12\Arial\i1}Here you go. Into evidence, please.
+Dialogue: 0,0:14:33.33,0:14:35.39,Default,,0000,0000,0000,,好的 我们这里有什么？\N{\fs12\Arial\i1}All right, what do we got here?
+Dialogue: 0,0:14:39.66,0:14:41.80,Default,,0000,0000,0000,,天哪 有人起诉要很多钱\N{\fs12\Arial\i1}Jeez, someone's suing for a lot.
+Dialogue: 0,0:14:59.89,0:15:01.52,Default,,0000,0000,0000,,这就是我们要撞上\N{\fs12\Arial\i1}This is where we're gonna hit the...
+Dialogue: 0,0:15:01.69,0:15:04.22,Default,,0000,0000,0000,,抱歉\N{\fs12\Arial\i1}Oh! Excuse me.
+Dialogue: 0,0:15:04.39,0:15:07.06,Default,,0000,0000,0000,,卡通产品案件去地下室\N{\fs12\Arial\i1}Cartoon products cases go down to the basement.
+Dialogue: 0,0:15:11.43,0:15:13.43,Default,,0000,0000,0000,,州长 这些威胁\N{\fs12\Arial\i1}Governor, these threats...
+Dialogue: 0,0:15:13.60,0:15:15.23,Default,,0000,0000,0000,,它们等同于敲诈\N{\fs12\Arial\i1}they're tantamount to blackmail.
+Dialogue: 0,0:15:15.40,0:15:18.10,Default,,0000,0000,0000,,法律完全站在我们这边\N{\fs12\Arial\i1}The law's completely on our side here.
+Dialogue: 0,0:15:18.27,0:15:19.77,Default,,0000,0000,0000,,因为我们写了法律\N{\fs12\Arial\i1}'Cause we wrote the law.
+Dialogue: 0,0:15:19.94,0:15:22.21,Default,,0000,0000,0000,,是的 好的 很高兴叙旧\N{\fs12\Arial\i1}Yeah. Okay, great to catch up.
+Dialogue: 0,0:15:27.95,0:15:29.78,Default,,0000,0000,0000,,你最好赶紧处理普拉平格案\N{\fs12\Arial\i1}You better be straightening away on the Plapinger case.
+Dialogue: 0,0:15:29.95,0:15:31.25,Default,,0000,0000,0000,,已经完成了 这么说吧\N{\fs12\Arial\i1}Oh, it's done. Let's just say
+Dialogue: 0,0:15:31.42,0:15:32.68,Default,,0000,0000,0000,,他的下一个假期将在监狱里度过\N{\fs12\Arial\i1}his next vacation will be in prison.
+Dialogue: 0,0:15:32.85,0:15:34.69,Default,,0000,0000,0000,,但我还有别的事\N{\fs12\Arial\i1}But I got something else.
+Dialogue: 0,0:15:34.85,0:15:36.12,Default,,0000,0000,0000,,卡通案件？地下室\N{\fs12\Arial\i1}Cartoon case? Basement.
+Dialogue: 0,0:15:36.29,0:15:38.39,Default,,0000,0000,0000,,是的 我觉得你需要看看这个\N{\fs12\Arial\i1}Yeah, I think you need to see this one.
+Dialogue: 0,0:15:38.56,0:15:42.19,Default,,0000,0000,0000,,他们起诉我们 涉及每一个Acme卡通产品\N{\fs12\Arial\i1}They're suing us for every Acme cartoon product.
+Dialogue: 0,0:15:43.90,0:15:44.96,Default,,0000,0000,0000,,谁？\N{\fs12\Arial\i1}Who?
+Dialogue: 0,0:15:45.13,0:15:46.60,Default,,0000,0000,0000,,我对这个名字不熟悉\N{\fs12\Arial\i1}I wasn't familiar with the name.
+Dialogue: 0,0:16:17.50,0:16:19.50,Default,,0000,0000,0000,,听着 把你欠我的钱付给我\N{\fs12\Arial\i1}Look, just pay me the money you owe me,
+Dialogue: 0,0:16:19.66,0:16:20.93,Default,,0000,0000,0000,,否则我就起诉你违约\N{\fs12\Arial\i1}or I'll sue you for breach of contract.
+Dialogue: 0,0:16:21.10,0:16:23.07,Default,,0000,0000,0000,,好的 我得走了 我稍后给你打电话 妈妈\N{\fs12\Arial\i1}Okay, I gotta go. I'll call you later, Mom.
+Dialogue: 0,0:16:25.34,0:16:26.50,Default,,0000,0000,0000,,哎呀 哎呀\N{\fs12\Arial\i1}Well, well, well.
+Dialogue: 0,0:16:26.67,0:16:28.74,Default,,0000,0000,0000,,这不是我们的常驻高手吗\N{\fs12\Arial\i1}If it isn't our resident hotshot.
+Dialogue: 0,0:16:28.91,0:16:30.51,Default,,0000,0000,0000,,那是什么意思？\N{\fs12\Arial\i1}What does that mean?
+Dialogue: 0,0:16:30.68,0:16:32.61,Default,,0000,0000,0000,,为Acme的每一个卡通产品起诉他们？\N{\fs12\Arial\i1}Serving Acme for every one of their cartoon products?
+Dialogue: 0,0:16:32.78,0:16:33.78,Default,,0000,0000,0000,,是啊 没错\N{\fs12\Arial\i1}Yeah, right.
+Dialogue: 0,0:16:33.95,0:16:35.51,Default,,0000,0000,0000,,我看起来像是那个\N{\fs12\Arial\i1}Do I look like the guy
+Dialogue: 0,0:16:35.68,0:16:37.42,Default,,0000,0000,0000,,会挑战世界上最大公司的人吗？\N{\fs12\Arial\i1}who would take on the biggest corporation in the world?
+Dialogue: 0,0:16:37.58,0:16:39.65,Default,,0000,0000,0000,,你看到的就是那个正在挑战\N{\fs12\Arial\i1}You're looking at the guy who is taking on
+Dialogue: 0,0:16:39.82,0:16:42.92,Default,,0000,0000,0000,,世界上最大公司的人\N{\fs12\Arial\i1}the biggest corporation in the world.
+Dialogue: 0,0:16:43.09,0:16:44.96,Default,,0000,0000,0000,,第四频道新闻刚刚获悉\N{\fs12\Arial\i1}Channel 4 News has just learned
+Dialogue: 0,0:16:45.12,0:16:48.26,Default,,0000,0000,0000,,今天有文件对Acme公司提起诉讼\N{\fs12\Arial\i1}that papers were filed today against the Acme Corporation.
+Dialogue: 0,0:16:48.43,0:16:51.20,Default,,0000,0000,0000,,巴迪 克莱恩 Acme的首席法律顾问\N{\fs12\Arial\i1}Buddy Crane, Acme's chief legal counsel,
+Dialogue: 0,0:16:51.36,0:16:52.43,Default,,0000,0000,0000,,拒绝置评\N{\fs12\Arial\i1}declined to comment.
+Dialogue: 0,0:16:52.60,0:16:53.77,Default,,0000,0000,0000,,这是怎么发生的？\N{\fs12\Arial\i1}How did this happen?
+Dialogue: 0,0:16:53.93,0:16:55.67,Default,,0000,0000,0000,,没关系 没关系 这很令人兴奋\N{\fs12\Arial\i1}It's okay. It's okay. It's exciting.
+Dialogue: 0,0:16:55.83,0:16:57.60,Default,,0000,0000,0000,,所有目光都集中在你身上 准备好向他们展示你的本事\N{\fs12\Arial\i1}All eyes on you, ready to show them what you got.
+Dialogue: 0,0:16:57.77,0:16:59.64,Default,,0000,0000,0000,,佩奇 当我们为一些小事起诉Acme时\N{\fs12\Arial\i1}Paige, when we sue Acme for some little thing...
+Dialogue: 0,0:16:59.80,0:17:01.31,Default,,0000,0000,0000,,- 是的 - 甚至没人注意到\N{\fs12\Arial\i1}- Yes. - ...nobody even notices.
+Dialogue: 0,0:17:01.47,0:17:03.14,Default,,0000,0000,0000,,我们只是电子表格上的一个小项目\N{\fs12\Arial\i1}We're a tiny item on a spreadsheet.
+Dialogue: 0,0:17:03.31,0:17:06.28,Default,,0000,0000,0000,,但这个？这个到了巴迪 克莱恩那里\N{\fs12\Arial\i1}But this? This went to Buddy Crane.
+Dialogue: 0,0:17:06.45,0:17:08.51,Default,,0000,0000,0000,,- 谁？ - 巴迪 克莱恩？\N{\fs12\Arial\i1}- Who? - Buddy Crane?
+Dialogue: 0,0:17:08.68,0:17:10.45,Default,,0000,0000,0000,,他可是 比如 全国最好的律师\N{\fs12\Arial\i1}He's only, like, the best lawyer in the country.
+Dialogue: 0,0:17:10.62,0:17:12.49,Default,,0000,0000,0000,,- 好吧 - 一起上过法学院\N{\fs12\Arial\i1}- Okay. - Went to law school together,
+Dialogue: 0,0:17:12.65,0:17:14.95,Default,,0000,0000,0000,,他是一台彻底的机器\N{\fs12\Arial\i1}and he is a total machine.
+Dialogue: 0,0:17:15.12,0:17:18.39,Default,,0000,0000,0000,,体格健壮如牛 头脑敏锐如针\N{\fs12\Arial\i1}Built like an ox, his mind is sharp as a tack.
+Dialogue: 0,0:17:18.56,0:17:21.26,Default,,0000,0000,0000,,用弹簧刀修剪指甲\N{\fs12\Arial\i1}Trims his fingernails with a switchblade.
+Dialogue: 0,0:17:21.43,0:17:22.86,Default,,0000,0000,0000,,你知道 我曾见过他吃一只龙虾\N{\fs12\Arial\i1}You know, I once saw him eat a lobster...
+Dialogue: 0,0:17:23.03,0:17:25.76,Default,,0000,0000,0000,,- 嗯 我也吃龙虾 - 当它还活着的时候\N{\fs12\Arial\i1}- Well, I eat lobster. - ...while it was still alive.
+Dialogue: 0,0:17:25.93,0:17:27.43,Default,,0000,0000,0000,,甚至不确定那是否合法\N{\fs12\Arial\i1}Not even sure that's legal.
+Dialogue: 0,0:17:27.60,0:17:29.87,Default,,0000,0000,0000,,我到底做了什么才会遭遇这一切？\N{\fs12\Arial\i1}What could I have possibly done to deserve all this?
+Dialogue: 0,0:17:30.04,0:17:32.07,Default,,0000,0000,0000,,- 我惹恼了女巫吗？ - 不\N{\fs12\Arial\i1}- Did I piss off a witch? - Oh, no.
+Dialogue: 0,0:17:32.24,0:17:35.04,Default,,0000,0000,0000,,- 我们没事 - 那这是怎么发生的？\N{\fs12\Arial\i1}- We good. - Then how did this happen?
+Dialogue: 0,0:17:35.21,0:17:37.54,Default,,0000,0000,0000,,我只是把盒子里的所有东西都打了出来\N{\fs12\Arial\i1}I just typed up everything that was inside the box.
+Dialogue: 0,0:17:37.71,0:17:39.81,Default,,0000,0000,0000,,我只是把盒子拿了进来\N{\fs12\Arial\i1}And I just brought the box inside.
+Dialogue: 0,0:17:39.98,0:17:41.81,Default,,0000,0000,0000,,我一直在练习我的短打\N{\fs12\Arial\i1}I've just been working on my short game.
+Dialogue: 0,0:17:43.05,0:17:44.58,Default,,0000,0000,0000,,我已经等了两个小时\N{\fs12\Arial\i1}I've been on hold for two hours
+Dialogue: 0,0:17:44.75,0:17:47.22,Default,,0000,0000,0000,,试图赢得乡村庆典的门票\N{\fs12\Arial\i1}trying to win tickets to the Country Jubilee.
+Dialogue: 0,0:17:51.82,0:17:53.03,Default,,0000,0000,0000,,你\N{\fs12\Arial\i1}You.
+Dialogue: 0,0:17:58.93,0:18:01.37,Default,,0000,0000,0000,,你知道你做了什么吗？\N{\fs12\Arial\i1}Do you have any idea what you've done?
+Dialogue: 0,0:18:01.53,0:18:04.07,Default,,0000,0000,0000,,你把我置于如此可怕的境地\N{\fs12\Arial\i1}You have put me in such a horrible position.
+Dialogue: 0,0:18:10.24,0:18:12.01,Default,,0000,0000,0000,,嗨\N{\fs12\Arial\i1}Hi.
+Dialogue: 0,0:18:12.18,0:18:13.95,Default,,0000,0000,0000,,这不是我的老朋友凯维吗\N{\fs12\Arial\i1}If it isn't my old friend Kevy.
+Dialogue: 0,0:18:14.11,0:18:15.85,Default,,0000,0000,0000,,是的 有一阵子了\N{\fs12\Arial\i1}Yeah, it's been a while.
+Dialogue: 0,0:18:16.02,0:18:17.88,Default,,0000,0000,0000,,看看你 搅动风云\N{\fs12\Arial\i1}Look at you, shaking things up.
+Dialogue: 0,0:18:18.05,0:18:20.79,Default,,0000,0000,0000,,嗯 我真的不是故意搅动\N{\fs12\Arial\i1}Well, I'm not intentionally shaking, really.
+Dialogue: 0,0:18:20.95,0:18:22.39,Default,,0000,0000,0000,,我想 你知道 我想\N{\fs12\Arial\i1}I think-- you know, I think
+Dialogue: 0,0:18:22.56,0:18:23.56,Default,,0000,0000,0000,,我们应该面对面谈谈 你不觉得吗？\N{\fs12\Arial\i1}we should have a face-to-face, don't you?
+Dialogue: 0,0:18:23.72,0:18:25.79,Default,,0000,0000,0000,,你的脸和我的脸？\N{\fs12\Arial\i1}Your face and my face?
+Dialogue: 0,0:18:25.96,0:18:27.73,Default,,0000,0000,0000,,到我办公室来 15分钟\N{\fs12\Arial\i1}Be in my office. 15 minutes.
+Dialogue: 0,0:18:27.89,0:18:30.80,Default,,0000,0000,0000,,- 把事情搞定 - 好的 听起来\N{\fs12\Arial\i1}- Get things right as rain. - Okay, sounds...
+Dialogue: 0,0:18:30.96,0:18:32.70,Default,,0000,0000,0000,,期待\N{\fs12\Arial\i1}Looking forward to it.
+Dialogue: 0,0:18:39.67,0:18:40.94,Default,,0000,0000,0000,,从它卑微的起点\N{\fs12\Arial\i1}From its humble roots
+Dialogue: 0,0:18:41.11,0:18:43.38,Default,,0000,0000,0000,,作为一个卡通铁砧工厂\N{\fs12\Arial\i1}as a cartoon anvil factory,
+Dialogue: 0,0:18:43.54,0:18:46.28,Default,,0000,0000,0000,,Acme已成为美国最伟大的成功故事\N{\fs12\Arial\i1}Acme has become America's greatest success story.
+Dialogue: 0,0:18:46.45,0:18:50.45,Default,,0000,0000,0000,,Acme 我说 Acme是一个创新工厂\N{\fs12\Arial\i1}Acme, I say, Acme is an innovation factory.
+Dialogue: 0,0:18:50.62,0:18:51.98,Default,,0000,0000,0000,,我们创造不可能\N{\fs12\Arial\i1}We create the impossible.
+Dialogue: 0,0:18:52.15,0:18:53.75,Default,,0000,0000,0000,,随着每一个新产品\N{\fs12\Arial\i1}With each new product,
+Dialogue: 0,0:18:53.92,0:18:56.99,Default,,0000,0000,0000,,我们彻底改变行业和世界\N{\fs12\Arial\i1}we revolutionize industry and the world.
+Dialogue: 0,0:18:57.16,0:18:59.46,Default,,0000,0000,0000,,我们是一家拥有家庭价值观的公司\N{\fs12\Arial\i1}We're a company of family values
+Dialogue: 0,0:18:59.62,0:19:03.76,Default,,0000,0000,0000,,重视其公司家族\N{\fs12\Arial\i1}that values its family of companies.
+Dialogue: 0,0:19:03.93,0:19:05.23,Default,,0000,0000,0000,,Acme\N{\fs12\Arial\i1}Acme.
+Dialogue: 0,0:19:06.60,0:19:08.73,Default,,0000,0000,0000,,嘿！嘿 嘿\N{\fs12\Arial\i1}Hey! Hey, hey.
+Dialogue: 0,0:19:08.90,0:19:10.34,Default,,0000,0000,0000,,我不知道你有什么打算\N{\fs12\Arial\i1}I don't know what your deal is,
+Dialogue: 0,0:19:10.50,0:19:12.07,Default,,0000,0000,0000,,但我需要你非常仔细地听我说\N{\fs12\Arial\i1}but I need you to listen to me very carefully.
+Dialogue: 0,0:19:12.24,0:19:15.07,Default,,0000,0000,0000,,停 你要跟着我的节奏 好吗？\N{\fs12\Arial\i1}Stop. You are gonna follow my lead, all right?
+Dialogue: 0,0:19:15.24,0:19:16.74,Default,,0000,0000,0000,,我们要告诉他们这一切只是\N{\fs12\Arial\i1}We're gonna tell them this is all just
+Dialogue: 0,0:19:16.91,0:19:18.61,Default,,0000,0000,0000,,一个大误会 我们正在寻求\N{\fs12\Arial\i1}a big misunderstanding, and we're looking
+Dialogue: 0,0:19:18.78,0:19:21.18,Default,,0000,0000,0000,,尽快解决此事\N{\fs12\Arial\i1}to get this settled as quickly as possible.
+Dialogue: 0,0:19:21.35,0:19:23.15,Default,,0000,0000,0000,,我们要有礼貌\N{\fs12\Arial\i1}We will be polite.
+Dialogue: 0,0:19:23.32,0:19:26.12,Default,,0000,0000,0000,,我们不会引爆爆炸物 好吗？\N{\fs12\Arial\i1}We will not detonate explosives, all right?
+Dialogue: 0,0:19:26.29,0:19:27.75,Default,,0000,0000,0000,,如果他们把什么东西放在我们面前\N{\fs12\Arial\i1}If they put something in front of us,
+Dialogue: 0,0:19:27.92,0:19:29.42,Default,,0000,0000,0000,,我们就签\N{\fs12\Arial\i1}we will sign it.
+Dialogue: 0,0:19:29.59,0:19:30.76,Default,,0000,0000,0000,,明白了吗？\N{\fs12\Arial\i1}Got it?
+Dialogue: 0,0:19:33.19,0:19:35.19,Default,,0000,0000,0000,,艾弗里先生 比尔 佩利卡诺斯\N{\fs12\Arial\i1}Mr. Avery. Bill Pelicanos.
+Dialogue: 0,0:19:35.36,0:19:36.60,Default,,0000,0000,0000,,还有科约特先生\N{\fs12\Arial\i1}And Mr. Coyote.
+Dialogue: 0,0:19:36.76,0:19:37.93,Default,,0000,0000,0000,,我 带你去见巴迪\N{\fs12\Arial\i1}I'll, uh, take you to see Buddy.
+Dialogue: 0,0:19:38.10,0:19:39.10,Default,,0000,0000,0000,,听说你们以前是朋友\N{\fs12\Arial\i1}So I hear you guys were friends
+Dialogue: 0,0:19:39.27,0:19:40.63,Default,,0000,0000,0000,,很久以前 是吧？\N{\fs12\Arial\i1}from back in the day, huh?
+Dialogue: 0,0:19:40.80,0:19:43.20,Default,,0000,0000,0000,,如果你说错的话 可以这么说\N{\fs12\Arial\i1}Guess you could say that if you were incorrect.
+Dialogue: 0,0:19:43.37,0:19:46.47,Default,,0000,0000,0000,,看看这家伙 都开始不穿衣服了\N{\fs12\Arial\i1}And look at this guy going clothing-optional.
+Dialogue: 0,0:19:48.94,0:19:50.38,Default,,0000,0000,0000,,嘿 巴迪 看看谁来了\N{\fs12\Arial\i1}Hey, Buddy, look who's here.
+Dialogue: 0,0:19:50.54,0:19:53.71,Default,,0000,0000,0000,,这不是广告牌先生吗\N{\fs12\Arial\i1}If it isn't Mr. Billboard.
+Dialogue: 0,0:19:53.88,0:19:56.98,Default,,0000,0000,0000,,- 你过得怎么样 老兄？ - 好 好 是的 非常好\N{\fs12\Arial\i1}- How you been, man? - Good, good. Yeah, very good.
+Dialogue: 0,0:19:57.15,0:19:59.12,Default,,0000,0000,0000,,那些日子真好啊 是吧？\N{\fs12\Arial\i1}Those were the days, weren't they?
+Dialogue: 0,0:19:59.29,0:20:01.55,Default,,0000,0000,0000,,- 是啊 - 哈佛法学院 你看起来\N{\fs12\Arial\i1}- Yeah. - Harvard Law. You look...
+Dialogue: 0,0:20:03.62,0:20:05.86,Default,,0000,0000,0000,,- 不错 - 谢谢\N{\fs12\Arial\i1}- good. - Uh, thank you.
+Dialogue: 0,0:20:06.03,0:20:07.53,Default,,0000,0000,0000,,- 请坐 - 好的\N{\fs12\Arial\i1}- Have a seat. - Okay.
+Dialogue: 0,0:20:07.69,0:20:10.30,Default,,0000,0000,0000,,我得说 我有点惊讶\N{\fs12\Arial\i1}I gotta say, I was a bit surprised
+Dialogue: 0,0:20:10.46,0:20:12.20,Default,,0000,0000,0000,,在这种大案子上看到你的名字\N{\fs12\Arial\i1}to see your name on a case of this size.
+Dialogue: 0,0:20:12.36,0:20:13.83,Default,,0000,0000,0000,,我也是\N{\fs12\Arial\i1}Me, too.
+Dialogue: 0,0:20:14.00,0:20:16.34,Default,,0000,0000,0000,,我的意思是 我对这一切非常抱歉\N{\fs12\Arial\i1}I mean, I'm so sorry about all this.
+Dialogue: 0,0:20:16.50,0:20:19.07,Default,,0000,0000,0000,,这只是一个很大的误会\N{\fs12\Arial\i1}It was just a big misunderstanding.
+Dialogue: 0,0:20:19.24,0:20:21.24,Default,,0000,0000,0000,,嗯 我们今天很忙\N{\fs12\Arial\i1}Well, we got a really busy day around here,
+Dialogue: 0,0:20:21.41,0:20:23.58,Default,,0000,0000,0000,,我不想耽误你回去\N{\fs12\Arial\i1}and I would hate to keep you from getting back to...
+Dialogue: 0,0:20:24.51,0:20:26.35,Default,,0000,0000,0000,,- 不管你做什么 - 是的\N{\fs12\Arial\i1}- whatever it is you do. - Yeah.
+Dialogue: 0,0:20:26.51,0:20:29.08,Default,,0000,0000,0000,,- 很多事 是的 - 是的 当然\N{\fs12\Arial\i1}- Lot of stuff, too. Yeah. - Yeah, sure.
+Dialogue: 0,0:20:30.08,0:20:31.48,Default,,0000,0000,0000,,我的天\N{\fs12\Arial\i1}Oh, my God.
+Dialogue: 0,0:20:34.22,0:20:35.99,Default,,0000,0000,0000,,这似乎很明显 但我还是得说\N{\fs12\Arial\i1}And this seems obvious, but I have to say it anyway.
+Dialogue: 0,0:20:36.16,0:20:38.56,Default,,0000,0000,0000,,阿克米否认所有指控 不承担任何责任\N{\fs12\Arial\i1}Acme denies all charges and accepts no liability
+Dialogue: 0,0:20:38.72,0:20:41.99,Default,,0000,0000,0000,,或科约特先生多彩伤势之间的因果关系\N{\fs12\Arial\i1}or causal connection between Mr. Coyote's colorful injuries
+Dialogue: 0,0:20:42.16,0:20:43.23,Default,,0000,0000,0000,,和我们最先进的\N{\fs12\Arial\i1}and our state-of-the-art,
+Dialogue: 0,0:20:43.40,0:20:44.56,Default,,0000,0000,0000,,改善生活的家庭产品\N{\fs12\Arial\i1}life-enhancing family products.
+Dialogue: 0,0:20:44.73,0:20:46.37,Default,,0000,0000,0000,,是的 是的 等等等等\N{\fs12\Arial\i1}Yeah, yeah, blah, blah, blah.
+Dialogue: 0,0:20:46.53,0:20:48.37,Default,,0000,0000,0000,,而且 你知道 虽然和你一起回到法庭\N{\fs12\Arial\i1}And, you know, as much fun as it would be
+Dialogue: 0,0:20:48.53,0:20:50.20,Default,,0000,0000,0000,,会很有趣\N{\fs12\Arial\i1}to get back in a courtroom with you,
+Dialogue: 0,0:20:50.37,0:20:52.61,Default,,0000,0000,0000,,但我想是时候做你最擅长的事了\N{\fs12\Arial\i1}I guess it's time to do what you do best.
+Dialogue: 0,0:20:52.77,0:20:54.01,Default,,0000,0000,0000,,- 和解 - 是的\N{\fs12\Arial\i1}- Settle. - Yeah.
+Dialogue: 0,0:20:54.17,0:20:57.04,Default,,0000,0000,0000,,嗯 好吧 听着 非常感谢\N{\fs12\Arial\i1}Um, well, look, thank you so much,
+Dialogue: 0,0:20:57.21,0:20:59.84,Default,,0000,0000,0000,,很抱歉占用你所有时间\N{\fs12\Arial\i1}and I'm so sorry for taking up all your time.
+Dialogue: 0,0:21:00.01,0:21:03.12,Default,,0000,0000,0000,,这是无意的 我\N{\fs12\Arial\i1}It was unintentional. I--
+Dialogue: 0,0:21:08.95,0:21:10.42,Default,,0000,0000,0000,,不 不 他不是那个意思\N{\fs12\Arial\i1}No, no, no. He didn't mean that.
+Dialogue: 0,0:21:10.59,0:21:12.79,Default,,0000,0000,0000,,- 你有另一份吗？ - 这是开玩笑吗？\N{\fs12\Arial\i1}- Do you have another copy? - Is this a joke?
+Dialogue: 0,0:21:12.96,0:21:15.53,Default,,0000,0000,0000,,- 不 不 - 因为这不好笑\N{\fs12\Arial\i1}- No, no. - 'Cause it's not funny.
+Dialogue: 0,0:21:15.69,0:21:17.43,Default,,0000,0000,0000,,我以为卡通应该是好笑的\N{\fs12\Arial\i1}I thought cartoons were supposed to be funny.
+Dialogue: 0,0:21:17.60,0:21:18.90,Default,,0000,0000,0000,,你们真的想打官司吗 艾弗里？\N{\fs12\Arial\i1}You guys actually wanna fight, Avery?
+Dialogue: 0,0:21:19.06,0:21:20.30,Default,,0000,0000,0000,,你的小公司无法匹敌\N{\fs12\Arial\i1}Your tiny firm is unmatched.
+Dialogue: 0,0:21:20.47,0:21:21.57,Default,,0000,0000,0000,,我们会用法律漏洞缠住你\N{\fs12\Arial\i1}We'll tie you in legal loopholes.
+Dialogue: 0,0:21:21.73,0:21:23.04,Default,,0000,0000,0000,,我们会用文书工作埋了你\N{\fs12\Arial\i1}We'll bury you in paperwork.
+Dialogue: 0,0:21:23.20,0:21:24.27,Default,,0000,0000,0000,,我会派我最好的十几个律师\N{\fs12\Arial\i1}I'll put a dozen of my best lawyers on this
+Dialogue: 0,0:21:24.44,0:21:25.94,Default,,0000,0000,0000,,每天24小时确保\N{\fs12\Arial\i1}24 hours a day to make sure
+Dialogue: 0,0:21:26.11,0:21:28.87,Default,,0000,0000,0000,,你的名字更等同于失败\N{\fs12\Arial\i1}your name is more synonymous with failure
+Dialogue: 0,0:21:29.04,0:21:30.44,Default,,0000,0000,0000,,比现在更甚\N{\fs12\Arial\i1}than it already is.
+Dialogue: 0,0:21:31.41,0:21:34.61,Default,,0000,0000,0000,,我差点忘了 我们不验证停车\N{\fs12\Arial\i1}Oh, and I almost forgot. We don't validate parking.
+Dialogue: 0,0:21:35.55,0:21:37.88,Default,,0000,0000,0000,,你知道用5万美元能做什么吗？\N{\fs12\Arial\i1}Do you know what you could do with $50,000?
+Dialogue: 0,0:21:38.05,0:21:40.79,Default,,0000,0000,0000,,你知道用那能买多少只鸟吗？\N{\fs12\Arial\i1}Do you have any idea how many birds you could buy with that?
+Dialogue: 0,0:21:40.95,0:21:42.32,Default,,0000,0000,0000,,成群！你知道吗？\N{\fs12\Arial\i1}Flocks! You know what?
+Dialogue: 0,0:21:42.49,0:21:44.29,Default,,0000,0000,0000,,虽然不重要 但我不干了\N{\fs12\Arial\i1}Not that it really matters, but I'm out.
+Dialogue: 0,0:21:44.46,0:21:46.43,Default,,0000,0000,0000,,是的 没错 我辞职 老兄\N{\fs12\Arial\i1}Yeah, that's right. I quit, man.
+Dialogue: 0,0:21:46.59,0:21:47.93,Default,,0000,0000,0000,,去找另一个律师吧\N{\fs12\Arial\i1}Go find another lawyer.
+Dialogue: 0,0:21:48.09,0:21:49.89,Default,,0000,0000,0000,,这已经是我个人的噩梦了\N{\fs12\Arial\i1}This is already my personal freaking nightmare,
+Dialogue: 0,0:21:50.06,0:21:52.67,Default,,0000,0000,0000,,我不会留下来看它会不会变得更糟\N{\fs12\Arial\i1}and I'm not sticking around to see if it can get any worse.
+Dialogue: 0,0:21:58.14,0:22:00.64,Default,,0000,0000,0000,,抱歉 手滑了\N{\fs12\Arial\i1}Sorry. Butterfingers.
+Dialogue: 0,0:22:09.18,0:22:11.68,Default,,0000,0000,0000,,等等 等等\N{\fs12\Arial\i1}Wait, wait, wait, wait, wait, wait, wait, wait.
+Dialogue: 0,0:22:11.85,0:22:13.32,Default,,0000,0000,0000,,你为什么不和解？\N{\fs12\Arial\i1}Why didn't you settle?
+Dialogue: 0,0:22:13.49,0:22:15.42,Default,,0000,0000,0000,,我们这里就是干这个的 我们和解\N{\fs12\Arial\i1}That's what we do here. We settle.
+Dialogue: 0,0:22:15.59,0:22:18.16,Default,,0000,0000,0000,,- 多蒂 我们这里做什么？ - 我们和解\N{\fs12\Arial\i1}- Dottie, what do we do here? - We settle.
+Dialogue: 0,0:22:18.32,0:22:20.83,Default,,0000,0000,0000,,好吧 我试着和解 但他不让我和解\N{\fs12\Arial\i1}Okay, I tried to settle, but he wouldn't let me settle.
+Dialogue: 0,0:22:20.99,0:22:24.00,Default,,0000,0000,0000,,他是只郊狼 我们甚至不是庭审律师\N{\fs12\Arial\i1}He's a coyote. We're not even trial lawyers.
+Dialogue: 0,0:22:24.16,0:22:26.86,Default,,0000,0000,0000,,这周末我有迷你高尔夫锦标赛\N{\fs12\Arial\i1}I have a miniature golf tournament this weekend,
+Dialogue: 0,0:22:27.03,0:22:29.37,Default,,0000,0000,0000,,所以我甚至不知道周一能不能来\N{\fs12\Arial\i1}so I don't even know if I'm gonna make it in on Monday.
+Dialogue: 0,0:22:29.54,0:22:32.64,Default,,0000,0000,0000,,而且 庭审准备费用累积 复印 在这种经济下？\N{\fs12\Arial\i1}Plus, trial prep adds up. Photocopies, in this economy?
+Dialogue: 0,0:22:32.81,0:22:34.37,Default,,0000,0000,0000,,但如果我们打败阿克米 我们就能负担\N{\fs12\Arial\i1}But if we beat Acme, then we can afford
+Dialogue: 0,0:22:34.54,0:22:36.87,Default,,0000,0000,0000,,- 大量复印 - 我们不会打败阿克米\N{\fs12\Arial\i1}- a ton of photocopies. - We won't beat Acme.
+Dialogue: 0,0:22:37.04,0:22:39.88,Default,,0000,0000,0000,,我是说 从来没有人做到过 也永远不会有人做到\N{\fs12\Arial\i1}I mean, nobody ever has, and nobody ever will.
+Dialogue: 0,0:22:40.05,0:22:41.85,Default,,0000,0000,0000,,事实是 即使你现在辞职\N{\fs12\Arial\i1}The truth is, even if you quit right now,
+Dialogue: 0,0:22:42.01,0:22:44.12,Default,,0000,0000,0000,,公司已经欠了阿克米的法律费用\N{\fs12\Arial\i1}the firm is already in the hole for Acme's legal fees,
+Dialogue: 0,0:22:44.28,0:22:45.98,Default,,0000,0000,0000,,而这只是今天的\N{\fs12\Arial\i1}and that's just from today.
+Dialogue: 0,0:22:46.15,0:22:48.35,Default,,0000,0000,0000,,我的意思是 那可能会让我们关门\N{\fs12\Arial\i1}I mean, that could close down our doors.
+Dialogue: 0,0:22:48.52,0:22:49.66,Default,,0000,0000,0000,,听着\N{\fs12\Arial\i1}Look...
+Dialogue: 0,0:22:50.99,0:22:53.53,Default,,0000,0000,0000,,如果我们输了 我们就输了\N{\fs12\Arial\i1}if we lose, we lose.
+Dialogue: 0,0:22:53.69,0:22:55.99,Default,,0000,0000,0000,,如果我们放弃 我们就真的输了\N{\fs12\Arial\i1}If we quit, we really lose.
+Dialogue: 0,0:22:56.16,0:22:57.56,Default,,0000,0000,0000,,很多钱\N{\fs12\Arial\i1}A lot of money.
+Dialogue: 0,0:23:00.03,0:23:02.30,Default,,0000,0000,0000,,好的 好的 听着 听着\N{\fs12\Arial\i1}Okay, okay. Okay, look, look.
+Dialogue: 0,0:23:02.47,0:23:04.74,Default,,0000,0000,0000,,这次审判我们有一个真正的目标\N{\fs12\Arial\i1}We got one true goal for this trial.
+Dialogue: 0,0:23:04.90,0:23:06.57,Default,,0000,0000,0000,,就是这个\N{\fs12\Arial\i1}It's this.
+Dialogue: 0,0:23:06.74,0:23:08.91,Default,,0000,0000,0000,,我们不能看起来像傻瓜 好吗？\N{\fs12\Arial\i1}We can't look like fools, all right?
+Dialogue: 0,0:23:09.07,0:23:11.18,Default,,0000,0000,0000,,我们的工作不是赢这个案子\N{\fs12\Arial\i1}Our job is not to win this case.
+Dialogue: 0,0:23:11.34,0:23:13.75,Default,,0000,0000,0000,,我们的工作是结束后还能继续营业\N{\fs12\Arial\i1}Our job is to still be in business when it's over.
+Dialogue: 0,0:23:13.91,0:23:15.98,Default,,0000,0000,0000,,就是这种精神\N{\fs12\Arial\i1}That's the spirit.
+Dialogue: 0,0:23:16.15,0:23:18.25,Default,,0000,0000,0000,,让我们像律师一样行动 真正的律师做什么？\N{\fs12\Arial\i1}Let's act like lawyers. What do real lawyers do?
+Dialogue: 0,0:23:18.42,0:23:19.55,Default,,0000,0000,0000,,他们会找证据\N{\fs12\Arial\i1}They would find evidence
+Dialogue: 0,0:23:19.72,0:23:21.22,Default,,0000,0000,0000,,并开始列证人名单\N{\fs12\Arial\i1}and start making a list of witnesses.
+Dialogue: 0,0:23:28.09,0:23:30.06,Default,,0000,0000,0000,,- 那只鸟？ - 他确实目睹了\N{\fs12\Arial\i1}- The bird? - He did witness
+Dialogue: 0,0:23:30.23,0:23:32.20,Default,,0000,0000,0000,,每次阿克米产品故障\N{\fs12\Arial\i1}every time an Acme product malfunctioned.
+Dialogue: 0,0:23:32.36,0:23:34.00,Default,,0000,0000,0000,,他可以证实威利 E的故事\N{\fs12\Arial\i1}He could corroborate Wile E.'s story.
+Dialogue: 0,0:23:34.17,0:23:35.33,Default,,0000,0000,0000,,当然 随便\N{\fs12\Arial\i1}Sure, whatever.
+Dialogue: 0,0:23:35.50,0:23:37.34,Default,,0000,0000,0000,,把走鹃加到我们的证人名单上\N{\fs12\Arial\i1}Add the Road Runner to our witness list.
+Dialogue: 0,0:23:37.50,0:23:38.54,Default,,0000,0000,0000,,还有一件事\N{\fs12\Arial\i1}One more thing.
+Dialogue: 0,0:23:38.70,0:23:40.84,Default,,0000,0000,0000,,嗯 科约特先生要住哪里？\N{\fs12\Arial\i1}Um, where is Mr. Coyote gonna stay?
+Dialogue: 0,0:23:49.18,0:23:52.35,Default,,0000,0000,0000,,{\an9\fs16\i1}♪ I been so long in this old town ♪
+Dialogue: 0,0:23:52.52,0:23:55.69,Default,,0000,0000,0000,,{\an9\fs16\i1}♪ I tried my best to settle down ♪
+Dialogue: 0,0:23:55.85,0:23:58.96,Default,,0000,0000,0000,,{\an9\fs16\i1}♪ But deep within the soul of me ♪
+Dialogue: 0,0:23:59.12,0:24:03.80,Default,,0000,0000,0000,,{\an9\fs16\i1}♪ I know I must be free ♪
+Dialogue: 0,0:24:06.27,0:24:08.13,Default,,0000,0000,0000,,好吧 别给我那个表情\N{\fs12\Arial\i1}All right, don't give me that look.
+Dialogue: 0,0:24:08.30,0:24:11.14,Default,,0000,0000,0000,,是的 我住在汽车旅馆 看 我有游泳池使用权\N{\fs12\Arial\i1}Yeah, I live in a motel. Look, I got pool access.
+Dialogue: 0,0:24:11.30,0:24:14.87,Default,,0000,0000,0000,,你知道 没有房贷 我从来不用铺床\N{\fs12\Arial\i1}You know, there's no mortgage. I never have to make my bed.
+Dialogue: 0,0:24:15.04,0:24:16.48,Default,,0000,0000,0000,,拐角处有一个不可思议的\N{\fs12\Arial\i1}There's an incredible all-you-can-eat
+Dialogue: 0,0:24:16.64,0:24:18.31,Default,,0000,0000,0000,,海鲜自助餐\N{\fs12\Arial\i1}seafood buffet around the corner.
+Dialogue: 0,0:24:18.48,0:24:21.05,Default,,0000,0000,0000,,纸巾从我浴室墙上的滑道出来\N{\fs12\Arial\i1}Tissues come out of a slider on my bathroom wall.
+Dialogue: 0,0:24:24.05,0:24:26.92,Default,,0000,0000,0000,,别这样 嗨 切丽\N{\fs12\Arial\i1}Stop that. Hi, Cherry.
+Dialogue: 0,0:24:28.12,0:24:29.66,Default,,0000,0000,0000,,- 是吗？ - 是的 嗯\N{\fs12\Arial\i1}- Yeah? - Yeah, um--
+Dialogue: 0,0:24:34.26,0:24:36.09,Default,,0000,0000,0000,,等一下\N{\fs12\Arial\i1}One second.
+Dialogue: 0,0:24:36.26,0:24:39.13,Default,,0000,0000,0000,,停下 拜托\N{\fs12\Arial\i1}Stop. Come on.
+Dialogue: 0,0:24:41.13,0:24:43.90,Default,,0000,0000,0000,,是的 嗨 我需要另一个房间住几晚\N{\fs12\Arial\i1}Yeah, hi, I need another room for a few nights.
+Dialogue: 0,0:24:44.07,0:24:46.41,Default,,0000,0000,0000,,请不要靠近我\N{\fs12\Arial\i1}Not near me, please.
+Dialogue: 0,0:24:47.77,0:24:51.84,Default,,0000,0000,0000,,- 他不是宠物 - 他看起来像宠物\N{\fs12\Arial\i1}- He's not a pet. - He looks like a pet.
+Dialogue: 0,0:24:52.01,0:24:54.08,Default,,0000,0000,0000,,谁为宠物租单独的房间？\N{\fs12\Arial\i1}Who rents a separate room for their pets?
+Dialogue: 0,0:24:54.25,0:24:55.48,Default,,0000,0000,0000,,切丽 拜托\N{\fs12\Arial\i1}Cherry, come on.
+Dialogue: 0,0:24:55.65,0:24:56.65,Default,,0000,0000,0000,,我在这里住了快五年了\N{\fs12\Arial\i1}I've been living here for almost five years.
+Dialogue: 0,0:24:56.82,0:24:59.65,Default,,0000,0000,0000,,- 你认识我 - 不准养宠物\N{\fs12\Arial\i1}- You know me. - No pets.
+Dialogue: 0,0:25:00.65,0:25:03.16,Default,,0000,0000,0000,,好吧 好的 你想这样？\N{\fs12\Arial\i1}All right, okay. You wanna do this?
+Dialogue: 0,0:25:03.32,0:25:05.29,Default,,0000,0000,0000,,从法律上讲 宠物是驯化的\N{\fs12\Arial\i1}Legally speaking, a pet is a domesticated
+Dialogue: 0,0:25:05.46,0:25:07.19,Default,,0000,0000,0000,,或驯服的动物 作为伴侣饲养\N{\fs12\Arial\i1}or tamed animal kept as a companion
+Dialogue: 0,0:25:07.36,0:25:09.66,Default,,0000,0000,0000,,在个人住所内或外\N{\fs12\Arial\i1}in or outside an individual's residence.
+Dialogue: 0,0:25:09.83,0:25:12.33,Default,,0000,0000,0000,,这是科约特先生 他是我的客户\N{\fs12\Arial\i1}This is Mr. Coyote. He is my client.
+Dialogue: 0,0:25:12.50,0:25:14.83,Default,,0000,0000,0000,,在法律眼中 他不是我的宠物 也不是任何人的宠物\N{\fs12\Arial\i1}He's not my pet nor anyone's pet in the eyes of the law.
+Dialogue: 0,0:25:15.00,0:25:17.70,Default,,0000,0000,0000,,因此 那个标志或任何伴随的规则\N{\fs12\Arial\i1}And as such, that sign or any rule that accompanies it
+Dialogue: 0,0:25:17.87,0:25:19.47,Default,,0000,0000,0000,,不适用于他 好吗？\N{\fs12\Arial\i1}does not apply to him, all right?
+Dialogue: 0,0:25:19.64,0:25:20.71,Default,,0000,0000,0000,,它没有说禁止动物\N{\fs12\Arial\i1}It does not say "no animals."
+Dialogue: 0,0:25:20.87,0:25:22.34,Default,,0000,0000,0000,,而且仅凭我无偏见的意见\N{\fs12\Arial\i1}And just my unbiased opinion,
+Dialogue: 0,0:25:22.51,0:25:23.81,Default,,0000,0000,0000,,他实际上可能对你有案子\N{\fs12\Arial\i1}he may actually have a case against you
+Dialogue: 0,0:25:23.98,0:25:25.71,Default,,0000,0000,0000,,因为歧视\N{\fs12\Arial\i1}for discrimination.
+Dialogue: 0,0:25:25.88,0:25:27.68,Default,,0000,0000,0000,,是的\N{\fs12\Arial\i1}Yeah.
+Dialogue: 0,0:25:28.98,0:25:30.62,Default,,0000,0000,0000,,他在地毯上撒尿\N{\fs12\Arial\i1}He pees on the rug,
+Dialogue: 0,0:25:30.78,0:25:32.55,Default,,0000,0000,0000,,- 你负责 - 好吧 成交\N{\fs12\Arial\i1}- it's on you. - All right, deal.
+Dialogue: 0,0:25:32.72,0:25:35.15,Default,,0000,0000,0000,,但我需要完整的尿液分析\N{\fs12\Arial\i1}But I would need a full workup of urine analysis.
+Dialogue: 0,0:25:35.32,0:25:36.52,Default,,0000,0000,0000,,我是说 这是汽车旅馆\N{\fs12\Arial\i1}I mean, it's a motel.
+Dialogue: 0,0:25:36.69,0:25:38.32,Default,,0000,0000,0000,,很多人在地毯上撒尿\N{\fs12\Arial\i1}Plenty of people pee on the rug.
+Dialogue: 0,0:25:42.90,0:25:45.30,Default,,0000,0000,0000,,就在隔壁\N{\fs12\Arial\i1}Oh, right next door.
+Dialogue: 0,0:25:45.46,0:25:46.87,Default,,0000,0000,0000,,当然\N{\fs12\Arial\i1}Of course.
+Dialogue: 0,0:26:30.51,0:26:32.01,Default,,0000,0000,0000,,接下来 一只老鼠\N{\fs12\Arial\i1}Coming up next, a mouse
+Dialogue: 0,0:26:32.18,0:26:34.78,Default,,0000,0000,0000,,在瓜达拉哈拉打破音障\N{\fs12\Arial\i1}breaks the sound barrier in Guadalajara.
+Dialogue: 0,0:26:34.95,0:26:36.75,Default,,0000,0000,0000,,还有一周时间赶上阿尔伯克基的\N{\fs12\Arial\i1}One week more to catch Albuquerque's
+Dialogue: 0,0:26:36.92,0:26:39.59,Default,,0000,0000,0000,,年度胡萝卜节 趁它还在城里\N{\fs12\Arial\i1}Annual Carrot Festival while it's still in town.
+Dialogue: 0,0:26:39.75,0:26:42.09,Default,,0000,0000,0000,,你玩得开心吗？我们开心\N{\fs12\Arial\i1}Are you having fun? We are.
+Dialogue: 0,0:27:10.58,0:27:11.98,Default,,0000,0000,0000,,什么？\N{\fs12\Arial\i1}What?
+Dialogue: 0,0:27:32.44,0:27:34.44,Default,,0000,0000,0000,,你有点精神病 是吧？\N{\fs12\Arial\i1}You're kind of a psychopath, aren't you?
+Dialogue: 0,0:27:38.18,0:27:39.58,Default,,0000,0000,0000,,看着学\N{\fs12\Arial\i1}Watch and learn.
+Dialogue: 0,0:27:39.75,0:27:41.61,Default,,0000,0000,0000,,所以我们拿传票 像这样\N{\fs12\Arial\i1}So we take the subpoena, like so.
+Dialogue: 0,0:27:41.78,0:27:44.35,Default,,0000,0000,0000,,用大量鸟食覆盖它\N{\fs12\Arial\i1}Just cover it with copious amounts of bird seed.
+Dialogue: 0,0:27:44.52,0:27:46.09,Default,,0000,0000,0000,,走鹃吃鸟食\N{\fs12\Arial\i1}Road Runner eats the bird seed,
+Dialogue: 0,0:27:46.25,0:27:47.59,Default,,0000,0000,0000,,抓住传票 砰\N{\fs12\Arial\i1}grabs the subpoena, and boom.
+Dialogue: 0,0:27:47.75,0:27:50.26,Default,,0000,0000,0000,,他有法律义务出庭\N{\fs12\Arial\i1}He's legally obligated to show up to court.
+Dialogue: 0,0:27:50.42,0:27:52.13,Default,,0000,0000,0000,,即时走鹃陷阱\N{\fs12\Arial\i1}Instant Road Runner trap.
+Dialogue: 0,0:27:52.29,0:27:53.36,Default,,0000,0000,0000,,哔哔\N{\fs12\Arial\i1}Beep, beep.
+Dialogue: 0,0:27:57.83,0:27:59.26,Default,,0000,0000,0000,,哔哔\N{\fs12\Arial\i1}"Beep, beep."
+Dialogue: 0,0:27:59.43,0:28:01.43,Default,,0000,0000,0000,,这是你们之间的某种内部梗吗？\N{\fs12\Arial\i1}Is that some kind of inside thing with you guys?
+Dialogue: 0,0:28:07.37,0:28:09.01,Default,,0000,0000,0000,,大家都清楚我们的计划吗？\N{\fs12\Arial\i1}Is everyone clear on our plan?
+Dialogue: 0,0:28:09.17,0:28:10.81,Default,,0000,0000,0000,,- 不 - 不\N{\fs12\Arial\i1}- No. - Nah.
+Dialogue: 0,0:28:10.98,0:28:12.84,Default,,0000,0000,0000,,- 是的 - 佩奇 我们的计划是什么？\N{\fs12\Arial\i1}- Yes. - Paige, what's our plan?
+Dialogue: 0,0:28:13.01,0:28:15.05,Default,,0000,0000,0000,,所以我们必须向陪审团证明阿克米卡通产品\N{\fs12\Arial\i1}So we have to prove to a jury that Acme cartoon products
+Dialogue: 0,0:28:15.21,0:28:16.82,Default,,0000,0000,0000,,对每一起事故有过错\N{\fs12\Arial\i1}are at fault for every accident
+Dialogue: 0,0:28:16.98,0:28:18.32,Default,,0000,0000,0000,,威利 E多年来发生的\N{\fs12\Arial\i1}that Wile E.'s had going back years.
+Dialogue: 0,0:28:18.48,0:28:20.95,Default,,0000,0000,0000,,所以我们要拍照\N{\fs12\Arial\i1}So we are going to take pictures,
+Dialogue: 0,0:28:21.12,0:28:22.52,Default,,0000,0000,0000,,我们要收集证据\N{\fs12\Arial\i1}and we're gonna gather evidence,
+Dialogue: 0,0:28:22.69,0:28:24.66,Default,,0000,0000,0000,,我们要把证据放进小袋子里\N{\fs12\Arial\i1}and we're gonna put the evidence in little bags,
+Dialogue: 0,0:28:24.82,0:28:26.89,Default,,0000,0000,0000,,我们要采访专家和证人\N{\fs12\Arial\i1}and we're gonna interview experts and witnesses,
+Dialogue: 0,0:28:27.06,0:28:28.23,Default,,0000,0000,0000,,我们要突出\N{\fs12\Arial\i1}and we're going to highlight
+Dialogue: 0,0:28:28.39,0:28:29.90,Default,,0000,0000,0000,,复印文件的大书\N{\fs12\Arial\i1}big books of photocopied documents,
+Dialogue: 0,0:28:30.06,0:28:31.46,Default,,0000,0000,0000,,我们要四处奔波\N{\fs12\Arial\i1}and we're gonna pound the pavement,
+Dialogue: 0,0:28:31.63,0:28:33.03,Default,,0000,0000,0000,,我们要学习\N{\fs12\Arial\i1}and we're gonna study up,
+Dialogue: 0,0:28:33.20,0:28:34.73,Default,,0000,0000,0000,,我们要试着抓住我们的大目击者\N{\fs12\Arial\i1}and we're gonna try and catch our big eyewitness
+Dialogue: 0,0:28:34.90,0:28:36.47,Default,,0000,0000,0000,,通过在沙漠里留一张好纸条\N{\fs12\Arial\i1}by leaving a nice note in the desert.
+Dialogue: 0,0:28:36.64,0:28:37.97,Default,,0000,0000,0000,,如果我们按照我的计划到最后\N{\fs12\Arial\i1}And if we follow my plan by the end of this,
+Dialogue: 0,0:28:38.14,0:28:40.87,Default,,0000,0000,0000,,我们会有足够的证据扳倒阿克米\N{\fs12\Arial\i1}we'll have enough evidence to take Acme down.
+Dialogue: 0,0:28:43.34,0:28:44.88,Default,,0000,0000,0000,,我们真的什么都没有\N{\fs12\Arial\i1}We really have nothing.
+Dialogue: 0,0:28:45.04,0:28:47.35,Default,,0000,0000,0000,,我的意思是 我有点以为我们什么都没有\N{\fs12\Arial\i1}I mean, I kind of assumed that we'd have nothing,
+Dialogue: 0,0:28:47.51,0:28:49.48,Default,,0000,0000,0000,,但这真的是什么都没有\N{\fs12\Arial\i1}but this is nothing.
+Dialogue: 0,0:29:01.43,0:29:03.20,Default,,0000,0000,0000,,全体起立\N{\fs12\Arial\i1}All rise.
+Dialogue: 0,0:29:09.04,0:29:10.94,Default,,0000,0000,0000,,阿尔伯克基第二司法巡回法院\N{\fs12\Arial\i1}The court of the Second Judicial Circuit
+Dialogue: 0,0:29:11.10,0:29:14.27,Default,,0000,0000,0000,,现在开庭\N{\fs12\Arial\i1}of Albuquerque is now in session.
+Dialogue: 0,0:29:14.44,0:29:18.08,Default,,0000,0000,0000,,特罗波格罗索法官阁下主持\N{\fs12\Arial\i1}The Honorable Judge Troppogrosso presiding.
+Dialogue: 0,0:29:18.24,0:29:19.75,Default,,0000,0000,0000,,请坐\N{\fs12\Arial\i1}You may be seated.
+Dialogue: 0,0:29:29.86,0:29:32.06,Default,,0000,0000,0000,,人类\N{\fs12\Arial\i1}Human.
+Dialogue: 0,0:29:32.23,0:29:33.46,Default,,0000,0000,0000,,人类\N{\fs12\Arial\i1}Human.
+Dialogue: 0,0:29:35.43,0:29:36.93,Default,,0000,0000,0000,,卡通\N{\fs12\Arial\i1}Cartoon.
+Dialogue: 0,0:29:43.94,0:29:46.30,Default,,0000,0000,0000,,安静！\N{\fs12\Arial\i1}Quiet!
+Dialogue: 0,0:29:48.57,0:29:50.61,Default,,0000,0000,0000,,我叫特罗波格罗索法官\N{\fs12\Arial\i1}My name is Judge Troppogrosso.
+Dialogue: 0,0:29:50.78,0:29:54.41,Default,,0000,0000,0000,,案件名称是科约特诉阿克米\N{\fs12\Arial\i1}The name of the case is Coyote v. Acme.
+Dialogue: 0,0:29:54.58,0:29:56.38,Default,,0000,0000,0000,,我不是一个松散的法官\N{\fs12\Arial\i1}I am not a loosey-goosey judge.
+Dialogue: 0,0:29:56.55,0:30:01.15,Default,,0000,0000,0000,,我是一个严肃 不搞愚蠢事情的法官\N{\fs12\Arial\i1}I am a no-nonsense, no-silly-stuff judge.
+Dialogue: 0,0:30:01.32,0:30:03.82,Default,,0000,0000,0000,,明白了吗？\N{\fs12\Arial\i1}Is that understood?
+Dialogue: 0,0:30:03.99,0:30:05.79,Default,,0000,0000,0000,,是的\N{\fs12\Arial\i1}Yes.
+Dialogue: 0,0:30:07.29,0:30:08.63,Default,,0000,0000,0000,,克莱恩先生\N{\fs12\Arial\i1}Mr. Crane.
+Dialogue: 0,0:30:09.56,0:30:10.76,Default,,0000,0000,0000,,去拿点东西\N{\fs12\Arial\i1}Go get some.
+Dialogue: 0,0:30:30.75,0:30:32.45,Default,,0000,0000,0000,,我们生活在一个伟大的国家 不是吗？\N{\fs12\Arial\i1}We live in a great country, don't we?
+Dialogue: 0,0:30:32.62,0:30:34.99,Default,,0000,0000,0000,,因为它是一个把自由看得高于一切的国家\N{\fs12\Arial\i1}Because it's one that values freedom above all else.
+Dialogue: 0,0:30:35.15,0:30:37.52,Default,,0000,0000,0000,,你可以自由地以任何你认为合适的方式生活\N{\fs12\Arial\i1}You're free to live your life any way you see fit.
+Dialogue: 0,0:30:37.69,0:30:39.29,Default,,0000,0000,0000,,可能意味着住在沙漠里\N{\fs12\Arial\i1}Could mean living in the desert...
+Dialogue: 0,0:30:40.26,0:30:41.49,Default,,0000,0000,0000,,在洞穴里\N{\fs12\Arial\i1}out in a cave,
+Dialogue: 0,0:30:41.66,0:30:43.93,Default,,0000,0000,0000,,每天追逐一只鸟\N{\fs12\Arial\i1}spending your days chasing after a bird,
+Dialogue: 0,0:30:44.10,0:30:47.33,Default,,0000,0000,0000,,那只鸟比你快得多\N{\fs12\Arial\i1}who is much, much faster than you.
+Dialogue: 0,0:30:47.50,0:30:51.14,Default,,0000,0000,0000,,但那是你作为美国人的权利\N{\fs12\Arial\i1}But that is your right as an American.
+Dialogue: 0,0:30:52.10,0:30:54.84,Default,,0000,0000,0000,,但那种自由 伴随着巨大的责任\N{\fs12\Arial\i1}But that freedom, it comes with great responsibility.
+Dialogue: 0,0:30:55.01,0:30:56.47,Default,,0000,0000,0000,,比如 如果你拿一枚导弹\N{\fs12\Arial\i1}If you were to take a missile, for instance,
+Dialogue: 0,0:30:56.64,0:30:58.34,Default,,0000,0000,0000,,把车把粘在上面\N{\fs12\Arial\i1}and you were to glue handlebars to it,
+Dialogue: 0,0:30:58.51,0:31:00.81,Default,,0000,0000,0000,,好吧 那是你的选择\N{\fs12\Arial\i1}well, that's your choice.
+Dialogue: 0,0:31:00.98,0:31:02.32,Default,,0000,0000,0000,,但我们希望你明白\N{\fs12\Arial\i1}But we expect you to understand
+Dialogue: 0,0:31:02.48,0:31:04.38,Default,,0000,0000,0000,,那枚导弹和那些车把\N{\fs12\Arial\i1}that that missile and those handlebars,
+Dialogue: 0,0:31:04.55,0:31:06.65,Default,,0000,0000,0000,,它们不是设计来抓鸟的\N{\fs12\Arial\i1}they aren't designed to catch birds.
+Dialogue: 0,0:31:06.82,0:31:08.99,Default,,0000,0000,0000,,我要向陪审团证明的是\N{\fs12\Arial\i1}What I will prove to this jury
+Dialogue: 0,0:31:09.16,0:31:12.06,Default,,0000,0000,0000,,那个人 威利 E 科约特\N{\fs12\Arial\i1}is that man, Wile E. Coyote,
+Dialogue: 0,0:31:12.23,0:31:13.99,Default,,0000,0000,0000,,他鲁莽\N{\fs12\Arial\i1}he is reckless.
+Dialogue: 0,0:31:14.16,0:31:16.66,Default,,0000,0000,0000,,他所有的伤都是自己造成的\N{\fs12\Arial\i1}And all of his injuries are self-inflicted.
+Dialogue: 0,0:31:18.36,0:31:20.50,Default,,0000,0000,0000,,我的意思是 我们不会谴责他 你或我\N{\fs12\Arial\i1}I mean, we won't condemn him, you or I.
+Dialogue: 0,0:31:20.67,0:31:23.14,Default,,0000,0000,0000,,我们都知道谁负责\N{\fs12\Arial\i1}We all know who's responsible.
+Dialogue: 0,0:31:24.04,0:31:26.14,Default,,0000,0000,0000,,就像沙漠的天空一样清晰\N{\fs12\Arial\i1}It's as clear as the desert sky.
+Dialogue: 0,0:31:26.31,0:31:27.97,Default,,0000,0000,0000,,我想我刚下了一个蛋\N{\fs12\Arial\i1}I think I just laid an egg.
+Dialogue: 0,0:31:28.14,0:31:30.41,Default,,0000,0000,0000,,上帝保佑美国 上帝保佑军队\N{\fs12\Arial\i1}God bless America. God bless the troops.
+Dialogue: 0,0:31:32.01,0:31:34.58,Default,,0000,0000,0000,,该死 那真的很好\N{\fs12\Arial\i1}Damn, that was really good.
+Dialogue: 0,0:31:34.75,0:31:36.51,Default,,0000,0000,0000,,请不要写下来\N{\fs12\Arial\i1}Oh, uh, please don't write that down.
+Dialogue: 0,0:31:38.05,0:31:39.55,Default,,0000,0000,0000,,还有 还有请不要写下来\N{\fs12\Arial\i1}And-- and please don't write that down.
+Dialogue: 0,0:31:39.72,0:31:41.35,Default,,0000,0000,0000,,或者 或者那个也不要写下来\N{\fs12\Arial\i1}Or-- or that down.
+Dialogue: 0,0:31:42.82,0:31:44.42,Default,,0000,0000,0000,,艾弗里先生\N{\fs12\Arial\i1}Mr. Avery.
+Dialogue: 0,0:31:47.26,0:31:48.99,Default,,0000,0000,0000,,好的 嗯\N{\fs12\Arial\i1}Okay. Um...
+Dialogue: 0,0:32:08.55,0:32:10.22,Default,,0000,0000,0000,,现在\N{\fs12\Arial\i1}Now, uh--
+Dialogue: 0,0:32:10.38,0:32:13.75,Default,,0000,0000,0000,,现在辩护方说我们要争论什么？\N{\fs12\Arial\i1}now what did the defense say we were gonna argue?
+Dialogue: 0,0:32:14.85,0:32:16.22,Default,,0000,0000,0000,,嗯？\N{\fs12\Arial\i1}Huh?
+Dialogue: 0,0:32:16.39,0:32:17.72,Default,,0000,0000,0000,,我的意思是 我知道答案\N{\fs12\Arial\i1}I mean, I know the answer to it.
+Dialogue: 0,0:32:17.89,0:32:19.86,Default,,0000,0000,0000,,我知道答案 我不是在问你问题\N{\fs12\Arial\i1}I know the answer. I'm not asking you a question.
+Dialogue: 0,0:32:20.03,0:32:21.89,Default,,0000,0000,0000,,我的意思是 这是一个 这是一个问题\N{\fs12\Arial\i1}I mean, it is-- it is a question.
+Dialogue: 0,0:32:22.06,0:32:24.86,Default,,0000,0000,0000,,但这是一个我在问自己的问题\N{\fs12\Arial\i1}But it's a question that I'm asking to me.
+Dialogue: 0,0:32:25.03,0:32:26.90,Default,,0000,0000,0000,,让我重新开始 让我重新开始\N{\fs12\Arial\i1}Let me start over. Let me start over.
+Dialogue: 0,0:32:27.07,0:32:29.27,Default,,0000,0000,0000,,反对我的开始\N{\fs12\Arial\i1}Objection to my start.
+Dialogue: 0,0:32:30.80,0:32:33.61,Default,,0000,0000,0000,,所以辩护方说我们要争论\N{\fs12\Arial\i1}So the defense said that we were gonna argue
+Dialogue: 0,0:32:33.77,0:32:36.08,Default,,0000,0000,0000,,产品是危险的\N{\fs12\Arial\i1}that the products are dangerous
+Dialogue: 0,0:32:36.24,0:32:39.44,Default,,0000,0000,0000,,阿克米在销售它们时疏忽\N{\fs12\Arial\i1}and that Acme is negligent in selling them.
+Dialogue: 0,0:32:39.61,0:32:41.65,Default,,0000,0000,0000,,我真的同意所有这些\N{\fs12\Arial\i1}I do really agree with all that.
+Dialogue: 0,0:32:41.81,0:32:43.98,Default,,0000,0000,0000,,我的意思是 这不花哨 但这是真的\N{\fs12\Arial\i1}I mean, it's not fancy, but it's true.
+Dialogue: 0,0:32:44.15,0:32:45.48,Default,,0000,0000,0000,,嗯 抱歉\N{\fs12\Arial\i1}Um, uh, sorry.
+Dialogue: 0,0:32:45.65,0:32:48.09,Default,,0000,0000,0000,,请等一下 等一下\N{\fs12\Arial\i1}One second, please. One sec--
+Dialogue: 0,0:32:48.25,0:32:50.76,Default,,0000,0000,0000,,是的 威利 E 我们现在不需要证据\N{\fs12\Arial\i1}Yeah, Wile E., we don't need evidence right now.
+Dialogue: 0,0:32:50.92,0:32:52.62,Default,,0000,0000,0000,,- 艾弗里先生 - 好的 好的\N{\fs12\Arial\i1}- Mr. Avery. - Okay, okay.
+Dialogue: 0,0:32:52.79,0:32:54.33,Default,,0000,0000,0000,,对不起 法官阁下\N{\fs12\Arial\i1}Excuse me, Your Honor.
+Dialogue: 0,0:32:54.49,0:32:55.96,Default,,0000,0000,0000,,我的客户想让我向你展示\N{\fs12\Arial\i1}My client would like me to show you
+Dialogue: 0,0:32:56.13,0:32:58.50,Default,,0000,0000,0000,,这个有缺陷的阿克米火箭滑板\N{\fs12\Arial\i1}this defective Acme rocket skate.
+Dialogue: 0,0:32:58.66,0:33:01.10,Default,,0000,0000,0000,,如你所见 有一个故障的开关\N{\fs12\Arial\i1}And as you can see, there's a faulty on switch.
+Dialogue: 0,0:33:01.27,0:33:03.44,Default,,0000,0000,0000,,没什么\N{\fs12\Arial\i1}Nothing.
+Dialogue: 0,0:33:11.41,0:33:13.65,Default,,0000,0000,0000,,上帝保佑美国\N{\fs12\Arial\i1}God bless America.
+Dialogue: 0,0:33:13.81,0:33:15.81,Default,,0000,0000,0000,,上帝保佑军队\N{\fs12\Arial\i1}God bless the troops.
+Dialogue: 0,0:33:17.45,0:33:20.79,Default,,0000,0000,0000,,今天科约特诉阿克米案的开庭辩论\N{\fs12\Arial\i1}Opening arguments today in Coyote v. Acme.
+Dialogue: 0,0:33:20.95,0:33:22.42,Default,,0000,0000,0000,,接近案件的消息来源报告\N{\fs12\Arial\i1}Sources close to the case report
+Dialogue: 0,0:33:22.59,0:33:25.19,Default,,0000,0000,0000,,阿克米做得非常出色\N{\fs12\Arial\i1}that Acme is doing a fantastic job
+Dialogue: 0,0:33:25.36,0:33:27.33,Default,,0000,0000,0000,,保护他们的品牌和尊严\N{\fs12\Arial\i1}protecting their brand and dignity,
+Dialogue: 0,0:33:27.49,0:33:30.46,Default,,0000,0000,0000,,而原告则显得又饿又怕\N{\fs12\Arial\i1}while the plaintiff appears hungry and afraid.
+Dialogue: 0,0:33:30.63,0:33:31.83,Default,,0000,0000,0000,,稍后更多内容\N{\fs12\Arial\i1}More after this.
+Dialogue: 0,0:33:35.03,0:33:36.37,Default,,0000,0000,0000,,还有一周\N{\fs12\Arial\i1}One week more
+Dialogue: 0,0:33:36.53,0:33:38.50,Default,,0000,0000,0000,,可以赶上阿尔伯克基一年一度的胡萝卜节\N{\fs12\Arial\i1}to catch Albuquerque's Annual Carrot Festival
+Dialogue: 0,0:33:38.67,0:33:40.37,Default,,0000,0000,0000,,趁它还在城里\N{\fs12\Arial\i1}while it's still in town.
+Dialogue: 0,0:33:41.31,0:33:43.04,Default,,0000,0000,0000,,- 是吗？ - 241\N{\fs12\Arial\i1}- Yeah? - 241.
+Dialogue: 0,0:33:43.21,0:33:46.18,Default,,0000,0000,0000,,我们一直收到关于电视声音太大的投诉\N{\fs12\Arial\i1}We've been getting noise complaints about a loud TV.
+Dialogue: 0,0:33:46.35,0:33:49.32,Default,,0000,0000,0000,,说真的 你们是对电视有意见？\N{\fs12\Arial\i1}Seriously, it's the TV you're having a problem with?
+Dialogue: 0,0:33:49.48,0:33:51.18,Default,,0000,0000,0000,,好吧 我把它关\N{\fs12\Arial\i1}Okay, I'll turn it--
+Dialogue: 0,0:33:53.62,0:33:55.82,Default,,0000,0000,0000,,你玩得开心吗？我们\N{\fs12\Arial\i1}Are you having fun? We a--
+Dialogue: 0,0:34:02.16,0:34:03.63,Default,,0000,0000,0000,,Cherry 我把它关了\N{\fs12\Arial\i1}Cherry, I turned it off.
+Dialogue: 0,0:34:03.80,0:34:06.47,Default,,0000,0000,0000,,怎么了 博士？\N{\fs12\Arial\i1}Eh. What's up, Doc?
+Dialogue: 0,0:34:06.63,0:34:07.97,Default,,0000,0000,0000,,你是谁？\N{\fs12\Arial\i1}Who's this?
+Dialogue: 0,0:34:08.13,0:34:09.90,Default,,0000,0000,0000,,我 不能告诉你\N{\fs12\Arial\i1}I, uh, can't tell you.
+Dialogue: 0,0:34:10.07,0:34:13.81,Default,,0000,0000,0000,,我想说 但我不能 真是进退两难 对吧？\N{\fs12\Arial\i1}I want to, but I can't. A pickle, ain't it?
+Dialogue: 0,0:34:13.97,0:34:15.57,Default,,0000,0000,0000,,你确定你打对号码了？\N{\fs12\Arial\i1}You sure you have the right number?
+Dialogue: 0,0:34:15.74,0:34:17.08,Default,,0000,0000,0000,,你的审判\N{\fs12\Arial\i1}Your trial.
+Dialogue: 0,0:34:17.24,0:34:20.35,Default,,0000,0000,0000,,我想我或许能帮你对付Acme\N{\fs12\Arial\i1}I think I may be able to help you with Acme.
+Dialogue: 0,0:34:20.51,0:34:22.52,Default,,0000,0000,0000,,- 什么？ - 我有信息\N{\fs12\Arial\i1}- What? - I have information
+Dialogue: 0,0:34:22.68,0:34:24.75,Default,,0000,0000,0000,,可以永久阻止Acme\N{\fs12\Arial\i1}that could stop Acme for good.
+Dialogue: 0,0:34:24.92,0:34:26.75,Default,,0000,0000,0000,,天哪 你能阻止这个案子？\N{\fs12\Arial\i1}Oh, my God, you could stop this case?
+Dialogue: 0,0:34:26.92,0:34:29.65,Default,,0000,0000,0000,,如果这件事泄露出去 一切就都结束了\N{\fs12\Arial\i1}If this gets out, it'll all be over.
+Dialogue: 0,0:34:29.82,0:34:32.22,Default,,0000,0000,0000,,我有一个同事掌握着信息\N{\fs12\Arial\i1}I have an associate with information.
+Dialogue: 0,0:34:32.39,0:34:35.43,Default,,0000,0000,0000,,如果他们发现他知道什么 他就成了活靶子\N{\fs12\Arial\i1}If they figure out what he knows, he's a sitting duck.
+Dialogue: 0,0:34:35.59,0:34:37.43,Default,,0000,0000,0000,,那么 是谁？我在哪里能找到他？\N{\fs12\Arial\i1}Well, who? Where do I find him?
+Dialogue: 0,0:34:37.60,0:34:39.20,Default,,0000,0000,0000,,把这个写下来 我只说一次\N{\fs12\Arial\i1}Write this down. I'm only gonna say it once.
+Dialogue: 0,0:34:39.37,0:34:41.53,Default,,0000,0000,0000,,等等 等等 我拿支笔 等一下 等一下\N{\fs12\Arial\i1}Wait, wait. Grabbing a pen. Hang on. Hang on.
+Dialogue: 0,0:34:41.70,0:34:43.57,Default,,0000,0000,0000,,恐怖路666号\N{\fs12\Arial\i1}666 Scary Road Drive.
+Dialogue: 0,0:34:43.74,0:34:45.70,Default,,0000,0000,0000,,那听起来不像是我想去的地方\N{\fs12\Arial\i1}That doesn't sound like a place I want to go.
+Dialogue: 0,0:34:45.87,0:34:47.24,Default,,0000,0000,0000,,找一个叫Jack的\N{\fs12\Arial\i1}Look for a Jack.
+Dialogue: 0,0:34:47.41,0:34:50.54,Default,,0000,0000,0000,,Acme到处都有耳目\N{\fs12\Arial\i1}Acme has ears and eyes and ears everywhere.
+Dialogue: 0,0:34:50.71,0:34:53.38,Default,,0000,0000,0000,,他们会让人消失\N{\fs12\Arial\i1}And they make people disappear.
+Dialogue: 0,0:34:53.55,0:34:55.55,Default,,0000,0000,0000,,- 别忘了这一点 - 我不会忘\N{\fs12\Arial\i1}- Don't forget that. - I won't.
+Dialogue: 0,0:34:56.52,0:34:58.55,Default,,0000,0000,0000,,我还能再联系你吗？\N{\fs12\Arial\i1}Will I be able to contact you again?
+Dialogue: 0,0:35:18.64,0:35:20.37,Default,,0000,0000,0000,,Leghorn先生\N{\fs12\Arial\i1}Mr. Leghorn.
+Dialogue: 0,0:35:20.54,0:35:23.34,Default,,0000,0000,0000,,伙计 我说 伙计 你这个小淘气鬼\N{\fs12\Arial\i1}Buddy, I say, Buddy, you little rascal, you.
+Dialogue: 0,0:35:23.51,0:35:26.11,Default,,0000,0000,0000,,- 波拉波拉岛怎么样？ - 一个避税天堂 好到\N{\fs12\Arial\i1}- How was Bora Bora? - A tax haven so nice,
+Dialogue: 0,0:35:26.28,0:35:28.15,Default,,0000,0000,0000,,他们给它起了两次名字\N{\fs12\Arial\i1}they named it twice.
+Dialogue: 0,0:35:28.31,0:35:31.45,Default,,0000,0000,0000,,所以我说 我听说我们在动画部门\N{\fs12\Arial\i1}So I say I heard we have ourselves a lawsuit
+Dialogue: 0,0:35:31.58,0:35:33.22,Default,,0000,0000,0000,,有了一场官司\N{\fs12\Arial\i1}in the animated sector.
+Dialogue: 0,0:35:33.39,0:35:34.82,Default,,0000,0000,0000,,我会和公关部谈谈这件事\N{\fs12\Arial\i1}I'll talk to PR about this.
+Dialogue: 0,0:35:34.99,0:35:36.92,Default,,0000,0000,0000,,你知道 这是一家本地报纸 而且相当奉承\N{\fs12\Arial\i1}You know, it's a local paper and pretty flattering.
+Dialogue: 0,0:35:37.09,0:35:38.82,Default,,0000,0000,0000,,你知道 我会尽快赢得这个案子\N{\fs12\Arial\i1}You know, I'm gonna win this case as fast as I can,
+Dialogue: 0,0:35:38.99,0:35:40.63,Default,,0000,0000,0000,,但与此同时 我认为像这样的事情\N{\fs12\Arial\i1}but in the meantime, I think things like this
+Dialogue: 0,0:35:40.79,0:35:42.46,Default,,0000,0000,0000,,让我们在公众眼中看起来相当不错\N{\fs12\Arial\i1}make us look pretty good in the public eye.
+Dialogue: 0,0:35:42.63,0:35:45.23,Default,,0000,0000,0000,,不理想 但你知道 这就像用\N{\fs12\Arial\i1}Not ideal, but, you know, it's like killing two birds with...
+Dialogue: 0,0:35:46.76,0:35:49.73,Default,,0000,0000,0000,,一块石头杀死两只鸟\N{\fs12\Arial\i1}...one stone.
+Dialogue: 0,0:35:49.90,0:35:54.81,Default,,0000,0000,0000,,两只鸟 一块石头 多么恶心的说法\N{\fs12\Arial\i1}Two birds, one stone. What a vile expression.
+Dialogue: 0,0:35:54.97,0:35:56.14,Default,,0000,0000,0000,,- 我只是想 - 恶心\N{\fs12\Arial\i1}- I only meant-- - Rotten.
+Dialogue: 0,0:35:56.31,0:35:58.44,Default,,0000,0000,0000,,我们都知道 如果任何更大的事情\N{\fs12\Arial\i1}We both know it would be very,
+Dialogue: 0,0:35:58.61,0:36:02.01,Default,,0000,0000,0000,,我说更大的事情 被公之于众\N{\fs12\Arial\i1}I say very unpleasant for everyone involved
+Dialogue: 0,0:36:02.18,0:36:05.48,Default,,0000,0000,0000,,对所有相关人员来说都会非常\N{\fs12\Arial\i1}if anything bigger, I say bigger,
+Dialogue: 0,0:36:05.62,0:36:08.19,Default,,0000,0000,0000,,我说非常不愉快\N{\fs12\Arial\i1}were to become public.
+Dialogue: 0,0:36:21.20,0:36:24.27,Default,,0000,0000,0000,,神秘来电者 太酷了\N{\fs12\Arial\i1}Oh, mysterious caller. It's so cool.
+Dialogue: 0,0:36:24.44,0:36:26.31,Default,,0000,0000,0000,,- 那他听起来什么样？ - 我不知道\N{\fs12\Arial\i1}- So what did he sound like? - I don't know.
+Dialogue: 0,0:36:26.47,0:36:28.67,Default,,0000,0000,0000,,他有点像 怎么了 博士？\N{\fs12\Arial\i1}He was kind of like, "Eh, what's up, Doc?
+Dialogue: 0,0:36:28.84,0:36:30.81,Default,,0000,0000,0000,,我有信息 咔嚓 咔嚓\N{\fs12\Arial\i1}"I have information, chomp, chomp, chomp."
+Dialogue: 0,0:36:30.98,0:36:32.71,Default,,0000,0000,0000,,他像是在嚼饼干什么的\N{\fs12\Arial\i1}He was like chewing on a cracker or something.
+Dialogue: 0,0:36:32.88,0:36:33.98,Default,,0000,0000,0000,,好的\N{\fs12\Arial\i1}Okay.
+Dialogue: 0,0:36:35.05,0:36:38.12,Default,,0000,0000,0000,,好吧 地图显示应该就在这里\N{\fs12\Arial\i1}Well, map is saying it should be right here.
+Dialogue: 0,0:36:39.32,0:36:40.65,Default,,0000,0000,0000,,只是一堵墙\N{\fs12\Arial\i1}It's just a wall.
+Dialogue: 0,0:36:41.42,0:36:42.99,Default,,0000,0000,0000,,- Jack？ - 天哪\N{\fs12\Arial\i1}- Jack? - Oh, God.
+Dialogue: 0,0:36:43.16,0:36:44.72,Default,,0000,0000,0000,,这里有叫Jack的吗？\N{\fs12\Arial\i1}Is there a Jack anywhere?
+Dialogue: 0,0:36:46.96,0:36:48.79,Default,,0000,0000,0000,,等等 那是什么？\N{\fs12\Arial\i1}Wait, what's that?
+Dialogue: 0,0:36:50.16,0:36:51.70,Default,,0000,0000,0000,,那种Jack\N{\fs12\Arial\i1}Oh, that kind of Jack.
+Dialogue: 0,0:36:51.86,0:36:53.73,Default,,0000,0000,0000,,有人挺有幽默感的\N{\fs12\Arial\i1}Somebody's got a sense of humor.
+Dialogue: 0,0:37:11.68,0:37:15.42,Default,,0000,0000,0000,,好吧 有一只鸭子 他坐着\N{\fs12\Arial\i1}Well, there's a duck, and he is sitting.
+Dialogue: 0,0:37:15.59,0:37:16.89,Default,,0000,0000,0000,,感觉有点太容易了\N{\fs12\Arial\i1}Feels a bit easy.
+Dialogue: 0,0:37:17.06,0:37:19.23,Default,,0000,0000,0000,,好吧 幸好我喜欢容易的\N{\fs12\Arial\i1}Well, good thing I like easy.
+Dialogue: 0,0:37:20.56,0:37:22.89,Default,,0000,0000,0000,,打扰一下 你好\N{\fs12\Arial\i1}Excuse me. Hi.
+Dialogue: 0,0:37:23.06,0:37:24.76,Default,,0000,0000,0000,,我叫Kevin Avery 这是Paige\N{\fs12\Arial\i1}My name is Kevin Avery. This is Paige.
+Dialogue: 0,0:37:24.93,0:37:26.73,Default,,0000,0000,0000,,我是一名人身份害律师\N{\fs12\Arial\i1}I'm a personal injury attorney.
+Dialogue: 0,0:37:26.90,0:37:28.90,Default,,0000,0000,0000,,好吧 看看谁决定露面了\N{\fs12\Arial\i1}Well, look who decided to show up.
+Dialogue: 0,0:37:29.07,0:37:30.37,Default,,0000,0000,0000,,太好了 谢谢\N{\fs12\Arial\i1}Oh, great, thank you.
+Dialogue: 0,0:37:30.54,0:37:31.94,Default,,0000,0000,0000,,我不确定你是否知道我们要来\N{\fs12\Arial\i1}I wasn't sure if you knew we were coming.
+Dialogue: 0,0:37:32.10,0:37:33.41,Default,,0000,0000,0000,,你有点迟到了\N{\fs12\Arial\i1}You're a little late,
+Dialogue: 0,0:37:33.57,0:37:35.11,Default,,0000,0000,0000,,而且你还穿着那套难看的西装\N{\fs12\Arial\i1}and you're still wearing that hideous suit.
+Dialogue: 0,0:37:35.27,0:37:37.21,Default,,0000,0000,0000,,请到那边把裤子脱掉\N{\fs12\Arial\i1}Take your pants off right over there, please.
+Dialogue: 0,0:37:37.38,0:37:40.71,Default,,0000,0000,0000,,- 然后 嗯 摆个姿势 - 不\N{\fs12\Arial\i1}- And, um, strike a pose. - Uh, no.
+Dialogue: 0,0:37:40.88,0:37:43.55,Default,,0000,0000,0000,,现在找裸体模特太难了\N{\fs12\Arial\i1}It's so difficult to find nude models these days.
+Dialogue: 0,0:37:43.72,0:37:44.92,Default,,0000,0000,0000,,- 坐下 -\N{\fs12\Arial\i1}- Sit down. - Uh...
+Dialogue: 0,0:37:45.08,0:37:46.22,Default,,0000,0000,0000,,喝点菝葜汽水？\N{\fs12\Arial\i1}Sarsaparilla?
+Dialogue: 0,0:37:46.39,0:37:47.75,Default,,0000,0000,0000,,我们不用了 谢谢\N{\fs12\Arial\i1}We're all right, thank you.
+Dialogue: 0,0:37:47.92,0:37:50.02,Default,,0000,0000,0000,,脱掉衣服 假装你在思考\N{\fs12\Arial\i1}Disrobe and pretend you're thinking.
+Dialogue: 0,0:37:50.19,0:37:52.89,Default,,0000,0000,0000,,我估计这要花几个小时\N{\fs12\Arial\i1}I expect this is going to take a few hours.
+Dialogue: 0,0:37:53.06,0:37:56.53,Default,,0000,0000,0000,,是的 嗯 我们接到一个匿名电话说\N{\fs12\Arial\i1}Yeah, um, we had an anonymous caller say
+Dialogue: 0,0:37:56.70,0:37:59.03,Default,,0000,0000,0000,,你可能有一些重要信息\N{\fs12\Arial\i1}that you might have some important information.
+Dialogue: 0,0:37:59.20,0:38:02.07,Default,,0000,0000,0000,,是的 能帮我们快速结束案件的信息\N{\fs12\Arial\i1}Yeah, information that can help us end our case quickly.
+Dialogue: 0,0:38:02.23,0:38:03.27,Default,,0000,0000,0000,,信息？\N{\fs12\Arial\i1}Information?
+Dialogue: 0,0:38:03.44,0:38:05.10,Default,,0000,0000,0000,,是的\N{\fs12\Arial\i1}Yes.
+Dialogue: 0,0:38:05.27,0:38:07.14,Default,,0000,0000,0000,,- 关于Acme？ - Acme？\N{\fs12\Arial\i1}- About Acme? - Acme?
+Dialogue: 0,0:38:08.61,0:38:09.87,Default,,0000,0000,0000,,是的\N{\fs12\Arial\i1}Uh, yes.
+Dialogue: 0,0:38:10.04,0:38:12.21,Default,,0000,0000,0000,,- Acme - Acme？\N{\fs12\Arial\i1}- Acme. - Acme?
+Dialogue: 0,0:38:16.05,0:38:17.22,Default,,0000,0000,0000,,Acme？\N{\fs12\Arial\i1}Acme?
+Dialogue: 0,0:38:17.38,0:38:19.49,Default,,0000,0000,0000,,经历了这一切 他们叫我Daffy？\N{\fs12\Arial\i1}After all this, they call me Daffy?
+Dialogue: 0,0:38:19.65,0:38:21.12,Default,,0000,0000,0000,,世界真是Daffy！\N{\fs12\Arial\i1}The world is Daffy!
+Dialogue: 0,0:38:21.29,0:38:22.89,Default,,0000,0000,0000,,Ac-me？Ac-you！\N{\fs12\Arial\i1}Ac-me? Ac-you!
+Dialogue: 0,0:38:23.06,0:38:25.26,Default,,0000,0000,0000,,你永远别想从我这里得到它 我会告诉你一切\N{\fs12\Arial\i1}You'll never get it out of me. I'll tell you everything.
+Dialogue: 0,0:38:26.73,0:38:28.59,Default,,0000,0000,0000,,你脸上全是Acme\N{\fs12\Arial\i1}Your face is covered in Acme.
+Dialogue: 0,0:38:33.60,0:38:36.47,Default,,0000,0000,0000,,你需要知道的关于Acme的一切都在盒子里\N{\fs12\Arial\i1}Whatever you need to know about Acme is inside the box.
+Dialogue: 0,0:38:36.64,0:38:38.80,Default,,0000,0000,0000,,鸭子先生！鸭子先生！\N{\fs12\Arial\i1}Mr. Duck! Mr. Duck!
+Dialogue: 0,0:38:38.97,0:38:40.51,Default,,0000,0000,0000,,你真的不应该在这里\N{\fs12\Arial\i1}You really shouldn't be here.
+Dialogue: 0,0:38:40.67,0:38:42.07,Default,,0000,0000,0000,,我同意 博士\N{\fs12\Arial\i1}I agree, Doctor.
+Dialogue: 0,0:38:42.24,0:38:44.64,Default,,0000,0000,0000,,让我们把这个设施夷为平地\N{\fs12\Arial\i1}Let's tear this facility to the ground.
+Dialogue: 0,0:38:48.75,0:38:50.32,Default,,0000,0000,0000,,你好？\N{\fs12\Arial\i1}Hello?
+Dialogue: 0,0:38:50.48,0:38:51.58,Default,,0000,0000,0000,,我是来参加\N{\fs12\Arial\i1}I'm here for the
+Dialogue: 0,0:38:51.75,0:38:54.25,Default,,0000,0000,0000,,不穿裤子的模特工作的\N{\fs12\Arial\i1}pantsless modeling gig.
+Dialogue: 0,0:38:54.42,0:38:55.82,Default,,0000,0000,0000,,看 我是一匹马\N{\fs12\Arial\i1}Look, I'm a horse.
+Dialogue: 0,0:38:55.99,0:38:57.66,Default,,0000,0000,0000,,妈妈 我是一匹马！\N{\fs12\Arial\i1}Mom, I'm a horse!
+Dialogue: 0,0:38:59.92,0:39:02.43,Default,,0000,0000,0000,,- 嘣 嘣 - 你在干什么？\N{\fs12\Arial\i1}- Boing, boing. - What are you doing?
+Dialogue: 0,0:39:04.36,0:39:08.33,Default,,0000,0000,0000,,进来吧！水冷死了！\N{\fs12\Arial\i1}Come on in! The water's freezing!
+Dialogue: 0,0:39:12.97,0:39:14.81,Default,,0000,0000,0000,,好吧 我们把他逼疯了\N{\fs12\Arial\i1}Well, we drove him crazy,
+Dialogue: 0,0:39:14.97,0:39:17.81,Default,,0000,0000,0000,,- 我们得到了一罐油漆 - 好吧 这可能很重要\N{\fs12\Arial\i1}- and we got a can of paint. - Well, it could be important.
+Dialogue: 0,0:39:17.98,0:39:20.01,Default,,0000,0000,0000,,显然 他保存这个已经有一段时间了 所以\N{\fs12\Arial\i1}Clearly, he's been holding on to this for a while, so.
+Dialogue: 0,0:39:20.88,0:39:22.11,Default,,0000,0000,0000,,等等\N{\fs12\Arial\i1}Wait.
+Dialogue: 0,0:39:24.32,0:39:25.88,Default,,0000,0000,0000,,就这样 伙计们\N{\fs12\Arial\i1}"That's all, folks."
+Dialogue: 0,0:39:28.02,0:39:29.52,Default,,0000,0000,0000,,我们就是伙计们吗？\N{\fs12\Arial\i1}Are we the folks?
+Dialogue: 0,0:39:38.70,0:39:40.23,Default,,0000,0000,0000,,你觉得我们会遭到绑架吗？\N{\fs12\Arial\i1}Do you think we're going to get kidnapped?
+Dialogue: 0,0:39:40.40,0:39:42.00,Default,,0000,0000,0000,,被扣为人质？\N{\fs12\Arial\i1}Held for ransom?
+Dialogue: 0,0:39:43.04,0:39:44.37,Default,,0000,0000,0000,,我感觉好有活力\N{\fs12\Arial\i1}I feel so alive.
+Dialogue: 0,0:40:10.10,0:40:11.50,Default,,0000,0000,0000,,那么 你觉得这是什么？\N{\fs12\Arial\i1}So, what do you think it is?
+Dialogue: 0,0:40:17.00,0:40:18.20,Default,,0000,0000,0000,,谢谢\N{\fs12\Arial\i1}Thanks.
+Dialogue: 0,0:40:47.63,0:40:50.60,Default,,0000,0000,0000,,那看起来危险得无法形容\N{\fs12\Arial\i1}That looks unspeakably dangerous.
+Dialogue: 0,0:40:51.64,0:40:54.24,Default,,0000,0000,0000,,然而 他还是走了进去\N{\fs12\Arial\i1}And yet, he walked in anyway.
+Dialogue: 0,0:40:55.87,0:40:56.97,Default,,0000,0000,0000,,等等 什么 你在干什么？\N{\fs12\Arial\i1}Wait, what-- what are you doing?
+Dialogue: 0,0:40:57.14,0:40:58.61,Default,,0000,0000,0000,,我在跟着Wile E\N{\fs12\Arial\i1}I'm following Wile E.
+Dialogue: 0,0:41:00.81,0:41:02.95,Default,,0000,0000,0000,,如果我现在待在外面 我就看起来像个失败者\N{\fs12\Arial\i1}Now I just look like a loser if I stay out here.
+Dialogue: 0,0:41:06.22,0:41:07.82,Default,,0000,0000,0000,,进入隧道\N{\fs12\Arial\i1}Coming into the tunnel.
+Dialogue: 0,0:41:20.63,0:41:21.87,Default,,0000,0000,0000,,你好？\N{\fs12\Arial\i1}Hello?
+Dialogue: 0,0:41:23.10,0:41:25.27,Default,,0000,0000,0000,,我打赌他们在牛津的精英课程里\N{\fs12\Arial\i1}I bet they don't tell you to walk down mysterious tunnels
+Dialogue: 0,0:41:25.44,0:41:27.67,Default,,0000,0000,0000,,不会教你们走神秘的隧道\N{\fs12\Arial\i1}in your fancy classes at Oxford.
+Dialogue: 0,0:41:27.84,0:41:29.84,Default,,0000,0000,0000,,实际上 我打赌他们会劝阻\N{\fs12\Arial\i1}I bet they discourage it, actually.
+Dialogue: 0,0:41:30.01,0:41:31.41,Default,,0000,0000,0000,,其实 我考虑过主修\N{\fs12\Arial\i1}Actually, I thought about majoring
+Dialogue: 0,0:41:31.58,0:41:32.95,Default,,0000,0000,0000,,神秘隧道\N{\fs12\Arial\i1}in mysterious tunnels.
+Dialogue: 0,0:41:33.11,0:41:34.61,Default,,0000,0000,0000,,- 不 你没有 - 是的 我有\N{\fs12\Arial\i1}- No, you didn't. - Yeah, I did.
+Dialogue: 0,0:41:36.78,0:41:38.75,Default,,0000,0000,0000,,我们这里有什么？\N{\fs12\Arial\i1}What have we got here?
+Dialogue: 0,0:41:47.49,0:41:49.36,Default,,0000,0000,0000,,嘿！我找到一条消息\N{\fs12\Arial\i1}Hey! I found a message.
+Dialogue: 0,0:41:49.53,0:41:50.83,Default,,0000,0000,0000,,上面说什么？\N{\fs12\Arial\i1}What does it say?
+Dialogue: 0,0:41:51.00,0:41:55.03,Default,,0000,0000,0000,,上面说 Daffy 我不确定我还能撑多久\N{\fs12\Arial\i1}It says, "Daffy, I'm not sure how long I have.
+Dialogue: 0,0:41:55.20,0:41:56.94,Default,,0000,0000,0000,,我希望这条消息能传到你那里\N{\fs12\Arial\i1}"I hope this message gets to you.
+Dialogue: 0,0:42:04.98,0:42:08.38,Default,,0000,0000,0000,,事情出了差错 项目\N{\fs12\Arial\i1}"Things have gone awry with Project...
+Dialogue: 0,0:42:09.52,0:42:11.32,Default,,0000,0000,0000,,西西弗斯\N{\fs12\Arial\i1}"Sisy-foose."
+Dialogue: 0,0:42:11.48,0:42:12.82,Default,,0000,0000,0000,,西西弗斯\N{\fs12\Arial\i1}Sisyphus.
+Dialogue: 0,0:42:12.99,0:42:14.55,Default,,0000,0000,0000,,西西弗斯项目是什么？\N{\fs12\Arial\i1}What is Project Sisyphus?
+Dialogue: 0,0:42:16.15,0:42:18.66,Default,,0000,0000,0000,,Acme监视着我的一举一动\N{\fs12\Arial\i1}"Acme is watching my every move,
+Dialogue: 0,0:42:18.82,0:42:21.73,Default,,0000,0000,0000,,我感觉我处于极度危险之中\N{\fs12\Arial\i1}"and I have a feeling I'm in grave danger."
+Dialogue: 0,0:42:34.31,0:42:36.58,Default,,0000,0000,0000,,Wile E ？\N{\fs12\Arial\i1}Wile E.?
+Dialogue: 0,0:42:36.74,0:42:40.05,Default,,0000,0000,0000,,如果你看到这条消息 请派人来帮忙\N{\fs12\Arial\i1}"If you see this message, please send help.
+Dialogue: 0,0:42:40.21,0:42:41.38,Default,,0000,0000,0000,,Lorre博士\N{\fs12\Arial\i1}"Dr. Lorre."
+Dialogue: 0,0:42:41.55,0:42:43.92,Default,,0000,0000,0000,,Kevin！火车！\N{\fs12\Arial\i1}Kevin! Train!
+Dialogue: 0,0:42:45.35,0:42:47.65,Default,,0000,0000,0000,,快跑 快跑！快跑 快跑 快跑！\N{\fs12\Arial\i1}Go, go! Go, go, go!
+Dialogue: 0,0:43:12.21,0:43:15.68,Default,,0000,0000,0000,,我没说过危险得无法形容吗？\N{\fs12\Arial\i1}Oh, did I not say unspeakably dangerous?
+Dialogue: 0,0:43:15.85,0:43:17.72,Default,,0000,0000,0000,,我 我没说过那些确切的话吗？\N{\fs12\Arial\i1}Did-- Didn't I say those exact words?
+Dialogue: 0,0:43:17.88,0:43:19.05,Default,,0000,0000,0000,,- 是的 - 我说过\N{\fs12\Arial\i1}- Yeah. - I did.
+Dialogue: 0,0:43:19.25,0:43:20.89,Default,,0000,0000,0000,,好吧 这可能意味着什么？\N{\fs12\Arial\i1}Okay, what could this mean?
+Dialogue: 0,0:43:21.05,0:43:23.36,Default,,0000,0000,0000,,- 西西弗斯项目 - 我 我不知道\N{\fs12\Arial\i1}- Project Sisyphus. - I-- I don't know.
+Dialogue: 0,0:43:23.52,0:43:24.96,Default,,0000,0000,0000,,我不知道 行吗？\N{\fs12\Arial\i1}I don't know. All right?
+Dialogue: 0,0:43:25.12,0:43:28.76,Default,,0000,0000,0000,,什么？刚刚发生了什么？\N{\fs12\Arial\i1}What? What just happened?
+Dialogue: 0,0:43:30.13,0:43:33.13,Default,,0000,0000,0000,,什么？\N{\fs12\Arial\i1}What?
+Dialogue: 0,0:43:33.30,0:43:35.87,Default,,0000,0000,0000,,老板 我想他们发现我们了\N{\fs12\Arial\i1}Boss, I think they're on to us.
+Dialogue: 0,0:43:37.27,0:43:39.77,Default,,0000,0000,0000,,好吧 西西弗斯来自希腊神话\N{\fs12\Arial\i1}Okay, so Sisyphus is from Greek mythology,
+Dialogue: 0,0:43:39.94,0:43:41.41,Default,,0000,0000,0000,,他受到众神的惩罚\N{\fs12\Arial\i1}and he was punished by the gods
+Dialogue: 0,0:43:41.57,0:43:44.31,Default,,0000,0000,0000,,每天被迫把一块巨石推上山\N{\fs12\Arial\i1}and made to roll a boulder up a hill every day,
+Dialogue: 0,0:43:44.48,0:43:47.88,Default,,0000,0000,0000,,但巨石会永远滚回山下\N{\fs12\Arial\i1}but it would just roll right back down for eternity.
+Dialogue: 0,0:43:52.38,0:43:54.22,Default,,0000,0000,0000,,这也是Daffy画的东西\N{\fs12\Arial\i1}And it was also what Daffy was painting.
+Dialogue: 0,0:43:54.39,0:43:57.32,Default,,0000,0000,0000,,那又怎样？那不是证据\N{\fs12\Arial\i1}So what? That's not evidence.
+Dialogue: 0,0:43:57.49,0:43:59.66,Default,,0000,0000,0000,,这些都不能帮我们赢得审判\N{\fs12\Arial\i1}None of this is gonna help us win the trial.
+Dialogue: 0,0:43:59.83,0:44:02.63,Default,,0000,0000,0000,,好吧 这都是在浪费我们的时间\N{\fs12\Arial\i1}All right, it's all just a waste of our time.
+Dialogue: 0,0:44:02.79,0:44:05.26,Default,,0000,0000,0000,,我们有一个客户 无意冒犯\N{\fs12\Arial\i1}We have a client who, no offense,
+Dialogue: 0,0:44:05.43,0:44:07.00,Default,,0000,0000,0000,,连警告标签都看不懂\N{\fs12\Arial\i1}can't read a warning label.
+Dialogue: 0,0:44:07.17,0:44:11.74,Default,,0000,0000,0000,,我们有一堆又一堆他自己弄坏的东西\N{\fs12\Arial\i1}We have piles and piles of stuff that he himself broke.
+Dialogue: 0,0:44:11.90,0:44:13.44,Default,,0000,0000,0000,,我们什么都没有 Paige\N{\fs12\Arial\i1}We have nothing, Paige.
+Dialogue: 0,0:44:14.51,0:44:17.11,Default,,0000,0000,0000,,你多年来一直在和解Acme的案子\N{\fs12\Arial\i1}You've been settling Acme cases for years,
+Dialogue: 0,0:44:17.28,0:44:19.81,Default,,0000,0000,0000,,你从来没有停下来思考并看到一个模式\N{\fs12\Arial\i1}and you have never stopped to think and see a pattern.
+Dialogue: 0,0:44:19.98,0:44:21.51,Default,,0000,0000,0000,,一个模式？是的\N{\fs12\Arial\i1}A pattern? Yes.
+Dialogue: 0,0:44:21.68,0:44:22.85,Default,,0000,0000,0000,,我的客户砰的一声\N{\fs12\Arial\i1}My clients go boom,
+Dialogue: 0,0:44:23.02,0:44:24.85,Default,,0000,0000,0000,,两秒后 他们就没事了\N{\fs12\Arial\i1}and two seconds later, they're fine.
+Dialogue: 0,0:44:25.02,0:44:26.79,Default,,0000,0000,0000,,没人在乎\N{\fs12\Arial\i1}Nobody cares.
+Dialogue: 0,0:44:26.95,0:44:28.75,Default,,0000,0000,0000,,所以 这就没事了？\N{\fs12\Arial\i1}So, that makes it okay?
+Dialogue: 0,0:44:28.92,0:44:34.13,Default,,0000,0000,0000,,砰 100美元 这公平吗？这个案子能成 对吧？\N{\fs12\Arial\i1}Boom, $100, that's fair? This case can make it, right?
+Dialogue: 0,0:44:34.29,0:44:35.93,Default,,0000,0000,0000,,这是你的机会 真正向人们展示\N{\fs12\Arial\i1}This is your opportunity to really show people
+Dialogue: 0,0:44:36.10,0:44:37.30,Default,,0000,0000,0000,,你的能力\N{\fs12\Arial\i1}what you're capable of.
+Dialogue: 0,0:44:37.46,0:44:39.87,Default,,0000,0000,0000,,是的 但只有我不输才行\N{\fs12\Arial\i1}Yeah, but that only works if I don't lose.
+Dialogue: 0,0:44:40.03,0:44:41.87,Default,,0000,0000,0000,,而且 而且你为什么假设你会输？\N{\fs12\Arial\i1}And-- and why do you assume you're gonna lose?
+Dialogue: 0,0:44:42.04,0:44:43.44,Default,,0000,0000,0000,,你在开玩笑吗？\N{\fs12\Arial\i1}Are you kidding?
+Dialogue: 0,0:44:43.60,0:44:46.71,Default,,0000,0000,0000,,输真的超级容易\N{\fs12\Arial\i1}It is really super easy to lose.
+Dialogue: 0,0:44:46.87,0:44:48.87,Default,,0000,0000,0000,,你最好现在就知道这一点\N{\fs12\Arial\i1}And it's better you learn that now.
+Dialogue: 0,0:44:50.81,0:44:55.78,Default,,0000,0000,0000,,你知道 每个人都认为我来这里疯了\N{\fs12\Arial\i1}You know, everyone thought I was crazy for coming here.
+Dialogue: 0,0:44:55.95,0:44:58.95,Default,,0000,0000,0000,,但我不想只是去某个大律师事务所\N{\fs12\Arial\i1}But I didn't want to just go to some big law firm
+Dialogue: 0,0:44:59.12,0:45:02.29,Default,,0000,0000,0000,,帮富人变得更富\N{\fs12\Arial\i1}and help the rich guys get richer.
+Dialogue: 0,0:45:03.49,0:45:04.59,Default,,0000,0000,0000,,我以为\N{\fs12\Arial\i1}I thought...
+Dialogue: 0,0:45:05.52,0:45:07.96,Default,,0000,0000,0000,,我以为你实际上还是一个真正的律师\N{\fs12\Arial\i1}I thought you were actually still a real lawyer.
+Dialogue: 0,0:45:09.70,0:45:11.23,Default,,0000,0000,0000,,是的 我也是\N{\fs12\Arial\i1}Yeah, me too.
+Dialogue: 0,0:46:03.78,0:46:07.19,Default,,0000,0000,0000,,那么 Road Runner是怎么回事？\N{\fs12\Arial\i1}So, uh, what is it about the Road Runner?
+Dialogue: 0,0:46:12.06,0:46:14.89,Default,,0000,0000,0000,,无法用语言形容\N{\fs12\Arial\i1}Ah, there are no words.
+Dialogue: 0,0:46:17.06,0:46:19.26,Default,,0000,0000,0000,,你知道 我 我 我羡慕你 真的\N{\fs12\Arial\i1}You know, I-- I-- I envy you, really.
+Dialogue: 0,0:46:19.43,0:46:21.93,Default,,0000,0000,0000,,你知道 有一个如此\N{\fs12\Arial\i1}You know, it must be nice to have such a--
+Dialogue: 0,0:46:22.10,0:46:24.10,Default,,0000,0000,0000,,如此清晰的目标一定很好\N{\fs12\Arial\i1}Such a clear goal.
+Dialogue: 0,0:46:24.27,0:46:26.64,Default,,0000,0000,0000,,我是说 我曾经也有过 我想\N{\fs12\Arial\i1}I mean, I used to have that, I think.
+Dialogue: 0,0:46:26.81,0:46:29.94,Default,,0000,0000,0000,,你知道 我饿了 我在追逐\N{\fs12\Arial\i1}You know, I was hungry, and I was chasing.
+Dialogue: 0,0:46:30.11,0:46:33.28,Default,,0000,0000,0000,,但我不喜欢总是必须赢的压力\N{\fs12\Arial\i1}But I didn't like the pressure of having to always win.
+Dialogue: 0,0:46:33.45,0:46:36.15,Default,,0000,0000,0000,,我因为尝试而筋疲力尽\N{\fs12\Arial\i1}And I got burnt out on trying.
+Dialogue: 0,0:46:36.31,0:46:38.32,Default,,0000,0000,0000,,总之 你真是个很好的倾听者\N{\fs12\Arial\i1}Anyway, you're a really good listener.
+Dialogue: 0,0:46:38.48,0:46:41.09,Default,,0000,0000,0000,,嘿 你在干什么？\N{\fs12\Arial\i1}Hey, what are you doing?
+Dialogue: 0,0:46:41.25,0:46:43.39,Default,,0000,0000,0000,,嘿 停下！Wile E ！\N{\fs12\Arial\i1}Hey, stop! Wile E!
+Dialogue: 0,0:46:43.56,0:46:44.66,Default,,0000,0000,0000,,停下！停下！\N{\fs12\Arial\i1}Stop! Stop!
+Dialogue: 0,0:46:49.26,0:46:52.40,Default,,0000,0000,0000,,有悬崖！停下！停下！\N{\fs12\Arial\i1}There's a cliff! Stop! Stop! Stop! Stop! Stop! Stop!
+Dialogue: 0,0:46:55.73,0:46:57.77,Default,,0000,0000,0000,,我们正在谈心\N{\fs12\Arial\i1}We were having a heart to heart.
+Dialogue: 0,0:46:58.97,0:47:02.01,Default,,0000,0000,0000,,等等 Wile E ！你跳不过去的！\N{\fs12\Arial\i1}Wait, Wile E.! You can't make that jump!
+Dialogue: 0,0:47:02.18,0:47:03.78,Default,,0000,0000,0000,,Wile E\N{\fs12\Arial\i1}Wile E.
+Dialogue: 0,0:47:03.94,0:47:05.34,Default,,0000,0000,0000,,Wile\N{\fs12\Arial\i1}Wile--
+Dialogue: 0,0:47:42.98,0:47:44.45,Default,,0000,0000,0000,,你成功了\N{\fs12\Arial\i1}You made it.
+Dialogue: 0,0:47:46.79,0:47:49.86,Default,,0000,0000,0000,,好吧 你为了证明一个观点真是费尽心思\N{\fs12\Arial\i1}Well, you go a long way to make a point.
+Dialogue: 0,0:48:04.50,0:48:06.50,Default,,0000,0000,0000,,嘿 Wile E\N{\fs12\Arial\i1}Hey, Wile E.
+Dialogue: 0,0:48:06.67,0:48:09.37,Default,,0000,0000,0000,,谢谢 明天见\N{\fs12\Arial\i1}Thanks. I'll see you tomorrow.
+Dialogue: 0,0:49:19.71,0:49:21.61,Default,,0000,0000,0000,,- 你坐下了吗？ - 是的\N{\fs12\Arial\i1}- Are you sitting down? - Uh, yes.
+Dialogue: 0,0:49:21.78,0:49:24.55,Default,,0000,0000,0000,,好吧 Sal没有 那会有问题吗？\N{\fs12\Arial\i1}Well, Sal's not. Is that going to be a problem?
+Dialogue: 0,0:49:24.72,0:49:26.58,Default,,0000,0000,0000,,不 Wile E 在骗我们\N{\fs12\Arial\i1}No. Wile E. is conning us.
+Dialogue: 0,0:49:26.75,0:49:28.99,Default,,0000,0000,0000,,他做这个案子的唯一原因是为了在审判期间\N{\fs12\Arial\i1}The only reason he's doing this case is to catch
+Dialogue: 0,0:49:29.16,0:49:32.43,Default,,0000,0000,0000,,抓住并杀死Road Runner\N{\fs12\Arial\i1}and kill the Road Runner during the trial.
+Dialogue: 0,0:49:32.59,0:49:33.66,Default,,0000,0000,0000,,那可不好\N{\fs12\Arial\i1}That's not good.
+Dialogue: 0,0:49:33.83,0:49:35.43,Default,,0000,0000,0000,,这都只是一个阴谋的一部分\N{\fs12\Arial\i1}It's all just part of a plot.
+Dialogue: 0,0:49:35.59,0:49:37.63,Default,,0000,0000,0000,,他在利用我们 好让我把那只鸟放上证人席\N{\fs12\Arial\i1}He's using us so I'll put the bird on the witness stand.
+Dialogue: 0,0:49:37.80,0:49:40.47,Default,,0000,0000,0000,,如果Road Runner出现在法庭上 那会一片混乱\N{\fs12\Arial\i1}If the Road Runner shows up to court, it'll be chaos.
+Dialogue: 0,0:49:40.63,0:49:42.23,Default,,0000,0000,0000,,我会看起来像个傻瓜\N{\fs12\Arial\i1}I'll look like a fool.
+Dialogue: 0,0:49:42.40,0:49:44.30,Default,,0000,0000,0000,,公司会倒闭 我们会成为床垫推销员\N{\fs12\Arial\i1}The firm will fold, we'll be mattress salesmen.
+Dialogue: 0,0:49:44.47,0:49:46.67,Default,,0000,0000,0000,,这对床垫推销员有点贬低\N{\fs12\Arial\i1}That's kind of demeaning to mattress salesmen.
+Dialogue: 0,0:49:46.84,0:49:49.28,Default,,0000,0000,0000,,好吧 我们会成为 垃圾工\N{\fs12\Arial\i1}Fine. We'll be, uh, garbage men.
+Dialogue: 0,0:49:49.44,0:49:51.41,Default,,0000,0000,0000,,- Kevin - 好吧 垃圾人\N{\fs12\Arial\i1}- Kevin. - Okay, garbage people.
+Dialogue: 0,0:49:51.58,0:49:54.48,Default,,0000,0000,0000,,- 我爸爸是垃圾人 - 好吧\N{\fs12\Arial\i1}- My dad's garbage people. - Okay.
+Dialogue: 0,0:49:54.65,0:49:55.95,Default,,0000,0000,0000,,我只是真的很紧张\N{\fs12\Arial\i1}I'm just really nervous
+Dialogue: 0,0:49:56.12,0:49:57.58,Default,,0000,0000,0000,,让Wile E 回到这个法庭\N{\fs12\Arial\i1}about letting Wile E. back into this courtroom.
+Dialogue: 0,0:49:57.75,0:49:58.85,Default,,0000,0000,0000,,没有Wile E 就没有审判\N{\fs12\Arial\i1}Without Wile E., there's no trial.
+Dialogue: 0,0:49:59.02,0:50:00.52,Default,,0000,0000,0000,,没有审判 就没有公司\N{\fs12\Arial\i1}With no trial, there's no firm.
+Dialogue: 0,0:50:00.69,0:50:02.65,Default,,0000,0000,0000,,没有公司 我们就会破产\N{\fs12\Arial\i1}And without the firm, we're going to be broke.
+Dialogue: 0,0:50:02.82,0:50:04.86,Default,,0000,0000,0000,,我不想建议对一只狗撒谎\N{\fs12\Arial\i1}I hate to suggest lying to a dog,
+Dialogue: 0,0:50:05.02,0:50:06.83,Default,,0000,0000,0000,,但你得说服他\N{\fs12\Arial\i1}but you're going to have to convince him
+Dialogue: 0,0:50:06.99,0:50:08.69,Default,,0000,0000,0000,,Road Runner会在那里\N{\fs12\Arial\i1}that the Road Runner will be there.
+Dialogue: 0,0:50:08.86,0:50:10.80,Default,,0000,0000,0000,,Paige 我错了\N{\fs12\Arial\i1}Paige, I was wrong.
+Dialogue: 0,0:50:10.96,0:50:13.30,Default,,0000,0000,0000,,看看你能发现关于西西弗斯项目的什么\N{\fs12\Arial\i1}See what you can find out about Project Sisyphus.
+Dialogue: 0,0:50:13.47,0:50:15.10,Default,,0000,0000,0000,,以及它如何与Acme有关\N{\fs12\Arial\i1}And how it's connected to Acme.
+Dialogue: 0,0:50:15.27,0:50:17.70,Default,,0000,0000,0000,,- 太好了 我已经在做了 - 好的\N{\fs12\Arial\i1}- Great. I'm already on it. - Okay.
+Dialogue: 0,0:52:02.21,0:52:06.15,Default,,0000,0000,0000,,你好 我想知道Lorre博士是否还住在这里？\N{\fs12\Arial\i1}Hi, I was just wondering if a Dr. Lorre still lives here?
+Dialogue: 0,0:52:13.99,0:52:15.82,Default,,0000,0000,0000,,他们会听的 你知道\N{\fs12\Arial\i1}They listen, you know.
+Dialogue: 0,0:52:15.99,0:52:18.39,Default,,0000,0000,0000,,你想喝点茶吗 亲爱的？\N{\fs12\Arial\i1}Would you like some tea, dearie?
+Dialogue: 0,0:52:21.79,0:52:24.33,Default,,0000,0000,0000,,那是一段非常幸福的婚姻\N{\fs12\Arial\i1}It was a very happy marriage.
+Dialogue: 0,0:52:24.50,0:52:28.83,Default,,0000,0000,0000,,他过去常常工作很长时间 但仍然会回家\N{\fs12\Arial\i1}He used to work long days, but would still come home
+Dialogue: 0,0:52:29.00,0:52:32.14,Default,,0000,0000,0000,,为我弹几个小时的钢琴\N{\fs12\Arial\i1}and play the piano for me for hours
+Dialogue: 0,0:52:32.30,0:52:35.24,Default,,0000,0000,0000,,因为他知道我非常喜欢\N{\fs12\Arial\i1}because he knew how much I loved it.
+Dialogue: 0,0:52:35.41,0:52:39.11,Default,,0000,0000,0000,,我们在一起87年了\N{\fs12\Arial\i1}We had 87 years together.
+Dialogue: 0,0:52:39.28,0:52:40.85,Default,,0000,0000,0000,,我很感激\N{\fs12\Arial\i1}I am grateful.
+Dialogue: 0,0:52:41.01,0:52:42.45,Default,,0000,0000,0000,,洛尔博士是什么时候去世的\N{\fs12\Arial\i1}Um, when did Dr. Lorre pass away,
+Dialogue: 0,0:52:42.62,0:52:43.65,Default,,0000,0000,0000,,如果你不介意我问的话？\N{\fs12\Arial\i1}if you don't mind me asking?
+Dialogue: 0,0:52:43.82,0:52:46.45,Default,,0000,0000,0000,,他没死\N{\fs12\Arial\i1}Oh, he's not dead.
+Dialogue: 0,0:52:46.62,0:52:48.15,Default,,0000,0000,0000,,他失踪了\N{\fs12\Arial\i1}He's missing.
+Dialogue: 0,0:52:48.32,0:52:50.99,Default,,0000,0000,0000,,有一天他带着我们的小鸟去上班\N{\fs12\Arial\i1}He went to work one day with our little bird,
+Dialogue: 0,0:52:51.16,0:52:54.86,Default,,0000,0000,0000,,然后我再也没见过他们俩\N{\fs12\Arial\i1}and I never saw either of them again.
+Dialogue: 0,0:52:55.03,0:52:58.63,Default,,0000,0000,0000,,他们告诉我他和他的秘书跑了\N{\fs12\Arial\i1}They told me he ran off with his secretary,
+Dialogue: 0,0:52:58.80,0:53:00.10,Default,,0000,0000,0000,,但我不这么认为\N{\fs12\Arial\i1}but I don't think so.
+Dialogue: 0,0:53:00.27,0:53:02.47,Default,,0000,0000,0000,,他的秘书是一只企鹅\N{\fs12\Arial\i1}His secretary was a penguin.
+Dialogue: 0,0:53:03.70,0:53:05.80,Default,,0000,0000,0000,,你能告诉我关于西西弗斯计划的事吗？\N{\fs12\Arial\i1}What can you tell me about Project Sisyphus?
+Dialogue: 0,0:53:21.65,0:53:22.85,Default,,0000,0000,0000,,什么？\N{\fs12\Arial\i1}What?
+Dialogue: 0,0:53:24.02,0:53:25.82,Default,,0000,0000,0000,,哪一天什么？\N{\fs12\Arial\i1}Which day what?
+Dialogue: 0,0:53:25.99,0:53:28.13,Default,,0000,0000,0000,,跑路鸟哪一天作证？\N{\fs12\Arial\i1}Oh, which day is the Road Runner testifying?
+Dialogue: 0,0:53:28.29,0:53:30.73,Default,,0000,0000,0000,,- 嗯 - 随时都可能 怎么了？\N{\fs12\Arial\i1}- Hm. - Any day now. Why?
+Dialogue: 0,0:53:30.90,0:53:32.13,Default,,0000,0000,0000,,你有什么特别的理由\N{\fs12\Arial\i1}Do you have any particular reason
+Dialogue: 0,0:53:32.30,0:53:33.73,Default,,0000,0000,0000,,想要找到他吗？\N{\fs12\Arial\i1}for wanting to catch up with him?
+Dialogue: 0,0:53:35.63,0:53:37.80,Default,,0000,0000,0000,,好的 我会随时通知你\N{\fs12\Arial\i1}Okay, well, I'll keep you posted.
+Dialogue: 0,0:53:45.21,0:53:46.98,Default,,0000,0000,0000,,我需要这只跑路鸟\N{\fs12\Arial\i1}I need this Road Runner.
+Dialogue: 0,0:53:47.15,0:53:50.08,Default,,0000,0000,0000,,当然 究竟为什么？\N{\fs12\Arial\i1}Absolutely. Why exactly?
+Dialogue: 0,0:53:50.25,0:53:51.68,Default,,0000,0000,0000,,他是唯一一个每次都看到\N{\fs12\Arial\i1}He's the only one that's seen every time
+Dialogue: 0,0:53:51.85,0:53:54.05,Default,,0000,0000,0000,,这个白痴错误使用我们产品的人\N{\fs12\Arial\i1}this moron's used our products incorrectly.
+Dialogue: 0,0:53:54.22,0:53:56.56,Default,,0000,0000,0000,,如果要我打赌 他怀恨在心\N{\fs12\Arial\i1}If I had to bet, he's holding a grudge.
+Dialogue: 0,0:53:57.66,0:53:59.06,Default,,0000,0000,0000,,出去把他带到我面前\N{\fs12\Arial\i1}Go out there and you bring him to me.
+Dialogue: 0,0:53:59.23,0:54:02.66,Default,,0000,0000,0000,,抓一只鸟能有多难？\N{\fs12\Arial\i1}How hard could it be to catch a bird?
+Dialogue: 0,0:54:12.54,0:54:14.44,Default,,0000,0000,0000,,{\an9\fs16\i1}♪ Picture this, I'm a bag a beep ♪
+Dialogue: 0,0:54:14.61,0:54:16.38,Default,,0000,0000,0000,,{\an9\fs16\i1}♪ Put me to your beep ♪
+Dialogue: 0,0:54:16.54,0:54:18.61,Default,,0000,0000,0000,,{\an9\fs16\i1}♪ I am sick, I will punch a baby bear in his beep ♪
+Dialogue: 0,0:54:18.78,0:54:20.71,Default,,0000,0000,0000,,{\an9\fs16\i1}♪ Give me lip, I'ma send you to the yard ♪
+Dialogue: 0,0:54:20.88,0:54:22.62,Default,,0000,0000,0000,,{\an9\fs16\i1}♪ Get a stick, make a switch ♪
+Dialogue: 0,0:54:22.78,0:54:24.08,Default,,0000,0000,0000,,呜！\N{\fs12\Arial\i1}Woo!
+Dialogue: 0,0:54:24.25,0:54:26.25,Default,,0000,0000,0000,,{\fs12\Arial\i1}I love being a lawyer!
+Dialogue: 0,0:54:26.42,0:54:28.29,Default,,0000,0000,0000,,{\an9\fs16\i1}♪ Kick a lion in his crack, I'm the beep-beep ♪
+Dialogue: 0,0:54:28.45,0:54:30.29,Default,,0000,0000,0000,,{\an9\fs16\i1}♪ I will fall off in your crib, take a beep ♪
+Dialogue: 0,0:54:30.46,0:54:32.26,Default,,0000,0000,0000,,{\an9\fs16\i1}♪ Hit your beep-beep on the beep ♪
+Dialogue: 0,0:54:32.42,0:54:34.03,Default,,0000,0000,0000,,{\an9\fs16\i1}♪ Eat your dog, beep your beep ♪
+Dialogue: 0,0:54:34.19,0:54:35.73,Default,,0000,0000,0000,,{\an9\fs16\i1}♪ Fat boy dressed up like he's Santa ♪
+Dialogue: 0,0:54:35.89,0:54:37.43,Default,,0000,0000,0000,,{\an9\fs16\i1}♪ And took pictures with your kids ♪
+Dialogue: 0,0:54:37.60,0:54:39.90,Default,,0000,0000,0000,,{\an9\fs16\i1}♪ Beep-beep-beep, nobody speak ♪
+Dialogue: 0,0:54:40.07,0:54:43.54,Default,,0000,0000,0000,,{\an9\fs16\i1}♪ Beep-beep-beep, nobody speak ♪
+Dialogue: 0,0:54:43.70,0:54:46.14,Default,,0000,0000,0000,,释放载荷！\N{\fs12\Arial\i1}Release the payload!
+Dialogue: 0,0:54:46.31,0:54:48.87,Default,,0000,0000,0000,,{\an9\fs16\i1}♪ Nobody speak, nobody speak ♪
+Dialogue: 0,0:54:59.25,0:55:01.05,Default,,0000,0000,0000,,你好\N{\fs12\Arial\i1}Hello.
+Dialogue: 0,0:55:09.93,0:55:12.16,Default,,0000,0000,0000,,我丈夫是首席发明家\N{\fs12\Arial\i1}My husband was the head inventor
+Dialogue: 0,0:55:12.33,0:55:14.33,Default,,0000,0000,0000,,在Acme公司负责动画产品\N{\fs12\Arial\i1}of animated products at Acme.
+Dialogue: 0,0:55:14.50,0:55:16.77,Default,,0000,0000,0000,,他得到这份工作时非常兴奋\N{\fs12\Arial\i1}He was so excited when he got the job.
+Dialogue: 0,0:55:16.93,0:55:20.91,Default,,0000,0000,0000,,他想制造真正帮助卡通的东西\N{\fs12\Arial\i1}He wanted to make things that really helped cartoons,
+Dialogue: 0,0:55:21.07,0:55:23.14,Default,,0000,0000,0000,,比如防结块泵\N{\fs12\Arial\i1}like the anti-lump pump.
+Dialogue: 0,0:55:24.78,0:55:26.75,Default,,0000,0000,0000,,臭线橡皮擦\N{\fs12\Arial\i1}An eraser of stinky lines.
+Dialogue: 0,0:55:28.61,0:55:31.15,Default,,0000,0000,0000,,还有这个防捕食者喷雾\N{\fs12\Arial\i1}Oh, and this anti-predator spray.
+Dialogue: 0,0:55:31.32,0:55:34.25,Default,,0000,0000,0000,,你好\N{\fs12\Arial\i1}Hello--
+Dialogue: 0,0:55:34.42,0:55:37.52,Default,,0000,0000,0000,,过了一段时间 事情变了\N{\fs12\Arial\i1}After a while, things changed.
+Dialogue: 0,0:55:37.69,0:55:40.43,Default,,0000,0000,0000,,他不喜欢正在发生的事情\N{\fs12\Arial\i1}He didn't like what was going on,
+Dialogue: 0,0:55:40.59,0:55:42.96,Default,,0000,0000,0000,,然后 他消失了\N{\fs12\Arial\i1}and then, he disappeared.
+Dialogue: 0,0:55:43.13,0:55:46.00,Default,,0000,0000,0000,,最近 我一直接到电话\N{\fs12\Arial\i1}Recently, I've been getting phone calls.
+Dialogue: 0,0:55:46.17,0:55:49.60,Default,,0000,0000,0000,,有时他们挂断 但有时\N{\fs12\Arial\i1}Sometimes they hang up, but sometimes...
+Dialogue: 0,0:55:49.77,0:55:52.67,Default,,0000,0000,0000,,怎么了 博士？\N{\fs12\Arial\i1}Eh, what's up, Doc?
+Dialogue: 0,0:55:52.84,0:55:55.37,Default,,0000,0000,0000,,我不认识电话里的人\N{\fs12\Arial\i1}I don't know the man on the telephone.
+Dialogue: 0,0:55:55.54,0:55:58.48,Default,,0000,0000,0000,,我不知道我亲爱的丈夫去了哪里\N{\fs12\Arial\i1}I don't know where my dear husband went,
+Dialogue: 0,0:55:58.64,0:56:01.48,Default,,0000,0000,0000,,但我知道西西弗斯计划\N{\fs12\Arial\i1}but I know Project Sisyphus
+Dialogue: 0,0:56:01.65,0:56:04.95,Default,,0000,0000,0000,,是他消失的原因\N{\fs12\Arial\i1}is the reason he's gone.
+Dialogue: 0,0:56:06.45,0:56:07.99,Default,,0000,0000,0000,,目标已锁定\N{\fs12\Arial\i1}Target acquired.
+Dialogue: 0,0:56:08.15,0:56:10.06,Default,,0000,0000,0000,,开始跑路杀计划 倒计时三\N{\fs12\Arial\i1}Commence Project Road Kill in T-minus three
+Dialogue: 0,0:56:10.22,0:56:11.89,Default,,0000,0000,0000,,二 一\N{\fs12\Arial\i1}two, one...
+Dialogue: 0,0:56:12.06,0:56:13.96,Default,,0000,0000,0000,,长官 目标在看我们\N{\fs12\Arial\i1}Sir, the target is looking at us.
+Dialogue: 0,0:56:14.13,0:56:15.86,Default,,0000,0000,0000,,目标为什么在看我们？\N{\fs12\Arial\i1}Why is the target looking at us?
+Dialogue: 0,0:56:16.03,0:56:17.03,Default,,0000,0000,0000,,哔哔\N{\fs12\Arial\i1}Beep, beep.
+Dialogue: 0,0:56:18.83,0:56:20.30,Default,,0000,0000,0000,,哔哔\N{\fs12\Arial\i1}Beep, beep.
+Dialogue: 0,0:56:21.97,0:56:23.47,Default,,0000,0000,0000,,撤退 撤退！\N{\fs12\Arial\i1}Retreat, retreat!
+Dialogue: 0,0:56:23.64,0:56:24.87,Default,,0000,0000,0000,,我们抓住他了吗？\N{\fs12\Arial\i1}Did we catch him?
+Dialogue: 0,0:56:25.04,0:56:26.64,Default,,0000,0000,0000,,我们抓住他了吗？\N{\fs12\Arial\i1}Oh, did we catch him?
+Dialogue: 0,0:56:26.81,0:56:28.31,Default,,0000,0000,0000,,天哪 胶水烧起来了！\N{\fs12\Arial\i1}Oh, my gosh, the glue burns!
+Dialogue: 0,0:56:28.47,0:56:30.74,Default,,0000,0000,0000,,我的头着火了！\N{\fs12\Arial\i1}Oh, my head is on fire!
+Dialogue: 0,0:56:33.68,0:56:36.48,Default,,0000,0000,0000,,所以 很明显\N{\fs12\Arial\i1}So, obviously...
+Dialogue: 0,0:56:37.72,0:56:39.39,Default,,0000,0000,0000,,我们遇到了减速带\N{\fs12\Arial\i1}we hit a speed bump.
+Dialogue: 0,0:56:40.15,0:56:42.42,Default,,0000,0000,0000,,痒吗？是的\N{\fs12\Arial\i1}Does it itch? Yes.
+Dialogue: 0,0:56:42.59,0:56:43.92,Default,,0000,0000,0000,,但我不敢碰它\N{\fs12\Arial\i1}But I'm afraid to touch it.
+Dialogue: 0,0:56:53.57,0:56:55.70,Default,,0000,0000,0000,,你在那里是我的眼睛和耳朵 发生了什么？\N{\fs12\Arial\i1}You were my eyes and ears out there, what happened?
+Dialogue: 0,0:56:55.87,0:56:57.04,Default,,0000,0000,0000,,你看到了什么？\N{\fs12\Arial\i1}What'd you see?
+Dialogue: 0,0:56:57.20,0:56:58.67,Default,,0000,0000,0000,,嗯 我以为我看到了\N{\fs12\Arial\i1}Well, I taught I taw...
+Dialogue: 0,0:56:58.84,0:57:00.61,Default,,0000,0000,0000,,你以为你看到了？\N{\fs12\Arial\i1}You taught you taw?
+Dialogue: 0,0:57:00.77,0:57:02.01,Default,,0000,0000,0000,,我付钱不是让你以为你看到了\N{\fs12\Arial\i1}I don't pay you to tink you taw,
+Dialogue: 0,0:57:02.17,0:57:03.11,Default,,0000,0000,0000,,我付钱是让你看到！\N{\fs12\Arial\i1}I pay you to taw!
+Dialogue: 0,0:57:03.28,0:57:04.44,Default,,0000,0000,0000,,- 我看到了！ - 你看到了？\N{\fs12\Arial\i1}- I taw! - You taw?
+Dialogue: 0,0:57:04.61,0:57:05.84,Default,,0000,0000,0000,,还是你以为你看到了？\N{\fs12\Arial\i1}or you thought you taw?
+Dialogue: 0,0:57:06.01,0:57:07.01,Default,,0000,0000,0000,,因为你刚才说你以为你看到了！\N{\fs12\Arial\i1}Because you just said you taught you taw!
+Dialogue: 0,0:57:07.18,0:57:08.51,Default,,0000,0000,0000,,我看到了 我真的看到了！\N{\fs12\Arial\i1}I did, I did taw!
+Dialogue: 0,0:57:08.68,0:57:10.38,Default,,0000,0000,0000,,你看到了什么？你看到了什么？\N{\fs12\Arial\i1}What did you tee? What did you taw?
+Dialogue: 0,0:57:10.55,0:57:13.62,Default,,0000,0000,0000,,东边外围的故障\N{\fs12\Arial\i1}A breakdown on the eastern perimeteh-ter.
+Dialogue: 0,0:57:13.79,0:57:16.36,Default,,0000,0000,0000,,最终 他就是从那里跑掉的\N{\fs12\Arial\i1}Ultimately, that's where he ran off.
+Dialogue: 0,0:57:16.52,0:57:20.29,Default,,0000,0000,0000,,那只跑路鸟非常非常快 长官\N{\fs12\Arial\i1}That Road Runner is very, very fast, sir.
+Dialogue: 0,0:57:20.46,0:57:22.43,Default,,0000,0000,0000,,提高你的水平 鸟\N{\fs12\Arial\i1}Step your game up, bird.
+Dialogue: 0,0:57:22.59,0:57:24.03,Default,,0000,0000,0000,,他们越来越近了\N{\fs12\Arial\i1}They're getting too close.
+Dialogue: 0,0:57:24.20,0:57:27.37,Default,,0000,0000,0000,,我不只是想让他害怕 我想让他毁灭！\N{\fs12\Arial\i1}I don't just want him scared, I want him ruined!
+Dialogue: 0,0:57:27.53,0:57:30.10,Default,,0000,0000,0000,,我想让他停止到处挖掘！\N{\fs12\Arial\i1}I want him to stop digging around!
+Dialogue: 0,0:57:30.27,0:57:32.10,Default,,0000,0000,0000,,你知道洛尔博士发生了什么\N{\fs12\Arial\i1}You know what happened to Dr. Lorre.
+Dialogue: 0,0:57:32.27,0:57:33.87,Default,,0000,0000,0000,,你想同样的事情发生在你奶奶身上吗？\N{\fs12\Arial\i1}You want the same thing to happen to your Granny?
+Dialogue: 0,0:57:34.04,0:57:37.14,Default,,0000,0000,0000,,不 求你了！我今晚就抓住他！\N{\fs12\Arial\i1}No, please! I'll get him tonight!
+Dialogue: 0,0:57:37.31,0:57:39.75,Default,,0000,0000,0000,,我 我保证\N{\fs12\Arial\i1}I-- I promise.
+Dialogue: 0,0:57:42.95,0:57:44.72,Default,,0000,0000,0000,,嘿 干得好 大狗\N{\fs12\Arial\i1}Hey, great job, big dog.
+Dialogue: 0,0:57:44.88,0:57:46.32,Default,,0000,0000,0000,,- 闭嘴 帕奇斯！ - 当然 长官\N{\fs12\Arial\i1}- Shut up, Patches! - Absolutely, sir.
+Dialogue: 0,0:57:46.49,0:57:48.09,Default,,0000,0000,0000,,我不会再说一个字\N{\fs12\Arial\i1}I won't say another word.
+Dialogue: 0,0:57:57.26,0:57:58.90,Default,,0000,0000,0000,,我希望我能多说一些\N{\fs12\Arial\i1}I wish I could say more,
+Dialogue: 0,0:57:59.06,0:58:01.13,Default,,0000,0000,0000,,但Acme到处都有耳朵和眼睛和耳朵\N{\fs12\Arial\i1}but Acme has ears and eyes and ears everywhere.
+Dialogue: 0,0:58:03.57,0:58:06.64,Default,,0000,0000,0000,,但Acme到处都有耳朵和眼睛和耳朵\N{\fs12\Arial\i1}...but Acme has ears and eyes and ears everywhere.
+Dialogue: 0,0:58:12.31,0:58:16.18,Default,,0000,0000,0000,,但Acme到处都有耳朵和眼睛和耳朵\N{\fs12\Arial\i1}...but Acme has ears and eyes and ears everywhere.
+Dialogue: 0,0:58:31.70,0:58:34.13,Default,,0000,0000,0000,,佩奇？你还好吗？\N{\fs12\Arial\i1}Paige? Are you okay?
+Dialogue: 0,0:58:34.30,0:58:35.97,Default,,0000,0000,0000,,我完全没事\N{\fs12\Arial\i1}Oh, I'm totally fine.
+Dialogue: 0,0:58:36.13,0:58:37.60,Default,,0000,0000,0000,,我一直有点想从窗户扔炸弹\N{\fs12\Arial\i1}I've always kind of wanted to throw a bomb out of a window,
+Dialogue: 0,0:58:37.77,0:58:39.20,Default,,0000,0000,0000,,但从来没有真正合适的时机\N{\fs12\Arial\i1}but there just never really was a right time.
+Dialogue: 0,0:58:39.37,0:58:43.18,Default,,0000,0000,0000,,听着 洛尔博士的遗孀给了我这盘磁带\N{\fs12\Arial\i1}Listen, Dr. Lorre's widow gave me this tape,
+Dialogue: 0,0:58:43.34,0:58:44.64,Default,,0000,0000,0000,,我听了上千遍\N{\fs12\Arial\i1}and I've listened to it a thousand times,
+Dialogue: 0,0:58:44.81,0:58:46.51,Default,,0000,0000,0000,,背景里有些东西\N{\fs12\Arial\i1}and there's something in the background.
+Dialogue: 0,0:58:46.88,0:58:49.95,Default,,0000,0000,0000,,但Acme到处都有耳朵和眼睛和耳朵\N{\fs12\Arial\i1}...but Acme has ears and eyes and ears everywhere.
+Dialogue: 0,0:58:50.12,0:58:51.52,Default,,0000,0000,0000,,那就是打电话给我的人\N{\fs12\Arial\i1}That's the guy who called me.
+Dialogue: 0,0:58:51.68,0:58:53.95,Default,,0000,0000,0000,,是的 我知道 但 但你能听到吗？\N{\fs12\Arial\i1}Yeah, I know, but-- but can you hear it?
+Dialogue: 0,0:58:54.12,0:58:55.72,Default,,0000,0000,0000,,我希望我能多说一些\N{\fs12\Arial\i1}I wish I could say more
+Dialogue: 0,0:58:55.89,0:58:59.02,Default,,0000,0000,0000,,但Acme到处都有耳朵和眼睛和耳朵\N{\fs12\Arial\i1}but Acme has ears and eyes and ears everywhere.
+Dialogue: 0,0:59:00.66,0:59:02.69,Default,,0000,0000,0000,,等等！等等 等等 等等 那是证据！\N{\fs12\Arial\i1}Wait! Wait, wait, wait. That's evidence!
+Dialogue: 0,0:59:02.86,0:59:05.53,Default,,0000,0000,0000,,好了 够了\N{\fs12\Arial\i1}Okay, that's enough.
+Dialogue: 0,0:59:05.70,0:59:08.20,Default,,0000,0000,0000,,- 歪心狼 歪心狼 - 请停止\N{\fs12\Arial\i1}- Wile E., Wile E., Wile E.. - Please stop that.
+Dialogue: 0,0:59:10.67,0:59:13.97,Default,,0000,0000,0000,,这有什么计划吗？\N{\fs12\Arial\i1}Is there some kind of plan to this?
+Dialogue: 0,0:59:21.81,0:59:22.88,Default,,0000,0000,0000,,找到了\N{\fs12\Arial\i1}There it is.
+Dialogue: 0,0:59:23.05,0:59:25.72,Default,,0000,0000,0000,,等等 我知道这首歌\N{\fs12\Arial\i1}Wait, I know this song.
+Dialogue: 0,0:59:25.88,0:59:27.52,Default,,0000,0000,0000,,- 从哪里？ - 我 我不知道\N{\fs12\Arial\i1}- From where? - I-- I don't know.
+Dialogue: 0,0:59:27.69,0:59:30.82,Default,,0000,0000,0000,,像是电视节目或广告或\N{\fs12\Arial\i1}It's like a TV show or an ad or...
+Dialogue: 0,0:59:30.99,0:59:32.09,Default,,0000,0000,0000,,等等\N{\fs12\Arial\i1}Wait.
+Dialogue: 0,0:59:33.23,0:59:35.39,Default,,0000,0000,0000,,阿尔伯克基年度胡萝卜节\N{\fs12\Arial\i1}Albuquerque's Annual Carrot Festival.
+Dialogue: 0,0:59:36.09,0:59:37.76,Default,,0000,0000,0000,,好的 那 那是什么？\N{\fs12\Arial\i1}Okay, wh-- what is that?
+Dialogue: 0,0:59:37.93,0:59:40.40,Default,,0000,0000,0000,,阿尔伯克基的胡萝卜节\N{\fs12\Arial\i1}A festival of carrots in Albuquerque.
+Dialogue: 0,0:59:40.57,0:59:42.27,Default,,0000,0000,0000,,每年都举行\N{\fs12\Arial\i1}It happens every year annually.
+Dialogue: 0,0:59:56.38,0:59:57.58,Default,,0000,0000,0000,,你好？\N{\fs12\Arial\i1}Hello?
+Dialogue: 0,0:59:58.68,1:00:00.05,Default,,0000,0000,0000,,神秘来电者？\N{\fs12\Arial\i1}Mystery caller?
+Dialogue: 0,1:00:00.22,1:00:02.75,Default,,0000,0000,0000,,神秘来电者 谁 谁打电话给我？\N{\fs12\Arial\i1}Mystery caller who-- who called me?
+Dialogue: 0,1:00:02.92,1:00:04.62,Default,,0000,0000,0000,,告诉他我们来自艾弗里 琼斯和马耳他律师事务所\N{\fs12\Arial\i1}Tell him we're from Avery, Jones and Maltese.
+Dialogue: 0,1:00:04.79,1:00:06.79,Default,,0000,0000,0000,,我们来自艾弗里 琼斯和马耳他律师事务所\N{\fs12\Arial\i1}We're from Avery, Jones and Maltese.
+Dialogue: 0,1:00:06.96,1:00:09.60,Default,,0000,0000,0000,,你可以随时现身\N{\fs12\Arial\i1}You can show yourself at any time.
+Dialogue: 0,1:00:09.76,1:00:13.53,Default,,0000,0000,0000,,那么 怎么了 博士？\N{\fs12\Arial\i1}So, uh, what is up, doc?
+Dialogue: 0,1:00:13.70,1:00:14.77,Default,,0000,0000,0000,,谁在那里？\N{\fs12\Arial\i1}Who's there?
+Dialogue: 0,1:00:14.93,1:00:16.44,Default,,0000,0000,0000,,我永远不会告诉你 麦克\N{\fs12\Arial\i1}I'll never tell you, Mac.
+Dialogue: 0,1:00:16.60,1:00:18.77,Default,,0000,0000,0000,,我是夜间的生物 移动的影子\N{\fs12\Arial\i1}I'm a creature of the night, a shadow that moves.
+Dialogue: 0,1:00:18.94,1:00:20.57,Default,,0000,0000,0000,,你永远不会知道我是谁\N{\fs12\Arial\i1}You'll never figure out who I--
+Dialogue: 0,1:00:22.27,1:00:23.71,Default,,0000,0000,0000,,天哪！ 天哪！\N{\fs12\Arial\i1}Oh, my! Oh, heavens!
+Dialogue: 0,1:00:23.88,1:00:24.98,Default,,0000,0000,0000,,你看到了我的脸\N{\fs12\Arial\i1}You've seen my face.
+Dialogue: 0,1:00:25.14,1:00:27.11,Default,,0000,0000,0000,,别看我 我太\N{\fs12\Arial\i1}Don't look at me. I'm too...
+Dialogue: 0,1:00:27.28,1:00:28.88,Default,,0000,0000,0000,,美丽了？\N{\fs12\Arial\i1}beautiful?
+Dialogue: 0,1:00:29.05,1:00:30.22,Default,,0000,0000,0000,,神秘来电者？\N{\fs12\Arial\i1}Mystery caller?
+Dialogue: 0,1:00:30.38,1:00:32.05,Default,,0000,0000,0000,,我告诉你 这只虎皮鹦鹉一直笨手笨脚\N{\fs12\Arial\i1}I tell you, the budgie has been bumbling
+Dialogue: 0,1:00:32.22,1:00:34.65,Default,,0000,0000,0000,,在这个案子上跌跌撞撞了好几周\N{\fs12\Arial\i1}and stumbling your way through this case for weeks.
+Dialogue: 0,1:00:34.82,1:00:36.79,Default,,0000,0000,0000,,你很幸运有我在你这边\N{\fs12\Arial\i1}You're lucky you have me on your side.
+Dialogue: 0,1:00:36.96,1:00:38.82,Default,,0000,0000,0000,,嘿 你被跟踪了吗？有人盯着你吗？\N{\fs12\Arial\i1}Hey, you been followed? Got eyes on you?
+Dialogue: 0,1:00:38.99,1:00:40.46,Default,,0000,0000,0000,,被红灯摄像头拍到了吗？\N{\fs12\Arial\i1}Caught by a red-light camera?
+Dialogue: 0,1:00:40.63,1:00:41.73,Default,,0000,0000,0000,,被无人机发现了？\N{\fs12\Arial\i1}Spotted by a drone?
+Dialogue: 0,1:00:41.89,1:00:44.13,Default,,0000,0000,0000,,你被窃听了吗？\N{\fs12\Arial\i1}Have you been bugged?
+Dialogue: 0,1:00:44.30,1:00:46.00,Default,,0000,0000,0000,,这现在只是让人尴尬了\N{\fs12\Arial\i1}This is just getting embarrassing now.
+Dialogue: 0,1:00:46.16,1:00:48.17,Default,,0000,0000,0000,,听着 我有上百万个问题要问你\N{\fs12\Arial\i1}Look, I got like a million questions for you.
+Dialogue: 0,1:00:48.33,1:00:49.64,Default,,0000,0000,0000,,你为什么不再打电话？\N{\fs12\Arial\i1}Why didn't you call again?
+Dialogue: 0,1:00:49.80,1:00:51.24,Default,,0000,0000,0000,,洛尔博士发生了什么？\N{\fs12\Arial\i1}What happened to Dr. Lorre?
+Dialogue: 0,1:00:51.40,1:00:53.11,Default,,0000,0000,0000,,关于西西弗斯计划你能告诉我们什么？\N{\fs12\Arial\i1}And what can you tell us about Project Sisyphus?
+Dialogue: 0,1:00:53.27,1:00:55.07,Default,,0000,0000,0000,,问题够多了 律师\N{\fs12\Arial\i1}Enough with the questions, counselor.
+Dialogue: 0,1:00:55.24,1:00:57.44,Default,,0000,0000,0000,,这需要闪回\N{\fs12\Arial\i1}This calls for a flashback.
+Dialogue: 0,1:00:57.91,1:00:59.75,Default,,0000,0000,0000,,洛尔博士是首席发明家\N{\fs12\Arial\i1}Dr. Lorre was the head inventor
+Dialogue: 0,1:00:59.91,1:01:02.58,Default,,0000,0000,0000,,在Acme卡通产品公司 你看\N{\fs12\Arial\i1}of Acme cartoon products, you see.
+Dialogue: 0,1:01:02.75,1:01:05.28,Default,,0000,0000,0000,,他建造了一些惊人的东西\N{\fs12\Arial\i1}He built some amazing things.
+Dialogue: 0,1:01:05.45,1:01:08.12,Default,,0000,0000,0000,,必需品 比如快速换装机\N{\fs12\Arial\i1}Essentials, like the Quick Change Machine.
+Dialogue: 0,1:01:08.29,1:01:11.49,Default,,0000,0000,0000,,有一天 他们从公司派了一位高管\N{\fs12\Arial\i1}One day, they sent an executive from corporate
+Dialogue: 0,1:01:11.66,1:01:13.09,Default,,0000,0000,0000,,来监督事情\N{\fs12\Arial\i1}to oversee things.
+Dialogue: 0,1:01:13.26,1:01:15.26,Default,,0000,0000,0000,,那家伙是个真正的火鸡\N{\fs12\Arial\i1}The guy was a real turkey.
+Dialogue: 0,1:01:15.69,1:01:20.27,Default,,0000,0000,0000,,突然 有很多秘密\N{\fs12\Arial\i1}Suddenly, there was a lot of secrets.
+Dialogue: 0,1:01:20.43,1:01:23.87,Default,,0000,0000,0000,,他们称之为西西弗斯计划\N{\fs12\Arial\i1}They called it Project Sisyphus.
+Dialogue: 0,1:01:24.04,1:01:25.47,Default,,0000,0000,0000,,在新管理下\N{\fs12\Arial\i1}Under the new management,
+Dialogue: 0,1:01:25.64,1:01:27.84,Default,,0000,0000,0000,,测试变得越来越鲁莽\N{\fs12\Arial\i1}the tests became increasingly reckless.
+Dialogue: 0,1:01:30.38,1:01:32.11,Default,,0000,0000,0000,,我不确定我明白\N{\fs12\Arial\i1}I'm not sure I understand.
+Dialogue: 0,1:01:32.28,1:01:33.61,Default,,0000,0000,0000,,这一切是为了什么？\N{\fs12\Arial\i1}What was it all for?
+Dialogue: 0,1:01:33.78,1:01:36.98,Default,,0000,0000,0000,,他们不是在为卡通发明产品\N{\fs12\Arial\i1}They weren't inventing products for cartoons.
+Dialogue: 0,1:01:37.15,1:01:38.65,Default,,0000,0000,0000,,他们在利用卡通\N{\fs12\Arial\i1}They were using cartoons
+Dialogue: 0,1:01:38.82,1:01:40.79,Default,,0000,0000,0000,,来发明产品！\N{\fs12\Arial\i1}to invent products!
+Dialogue: 0,1:01:41.79,1:01:44.12,Default,,0000,0000,0000,,洛尔博士告诉他们这是错的\N{\fs12\Arial\i1}Dr. Lorre told them this was wrong
+Dialogue: 0,1:01:44.29,1:01:47.33,Default,,0000,0000,0000,,他们的测试对卡通有害\N{\fs12\Arial\i1}and that their tests were harmful to cartoons.
+Dialogue: 0,1:01:47.49,1:01:50.03,Default,,0000,0000,0000,,他恳求他们停止\N{\fs12\Arial\i1}He pleaded with them to put an end to it.
+Dialogue: 0,1:01:50.20,1:01:51.96,Default,,0000,0000,0000,,但相反\N{\fs12\Arial\i1}But instead...
+Dialogue: 0,1:01:52.13,1:01:54.30,Default,,0000,0000,0000,,他们终结了他\N{\fs12\Arial\i1}...they put an end to him.
+Dialogue: 0,1:01:55.53,1:01:57.80,Default,,0000,0000,0000,,所有参与西西弗斯计划的人\N{\fs12\Arial\i1}Everyone who worked on Project Sisyphus
+Dialogue: 0,1:01:57.97,1:01:59.07,Default,,0000,0000,0000,,要么失踪\N{\fs12\Arial\i1}is either missing,
+Dialogue: 0,1:01:59.24,1:02:00.84,Default,,0000,0000,0000,,要么被迫为Acme工作\N{\fs12\Arial\i1}or forced to work for Acme...
+Dialogue: 0,1:02:01.01,1:02:03.58,Default,,0000,0000,0000,,要么嘎嘎叫\N{\fs12\Arial\i1}...or quacked.
+Dialogue: 0,1:02:03.74,1:02:04.91,Default,,0000,0000,0000,,这个项目什么时候结束的？\N{\fs12\Arial\i1}And when did the program end?
+Dialogue: 0,1:02:05.08,1:02:06.21,Default,,0000,0000,0000,,你没看到吗？\N{\fs12\Arial\i1}Don't you see?
+Dialogue: 0,1:02:06.38,1:02:07.51,Default,,0000,0000,0000,,它从未结束\N{\fs12\Arial\i1}It never ended.
+Dialogue: 0,1:02:07.68,1:02:09.65,Default,,0000,0000,0000,,它进化了\N{\fs12\Arial\i1}It evolved.
+Dialogue: 0,1:02:09.82,1:02:13.35,Default,,0000,0000,0000,,不是在实验室测试危险产品\N{\fs12\Arial\i1}Instead of testing dangerous products in the lab,
+Dialogue: 0,1:02:13.52,1:02:15.19,Default,,0000,0000,0000,,他们让它们进入现实世界\N{\fs12\Arial\i1}they let them out into the real world.
+Dialogue: 0,1:02:15.35,1:02:17.52,Default,,0000,0000,0000,,- 是的 - 歪心狼的火箭溜冰鞋\N{\fs12\Arial\i1}- Yes. - Wile E.'s rocket skates,
+Dialogue: 0,1:02:17.69,1:02:19.52,Default,,0000,0000,0000,,它们被设计成适得其反\N{\fs12\Arial\i1}they were designed to backfire.
+Dialogue: 0,1:02:19.69,1:02:21.36,Default,,0000,0000,0000,,现在你明白了\N{\fs12\Arial\i1}Now you're getting it.
+Dialogue: 0,1:02:21.53,1:02:24.86,Default,,0000,0000,0000,,东西越坏 卡通越受伤\N{\fs12\Arial\i1}The more something breaks, the more a cartoon gets hurt,
+Dialogue: 0,1:02:25.03,1:02:28.23,Default,,0000,0000,0000,,就有越多数据为人类制造更好的Acme产品\N{\fs12\Arial\i1}the more data to make better Acme products for humans.
+Dialogue: 0,1:02:28.40,1:02:30.17,Default,,0000,0000,0000,,没错 没错\N{\fs12\Arial\i1}Exactly, exactly.
+Dialogue: 0,1:02:30.34,1:02:34.37,Default,,0000,0000,0000,,歪心 你就是他们所说的 高使用率用户\N{\fs12\Arial\i1}Wile, you're what they call a, uh, a high-usage user.
+Dialogue: 0,1:02:34.54,1:02:37.74,Default,,0000,0000,0000,,他们让你爆炸 摔扁 砰砰响\N{\fs12\Arial\i1}They let you boom and splat and bang
+Dialogue: 0,1:02:37.91,1:02:39.75,Default,,0000,0000,0000,,年复一年\N{\fs12\Arial\i1}for years and years,
+Dialogue: 0,1:02:39.91,1:02:41.88,Default,,0000,0000,0000,,完全知道代价\N{\fs12\Arial\i1}knowing full well the toll.
+Dialogue: 0,1:02:42.05,1:02:43.35,Default,,0000,0000,0000,,你会在法庭上作证吗？\N{\fs12\Arial\i1}Would you testify to this in court?
+Dialogue: 0,1:02:43.52,1:02:45.02,Default,,0000,0000,0000,,世界需要听到这个\N{\fs12\Arial\i1}The world needs to hear this.
+Dialogue: 0,1:02:45.18,1:02:46.62,Default,,0000,0000,0000,,不 不\N{\fs12\Arial\i1}No, no, no.
+Dialogue: 0,1:02:46.79,1:02:48.59,Default,,0000,0000,0000,,你需要内部的人来泄露秘密\N{\fs12\Arial\i1}You need someone on the inside to spill the beans.
+Dialogue: 0,1:02:48.75,1:02:51.09,Default,,0000,0000,0000,,让Acme的公关主管作证\N{\fs12\Arial\i1}Get the head of PR at Acme to testify.
+Dialogue: 0,1:02:51.26,1:02:52.29,Default,,0000,0000,0000,,他是旋转大师\N{\fs12\Arial\i1}He's a master of spin.
+Dialogue: 0,1:02:52.46,1:02:54.09,Default,,0000,0000,0000,,他的名字是\N{\fs12\Arial\i1}His name is...
+Dialogue: 0,1:02:54.26,1:02:56.63,Default,,0000,0000,0000,,哦哦 那是我的提示\N{\fs12\Arial\i1}Uh-oh, that's my cue.
+Dialogue: 0,1:03:18.38,1:03:19.99,Default,,0000,0000,0000,,我想他们抓住他了\N{\fs12\Arial\i1}I think they got him.
+Dialogue: 0,1:03:21.59,1:03:23.22,Default,,0000,0000,0000,,不 他们没有\N{\fs12\Arial\i1}Nah, they didn't.
+Dialogue: 0,1:03:23.39,1:03:24.76,Default,,0000,0000,0000,,嘿 如果有人问\N{\fs12\Arial\i1}Hey, if anyone asks,
+Dialogue: 0,1:03:24.92,1:03:26.39,Default,,0000,0000,0000,,告诉他们你的线人是一个小猎人\N{\fs12\Arial\i1}tell them your informant was a little hunter
+Dialogue: 0,1:03:26.56,1:03:27.59,Default,,0000,0000,0000,,戴着一顶滑稽的帽子\N{\fs12\Arial\i1}with a funny hat.
+Dialogue: 0,1:03:27.76,1:03:29.43,Default,,0000,0000,0000,,我们都指望你了 再见\N{\fs12\Arial\i1}We're all counting on you. Bye.
+Dialogue: 0,1:03:44.78,1:03:46.01,Default,,0000,0000,0000,,是的 那很好\N{\fs12\Arial\i1}Yeah, that's great.
+Dialogue: 0,1:03:46.18,1:03:47.68,Default,,0000,0000,0000,,没人能通过那扇门\N{\fs12\Arial\i1}No one's going to get through that door.
+Dialogue: 0,1:03:47.85,1:03:50.08,Default,,0000,0000,0000,,任何额外的安全措施都很好\N{\fs12\Arial\i1}Any added security is great.
+Dialogue: 0,1:03:56.62,1:03:59.49,Default,,0000,0000,0000,,你愿意为记录告诉我们你在Acme的角色吗？\N{\fs12\Arial\i1}Will you tell us your role at Acme for the record?
+Dialogue: 0,1:04:04.63,1:04:05.66,Default,,0000,0000,0000,,好的 很好\N{\fs12\Arial\i1}Okay, great.
+Dialogue: 0,1:04:05.83,1:04:07.00,Default,,0000,0000,0000,,如果他说错了什么\N{\fs12\Arial\i1}If he says anything wrong,
+Dialogue: 0,1:04:07.17,1:04:08.67,Default,,0000,0000,0000,,- 我们会把他弄出去 - 完成\N{\fs12\Arial\i1}- we'll get him out of here. - Done.
+Dialogue: 0,1:04:08.83,1:04:11.84,Default,,0000,0000,0000,,你作为公关代表的角色包括什么？\N{\fs12\Arial\i1}And what does your role as PR representative entail?
+Dialogue: 0,1:04:12.00,1:04:16.47,Default,,0000,0000,0000,,Acme\N{\fs12\Arial\i1}...Acme.
+Dialogue: 0,1:04:16.64,1:04:19.18,Default,,0000,0000,0000,,所以你有权代表Acme发言\N{\fs12\Arial\i1}So you have authority to speak for Acme.
+Dialogue: 0,1:04:23.88,1:04:27.02,Default,,0000,0000,0000,,关于西西弗斯计划你能告诉我们什么？\N{\fs12\Arial\i1}What can you tell us about Project Sisyphus?
+Dialogue: 0,1:04:30.99,1:04:32.02,Default,,0000,0000,0000,,魔鬼先生\N{\fs12\Arial\i1}Mr. Devil,
+Dialogue: 0,1:04:32.19,1:04:34.86,Default,,0000,0000,0000,,西西弗斯计划是什么？\N{\fs12\Arial\i1}what is Project Sisyphus?
+Dialogue: 0,1:04:35.03,1:04:37.80,Default,,0000,0000,0000,,我可以提醒你 你已宣誓\N{\fs12\Arial\i1}May I remind you, you are under oath.
+Dialogue: 0,1:04:46.84,1:04:48.07,Default,,0000,0000,0000,,反对？\N{\fs12\Arial\i1}Objection?
+Dialogue: 0,1:04:48.24,1:04:52.21,Default,,0000,0000,0000,,律师们 靠近法官席\N{\fs12\Arial\i1}Counselors, approach the bench.
+Dialogue: 0,1:04:54.68,1:04:57.92,Default,,0000,0000,0000,,这个案子把我的法庭变成了马戏团\N{\fs12\Arial\i1}This case is turning my courtroom into a circus.
+Dialogue: 0,1:04:58.08,1:05:00.35,Default,,0000,0000,0000,,他们刚刚驱逐了我的证人\N{\fs12\Arial\i1}They just ejected my witness.
+Dialogue: 0,1:05:00.52,1:05:01.59,Default,,0000,0000,0000,,我们不知道\N{\fs12\Arial\i1}We don't know that.
+Dialogue: 0,1:05:06.89,1:05:08.43,Default,,0000,0000,0000,,完全同意 法官大人\N{\fs12\Arial\i1}Couldn't agree more, Your Honor.
+Dialogue: 0,1:05:08.59,1:05:10.36,Default,,0000,0000,0000,,我想提出动议 排除所有证据\N{\fs12\Arial\i1}I'd like to file a motion to exclude all evidence
+Dialogue: 0,1:05:10.53,1:05:11.76,Default,,0000,0000,0000,,由控方提交的\N{\fs12\Arial\i1}submitted by the prosecution.
+Dialogue: 0,1:05:11.93,1:05:13.40,Default,,0000,0000,0000,,保留原始的那双火箭溜冰鞋\N{\fs12\Arial\i1}Save the original pair of rocket skates.
+Dialogue: 0,1:05:13.57,1:05:15.03,Default,,0000,0000,0000,,- 其他都是过度延伸 - 动议批准\N{\fs12\Arial\i1}- All else is overreaching. - Motion granted.
+Dialogue: 0,1:05:15.20,1:05:16.67,Default,,0000,0000,0000,,你 你在开玩笑吗？\N{\fs12\Arial\i1}Are-- are you kidding?
+Dialogue: 0,1:05:16.84,1:05:18.17,Default,,0000,0000,0000,,- 谢谢 法官大人 - 现在 作为回应\N{\fs12\Arial\i1}- Thank you, Your Honor. - Now, in response,
+Dialogue: 0,1:05:18.34,1:05:19.70,Default,,0000,0000,0000,,我想提出驳回动议\N{\fs12\Arial\i1}I'd like to file a motion for dismissal
+Dialogue: 0,1:05:19.87,1:05:21.11,Default,,0000,0000,0000,,因缺乏证据\N{\fs12\Arial\i1}due to lack of evidence.
+Dialogue: 0,1:05:21.27,1:05:23.41,Default,,0000,0000,0000,,动议批准 我厌倦了这些废话\N{\fs12\Arial\i1}Motion granted. I'm tired of all this bunk.
+Dialogue: 0,1:05:23.58,1:05:25.11,Default,,0000,0000,0000,,你不允许这么说\N{\fs12\Arial\i1}You're not allowed to say that.
+Dialogue: 0,1:05:25.28,1:05:27.35,Default,,0000,0000,0000,,这就是当法官的美妙之处\N{\fs12\Arial\i1}That's the beauty of being a judge.
+Dialogue: 0,1:05:27.51,1:05:29.12,Default,,0000,0000,0000,,我想说什么就说什么\N{\fs12\Arial\i1}I can say whatever I want.
+Dialogue: 0,1:05:29.28,1:05:30.62,Default,,0000,0000,0000,,无效审判？在那里\N{\fs12\Arial\i1}Mistrial? There.
+Dialogue: 0,1:05:30.78,1:05:32.78,Default,,0000,0000,0000,,我说了 案件驳回\N{\fs12\Arial\i1}I said it. Case dismissed.
+Dialogue: 0,1:05:32.95,1:05:35.05,Default,,0000,0000,0000,,案件驳回\N{\fs12\Arial\i1}Case dismissed.
+Dialogue: 0,1:05:43.76,1:05:44.93,Default,,0000,0000,0000,,我有评论\N{\fs12\Arial\i1}I have a comment.
+Dialogue: 0,1:05:46.03,1:05:49.60,Default,,0000,0000,0000,,那里发生的是司法不公\N{\fs12\Arial\i1}What happened in there was a miscarriage of justice,
+Dialogue: 0,1:05:49.77,1:05:51.07,Default,,0000,0000,0000,,但这并不意外\N{\fs12\Arial\i1}but it was not a surprise.
+Dialogue: 0,1:05:51.24,1:05:53.77,Default,,0000,0000,0000,,Acme公司明知故犯\N{\fs12\Arial\i1}The Acme Corporation has knowingly
+Dialogue: 0,1:05:53.94,1:05:55.47,Default,,0000,0000,0000,,一直把危险产品\N{\fs12\Arial\i1}been putting dangerous products
+Dialogue: 0,1:05:55.64,1:05:58.64,Default,,0000,0000,0000,,交到卡通手里几十年\N{\fs12\Arial\i1}into the hands of cartoons for decades.
+Dialogue: 0,1:05:58.81,1:06:01.91,Default,,0000,0000,0000,,Acme竭尽全力掩盖一个阴险的阴谋\N{\fs12\Arial\i1}Acme has gone to great lengths to cover up an insidious plot
+Dialogue: 0,1:06:02.08,1:06:04.15,Default,,0000,0000,0000,,他们称之为西西弗斯计划\N{\fs12\Arial\i1}that they call Project Sisyphus.
+Dialogue: 0,1:06:04.32,1:06:06.22,Default,,0000,0000,0000,,他们威胁了安全\N{\fs12\Arial\i1}They have threatened the safety
+Dialogue: 0,1:06:06.39,1:06:08.42,Default,,0000,0000,0000,,我和我的客户\N{\fs12\Arial\i1}of myself and my client.
+Dialogue: 0,1:06:08.59,1:06:11.99,Default,,0000,0000,0000,,看 炸弹 巨石 钢琴\N{\fs12\Arial\i1}Look, bombs, boulders, pianos,
+Dialogue: 0,1:06:12.16,1:06:14.23,Default,,0000,0000,0000,,他们不会停止\N{\fs12\Arial\i1}they will stop at nothing.
+Dialogue: 0,1:06:14.39,1:06:17.43,Default,,0000,0000,0000,,但我和我的同事\N{\fs12\Arial\i1}But myself and my associates,
+Dialogue: 0,1:06:17.60,1:06:19.40,Default,,0000,0000,0000,,我们会继续战斗\N{\fs12\Arial\i1}we will keep fighting.
+Dialogue: 0,1:06:19.56,1:06:21.23,Default,,0000,0000,0000,,我是说 这些 这些公司以为\N{\fs12\Arial\i1}I mean, these-- these companies think
+Dialogue: 0,1:06:21.40,1:06:23.50,Default,,0000,0000,0000,,他们可以为所欲为 还能逍遥法外\N{\fs12\Arial\i1}they can do whatever they want and get away with all of it.
+Dialogue: 0,1:06:23.67,1:06:25.14,Default,,0000,0000,0000,,因为他们确实如此\N{\fs12\Arial\i1}Because they do.
+Dialogue: 0,1:06:25.30,1:06:28.14,Default,,0000,0000,0000,,好吧 我们受够了 现在到此为止\N{\fs12\Arial\i1}Well, we're sick of it. And it stops now.
+Dialogue: 0,1:06:28.31,1:06:32.31,Default,,0000,0000,0000,,所以我们准备发起一个\N{\fs12\Arial\i1}So we're getting ready to launch a, uh, uh...
+Dialogue: 0,1:06:34.51,1:06:36.58,Default,,0000,0000,0000,,抱歉 稍等\N{\fs12\Arial\i1}Uh, excuse me. Uh, a moment.
+Dialogue: 0,1:06:36.75,1:06:38.25,Default,,0000,0000,0000,,抱歉 抱歉 歪心狼！\N{\fs12\Arial\i1}Excuse me. Excuse me. Wile E.!
+Dialogue: 0,1:06:38.42,1:06:40.52,Default,,0000,0000,0000,,今天法庭上更加混乱\N{\fs12\Arial\i1}More chaos in court today
+Dialogue: 0,1:06:40.69,1:06:41.92,Default,,0000,0000,0000,,在Acme审判被驳回之后\N{\fs12\Arial\i1}after the Acme trial was dismissed
+Dialogue: 0,1:06:42.09,1:06:43.12,Default,,0000,0000,0000,,由非常公正\N{\fs12\Arial\i1}by the very fair
+Dialogue: 0,1:06:43.29,1:06:44.86,Default,,0000,0000,0000,,且尊贵的特罗波格罗索法官\N{\fs12\Arial\i1}and honorable Judge Troppogrosso.
+Dialogue: 0,1:06:45.02,1:06:46.59,Default,,0000,0000,0000,,原告们表达了他们的反对\N{\fs12\Arial\i1}The plaintiffs made their objections
+Dialogue: 0,1:06:46.76,1:06:49.10,Default,,0000,0000,0000,,通过摔跤一个六英尺高的卡通火箭\N{\fs12\Arial\i1}known by wrestling a six-foot cartoon rocket.
+Dialogue: 0,1:06:49.26,1:06:51.60,Default,,0000,0000,0000,,没事 这里没什么好看的\N{\fs12\Arial\i1}It's all good. Nothing to see here.
+Dialogue: 0,1:06:54.43,1:06:56.44,Default,,0000,0000,0000,,那是你的车吗？\N{\fs12\Arial\i1}Is that your car?
+Dialogue: 0,1:07:11.85,1:07:14.02,Default,,0000,0000,0000,,- 嘿 佩奇 - 你看到了吗？\N{\fs12\Arial\i1}- Hey, Paige. - Have you seen?
+Dialogue: 0,1:07:14.19,1:07:15.62,Default,,0000,0000,0000,,- 什么？ - 你的演讲\N{\fs12\Arial\i1}- What? - Your speech.
+Dialogue: 0,1:07:15.79,1:07:16.89,Default,,0000,0000,0000,,它是排名第一的热门新闻\N{\fs12\Arial\i1}It's the number one trending news item
+Dialogue: 0,1:07:17.06,1:07:18.12,Default,,0000,0000,0000,,现在全国都在传\N{\fs12\Arial\i1}in the country right now.
+Dialogue: 0,1:07:18.29,1:07:19.66,Default,,0000,0000,0000,,- 到处都是 - 什么？\N{\fs12\Arial\i1}- It's everywhere. - What?
+Dialogue: 0,1:07:19.82,1:07:21.13,Default,,0000,0000,0000,,他们 他们喜欢我的演讲？\N{\fs12\Arial\i1}They-- they like my speech?
+Dialogue: 0,1:07:21.29,1:07:23.33,Default,,0000,0000,0000,,嗯 还有车爆炸了\N{\fs12\Arial\i1}Well, and the car exploded,
+Dialogue: 0,1:07:23.50,1:07:25.23,Default,,0000,0000,0000,,我 我想这也是其中一部分\N{\fs12\Arial\i1}I-- I think is a part of it.
+Dialogue: 0,1:07:25.80,1:07:27.20,Default,,0000,0000,0000,,- 艾弗里先生 - 艾弗里先生\N{\fs12\Arial\i1}- Mr. Avery. - Mr. Avery.
+Dialogue: 0,1:07:27.37,1:07:28.57,Default,,0000,0000,0000,,- 艾弗里先生 - 艾弗里先生\N{\fs12\Arial\i1}- Mr. Avery. - Mr. Avery.
+Dialogue: 0,1:07:28.73,1:07:30.30,Default,,0000,0000,0000,,- 我得走了 - 艾弗里先生\N{\fs12\Arial\i1}- I gotta go. - Mr. Avery.
+Dialogue: 0,1:07:30.47,1:07:32.04,Default,,0000,0000,0000,,艾弗里先生 对于国会\N{\fs12\Arial\i1}Mr. Avery, any comment on Congress
+Dialogue: 0,1:07:32.20,1:07:33.24,Default,,0000,0000,0000,,同意审理你的案件有何评论？\N{\fs12\Arial\i1}agreeing to hear your case?
+Dialogue: 0,1:07:33.41,1:07:35.04,Default,,0000,0000,0000,,国会？\N{\fs12\Arial\i1}Uh, uh, Congress?
+Dialogue: 0,1:07:35.21,1:07:37.38,Default,,0000,0000,0000,,对于福格霍恩 莱格霍恩同意作证有何看法\N{\fs12\Arial\i1}Thoughts on Foghorn Leghorn agreeing to testify.
+Dialogue: 0,1:07:37.54,1:07:39.68,Default,,0000,0000,0000,,不 你 你是说国会？\N{\fs12\Arial\i1}No, uh, did-- did you say Congress?
+Dialogue: 0,1:07:39.84,1:07:41.21,Default,,0000,0000,0000,,他们要把Acme放在显微镜下\N{\fs12\Arial\i1}They're putting Acme under the microscope.
+Dialogue: 0,1:07:41.38,1:07:44.22,Default,,0000,0000,0000,,- 你要去华盛顿 - 我们要去华盛顿？\N{\fs12\Arial\i1}- You're going to DC. - We're going to DC?
+Dialogue: 0,1:07:44.38,1:07:46.32,Default,,0000,0000,0000,,我们要去华盛顿！\N{\fs12\Arial\i1}We're going to DC!
+Dialogue: 0,1:07:47.19,1:07:50.36,Default,,0000,0000,0000,,好的 那么 无 无可奉告\N{\fs12\Arial\i1}Uh, okay. Well, uh, no-- no comment.
+Dialogue: 0,1:07:50.52,1:07:51.72,Default,,0000,0000,0000,,- 艾弗里先生 - 艾弗里先生\N{\fs12\Arial\i1}- Mr. Avery. - Mr. Avery.
+Dialogue: 0,1:07:51.89,1:07:53.43,Default,,0000,0000,0000,,- 艾弗里先生 - 谢谢\N{\fs12\Arial\i1}- Mr. Avery. - Thank you.
+Dialogue: 0,1:07:53.59,1:07:55.03,Default,,0000,0000,0000,,艾弗里先生\N{\fs12\Arial\i1}Mr. Avery.
+Dialogue: 0,1:07:57.50,1:07:59.60,Default,,0000,0000,0000,,等等 你要去哪里？\N{\fs12\Arial\i1}Wait. Where are you going?
+Dialogue: 0,1:08:00.83,1:08:02.23,Default,,0000,0000,0000,,什么？歪心狼 不\N{\fs12\Arial\i1}What? Wile E., no.
+Dialogue: 0,1:08:02.40,1:08:04.74,Default,,0000,0000,0000,,你不能走 我需要你在华盛顿\N{\fs12\Arial\i1}You can't go. I need you in DC.
+Dialogue: 0,1:08:04.90,1:08:06.34,Default,,0000,0000,0000,,我是说 这是大对决\N{\fs12\Arial\i1}I mean, this is the big showdown.
+Dialogue: 0,1:08:06.51,1:08:08.34,Default,,0000,0000,0000,,如果 如果你不出庭 就没有听证会\N{\fs12\Arial\i1}If-- if you don't show up, there's no hearing.
+Dialogue: 0,1:08:08.51,1:08:11.04,Default,,0000,0000,0000,,这整件事就白费了\N{\fs12\Arial\i1}This whole thing will have been for nothing.
+Dialogue: 0,1:08:12.88,1:08:14.55,Default,,0000,0000,0000,,哔哔鸟会在那里\N{\fs12\Arial\i1}Uh, the Road Runner will be there.
+Dialogue: 0,1:08:16.85,1:08:18.08,Default,,0000,0000,0000,,是的 当然\N{\fs12\Arial\i1}Yeah, of course.
+Dialogue: 0,1:08:18.25,1:08:20.72,Default,,0000,0000,0000,,他会在那里 是的 他会来\N{\fs12\Arial\i1}He'll be there. Yeah, he's coming.
+Dialogue: 0,1:08:20.89,1:08:22.85,Default,,0000,0000,0000,,我 我 我保证\N{\fs12\Arial\i1}I-- I-- I promise.
+Dialogue: 0,1:08:24.02,1:08:25.36,Default,,0000,0000,0000,,所以 来吧\N{\fs12\Arial\i1}So, come on.
+Dialogue: 0,1:08:25.52,1:08:27.36,Default,,0000,0000,0000,,你说呢？\N{\fs12\Arial\i1}What do you say?
+Dialogue: 0,1:08:27.53,1:08:29.93,Default,,0000,0000,0000,,我是说 全世界都会看着\N{\fs12\Arial\i1}I mean, the whole world will be watching.
+Dialogue: 0,1:08:30.10,1:08:31.53,Default,,0000,0000,0000,,而且他会在那里\N{\fs12\Arial\i1}And he'll be there.
+Dialogue: 0,1:08:37.24,1:08:40.07,Default,,0000,0000,0000,,好的 很好 来吧 我们走\N{\fs12\Arial\i1}All right. Good. Come on. Let's go.
+Dialogue: 0,1:08:55.82,1:08:57.26,Default,,0000,0000,0000,,6 5\N{\fs12\Arial\i1}6.5
+Dialogue: 0,1:08:57.42,1:08:59.59,Default,,0000,0000,0000,,艾弗里先生 艾弗里先生 水怎么样？\N{\fs12\Arial\i1}Mr. Avery, Mr. Avery, how's the water?
+Dialogue: 0,1:09:00.76,1:09:02.79,Default,,0000,0000,0000,,最初看似一个案件\N{\fs12\Arial\i1}What initially seemed to be a case
+Dialogue: 0,1:09:02.96,1:09:04.40,Default,,0000,0000,0000,,关于常规产品故障\N{\fs12\Arial\i1}of routine product malfunction
+Dialogue: 0,1:09:04.56,1:09:06.37,Default,,0000,0000,0000,,已经变成了大卫与歌利亚\N{\fs12\Arial\i1}has turned into a David versus Goliath
+Dialogue: 0,1:09:06.53,1:09:08.10,Default,,0000,0000,0000,,古老的故事\N{\fs12\Arial\i1}tale as old as time.
+Dialogue: 0,1:09:08.27,1:09:09.50,Default,,0000,0000,0000,,我们想祝愿我们毛茸茸的小朋友\N{\fs12\Arial\i1}We would like to wish our furry little friend
+Dialogue: 0,1:09:09.67,1:09:10.80,Default,,0000,0000,0000,,在华盛顿好运\N{\fs12\Arial\i1}good luck in DC.
+Dialogue: 0,1:09:10.97,1:09:11.90,Default,,0000,0000,0000,,我们支持你 歪心狼\N{\fs12\Arial\i1}We're rooting for you, Wile E.
+Dialogue: 0,1:09:12.07,1:09:13.51,Default,,0000,0000,0000,,我们一直如此\N{\fs12\Arial\i1}And we always were
+Dialogue: 0,1:09:13.67,1:09:15.37,Default,,0000,0000,0000,,从第一天起\N{\fs12\Arial\i1}from day one.
+Dialogue: 0,1:09:23.72,1:09:26.19,Default,,0000,0000,0000,,当一家公司如此成功\N{\fs12\Arial\i1}When a company is this successful...
+Dialogue: 0,1:09:26.35,1:09:27.95,Default,,0000,0000,0000,,总有人\N{\fs12\Arial\i1}...there's always someone
+Dialogue: 0,1:09:28.12,1:09:29.85,Default,,0000,0000,0000,,想要摧毁它\N{\fs12\Arial\i1}looking to tear it down.
+Dialogue: 0,1:09:30.02,1:09:32.02,Default,,0000,0000,0000,,但我们的手是干净的\N{\fs12\Arial\i1}But our hands are clean.
+Dialogue: 0,1:09:33.86,1:09:35.19,Default,,0000,0000,0000,,乘务员 准备降落\N{\fs12\Arial\i1}Flight attendants, prepare for landing.
+Dialogue: 0,1:09:35.36,1:09:36.56,Default,,0000,0000,0000,,抱歉最初转错了弯\N{\fs12\Arial\i1}Sorry about that initial wrong turn
+Dialogue: 0,1:09:36.73,1:09:37.96,Default,,0000,0000,0000,,从阿尔伯克基出发 各位\N{\fs12\Arial\i1}out of Albuquerque, folks.
+Dialogue: 0,1:09:54.71,1:09:56.88,Default,,0000,0000,0000,,就这样 不再警告了\N{\fs12\Arial\i1}This is it. No more warnings.
+Dialogue: 0,1:09:57.05,1:09:58.68,Default,,0000,0000,0000,,我不在乎你绑架他\N{\fs12\Arial\i1}I don't care if you kidnap him,
+Dialogue: 0,1:09:58.85,1:10:00.55,Default,,0000,0000,0000,,把他赶出城 或者把他扔进洞里\N{\fs12\Arial\i1}run him out of town, or throw him down a hole.
+Dialogue: 0,1:10:00.72,1:10:02.62,Default,,0000,0000,0000,,歪心狼明天不会出席听证会\N{\fs12\Arial\i1}Wile E. Coyote will not be at the hearing tomorrow.
+Dialogue: 0,1:10:02.79,1:10:04.42,Default,,0000,0000,0000,,清楚了吗？\N{\fs12\Arial\i1}Are we clear?
+Dialogue: 0,1:10:04.59,1:10:06.76,Default,,0000,0000,0000,,是的 老板 清楚了\N{\fs12\Arial\i1}Yes, boss. We're clear.
+Dialogue: 0,1:10:10.86,1:10:12.20,Default,,0000,0000,0000,,请安静\N{\fs12\Arial\i1}Please be quiet.
+Dialogue: 0,1:10:14.30,1:10:17.10,Default,,0000,0000,0000,,歪心狼 请安静\N{\fs12\Arial\i1}Wile E., please be quiet.
+Dialogue: 0,1:10:19.04,1:10:21.04,Default,,0000,0000,0000,,听着 我向你保证 我必须做的事\N{\fs12\Arial\i1}Look, I promise you, what I have to do
+Dialogue: 0,1:10:21.21,1:10:23.08,Default,,0000,0000,0000,,比你必须做的事更重要\N{\fs12\Arial\i1}is more important than what you have to do.
+Dialogue: 0,1:10:33.02,1:10:34.75,Default,,0000,0000,0000,,计划有变\N{\fs12\Arial\i1}There's been a change of plans.
+Dialogue: 0,1:10:39.43,1:10:42.89,Default,,0000,0000,0000,,他 他来不了\N{\fs12\Arial\i1}Uh, he... he couldn't make it.
+Dialogue: 0,1:10:43.06,1:10:44.26,Default,,0000,0000,0000,,好吗？\N{\fs12\Arial\i1}All right?
+Dialogue: 0,1:10:52.57,1:10:54.94,Default,,0000,0000,0000,,好吧 行\N{\fs12\Arial\i1}Okay, fine.
+Dialogue: 0,1:10:55.11,1:10:56.77,Default,,0000,0000,0000,,你以为我会把哔哔鸟拖到这里\N{\fs12\Arial\i1}You think I would drag the Roadrunner out here
+Dialogue: 0,1:10:56.94,1:10:59.28,Default,,0000,0000,0000,,好让你在全世界面前毁了我？\N{\fs12\Arial\i1}so you could destroy me in front of the entire world?
+Dialogue: 0,1:10:59.45,1:11:01.11,Default,,0000,0000,0000,,是的 我知道你只是想让他进那个法庭\N{\fs12\Arial\i1}Yeah, I know you just wanted him in that courtroom
+Dialogue: 0,1:11:01.28,1:11:03.08,Default,,0000,0000,0000,,好让你抓住他并吃掉他\N{\fs12\Arial\i1}so you could catch him and eat him.
+Dialogue: 0,1:11:03.25,1:11:05.02,Default,,0000,0000,0000,,我为什么要帮你那样做？\N{\fs12\Arial\i1}Why would I help you do that?
+Dialogue: 0,1:11:06.42,1:11:08.95,Default,,0000,0000,0000,,好吧 是的 我撒谎了 我撒谎了\N{\fs12\Arial\i1}Okay, yeah, I lied. I lied.
+Dialogue: 0,1:11:09.12,1:11:10.86,Default,,0000,0000,0000,,我需要你留下来处理这个案子\N{\fs12\Arial\i1}I needed you to stay with this case.
+Dialogue: 0,1:11:11.02,1:11:13.59,Default,,0000,0000,0000,,但你知道吗？你也对我撒谎了\N{\fs12\Arial\i1}But you know what? You lied to me.
+Dialogue: 0,1:11:13.76,1:11:15.76,Default,,0000,0000,0000,,嗯？你误导了我\N{\fs12\Arial\i1}Huh? You misled me.
+Dialogue: 0,1:11:15.93,1:11:18.40,Default,,0000,0000,0000,,你让我以为这个案子有什么意义\N{\fs12\Arial\i1}You made me think that this case was about somethin'.
+Dialogue: 0,1:11:18.56,1:11:19.96,Default,,0000,0000,0000,,而且 而且确实有\N{\fs12\Arial\i1}And-- And it is.
+Dialogue: 0,1:11:20.13,1:11:21.90,Default,,0000,0000,0000,,你知道 这远比哔哔鸟重要\N{\fs12\Arial\i1}You know, this is way bigger than the Roadrunner.
+Dialogue: 0,1:11:22.07,1:11:24.64,Default,,0000,0000,0000,,你难道没有理解那只兔子说的话吗？\N{\fs12\Arial\i1}Did you not even process what the rabbit said?
+Dialogue: 0,1:11:24.80,1:11:27.04,Default,,0000,0000,0000,,你是一个高使用率用户\N{\fs12\Arial\i1}You're a high-usage user.
+Dialogue: 0,1:11:27.21,1:11:28.64,Default,,0000,0000,0000,,我是说 看看所有这些玩意儿\N{\fs12\Arial\i1}I mean, look at all this stuff.
+Dialogue: 0,1:11:28.81,1:11:30.38,Default,,0000,0000,0000,,你上瘾了\N{\fs12\Arial\i1}You're addicted.
+Dialogue: 0,1:11:30.54,1:11:31.81,Default,,0000,0000,0000,,每一次爆炸\N{\fs12\Arial\i1}Every explosion,
+Dialogue: 0,1:11:31.98,1:11:34.28,Default,,0000,0000,0000,,每一次你掉到峡谷底部\N{\fs12\Arial\i1}every time you fell to the bottom of a canyon,
+Dialogue: 0,1:11:34.45,1:11:35.98,Default,,0000,0000,0000,,Acme都想要那样\N{\fs12\Arial\i1}Acme wanted that.
+Dialogue: 0,1:11:36.15,1:11:38.75,Default,,0000,0000,0000,,你知道 我为你改变了我的整个生活\N{\fs12\Arial\i1}You know, I changed around my whole life for you.
+Dialogue: 0,1:11:38.92,1:11:40.45,Default,,0000,0000,0000,,我的整个日常\N{\fs12\Arial\i1}My entire routine.
+Dialogue: 0,1:11:40.62,1:11:42.32,Default,,0000,0000,0000,,这可能都会在我脸上炸开\N{\fs12\Arial\i1}It's probably all gonna blow up in my face
+Dialogue: 0,1:11:42.49,1:11:44.26,Default,,0000,0000,0000,,因为你想要一个鸡腿\N{\fs12\Arial\i1}because you wanted a drumstick.
+Dialogue: 0,1:11:45.96,1:11:47.29,Default,,0000,0000,0000,,我自己？\N{\fs12\Arial\i1}Oh, myself?
+Dialogue: 0,1:11:47.46,1:11:48.59,Default,,0000,0000,0000,,你只关心\N{\fs12\Arial\i1}You have only cared about
+Dialogue: 0,1:11:48.76,1:11:50.70,Default,,0000,0000,0000,,你的计划 从头到尾\N{\fs12\Arial\i1}your plan this entire time.
+Dialogue: 0,1:11:50.86,1:11:52.26,Default,,0000,0000,0000,,哔哔鸟 哔哔鸟\N{\fs12\Arial\i1}"Oh, the Roadrunner, the Roadrunner."
+Dialogue: 0,1:11:52.43,1:11:54.70,Default,,0000,0000,0000,,我受够这个哔哔鸟了\N{\fs12\Arial\i1}I'm so sick of this Roadrunner.
+Dialogue: 0,1:11:54.87,1:11:56.93,Default,,0000,0000,0000,,你永远也抓不到他！\N{\fs12\Arial\i1}You're never gonna catch him!
+Dialogue: 0,1:12:00.34,1:12:01.47,Default,,0000,0000,0000,,好吗？\N{\fs12\Arial\i1}Okay?
+Dialogue: 0,1:12:02.44,1:12:04.61,Default,,0000,0000,0000,,你只是 你 你真的抓不到\N{\fs12\Arial\i1}You just-- you-- you really aren't.
+Dialogue: 0,1:12:05.44,1:12:06.75,Default,,0000,0000,0000,,别试了\N{\fs12\Arial\i1}Just stop trying.
+Dialogue: 0,1:12:15.15,1:12:16.59,Default,,0000,0000,0000,,- 是的 - 嘿 凯文\N{\fs12\Arial\i1}- Yeah. - Hey, Kev.
+Dialogue: 0,1:12:16.76,1:12:18.29,Default,,0000,0000,0000,,听着 我不想不得不告诉你这个\N{\fs12\Arial\i1}Look, I didn't want to have to tell you this
+Dialogue: 0,1:12:18.46,1:12:20.49,Default,,0000,0000,0000,,就在听证会之前 但是\N{\fs12\Arial\i1}right before the hearing, but, um...
+Dialogue: 0,1:12:20.66,1:12:23.80,Default,,0000,0000,0000,,我们已经花光了每一分钱在这个审判上\N{\fs12\Arial\i1}we've spent every last cent on this trial.
+Dialogue: 0,1:12:24.86,1:12:25.96,Default,,0000,0000,0000,,我们没钱了\N{\fs12\Arial\i1}We're out of money.
+Dialogue: 0,1:12:26.13,1:12:27.63,Default,,0000,0000,0000,,那么 这意味着什么？\N{\fs12\Arial\i1}So, what does that mean?
+Dialogue: 0,1:12:27.80,1:12:30.80,Default,,0000,0000,0000,,这意味着 除非有某种奇迹\N{\fs12\Arial\i1}It means, unless there's some kind of miracle,
+Dialogue: 0,1:12:30.97,1:12:32.54,Default,,0000,0000,0000,,否则不会有公司可以回来了\N{\fs12\Arial\i1}there's not gonna be a firm to come back to.
+Dialogue: 0,1:12:33.34,1:12:37.44,Default,,0000,0000,0000,,我给你们预约了下周捐献血浆\N{\fs12\Arial\i1}I made you guys appointments to donate plasma next week.
+Dialogue: 0,1:12:37.61,1:12:39.04,Default,,0000,0000,0000,,我不能去\N{\fs12\Arial\i1}I can't go.
+Dialogue: 0,1:12:40.05,1:12:41.98,Default,,0000,0000,0000,,我不想给你这种压力\N{\fs12\Arial\i1}I don't want to put this kind of pressure on you.
+Dialogue: 0,1:12:42.15,1:12:43.48,Default,,0000,0000,0000,,我们只是觉得你应该知道\N{\fs12\Arial\i1}We just thought you should know.
+Dialogue: 0,1:12:45.28,1:12:46.88,Default,,0000,0000,0000,,好的\N{\fs12\Arial\i1}Okay.
+Dialogue: 0,1:13:04.20,1:13:05.40,Default,,0000,0000,0000,,该死\N{\fs12\Arial\i1}Damn it.
+Dialogue: 0,1:13:17.85,1:13:19.05,Default,,0000,0000,0000,,哔哔！\N{\fs12\Arial\i1}Beep beep!
+Dialogue: 0,1:14:05.86,1:14:07.07,Default,,0000,0000,0000,,你没打中！\N{\fs12\Arial\i1}You missed!
+Dialogue: 0,1:14:25.92,1:14:28.09,Default,,0000,0000,0000,,歪心狼！歪心狼！\N{\fs12\Arial\i1}Wile E.! Wile E.!
+Dialogue: 0,1:14:46.94,1:14:48.31,Default,,0000,0000,0000,,天哪\N{\fs12\Arial\i1}Oh, boy.
+Dialogue: 0,1:15:24.68,1:15:27.88,Default,,0000,0000,0000,,歪心狼 抓住我的手！\N{\fs12\Arial\i1}Wile E., grab my hand!
+Dialogue: 0,1:15:28.05,1:15:30.22,Default,,0000,0000,0000,,我在试图救你！！\N{\fs12\Arial\i1}I'm trying to save you! Aah!
+Dialogue: 0,1:15:42.19,1:15:43.80,Default,,0000,0000,0000,,这边！！！\N{\fs12\Arial\i1}Over here! Oh! Oh!
+Dialogue: 0,1:15:47.30,1:15:48.87,Default,,0000,0000,0000,,哦哦\N{\fs12\Arial\i1}Uh-oh.
+Dialogue: 0,1:15:52.80,1:15:54.07,Default,,0000,0000,0000,,听着 歪心狼 对不起\N{\fs12\Arial\i1}Look, Wile E., I'm sorry.
+Dialogue: 0,1:15:54.24,1:15:56.31,Default,,0000,0000,0000,,我犯了个错误！好吗？\N{\fs12\Arial\i1}I made a mistake! Okay?
+Dialogue: 0,1:15:56.48,1:15:58.34,Default,,0000,0000,0000,,等等！等等！歪心！\N{\fs12\Arial\i1}Wait! Wait! Wile!
+Dialogue: 0,1:15:59.41,1:16:01.41,Default,,0000,0000,0000,,不 停下 停下\N{\fs12\Arial\i1}Oh, no. Oh, stop, stop, stop, stop, stop, stop, stop!
+Dialogue: 0,1:16:38.62,1:16:40.05,Default,,0000,0000,0000,,怎么耽搁了？\N{\fs12\Arial\i1}Uh, what is the holdup?
+Dialogue: 0,1:16:43.06,1:16:44.06,Default,,0000,0000,0000,,他在洗手间\N{\fs12\Arial\i1}He's in the bathroom.
+Dialogue: 0,1:16:57.54,1:16:58.90,Default,,0000,0000,0000,,看起来你昨晚过得很艰难 是吧？\N{\fs12\Arial\i1}Looks like you had a rough night, huh?
+Dialogue: 0,1:16:59.91,1:17:02.64,Default,,0000,0000,0000,,谢谢你那可信的关心\N{\fs12\Arial\i1}Oh, thanks for your believable concern.
+Dialogue: 0,1:17:02.81,1:17:05.61,Default,,0000,0000,0000,,得了吧 你真的想出去那里吗？\N{\fs12\Arial\i1}Oh, come on. Do you really want to go out there?
+Dialogue: 0,1:17:05.78,1:17:09.11,Default,,0000,0000,0000,,我是说 有摄像头的地方？\N{\fs12\Arial\i1}I mean, where there's cameras?
+Dialogue: 0,1:17:09.28,1:17:10.48,Default,,0000,0000,0000,,压力？\N{\fs12\Arial\i1}The pressure?
+Dialogue: 0,1:17:14.92,1:17:16.09,Default,,0000,0000,0000,,这是什么？\N{\fs12\Arial\i1}What is this?
+Dialogue: 0,1:17:16.25,1:17:17.16,Default,,0000,0000,0000,,这是你想要的一切\N{\fs12\Arial\i1}It's everything you ever wanted.
+Dialogue: 0,1:17:17.32,1:17:19.39,Default,,0000,0000,0000,,从责任中解脱\N{\fs12\Arial\i1}Freedom from responsibility.
+Dialogue: 0,1:17:20.76,1:17:22.06,Default,,0000,0000,0000,,没有附加条件\N{\fs12\Arial\i1}That's no strings attached.
+Dialogue: 0,1:17:22.23,1:17:24.10,Default,,0000,0000,0000,,这是桌下交易 是给你的\N{\fs12\Arial\i1}That is under the table and it's for you.
+Dialogue: 0,1:17:24.26,1:17:26.10,Default,,0000,0000,0000,,你只需要现在走出这扇门\N{\fs12\Arial\i1}All you gotta do is walk out this door right now.
+Dialogue: 0,1:17:26.26,1:17:27.73,Default,,0000,0000,0000,,我是说 得了吧\N{\fs12\Arial\i1}I mean, come on.
+Dialogue: 0,1:17:27.90,1:17:29.23,Default,,0000,0000,0000,,你真的想继续做\N{\fs12\Arial\i1}You really want to just keep doing
+Dialogue: 0,1:17:29.40,1:17:30.84,Default,,0000,0000,0000,,同样的事情一遍又一遍吗？\N{\fs12\Arial\i1}the same thing over and over again?
+Dialogue: 0,1:17:31.00,1:17:32.97,Default,,0000,0000,0000,,尝试 失败 尝试 失败\N{\fs12\Arial\i1}Try, fail, try, fail,
+Dialogue: 0,1:17:33.14,1:17:34.91,Default,,0000,0000,0000,,期待不同的结果？\N{\fs12\Arial\i1}expecting a different result?
+Dialogue: 0,1:17:38.58,1:17:40.98,Default,,0000,0000,0000,,我刚意识到\N{\fs12\Arial\i1}I just realized that, uh,
+Dialogue: 0,1:17:41.15,1:17:42.81,Default,,0000,0000,0000,,是的 我想\N{\fs12\Arial\i1}yeah, I do.
+Dialogue: 0,1:17:49.86,1:17:51.09,Default,,0000,0000,0000,,你明白大意了\N{\fs12\Arial\i1}You get the gist.
+Dialogue: 0,1:18:02.50,1:18:04.30,Default,,0000,0000,0000,,我的天 你看起来像个特技演员\N{\fs12\Arial\i1}Oh, my God. You look like a stuntman.
+Dialogue: 0,1:18:04.47,1:18:06.61,Default,,0000,0000,0000,,- 歪心狼在这里吗？ - 他没和你在一起？\N{\fs12\Arial\i1}- Is Wile E. here? - He's not with you?
+Dialogue: 0,1:18:06.77,1:18:08.94,Default,,0000,0000,0000,,自从我们以每小时80英里的速度\N{\fs12\Arial\i1}I haven't seen him since we were going 80 miles an hour
+Dialogue: 0,1:18:09.11,1:18:11.11,Default,,0000,0000,0000,,在高速公路上绑在冰箱上之后 我就没见过他\N{\fs12\Arial\i1}on the highway strapped to a refrigerator.
+Dialogue: 0,1:18:11.28,1:18:13.05,Default,,0000,0000,0000,,搞什么？我以为你们\N{\fs12\Arial\i1}What the hell? I thought you guys were
+Dialogue: 0,1:18:13.21,1:18:15.45,Default,,0000,0000,0000,,在我隔壁的酒店房间里 我感觉被冷落了\N{\fs12\Arial\i1}in the hotel room next to me. I feel so left out.
+Dialogue: 0,1:18:15.61,1:18:17.18,Default,,0000,0000,0000,,我真的搞砸了\N{\fs12\Arial\i1}I really screwed up.
+Dialogue: 0,1:18:17.35,1:18:19.48,Default,,0000,0000,0000,,他知道哔哔鸟不会来\N{\fs12\Arial\i1}He knows the Road Runner's not coming.
+Dialogue: 0,1:18:19.65,1:18:20.89,Default,,0000,0000,0000,,他知道我撒谎了\N{\fs12\Arial\i1}He knows I lied.
+Dialogue: 0,1:18:21.05,1:18:23.32,Default,,0000,0000,0000,,我是个混蛋\N{\fs12\Arial\i1}Ugh, I'm a jerk.
+Dialogue: 0,1:18:23.49,1:18:25.32,Default,,0000,0000,0000,,我应该对他诚实\N{\fs12\Arial\i1}I should have been honest with him.
+Dialogue: 0,1:18:25.49,1:18:26.99,Default,,0000,0000,0000,,只是看起来更容易\N{\fs12\Arial\i1}It just seemed easier.
+Dialogue: 0,1:18:28.66,1:18:32.07,Default,,0000,0000,0000,,艾弗里先生 感谢你今天加入我们\N{\fs12\Arial\i1}Mr. Avery, uh, thank you for joining us today.
+Dialogue: 0,1:18:32.23,1:18:33.73,Default,,0000,0000,0000,,我们在这里确定\N{\fs12\Arial\i1}We are here to determine
+Dialogue: 0,1:18:33.90,1:18:38.14,Default,,0000,0000,0000,,Acme产品是否对社会构成危险\N{\fs12\Arial\i1}whether or not Acme products are a danger to society.
+Dialogue: 0,1:18:38.30,1:18:39.54,Default,,0000,0000,0000,,你的客户在哪里？\N{\fs12\Arial\i1}Uh, where is your client?
+Dialogue: 0,1:18:40.74,1:18:44.58,Default,,0000,0000,0000,,我 说实话不完全确定\N{\fs12\Arial\i1}I'm, uh, not entirely sure, to be honest.
+Dialogue: 0,1:18:44.74,1:18:46.18,Default,,0000,0000,0000,,法德参议员\N{\fs12\Arial\i1}Senator Fudd,
+Dialogue: 0,1:18:46.34,1:18:47.98,Default,,0000,0000,0000,,歪心狼先生没有认为有必要\N{\fs12\Arial\i1}the fact that Mr. Coyote hasn't deemed it necessary
+Dialogue: 0,1:18:48.15,1:18:50.48,Default,,0000,0000,0000,,在预定时间赏光出席\N{\fs12\Arial\i1}to grace us with his presence at the scheduled time
+Dialogue: 0,1:18:50.65,1:18:51.85,Default,,0000,0000,0000,,应该告诉你所有你需要知道的\N{\fs12\Arial\i1}should tell you all you need to know
+Dialogue: 0,1:18:52.02,1:18:53.19,Default,,0000,0000,0000,,关于他的品格\N{\fs12\Arial\i1}about his character.
+Dialogue: 0,1:18:53.35,1:18:56.89,Default,,0000,0000,0000,,嗯 我想这确实告诉了我们很多\N{\fs12\Arial\i1}Hmm, I think this does tell us a lot.
+Dialogue: 0,1:18:57.06,1:19:00.93,Default,,0000,0000,0000,,听着 我的客户与Acme有很长的历史\N{\fs12\Arial\i1}Look, my client has a long history with Acme.
+Dialogue: 0,1:19:01.09,1:19:02.56,Default,,0000,0000,0000,,他一直在使用他们的产品\N{\fs12\Arial\i1}He's been using their pwoducts--
+Dialogue: 0,1:19:02.73,1:19:04.23,Default,,0000,0000,0000,,抱歉 产品\N{\fs12\Arial\i1}sorry, products,
+Dialogue: 0,1:19:04.40,1:19:06.87,Default,,0000,0000,0000,,- 几十年了 - 为什么？\N{\fs12\Arial\i1}- for decades. - Why is that?
+Dialogue: 0,1:19:07.03,1:19:09.84,Default,,0000,0000,0000,,如果它们那么 危险\N{\fs12\Arial\i1}If they're so... "dangerous."
+Dialogue: 0,1:19:10.00,1:19:12.21,Default,,0000,0000,0000,,嗯 他真的没有选择\N{\fs12\Arial\i1}Well, he doesn't have a choice, really.
+Dialogue: 0,1:19:12.37,1:19:14.74,Default,,0000,0000,0000,,Acme垄断了所有工具\N{\fs12\Arial\i1}Uh, Acme has a monopoly over all the tools
+Dialogue: 0,1:19:14.91,1:19:17.18,Default,,0000,0000,0000,,歪心狼先生工作所需的\N{\fs12\Arial\i1}required for Mr. Coyote's work.
+Dialogue: 0,1:19:17.34,1:19:18.51,Default,,0000,0000,0000,,他的工作？\N{\fs12\Arial\i1}His work?
+Dialogue: 0,1:19:18.68,1:19:20.35,Default,,0000,0000,0000,,我这里显示他失业\N{\fs12\Arial\i1}I have here that he's unemployed
+Dialogue: 0,1:19:20.51,1:19:22.18,Default,,0000,0000,0000,,并且住在洞穴里\N{\fs12\Arial\i1}and living in a cave.
+Dialogue: 0,1:19:25.02,1:19:27.72,Default,,0000,0000,0000,,- 真相 真相 - 这是事实\N{\fs12\Arial\i1}- Truth, truth. - It's a fact.
+Dialogue: 0,1:19:27.89,1:19:29.12,Default,,0000,0000,0000,,不 不\N{\fs12\Arial\i1}No, no, no, no, no, no.
+Dialogue: 0,1:19:29.29,1:19:31.39,Default,,0000,0000,0000,,根据西尔维斯特诉冈萨雷斯案\N{\fs12\Arial\i1}Pursuant to Sylvester V. Gonzalez,
+Dialogue: 0,1:19:31.56,1:19:34.09,Default,,0000,0000,0000,,捕食者追逐是合法职业\N{\fs12\Arial\i1}"chase by predator" is a legal occupation
+Dialogue: 0,1:19:34.26,1:19:35.89,Default,,0000,0000,0000,,根据法律\N{\fs12\Arial\i1}under the law.
+Dialogue: 0,1:19:36.06,1:19:39.73,Default,,0000,0000,0000,,好吧 他可能没有薪水 但他工作\N{\fs12\Arial\i1}All right, he may not get a salary, but he works.
+Dialogue: 0,1:19:39.90,1:19:42.37,Default,,0000,0000,0000,,事实上 他是最勤奋的\N{\fs12\Arial\i1}In fact, he's one of the most hard-working
+Dialogue: 0,1:19:42.53,1:19:44.27,Default,,0000,0000,0000,,我见过的人之一\N{\fs12\Arial\i1}people I've ever met.
+Dialogue: 0,1:19:44.44,1:19:46.30,Default,,0000,0000,0000,,而且他很勇敢\N{\fs12\Arial\i1}And he's brave.
+Dialogue: 0,1:19:46.47,1:19:49.14,Default,,0000,0000,0000,,他会走上最细的绳子\N{\fs12\Arial\i1}He will walk out onto the tiniest rope
+Dialogue: 0,1:19:49.31,1:19:50.81,Default,,0000,0000,0000,,在最大的峡谷上\N{\fs12\Arial\i1}over the largest canyon.
+Dialogue: 0,1:19:50.98,1:19:52.28,Default,,0000,0000,0000,,他会跨上火箭\N{\fs12\Arial\i1}He'll straddle a rocket
+Dialogue: 0,1:19:52.44,1:19:54.11,Default,,0000,0000,0000,,他粘了把手的火箭\N{\fs12\Arial\i1}that he's glued handlebars to
+Dialogue: 0,1:19:54.28,1:19:55.31,Default,,0000,0000,0000,,连眼睛都不眨\N{\fs12\Arial\i1}without batting an eye.
+Dialogue: 0,1:19:55.48,1:19:56.48,Default,,0000,0000,0000,,我是说\N{\fs12\Arial\i1}I mean...
+Dialogue: 0,1:19:59.48,1:20:00.92,Default,,0000,0000,0000,,抱歉\N{\fs12\Arial\i1}Sorry. Uh-- uh...
+Dialogue: 0,1:20:02.05,1:20:03.12,Default,,0000,0000,0000,,听着\N{\fs12\Arial\i1}Look...
+Dialogue: 0,1:20:04.06,1:20:07.39,Default,,0000,0000,0000,,当歪心狼先生第一次走进我的办公室\N{\fs12\Arial\i1}when Mr. Coyote first walked into my office,
+Dialogue: 0,1:20:07.56,1:20:10.40,Default,,0000,0000,0000,,我是你能想象到的最懒的人\N{\fs12\Arial\i1}I was the laziest person you could ever imagine.
+Dialogue: 0,1:20:10.56,1:20:12.40,Default,,0000,0000,0000,,我不想工作\N{\fs12\Arial\i1}I didn't want to work.
+Dialogue: 0,1:20:12.56,1:20:14.97,Default,,0000,0000,0000,,我不想尝试任何事\N{\fs12\Arial\i1}I didn't want to try anything.
+Dialogue: 0,1:20:15.13,1:20:16.80,Default,,0000,0000,0000,,因为内心深处\N{\fs12\Arial\i1}Because deep down...
+Dialogue: 0,1:20:17.57,1:20:19.24,Default,,0000,0000,0000,,我不想失败\N{\fs12\Arial\i1}I didn't want to fail.
+Dialogue: 0,1:20:19.40,1:20:20.94,Default,,0000,0000,0000,,但他不怕那个\N{\fs12\Arial\i1}But he's not afraid of that.
+Dialogue: 0,1:20:21.91,1:20:25.08,Default,,0000,0000,0000,,无论发生什么 他都自己站起来\N{\fs12\Arial\i1}No matter what happens, he picks himself up,
+Dialogue: 0,1:20:25.24,1:20:29.18,Default,,0000,0000,0000,,他一次又一次 一次又一次地尝试\N{\fs12\Arial\i1}he tries again, and again, and again, and again.
+Dialogue: 0,1:20:29.35,1:20:32.62,Default,,0000,0000,0000,,他永远不会想到放弃\N{\fs12\Arial\i1}He would never think of quitting.
+Dialogue: 0,1:20:33.52,1:20:35.99,Default,,0000,0000,0000,,他每天早上带着目标醒来\N{\fs12\Arial\i1}He wakes up every morning with purpose
+Dialogue: 0,1:20:36.16,1:20:37.52,Default,,0000,0000,0000,,带着希望\N{\fs12\Arial\i1}and with hope.
+Dialogue: 0,1:20:38.69,1:20:41.29,Default,,0000,0000,0000,,我认为每个人都应该受到启发\N{\fs12\Arial\i1}And I think everyone should be inspired by that.
+Dialogue: 0,1:20:44.66,1:20:46.17,Default,,0000,0000,0000,,我知道我是\N{\fs12\Arial\i1}I know I am.
+Dialogue: 0,1:21:03.88,1:21:05.55,Default,,0000,0000,0000,,你不再需要牌子了\N{\fs12\Arial\i1}You don't need signs anymore.
+Dialogue: 0,1:21:05.72,1:21:07.09,Default,,0000,0000,0000,,谢谢你回来\N{\fs12\Arial\i1}Thank you for coming back.
+Dialogue: 0,1:21:09.55,1:21:12.06,Default,,0000,0000,0000,,莱格霍恩先生 感谢你抽出时间\N{\fs12\Arial\i1}Mr. Leghorn, thank you for taking the time
+Dialogue: 0,1:21:12.23,1:21:13.79,Default,,0000,0000,0000,,从你繁忙的日程中\N{\fs12\Arial\i1}from your busy schedule.
+Dialogue: 0,1:21:13.96,1:21:15.19,Default,,0000,0000,0000,,现在 我们已要求\N{\fs12\Arial\i1}Now, we've requested that
+Dialogue: 0,1:21:15.36,1:21:18.66,Default,,0000,0000,0000,,艾弗里先生今天问你几个问题\N{\fs12\Arial\i1}Mr. Avery asks you a few questions today.
+Dialogue: 0,1:21:20.17,1:21:22.07,Default,,0000,0000,0000,,我一直在研究这个人在采访中的表现\N{\fs12\Arial\i1}I've been studying this guy in interviews.
+Dialogue: 0,1:21:22.24,1:21:24.17,Default,,0000,0000,0000,,他是个吹牛大王 极度自负\N{\fs12\Arial\i1}He's a blowhard. Huge ego.
+Dialogue: 0,1:21:24.34,1:21:26.57,Default,,0000,0000,0000,,我在这里 孩子\N{\fs12\Arial\i1}Here I am, son.
+Dialogue: 0,1:21:26.74,1:21:29.31,Default,,0000,0000,0000,,好的 我可以利用这一点\N{\fs12\Arial\i1}All right. I can work with that.
+Dialogue: 0,1:21:45.39,1:21:48.43,Default,,0000,0000,0000,,莱格霍恩先生 你是否知道\N{\fs12\Arial\i1}Mr. Leghorn, are you aware of
+Dialogue: 0,1:21:48.59,1:21:52.06,Default,,0000,0000,0000,,Acme项目被称为西西弗斯计划？\N{\fs12\Arial\i1}the Acme program known as Project Sisyphus?
+Dialogue: 0,1:21:52.23,1:21:55.43,Default,,0000,0000,0000,,我对这个名字很熟悉\N{\fs12\Arial\i1}I am familiar with the name.
+Dialogue: 0,1:21:55.60,1:21:57.67,Default,,0000,0000,0000,,好的 那么你会如何解释\N{\fs12\Arial\i1}Okay. And how would you explain
+Dialogue: 0,1:21:57.84,1:22:00.91,Default,,0000,0000,0000,,这个项目的类型给这个委员会？\N{\fs12\Arial\i1}the type of program that it is to this committee?
+Dialogue: 0,1:22:01.07,1:22:03.28,Default,,0000,0000,0000,,嗯 这是一个研发项目\N{\fs12\Arial\i1}Well, it's one of research and development.
+Dialogue: 0,1:22:03.44,1:22:05.74,Default,,0000,0000,0000,,很好 所以你不断革新\N{\fs12\Arial\i1}Great. So you're constantly innovating
+Dialogue: 0,1:22:05.91,1:22:08.05,Default,,0000,0000,0000,,你的卡通产品线以使其更好？\N{\fs12\Arial\i1}your cartoon product line to make it better?
+Dialogue: 0,1:22:08.21,1:22:09.35,Default,,0000,0000,0000,,是的 先生\N{\fs12\Arial\i1}Yes, sir.
+Dialogue: 0,1:22:09.51,1:22:11.42,Default,,0000,0000,0000,,好的 这说得通\N{\fs12\Arial\i1}Okay. That makes sense.
+Dialogue: 0,1:22:11.58,1:22:14.22,Default,,0000,0000,0000,,但如果你这么仔细地研究这些产品\N{\fs12\Arial\i1}But if you're studying these products so closely,
+Dialogue: 0,1:22:14.39,1:22:16.45,Default,,0000,0000,0000,,为什么它们如此频繁地发生故障？\N{\fs12\Arial\i1}why are they malfunctioning so frequently?
+Dialogue: 0,1:22:16.62,1:22:18.36,Default,,0000,0000,0000,,听起来像是你会捣鼓的东西\N{\fs12\Arial\i1}That sounds like something you might tinker with.
+Dialogue: 0,1:22:18.52,1:22:22.40,Default,,0000,0000,0000,,嗯 孩子 生意是复杂的\N{\fs12\Arial\i1}Well, son, business is complex.
+Dialogue: 0,1:22:22.56,1:22:24.93,Default,,0000,0000,0000,,好的 那么 你从西西弗斯计划\N{\fs12\Arial\i1}Okay. Now does any of the information
+Dialogue: 0,1:22:25.10,1:22:27.40,Default,,0000,0000,0000,,获得的信息中 是否有任何部分\N{\fs12\Arial\i1}that you get from Project Sisyphus
+Dialogue: 0,1:22:27.57,1:22:29.53,Default,,0000,0000,0000,,用于开发人类产品线？\N{\fs12\Arial\i1}go into developing the human line?
+Dialogue: 0,1:22:29.70,1:22:31.07,Default,,0000,0000,0000,,- 当然 - 当然\N{\fs12\Arial\i1}- Sure. - Sure.
+Dialogue: 0,1:22:31.24,1:22:32.60,Default,,0000,0000,0000,,好的 所以你承认了\N{\fs12\Arial\i1}Okay. So you admit it.
+Dialogue: 0,1:22:32.77,1:22:34.44,Default,,0000,0000,0000,,他刚刚承认了 你听到了吗？\N{\fs12\Arial\i1}He just admitted it. Did you hear that?
+Dialogue: 0,1:22:34.61,1:22:36.21,Default,,0000,0000,0000,,他承认了 你故意将\N{\fs12\Arial\i1}He admitted it. You're intentionally giving
+Dialogue: 0,1:22:36.38,1:22:37.91,Default,,0000,0000,0000,,危险产品提供给卡通角色\N{\fs12\Arial\i1}dangerous products to cartoons,
+Dialogue: 0,1:22:38.08,1:22:40.25,Default,,0000,0000,0000,,在此过程中故意给数百万人\N{\fs12\Arial\i1}willfully causing pain to millions
+Dialogue: 0,1:22:40.41,1:22:41.61,Default,,0000,0000,0000,,造成痛苦？\N{\fs12\Arial\i1}in this process?
+Dialogue: 0,1:22:48.62,1:22:51.89,Default,,0000,0000,0000,,你认为进步不值得一点痛苦吗？\N{\fs12\Arial\i1}You think progress isn't worth a little pain?
+Dialogue: 0,1:22:52.06,1:22:53.89,Default,,0000,0000,0000,,一点不适？\N{\fs12\Arial\i1}A little discomfort?
+Dialogue: 0,1:22:54.06,1:22:57.83,Default,,0000,0000,0000,,值得 孩子 一直都是\N{\fs12\Arial\i1}It is, son. It always has been.
+Dialogue: 0,1:22:58.00,1:23:00.43,Default,,0000,0000,0000,,此外 我们今天所做的\N{\fs12\Arial\i1}Besides, nothing we've done today
+Dialogue: 0,1:23:00.60,1:23:02.40,Default,,0000,0000,0000,,或任何其他日子所做的 都不违法\N{\fs12\Arial\i1}or any other day is illegal.
+Dialogue: 0,1:23:02.57,1:23:05.14,Default,,0000,0000,0000,,对吧 克莱恩先生？\N{\fs12\Arial\i1}Isn't that right, Mr. Crane?
+Dialogue: 0,1:23:05.30,1:23:07.81,Default,,0000,0000,0000,,绝对 绝对\N{\fs12\Arial\i1}Absolutely. Absolutely.
+Dialogue: 0,1:23:07.97,1:23:09.61,Default,,0000,0000,0000,,法律完全站在我们这边\N{\fs12\Arial\i1}The law is completely on our side here,
+Dialogue: 0,1:23:09.77,1:23:11.31,Default,,0000,0000,0000,,沉默的大多数的民意也是如此\N{\fs12\Arial\i1}and so is the popular opinion of the silent majority.
+Dialogue: 0,1:23:11.48,1:23:13.25,Default,,0000,0000,0000,,谢谢你 克莱恩先生\N{\fs12\Arial\i1}Thank you, Mr. Crane.
+Dialogue: 0,1:23:13.41,1:23:15.15,Default,,0000,0000,0000,,- 莱格霍恩先生 - 还有一件事\N{\fs12\Arial\i1}- Mr. Leghorn-- - And another thing.
+Dialogue: 0,1:23:15.31,1:23:16.82,Default,,0000,0000,0000,,坐下 孩子\N{\fs12\Arial\i1}Take a seat, son.
+Dialogue: 0,1:23:16.98,1:23:19.02,Default,,0000,0000,0000,,我在这里提问\N{\fs12\Arial\i1}I'm asking the questions here.
+Dialogue: 0,1:23:19.19,1:23:21.79,Default,,0000,0000,0000,,坐下 孩子\N{\fs12\Arial\i1}Take a seat, son.
+Dialogue: 0,1:23:23.96,1:23:26.52,Default,,0000,0000,0000,,没有比这位检察官更可爱的了\N{\fs12\Arial\i1}There's nothing cuter than this prosecutor.
+Dialogue: 0,1:23:29.26,1:23:33.03,Default,,0000,0000,0000,,我想起了我在家禽农场\N{\fs12\Arial\i1}I am reminded of my days as a little rooster
+Dialogue: 0,1:23:33.20,1:23:37.80,Default,,0000,0000,0000,,当小公鸡的日子 在那里我学到了宝贵的一课\N{\fs12\Arial\i1}on the poultry farm, where I learned a valuable lesson.
+Dialogue: 0,1:23:37.97,1:23:41.94,Default,,0000,0000,0000,,卡通角色是有韧性的\N{\fs12\Arial\i1}Cartoons are resilient.
+Dialogue: 0,1:23:42.11,1:23:45.54,Default,,0000,0000,0000,,用木槌打我们 把我们扔下悬崖\N{\fs12\Arial\i1}Ooh! Hit us with a mallet. Throw us off a cliff.
+Dialogue: 0,1:23:45.71,1:23:48.18,Default,,0000,0000,0000,,我们承受得住\N{\fs12\Arial\i1}We can take it.
+Dialogue: 0,1:23:48.35,1:23:49.68,Default,,0000,0000,0000,,作为卡通角色来说\N{\fs12\Arial\i1}Speaking as a cartoon,
+Dialogue: 0,1:23:49.85,1:23:53.02,Default,,0000,0000,0000,,我觉得这甚至可以有点好笑\N{\fs12\Arial\i1}I think it can even be a little bit funny.
+Dialogue: 0,1:23:53.19,1:23:54.19,Default,,0000,0000,0000,,我说得对吗？\N{\fs12\Arial\i1}Am I right?
+Dialogue: 0,1:24:02.23,1:24:05.36,Default,,0000,0000,0000,,那么 为了更大的利益 一点痛苦算什么？\N{\fs12\Arial\i1}So what's a little pain for the greater good?
+Dialogue: 0,1:24:05.53,1:24:09.63,Default,,0000,0000,0000,,痛苦是生活的一部分 而且是有价值的\N{\fs12\Arial\i1}Pain is a part of life, and it's valuable.
+Dialogue: 0,1:24:09.80,1:24:11.14,Default,,0000,0000,0000,,你喜欢那些鞋子里\N{\fs12\Arial\i1}You like that comfortable rubber
+Dialogue: 0,1:24:11.30,1:24:13.47,Default,,0000,0000,0000,,舒适的橡胶吧 孩子？\N{\fs12\Arial\i1}in those shoes there, don't you, son?
+Dialogue: 0,1:24:13.64,1:24:15.24,Default,,0000,0000,0000,,嗯 那是免税的\N{\fs12\Arial\i1}Well, that's duty-free.
+Dialogue: 0,1:24:15.41,1:24:19.15,Default,,0000,0000,0000,,我们通过在一个卡通角色的脸上\N{\fs12\Arial\i1}We developed it by bouncing it one million times
+Dialogue: 0,1:24:19.31,1:24:22.05,Default,,0000,0000,0000,,弹跳一百万次来开发它\N{\fs12\Arial\i1}off the face of a cartoon.
+Dialogue: 0,1:24:22.21,1:24:26.19,Default,,0000,0000,0000,,那些龙卷风药丸变成了喷气推进器\N{\fs12\Arial\i1}Those tornado pills became jet propellers.
+Dialogue: 0,1:24:26.35,1:24:29.32,Default,,0000,0000,0000,,那种高速补药把我们送上了月球\N{\fs12\Arial\i1}That high-speed tonic got us to the moon.
+Dialogue: 0,1:24:29.49,1:24:31.09,Default,,0000,0000,0000,,所以是的 是的\N{\fs12\Arial\i1}So yes, yes,
+Dialogue: 0,1:24:31.26,1:24:35.06,Default,,0000,0000,0000,,我们的卡通产品有时确实会爆炸\N{\fs12\Arial\i1}our cartoon products sometimes do explode.
+Dialogue: 0,1:24:35.23,1:24:37.76,Default,,0000,0000,0000,,有时它们确实会适得其反\N{\fs12\Arial\i1}Sometimes they do backfire.
+Dialogue: 0,1:24:37.93,1:24:40.23,Default,,0000,0000,0000,,有时它们会推动\N{\fs12\Arial\i1}Sometimes they push
+Dialogue: 0,1:24:40.40,1:24:44.84,Default,,0000,0000,0000,,重力和科学的边界\N{\fs12\Arial\i1}the boundaries of gravity and science.
+Dialogue: 0,1:24:45.00,1:24:48.07,Default,,0000,0000,0000,,但你们都想生活在一个没有新事物的世界里吗？\N{\fs12\Arial\i1}But do you all want to live in a world without new?
+Dialogue: 0,1:24:48.24,1:24:49.94,Default,,0000,0000,0000,,没有进步？\N{\fs12\Arial\i1}Without progress?
+Dialogue: 0,1:24:50.11,1:24:53.11,Default,,0000,0000,0000,,现在 你总是说什么 克莱恩先生？\N{\fs12\Arial\i1}Now, what is it you always say, Mr. Crane?
+Dialogue: 0,1:24:53.28,1:24:54.91,Default,,0000,0000,0000,,你不能做煎蛋卷而不\N{\fs12\Arial\i1}Ah! You can't make an omelet without...
+Dialogue: 0,1:24:56.22,1:24:57.42,Default,,0000,0000,0000,,打破几个鸡蛋\N{\fs12\Arial\i1}breaking a few eggs.
+Dialogue: 0,1:24:59.12,1:25:00.42,Default,,0000,0000,0000,,嗯 没错！\N{\fs12\Arial\i1}Well, that's right!
+Dialogue: 0,1:25:01.89,1:25:03.42,Default,,0000,0000,0000,,在这种情况下 如果那个鸡蛋\N{\fs12\Arial\i1}And in this case, if that egg
+Dialogue: 0,1:25:03.59,1:25:06.26,Default,,0000,0000,0000,,是某个低贱 穴居的\N{\fs12\Arial\i1}is some low-life, cave-dwelling
+Dialogue: 0,1:25:06.43,1:25:08.43,Default,,0000,0000,0000,,沙漠狗 没有关系 没有家人\N{\fs12\Arial\i1}desert dog with no connections, no family,
+Dialogue: 0,1:25:08.59,1:25:11.06,Default,,0000,0000,0000,,没有朋友 我很抱歉 但就这样吧\N{\fs12\Arial\i1}no friends, I'm sorry, but so be it.
+Dialogue: 0,1:25:11.23,1:25:13.47,Default,,0000,0000,0000,,没有伤害 没有犯规\N{\fs12\Arial\i1}No harm, no foul.
+Dialogue: 0,1:25:13.63,1:25:16.10,Default,,0000,0000,0000,,那不是我客户的准确描述\N{\fs12\Arial\i1}That is not an accurate depiction of my client.
+Dialogue: 0,1:25:16.27,1:25:17.90,Default,,0000,0000,0000,,嗯 我的印象是\N{\fs12\Arial\i1}Well, I was under the impression
+Dialogue: 0,1:25:18.07,1:25:20.31,Default,,0000,0000,0000,,除了他的律师之外\N{\fs12\Arial\i1}that no one would speak on his behalf
+Dialogue: 0,1:25:20.47,1:25:22.11,Default,,0000,0000,0000,,没有人会为他说话\N{\fs12\Arial\i1}apart from his lawyer.
+Dialogue: 0,1:25:22.27,1:25:24.94,Default,,0000,0000,0000,,全世界有任何人\N{\fs12\Arial\i1}Is there anyone in the whole wide world
+Dialogue: 0,1:25:25.11,1:25:29.12,Default,,0000,0000,0000,,关心郊狼会发生什么吗？\N{\fs12\Arial\i1}who cares what happens to the coyote at all?
+Dialogue: 0,1:25:42.99,1:25:44.00,Default,,0000,0000,0000,,哔哔\N{\fs12\Arial\i1}Beep beep.
+Dialogue: 0,1:26:03.62,1:26:06.75,Default,,0000,0000,0000,,跑路者先生 我们将问你\N{\fs12\Arial\i1}Mr. Runner, we will be asking you
+Dialogue: 0,1:26:06.92,1:26:08.99,Default,,0000,0000,0000,,一系列是或否的问题\N{\fs12\Arial\i1}a series of yes-or-no questions.
+Dialogue: 0,1:26:09.16,1:26:12.16,Default,,0000,0000,0000,,两声哔表示是 一声哔表示否\N{\fs12\Arial\i1}Two beeps for yes, one beep for no.
+Dialogue: 0,1:26:12.32,1:26:13.76,Default,,0000,0000,0000,,你明白吗？\N{\fs12\Arial\i1}Do you understand?
+Dialogue: 0,1:26:13.93,1:26:15.09,Default,,0000,0000,0000,,哔哔！\N{\fs12\Arial\i1}Beep beep!
+Dialogue: 0,1:26:19.80,1:26:22.20,Default,,0000,0000,0000,,- 你是一只鸟吗？ - 哔哔！\N{\fs12\Arial\i1}- Are you a bird? - Beep beep!
+Dialogue: 0,1:26:22.37,1:26:23.80,Default,,0000,0000,0000,,你容易被抓住吗？\N{\fs12\Arial\i1}Are you easy to catch?
+Dialogue: 0,1:26:23.97,1:26:25.27,Default,,0000,0000,0000,,哔！\N{\fs12\Arial\i1}Beep!
+Dialogue: 0,1:26:25.44,1:26:26.97,Default,,0000,0000,0000,,好的 很好\N{\fs12\Arial\i1}Okay, good.
+Dialogue: 0,1:26:29.04,1:26:32.04,Default,,0000,0000,0000,,你熟悉一个叫怀尔 E 郊狼的先生吗？\N{\fs12\Arial\i1}Are you familiar with a Mr. Wile E. Coyote?
+Dialogue: 0,1:26:32.21,1:26:33.28,Default,,0000,0000,0000,,哔哔！\N{\fs12\Arial\i1}Beep beep!
+Dialogue: 0,1:26:35.15,1:26:38.65,Default,,0000,0000,0000,,你目睹过郊狼先生使用任何Acme产品\N{\fs12\Arial\i1}Have you witnessed Mr. Coyote using any Acme products
+Dialogue: 0,1:26:38.82,1:26:40.19,Default,,0000,0000,0000,,在你面前\N{\fs12\Arial\i1}while in your presence
+Dialogue: 0,1:26:40.35,1:26:42.69,Default,,0000,0000,0000,,- 在沙漠里？ - 哔哔！\N{\fs12\Arial\i1}- in the desert? - Beep beep!
+Dialogue: 0,1:26:47.83,1:26:50.20,Default,,0000,0000,0000,,那些产品总是失败吗？\N{\fs12\Arial\i1}Have those products always failed?
+Dialogue: 0,1:26:50.36,1:26:51.53,Default,,0000,0000,0000,,哔哔！\N{\fs12\Arial\i1}Beep beep!
+Dialogue: 0,1:26:55.33,1:26:57.90,Default,,0000,0000,0000,,跑路者先生 你一直是\N{\fs12\Arial\i1}Mr. Runner, have you been a witness
+Dialogue: 0,1:26:58.07,1:27:00.24,Default,,0000,0000,0000,,郊狼先生痛苦和折磨的见证者吗？\N{\fs12\Arial\i1}to Mr. Coyote's pain and suffering?
+Dialogue: 0,1:27:03.21,1:27:04.34,Default,,0000,0000,0000,,哔哔！\N{\fs12\Arial\i1}Beep beep!
+Dialogue: 0,1:27:08.55,1:27:10.88,Default,,0000,0000,0000,,是的 我也是\N{\fs12\Arial\i1}Yeah, me too.
+Dialogue: 0,1:27:15.42,1:27:18.09,Default,,0000,0000,0000,,你会称他为朋友吗？\N{\fs12\Arial\i1}Would you call him a friend?
+Dialogue: 0,1:27:21.76,1:27:22.99,Default,,0000,0000,0000,,哔哔！\N{\fs12\Arial\i1}Beep beep!
+Dialogue: 0,1:27:24.33,1:27:25.86,Default,,0000,0000,0000,,好的 谢谢你 跑路者先生\N{\fs12\Arial\i1}Well, thank you, Mr. Runner.
+Dialogue: 0,1:27:26.03,1:27:27.77,Default,,0000,0000,0000,,感谢你今天来到这里\N{\fs12\Arial\i1}Thank you for coming here today.
+Dialogue: 0,1:27:27.93,1:27:30.84,Default,,0000,0000,0000,,你还有什么想补充的吗？\N{\fs12\Arial\i1}Did you have something additional you'd like to say?
+Dialogue: 0,1:27:31.00,1:27:32.54,Default,,0000,0000,0000,,哔哔！\N{\fs12\Arial\i1}Beep beep!
+Dialogue: 0,1:27:32.71,1:27:34.87,Default,,0000,0000,0000,,好的 现在请你发言补充记录\N{\fs12\Arial\i1}All right, the floor is yours to add to the record.
+Dialogue: 0,1:27:35.04,1:27:37.44,Default,,0000,0000,0000,,哔-哔-哔-哔\N{\fs12\Arial\i1}Beep-beep-beep- beep-beep-beep-beep.
+Dialogue: 0,1:27:37.61,1:27:39.01,Default,,0000,0000,0000,,哔-哔-哔-哔\N{\fs12\Arial\i1}Beep-beep-beep-beep-beep-beep.
+Dialogue: 0,1:27:39.18,1:27:40.61,Default,,0000,0000,0000,,哔-哔-哔-哔-哔\N{\fs12\Arial\i1}Beep-beep-beep- beep-beep-beep-beep.
+Dialogue: 0,1:27:42.68,1:27:45.45,Default,,0000,0000,0000,,哔-哔-哔 哔-哔-哔\N{\fs12\Arial\i1}Beep-beep-beep... Beep-beep-beep-beep-beep.
+Dialogue: 0,1:27:45.62,1:27:47.42,Default,,0000,0000,0000,,你会回来吗？\N{\fs12\Arial\i1}"Are you coming back?"
+Dialogue: 0,1:28:01.20,1:28:02.53,Default,,0000,0000,0000,,哔哔！\N{\fs12\Arial\i1}Beep beep!
+Dialogue: 0,1:28:12.71,1:28:15.28,Default,,0000,0000,0000,,艾弗里先生 我必须承认\N{\fs12\Arial\i1}Mr. Avery, I must admit,
+Dialogue: 0,1:28:15.45,1:28:18.02,Default,,0000,0000,0000,,我非常非常感动\N{\fs12\Arial\i1}I am very, very moved.
+Dialogue: 0,1:28:20.49,1:28:22.89,Default,,0000,0000,0000,,然而 你没有提供任何证据\N{\fs12\Arial\i1}However, you have offered no proof
+Dialogue: 0,1:28:23.06,1:28:24.89,Default,,0000,0000,0000,,证明Acme的罪责 除了\N{\fs12\Arial\i1}of Acme's culpability other than
+Dialogue: 0,1:28:25.06,1:28:28.29,Default,,0000,0000,0000,,这一只郊狼的痛苦和折磨\N{\fs12\Arial\i1}the pain and suffering of this one singular coyote.
+Dialogue: 0,1:28:28.46,1:28:30.73,Default,,0000,0000,0000,,因此 尽管这让我痛苦\N{\fs12\Arial\i1}Therefore, as much as it pains me,
+Dialogue: 0,1:28:30.90,1:28:33.50,Default,,0000,0000,0000,,你让我别无选择\N{\fs12\Arial\i1}you leave me no other choice.
+Dialogue: 0,1:28:33.67,1:28:34.60,Default,,0000,0000,0000,,所有同意\N{\fs12\Arial\i1}All in agreement
+Dialogue: 0,1:28:34.77,1:28:36.07,Default,,0000,0000,0000,,驳回这项调查的人\N{\fs12\Arial\i1}to dismiss this investigation,
+Dialogue: 0,1:28:36.24,1:28:38.10,Default,,0000,0000,0000,,- 说赞成 - 赞成\N{\fs12\Arial\i1}- say "Aye." - Aye.
+Dialogue: 0,1:28:40.51,1:28:41.74,Default,,0000,0000,0000,,是的！\N{\fs12\Arial\i1}Yes!
+Dialogue: 0,1:28:46.81,1:28:49.42,Default,,0000,0000,0000,,尝试 失败\N{\fs12\Arial\i1}Try, fail.
+Dialogue: 0,1:28:51.68,1:28:53.62,Default,,0000,0000,0000,,好吧 没有怨恨 孩子们\N{\fs12\Arial\i1}Well, no hard feelings, boys.
+Dialogue: 0,1:28:53.79,1:28:55.75,Default,,0000,0000,0000,,外面的世界很艰难\N{\fs12\Arial\i1}It's a tough world out there.
+Dialogue: 0,1:28:55.92,1:28:57.32,Default,,0000,0000,0000,,下次好运\N{\fs12\Arial\i1}Better luck next time.
+Dialogue: 0,1:28:57.49,1:28:59.69,Default,,0000,0000,0000,,我想那些就是你要找的鸟\N{\fs12\Arial\i1}I think those are the birds you're looking for.
+Dialogue: 0,1:29:03.70,1:29:04.93,Default,,0000,0000,0000,,去吧\N{\fs12\Arial\i1}Go for it.
+Dialogue: 0,1:29:45.70,1:29:47.17,Default,,0000,0000,0000,,不！\N{\fs12\Arial\i1}No!
+Dialogue: 0,1:29:52.81,1:29:54.75,Default,,0000,0000,0000,,我说 我说 这太荒谬了！\N{\fs12\Arial\i1}I say-- I say, this is preposterous!
+Dialogue: 0,1:29:54.91,1:29:57.32,Default,,0000,0000,0000,,我说 荒谬！\N{\fs12\Arial\i1}I say, preposterous!
+Dialogue: 0,1:29:57.48,1:29:59.32,Default,,0000,0000,0000,,搞什么鬼？\N{\fs12\Arial\i1}What in tarnation?
+Dialogue: 0,1:29:59.49,1:30:01.49,Default,,0000,0000,0000,,让我出去！我要正义！\N{\fs12\Arial\i1}Get me out of here! I want justice!
+Dialogue: 0,1:30:01.65,1:30:02.99,Default,,0000,0000,0000,,如果有人直播\N{\fs12\Arial\i1}If anyone is live-streaming,
+Dialogue: 0,1:30:03.16,1:30:04.99,Default,,0000,0000,0000,,我会直播起诉 明白吗？\N{\fs12\Arial\i1}I will be live-suing, do you understand?
+Dialogue: 0,1:30:05.16,1:30:06.56,Default,,0000,0000,0000,,我有医疗状况\N{\fs12\Arial\i1}I have a medical condition.
+Dialogue: 0,1:30:06.73,1:30:08.06,Default,,0000,0000,0000,,我在医疗上比你们所有人都重要！\N{\fs12\Arial\i1}I'm medically more important than all of you!
+Dialogue: 0,1:30:08.23,1:30:10.06,Default,,0000,0000,0000,,好了 说真的 伙计们 不要拍照！\N{\fs12\Arial\i1}Okay, seriously, guys, no pictures!
+Dialogue: 0,1:30:10.23,1:30:11.86,Default,,0000,0000,0000,,回来 艾弗里！\N{\fs12\Arial\i1}Get back here, Avery!
+Dialogue: 0,1:30:12.03,1:30:14.43,Default,,0000,0000,0000,,你不能穿着那样的西装从我面前走开！\N{\fs12\Arial\i1}You can't walk away from me in a suit like that!
+Dialogue: 0,1:30:14.60,1:30:17.17,Default,,0000,0000,0000,,你知道我值多少钱吗？\N{\fs12\Arial\i1}Do you know how much I'm worth?
+Dialogue: 0,1:30:17.34,1:30:20.24,Default,,0000,0000,0000,,你别笑 参议员 我不是付钱让你笑的！\N{\fs12\Arial\i1}Don't you laugh, Senator, I don't pay you to laugh!
+Dialogue: 0,1:30:24.38,1:30:26.94,Default,,0000,0000,0000,,{\an9\fs16\i1}♪ Beep beep beep beep ♪
+Dialogue: 0,1:30:33.09,1:30:35.55,Default,,0000,0000,0000,,好吧 我们试过了\N{\fs12\Arial\i1}Well, we tried.
+Dialogue: 0,1:30:36.95,1:30:38.62,Default,,0000,0000,0000,,我们试过了\N{\fs12\Arial\i1}We tried.
+Dialogue: 0,1:30:38.79,1:30:42.13,Default,,0000,0000,0000,,谢谢你们 两位 推动了我\N{\fs12\Arial\i1}And thank you, uh, both, for pushing me.
+Dialogue: 0,1:30:45.73,1:30:48.37,Default,,0000,0000,0000,,等等 发生了什么？\N{\fs12\Arial\i1}Wait, what's going on?
+Dialogue: 0,1:30:54.14,1:30:57.14,Default,,0000,0000,0000,,- 嘿 看！ - 是律师们！\N{\fs12\Arial\i1}- Hey, look! - It's the lawyers!
+Dialogue: 0,1:30:57.31,1:30:58.71,Default,,0000,0000,0000,,他们来了 我简直不敢相信\N{\fs12\Arial\i1}They're here. I can't believe this.
+Dialogue: 0,1:30:58.88,1:31:00.31,Default,,0000,0000,0000,,我能和你握手吗 先生？\N{\fs12\Arial\i1}Can I shake your hand, mister?
+Dialogue: 0,1:31:03.95,1:31:06.29,Default,,0000,0000,0000,,感谢你所做的一切\N{\fs12\Arial\i1}Thank you for what you've done.
+Dialogue: 0,1:31:06.45,1:31:08.55,Default,,0000,0000,0000,,嗨 很高兴见到你 佩奇\N{\fs12\Arial\i1}Hi, nice to meet you, Paige.
+Dialogue: 0,1:31:08.72,1:31:10.22,Default,,0000,0000,0000,,佩奇 佩奇！\N{\fs12\Arial\i1}Paige, Paige!
+Dialogue: 0,1:31:10.39,1:31:13.63,Default,,0000,0000,0000,,- 艾弗里先生 艾弗里先生！ - 耶哈！\N{\fs12\Arial\i1}- Mr. Avery, Mr. Avery! - Yeehaw!
+Dialogue: 0,1:31:15.39,1:31:16.66,Default,,0000,0000,0000,,我需要你的帮助！\N{\fs12\Arial\i1}I need your help!
+Dialogue: 0,1:31:18.23,1:31:21.90,Default,,0000,0000,0000,,- 这是什么？ - 他们都想起诉Acme\N{\fs12\Arial\i1}- What is this? - They all want to sue Acme.
+Dialogue: 0,1:31:22.07,1:31:24.84,Default,,0000,0000,0000,,即使你做得那么糟糕\N{\fs12\Arial\i1}Even after how poorly you did.
+Dialogue: 0,1:31:25.00,1:31:26.64,Default,,0000,0000,0000,,他们信任你\N{\fs12\Arial\i1}They trust you.
+Dialogue: 0,1:31:26.81,1:31:28.61,Default,,0000,0000,0000,,艾弗里 琼斯和马耳他！\N{\fs12\Arial\i1}Avery, Jones, and Maltese!
+Dialogue: 0,1:31:28.77,1:31:33.18,Default,,0000,0000,0000,,- 嘿！你能相信吗？ - 我不能！\N{\fs12\Arial\i1}- Hey! Can you believe it? - I can't!
+Dialogue: 0,1:31:33.35,1:31:34.45,Default,,0000,0000,0000,,你办公室里有什么东西\N{\fs12\Arial\i1}Oh, uh, something's in your office,
+Dialogue: 0,1:31:34.61,1:31:36.32,Default,,0000,0000,0000,,显然非常重要\N{\fs12\Arial\i1}apparently it's very important.
+Dialogue: 0,1:31:36.48,1:31:38.02,Default,,0000,0000,0000,,好的 你能搞定\N{\fs12\Arial\i1}Okay, you got this.
+Dialogue: 0,1:31:44.12,1:31:46.26,Default,,0000,0000,0000,,嘿 律师 你在国会\N{\fs12\Arial\i1}Hey, counselor, you put up a good fight
+Dialogue: 0,1:31:46.43,1:31:49.03,Default,,0000,0000,0000,,打了一场好仗 但没有什么比\N{\fs12\Arial\i1}at Congress, but nothing says guilty
+Dialogue: 0,1:31:49.19,1:31:51.20,Default,,0000,0000,0000,,冷冰冰的铁证更能说明有罪了\N{\fs12\Arial\i1}better than some cold, hard evidence.
+Dialogue: 0,1:31:51.36,1:31:53.10,Default,,0000,0000,0000,,这是来自我本人的礼物\N{\fs12\Arial\i1}Here's a gift from yours truly,
+Dialogue: 0,1:31:53.27,1:31:56.47,Default,,0000,0000,0000,,来自Acme内部\N{\fs12\Arial\i1}from inside the doors at Acme.
+Dialogue: 0,1:31:56.64,1:31:58.10,Default,,0000,0000,0000,,这是什么？\N{\fs12\Arial\i1}What's this?
+Dialogue: 0,1:31:58.27,1:32:00.97,Default,,0000,0000,0000,,大约五年的案件\N{\fs12\Arial\i1}It's about five years' worth of cases.
+Dialogue: 0,1:32:01.14,1:32:03.94,Default,,0000,0000,0000,,看来我们有大工作要做了\N{\fs12\Arial\i1}Looks like we got our work cut out for us.
+Dialogue: 0,1:32:04.11,1:32:05.34,Default,,0000,0000,0000,,令人震惊的新进展\N{\fs12\Arial\i1}Shocking new developments
+Dialogue: 0,1:32:05.51,1:32:07.48,Default,,0000,0000,0000,,在正在展开的Acme案件中\N{\fs12\Arial\i1}in the unfolding Acme case today.
+Dialogue: 0,1:32:07.65,1:32:09.95,Default,,0000,0000,0000,,新泄露的西西弗斯计划录像\N{\fs12\Arial\i1}Newly leaked footage from Project Sisyphus
+Dialogue: 0,1:32:10.12,1:32:13.45,Default,,0000,0000,0000,,引发了黎明前对公司总部的突袭\N{\fs12\Arial\i1}triggered a pre-dawn raid on company headquarters
+Dialogue: 0,1:32:13.62,1:32:15.95,Default,,0000,0000,0000,,迅速导致巴迪 克莱恩被捕\N{\fs12\Arial\i1}that quickly led to the arrest of Buddy Crane,
+Dialogue: 0,1:32:16.12,1:32:20.39,Default,,0000,0000,0000,,Acme的首席法律顾问 以及CEO福格霍恩 莱格霍恩\N{\fs12\Arial\i1}Acme's chief legal counsel, and CEO Foghorn Leghorn
+Dialogue: 0,1:32:20.56,1:32:23.33,Default,,0000,0000,0000,,因涉嫌参与不当行为\N{\fs12\Arial\i1}for their participation in the alleged misconduct.
+Dialogue: 0,1:32:23.50,1:32:25.63,Default,,0000,0000,0000,,我是一只散养公鸡！\N{\fs12\Arial\i1}I'm a cage-free rooster!
+Dialogue: 0,1:32:25.80,1:32:27.73,Default,,0000,0000,0000,,在现场 调查人员还救出了\N{\fs12\Arial\i1}Also at the scene, investigators rescued
+Dialogue: 0,1:32:27.90,1:32:30.40,Default,,0000,0000,0000,,彼得 洛尔博士 一位Acme科学家\N{\fs12\Arial\i1}Dr. Peter Lorre, an Acme scientist
+Dialogue: 0,1:32:30.57,1:32:32.70,Default,,0000,0000,0000,,他失踪了30多年\N{\fs12\Arial\i1}who went missing over 30 years ago.
+Dialogue: 0,1:32:32.87,1:32:35.84,Default,,0000,0000,0000,,他即将就西西弗斯计划作证\N{\fs12\Arial\i1}His upcoming testimony regarding Project Sisyphus
+Dialogue: 0,1:32:36.01,1:32:38.71,Default,,0000,0000,0000,,承诺将真相公之于众\N{\fs12\Arial\i1}promises to bring the truth to light.
+Dialogue: 0,1:32:49.52,1:32:52.26,Default,,0000,0000,0000,,亲爱的！\N{\fs12\Arial\i1}Oh, dearie!
+Dialogue: 0,1:33:08.77,1:33:11.18,Default,,0000,0000,0000,,好吧 别见外\N{\fs12\Arial\i1}Well, don't be a stranger.
+Dialogue: 0,1:34:07.07,1:34:08.43,Default,,0000,0000,0000,,哔哔！\N{\fs12\Arial\i1}Beep beep!
+Dialogue: 0,1:34:25.52,1:34:28.42,Default,,0000,0000,0000,,好吧 天空才是极限\N{\fs12\Arial\i1}Well, sky's the limit.
+Dialogue: 0,1:34:29.29,1:34:30.52,Default,,0000,0000,0000,,天空才是极限\N{\fs12\Arial\i1}Sky's the limit.
+Dialogue: 0,1:34:40.50,1:34:43.77,Default,,0000,0000,0000,,{\an9\fs16\i1}♪ Breakin' rocks in the hot sun ♪
+Dialogue: 0,1:34:43.94,1:34:46.84,Default,,0000,0000,0000,,{\an9\fs16\i1}♪ I fought the law, and'a the law won ♪
+Dialogue: 0,1:34:47.01,1:34:50.04,Default,,0000,0000,0000,,{\an9\fs16\i1}♪ I fought the law, and'a the law won ♪
+Dialogue: 0,1:34:50.21,1:34:53.35,Default,,0000,0000,0000,,{\an9\fs16\i1}♪ I needed money 'cause I had none ♪
+Dialogue: 0,1:34:53.51,1:34:56.45,Default,,0000,0000,0000,,{\an9\fs16\i1}♪ I fought the law, and'a the law won ♪
+Dialogue: 0,1:34:56.62,1:34:59.52,Default,,0000,0000,0000,,{\an9\fs16\i1}♪ I fought the law and'a the law won ♪
+Dialogue: 0,1:34:59.69,1:35:02.99,Default,,0000,0000,0000,,{\an9\fs16\i1}♪ I left my baby and it feels so bad ♪
+Dialogue: 0,1:35:03.16,1:35:05.99,Default,,0000,0000,0000,,{\an9\fs16\i1}♪ I guess my race is run ♪
+Dialogue: 0,1:35:06.16,1:35:09.46,Default,,0000,0000,0000,,{\an9\fs16\i1}♪ She's the best girl that I ever had ♪
+Dialogue: 0,1:35:09.63,1:35:12.40,Default,,0000,0000,0000,,{\an9\fs16\i1}♪ I fought the law and'a the law won ♪
+Dialogue: 0,1:35:12.56,1:35:14.87,Default,,0000,0000,0000,,{\an9\fs16\i1}♪ I fought the law and'a ♪
+Dialogue: 0,1:35:44.06,1:35:47.20,Default,,0000,0000,0000,,{\an9\fs16\i1}♪ Robbin' people with a six-gun ♪
+Dialogue: 0,1:35:47.37,1:35:50.44,Default,,0000,0000,0000,,{\an9\fs16\i1}♪ I fought the law and'a the law won ♪
+Dialogue: 0,1:35:50.60,1:35:53.57,Default,,0000,0000,0000,,{\an9\fs16\i1}♪ I fought the law and'a the law won ♪
+Dialogue: 0,1:35:53.74,1:35:56.78,Default,,0000,0000,0000,,{\an9\fs16\i1}♪ I lost my girl and I lost my fun ♪
+Dialogue: 0,1:35:56.94,1:36:00.01,Default,,0000,0000,0000,,{\an9\fs16\i1}♪ I fought the law and'a the law won ♪
+Dialogue: 0,1:36:00.18,1:36:03.05,Default,,0000,0000,0000,,{\an9\fs16\i1}♪ I fought the law and'a the law won ♪
+Dialogue: 0,1:36:03.22,1:36:06.28,Default,,0000,0000,0000,,{\an9\fs16\i1}♪ I left my baby and it feels so bad ♪
+Dialogue: 0,1:36:06.45,1:36:09.42,Default,,0000,0000,0000,,{\an9\fs16\i1}♪ I guess my race is run ♪
+Dialogue: 0,1:36:09.59,1:36:12.76,Default,,0000,0000,0000,,{\an9\fs16\i1}♪ She's the best girl that I ever had ♪
+Dialogue: 0,1:36:12.92,1:36:16.03,Default,,0000,0000,0000,,{\an9\fs16\i1}♪ I fought the law and'a the law won ♪
+Dialogue: 0,1:36:16.20,1:36:18.26,Default,,0000,0000,0000,,{\an9\fs16\i1}♪ I fought the law and'a ♪
+Dialogue: 0,1:36:31.64,1:36:34.91,Default,,0000,0000,0000,,{\an9\fs16\i1}♪ I fought the law and'a the law won ♪
+Dialogue: 0,1:36:35.08,1:36:38.05,Default,,0000,0000,0000,,{\an9\fs16\i1}♪ I fought the law and'a the law won ♪
+Dialogue: 0,1:36:38.22,1:36:41.29,Default,,0000,0000,0000,,{\an9\fs16\i1}♪ I fought the law and'a the law won ♪
+Dialogue: 0,1:36:41.45,1:36:44.62,Default,,0000,0000,0000,,{\an9\fs16\i1}♪ I fought the law and'a the law won ♪
+Dialogue: 0,1:36:50.76,1:36:53.63,Default,,0000,0000,0000,,{\an9\fs16\i1}♪ I fought the law and'a the law won ♪
+Dialogue: 0,1:36:53.80,1:36:56.94,Default,,0000,0000,0000,,{\an9\fs16\i1}♪ I fought the law and'a the law won ♪
+Dialogue: 0,1:36:57.10,1:37:00.11,Default,,0000,0000,0000,,{\an9\fs16\i1}♪ I fought the law and'a the law won ♪
+Dialogue: 0,1:37:00.27,1:37:02.01,Default,,0000,0000,0000,,{\an9\fs16\i1}♪ I fought the law and'a ♪
+Dialogue: 0,1:37:02.18,1:37:03.74,Default,,0000,0000,0000,,郊狼诉ACME\N{\fs12\Arial\i1}COYOTE v. ACME
+Dialogue: 0,1:39:27.29,1:39:28.72,Default,,0000,0000,0000,,{\an9\fs16\i1}♪ Beep beep ♪
+Dialogue: 0,1:39:29.72,1:39:30.99,Default,,0000,0000,0000,,{\an9\fs16\i1}♪ Beep beep ♪
+Dialogue: 0,1:39:31.62,1:39:32.89,Default,,0000,0000,0000,,{\an9\fs16\i1}♪ Beep beep ♪
+Dialogue: 0,1:39:33.59,1:39:34.83,Default,,0000,0000,0000,,{\an9\fs16\i1}♪ Beep beep ♪
+Dialogue: 0,1:39:35.79,1:39:37.40,Default,,0000,0000,0000,,{\an9\fs16\i1}♪ Beep beep beep beep ♪
+Dialogue: 0,1:39:37.56,1:39:39.76,Default,,0000,0000,0000,,{\an9\fs16\i1}♪ Beep beep beep beep ♪
+Dialogue: 0,1:42:25.16,1:42:26.40,Default,,0000,0000,0000,,{\an9\fs16\i1}♪ Beep beep ♪
+Dialogue: 0,1:42:27.10,1:42:28.40,Default,,0000,0000,0000,,{\an9\fs16\i1}♪ Beep beep ♪
+Dialogue: 0,1:42:29.50,1:42:30.77,Default,,0000,0000,0000,,{\an9\fs16\i1}♪ Beep beep ♪
+Dialogue: 0,1:42:31.97,1:42:33.34,Default,,0000,0000,0000,,{\an9\fs16\i1}♪ Beep beep ♪
+Dialogue: 0,1:42:34.31,1:42:35.94,Default,,0000,0000,0000,,{\an9\fs16\i1}♪ Beep beep ♪
+Dialogue: 0,1:42:36.84,1:42:39.51,Default,,0000,0000,0000,,{\an9\fs16\i1}♪ Beep beep beep beep ♪
+Dialogue: 0,1:42:43.62,1:42:46.59,Default,,0000,0000,0000,,郊狼诉ACME\N{\fs12\Arial\i1}COYOTE v. ACME
+Dialogue: 0,1:42:51.59,1:42:55.59,Default,,0000,0000,0000,,{\i1}Translation by DeepSeek，合轨调轴：fpakui，使用自编自动化脚本完成
